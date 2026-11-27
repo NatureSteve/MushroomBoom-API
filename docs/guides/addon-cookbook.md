@@ -6,7 +6,7 @@ are covered alongside. Everything else in `docs/` is generated; this file is not
 
 How to read the markers:
 
-- `[FRETM]` style codes come from the generated data (`data/lookup.tsv`): R = Retail, E = Classic Era,
+- `[FRETM]` style codes come from the generated data (`data/lookup.tsv`): F = WoW Forever, R = Retail, E = Classic Era,
   T = Anniversary/TBC client, M = MoP Classic; `-` = not in that client, lowercase = only in Blizzard's export.
 - **Unverified** means the detail is from memory or the wiki, not from Blizzard's export or the client dumps.
   Check the linked wiki page or test in game before depending on it.
