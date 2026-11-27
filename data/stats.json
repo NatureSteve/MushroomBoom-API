@@ -1,0 +1,21 @@
+{
+  "systems": 632,
+  "documented_functions": 6581,
+  "documented_events": 1834,
+  "documented_types": 1715,
+  "all_events": 1834,
+  "deprecated_aliases": 204,
+  "framexml_functions": 5957,
+  "globals": {
+    "blizzard": 4991,
+    "usage": 324,
+    "wiki": 1863,
+    "none": 82
+  },
+  "builds": {
+    "retail": "12.1.5 (70961)",
+    "era": "1.15.9 (70576)",
+    "tbc": "2.5.6 (70577)",
+    "mop": "5.5.4 (71089)"
+  }
+}

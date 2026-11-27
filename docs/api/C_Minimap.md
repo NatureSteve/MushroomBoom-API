@@ -1,0 +1,426 @@
+# C_Minimap
+
+- **Present in:** all flavors
+- **Namespace:** `C_Minimap` (functions are called as `C_Minimap.Name(...)`)
+- **Blizzard system name(s):** Minimap
+- **Source file(s):** `MinimapDocumentation.lua`
+
+Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+
+## Functions
+
+| Function | Retail | Era | TBC | MoP |
+|---|---|---|---|---|
+| [CanTrackBattlePets](#c_minimapcantrackbattlepets) | ✓ | · | · | · |
+| [ClearAllTracking](#c_minimapclearalltracking) | ✓ | ✓ | ✓ | ✓ |
+| [ClearMinimapInsetInfo](#c_minimapclearminimapinsetinfo) | ✓ | · | · | · |
+| [GetDefaultTrackingValue](#c_minimapgetdefaulttrackingvalue) | ✓ | · | · | · |
+| [GetDrawGroundTextures](#c_minimapgetdrawgroundtextures) | ✓ | · | · | · |
+| [GetNumQuestPOIWorldEffects](#c_minimapgetnumquestpoiworldeffects) | ✓ | · | · | · |
+| [GetNumTrackingTypes](#c_minimapgetnumtrackingtypes) | ✓ | ✓ | ✓ | ✓ |
+| [GetPOITextureCoords](#c_minimapgetpoitexturecoords) | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackingFilter](#c_minimapgettrackingfilter) | ✓ | · | · | · |
+| [GetTrackingInfo](#c_minimapgettrackinginfo) | ✓ | ✓ | ✓ | ✓ |
+| [GetUiMapID](#c_minimapgetuimapid) | ✓ | · | · | · |
+| [GetViewRadius](#c_minimapgetviewradius) | ✓ | · | · | · |
+| [IsFilteredOut](#c_minimapisfilteredout) | ✓ | · | · | · |
+| [IsInsideQuestBlob](#c_minimapisinsidequestblob) | ✓ | · | · | · |
+| [IsRotateMinimapIgnored](#c_minimapisrotateminimapignored) | ✓ | · | · | · |
+| [IsTrackingAccountCompletedQuests](#c_minimapistrackingaccountcompletedquests) | ✓ | · | · | · |
+| [IsTrackingBattlePets](#c_minimapistrackingbattlepets) | ✓ | · | · | · |
+| [IsTrackingHiddenQuests](#c_minimapistrackinghiddenquests) | ✓ | · | · | · |
+| [SetDrawGroundTextures](#c_minimapsetdrawgroundtextures) | ✓ | · | · | · |
+| [SetIgnoreRotateMinimap](#c_minimapsetignorerotateminimap) | ✓ | · | · | · |
+| [SetMinimapInsetInfo](#c_minimapsetminimapinsetinfo) | ✓ | · | · | · |
+| [SetTracking](#c_minimapsettracking) | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUseHybridMinimap](#c_minimapshouldusehybridminimap) | ✓ | · | · | · |
+
+### C_Minimap.CanTrackBattlePets
+
+**Versions:** Retail `[R---]`
+
+```lua
+CanTrackBattlePets = C_Minimap.CanTrackBattlePets()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `CanTrackBattlePets` | `bool` |  |
+
+### C_Minimap.ClearAllTracking
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+C_Minimap.ClearAllTracking()
+```
+
+### C_Minimap.ClearMinimapInsetInfo
+
+**Versions:** Retail `[R---]`
+
+```lua
+C_Minimap.ClearMinimapInsetInfo()
+```
+
+### C_Minimap.GetDefaultTrackingValue
+
+**Versions:** Retail `[R---]`
+
+```lua
+defaultValue = C_Minimap.GetDefaultTrackingValue(filterType)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `filterType` | [`MinimapTrackingFilter`](MinimapConstants.md#minimaptrackingfilter) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `defaultValue` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.GetDrawGroundTextures
+
+**Versions:** Retail `[R---]`
+
+```lua
+draw = C_Minimap.GetDrawGroundTextures()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `draw` | `bool` |  |
+
+### C_Minimap.GetNumQuestPOIWorldEffects
+
+**Versions:** Retail `[R---]`
+
+```lua
+worldEffectCount = C_Minimap.GetNumQuestPOIWorldEffects()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `worldEffectCount` | `number` |  |
+
+### C_Minimap.GetNumTrackingTypes
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+numTrackingTypes = C_Minimap.GetNumTrackingTypes()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `numTrackingTypes` | `number` |  |
+
+### C_Minimap.GetPOITextureCoords
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+textureCoordsX, textureCoordsY, textureCoordsZ, textureCoordsW = C_Minimap.GetPOITextureCoords(index?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `index` | `number?` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `textureCoordsX` | `number` |  |
+| `textureCoordsY` | `number` |  |
+| `textureCoordsZ` | `number` |  |
+| `textureCoordsW` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.GetTrackingFilter
+
+**Versions:** Retail `[R---]`
+
+```lua
+trackingType = C_Minimap.GetTrackingFilter(spellIndex)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellIndex` | `luaIndex` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `trackingType` | [`MinimapScriptTrackingFilter`](#minimapscripttrackingfilter) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.GetTrackingInfo
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+trackingInfo = C_Minimap.GetTrackingInfo(spellIndex)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellIndex` | `luaIndex` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `trackingInfo` | [`MinimapScriptTrackingInfo?`](#minimapscripttrackinginfo) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.GetUiMapID
+
+**Versions:** Retail `[R---]`
+
+```lua
+uiMapID = C_Minimap.GetUiMapID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `uiMapID` | `number?` |  |
+
+### C_Minimap.GetViewRadius
+
+**Versions:** Retail `[R---]`
+
+```lua
+yards = C_Minimap.GetViewRadius()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `yards` | `number` |  |
+
+### C_Minimap.IsFilteredOut
+
+**Versions:** Retail `[R---]`
+
+```lua
+isFiltered = C_Minimap.IsFilteredOut(filterType)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `filterType` | [`MinimapTrackingFilter`](MinimapConstants.md#minimaptrackingfilter) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isFiltered` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.IsInsideQuestBlob
+
+**Versions:** Retail `[R---]`
+
+```lua
+isInside = C_Minimap.IsInsideQuestBlob(questID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `questID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isInside` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.IsRotateMinimapIgnored
+
+**Versions:** Retail `[R---]`
+
+```lua
+isIgnored = C_Minimap.IsRotateMinimapIgnored()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isIgnored` | `bool` |  |
+
+### C_Minimap.IsTrackingAccountCompletedQuests
+
+**Versions:** Retail `[R---]`
+
+```lua
+IsTrackingAccountCompletedQuests = C_Minimap.IsTrackingAccountCompletedQuests()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `IsTrackingAccountCompletedQuests` | `bool` |  |
+
+### C_Minimap.IsTrackingBattlePets
+
+**Versions:** Retail `[R---]`
+
+```lua
+isTrackingBattlePets = C_Minimap.IsTrackingBattlePets()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isTrackingBattlePets` | `bool` |  |
+
+### C_Minimap.IsTrackingHiddenQuests
+
+**Versions:** Retail `[R---]`
+
+```lua
+isTrackingHiddenQuests = C_Minimap.IsTrackingHiddenQuests()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isTrackingHiddenQuests` | `bool` |  |
+
+### C_Minimap.SetDrawGroundTextures
+
+**Versions:** Retail `[R---]`
+
+```lua
+C_Minimap.SetDrawGroundTextures(draw)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `draw` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.SetIgnoreRotateMinimap
+
+**Versions:** Retail `[R---]`
+
+```lua
+C_Minimap.SetIgnoreRotateMinimap(ignore)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `ignore` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.SetMinimapInsetInfo
+
+**Versions:** Retail `[R---]`
+
+```lua
+C_Minimap.SetMinimapInsetInfo(minAngle, maxAngle, scalar)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `minAngle` | `number` |  |
+| `maxAngle` | `number` |  |
+| `scalar` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.SetTracking
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+C_Minimap.SetTracking(index, on)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `index` | `luaIndex` |  |
+| `on` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_Minimap.ShouldUseHybridMinimap
+
+**Versions:** Retail `[R---]`
+
+```lua
+shouldUse = C_Minimap.ShouldUseHybridMinimap()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `shouldUse` | `bool` |  |
+
+## Events
+
+| Event | Retail | Era | TBC | MoP |
+|---|---|---|---|---|
+| [MINIMAP_PING](#minimap_ping) | ✓ | ✓ | ✓ | ✓ |
+| [MINIMAP_UPDATE_TRACKING](#minimap_update_tracking) | ✓ | ✓ | ✓ | ✓ |
+| [MINIMAP_UPDATE_ZOOM](#minimap_update_zoom) | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED](#player_inside_quest_blob_state_changed) | ✓ | ✓ | ✓ | ✓ |
+
+### MINIMAP_PING
+
+**Versions:** all flavors `[RETM]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `unitTarget` | `UnitTokenVariant` |  |
+| `y` | `number` |  |
+| `x` | `number` |  |
+
+Flags: `SecretPayloads`, `HasRestrictions`, `CallbackEvent`
+
+### MINIMAP_UPDATE_TRACKING
+
+**Versions:** all flavors `[RETM]`
+
+No payload.
+
+Flags: `UniqueEvent`
+
+### MINIMAP_UPDATE_ZOOM
+
+**Versions:** all flavors `[RETM]`
+
+No payload.
+
+Flags: `UniqueEvent`
+
+### PLAYER_INSIDE_QUEST_BLOB_STATE_CHANGED
+
+**Versions:** all flavors `[RETM]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `questID` | `number` |  |
+| `isInside` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
+## Types (enums, structures, constants)
+
+### MinimapScriptTrackingFilter
+
+*Structure* · **Versions:** all flavors `[RETM]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `spellID` | `number?` |  |
+| `filterID` | [`MinimapTrackingFilter?`](MinimapConstants.md#minimaptrackingfilter) |  |
+
+### MinimapScriptTrackingInfo
+
+*Structure* · **Versions:** all flavors `[RETM]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `texture` | `fileID` |  |
+| `active` | `bool` |  |
+| `type` | `cstring` |  |
+| `subType` | `number` |  |
+| `spellID` | `number?` |  |

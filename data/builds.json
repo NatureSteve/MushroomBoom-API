@@ -1,0 +1,22 @@
+{
+  "retail": {
+    "branch": "live",
+    "label": "Retail (The War Within / Midnight line)",
+    "build": "12.1.5 (70961)"
+  },
+  "era": {
+    "branch": "classic_era",
+    "label": "Classic Era (Vanilla 1.15.x, incl. Hardcore/SoD realms)",
+    "build": "1.15.9 (70576)"
+  },
+  "tbc": {
+    "branch": "classic_anniversary",
+    "label": "Anniversary realms (TBC Classic 2.5.x client)",
+    "build": "2.5.6 (70577)"
+  },
+  "mop": {
+    "branch": "classic",
+    "label": "Progression Classic (MoP Classic 5.5.x client)",
+    "build": "5.5.4 (71089)"
+  }
+}

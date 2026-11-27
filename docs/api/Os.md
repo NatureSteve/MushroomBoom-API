@@ -1,0 +1,46 @@
+# Os
+
+- **Present in:** all flavors
+- **Namespace:** none, these functions are globals
+- **Blizzard system name(s):** Os
+- **Source file(s):** `OsDocumentation.lua`
+
+Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+
+## Functions
+
+| Function | Retail | Era | TBC | MoP |
+|---|---|---|---|---|
+| [CopyToClipboard](#copytoclipboard) | ✓ | ✓ | ✓ | ✓ |
+| [GetTimePreciseSec](#gettimeprecisesec) | ✓ | ✓ | ✓ | ✓ |
+
+### CopyToClipboard
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+length = CopyToClipboard(text, removeMarkup)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `text` | `cstring` |  |
+| `removeMarkup` | `bool` | default `False` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `length` | `number` |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+### GetTimePreciseSec
+
+**Versions:** all flavors `[RETM]`
+
+```lua
+time = GetTimePreciseSec()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `time` | `number` |  |

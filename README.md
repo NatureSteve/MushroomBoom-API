@@ -1,19 +1,58 @@
 # MushroomBoom API
 
-Research notes and reference documentation for the World of Warcraft addon API across its game versions.
+A reference for the World of Warcraft addon API across game versions, built so that other Claude sessions
+(and people) writing addons can look things up quickly. Most of it is generated from Blizzard's own API
+documentation export plus dumps of what each client really contains.
 
-## Goal
+## Versions covered
 
-Document the Lua API available to addon authors, and track how it differs between game versions, such as Retail, Classic Era, and the progression Classic clients.
+| Code | Flavor | Client build | Source branch |
+|---|---|---|---|
+| R | Retail | 12.1.5 (70961) | `live` |
+| E | Classic Era (Vanilla 1.15, incl. Hardcore/SoD realms) | 1.15.9 (70576) | `classic_era` |
+| T | Anniversary realms (TBC Classic client) | 2.5.6 (70577) | `classic_anniversary` |
+| M | Progression Classic (MoP Classic) | 5.5.4 (71089) | `classic` |
 
-## Planned contents
+Availability is shown everywhere as four columns (Retail, Era, TBC, MoP) or a four-letter code such as `[-ETM]`:
+a letter means the item is in that client, `-` means it is not, and a lowercase letter means Blizzard's export
+lists it for that flavor but the client's function dump does not contain it (treat it as unavailable). For
+example, `C_AuctionHouse` is in the Era export but not in the Era client, which still uses `QueryAuctionItems`.
 
-- **API functions and namespaces** (for example `C_*` namespaces), with signatures, arguments, and return values
-- **Events** and their payloads
-- **Widget API** (frames, textures, font strings, and their methods)
-- **Version differences**, noting which client and patch added, changed, or removed each item
-- **Sources and references** used for the research
+## Layout
 
-## Status
+| Path | What it holds |
+|---|---|
+| [docs/api/INDEX.md](docs/api/INDEX.md) | One file per Blizzard API system (`C_Container.md`, `C_AuctionHouse.md`, `Unit.md` ...): functions with signatures, argument/return types, flags, events with payloads, enums, structures, constants. 632 files. |
+| [docs/globals/INDEX.md](docs/globals/INDEX.md) | Every global C function in each client (A–Z pages), with a signature from Blizzard's docs, the wiki, or a real call from Blizzard's UI code when undocumented. Also the Lua standard library list. |
+| [docs/globals/deprecated-aliases.md](docs/globals/deprecated-aliases.md) | Old names Blizzard keeps alive in Lua, such as `CombatLogGetCurrentEventInfo` and `GetItemInfo` in Classic. |
+| [docs/events/INDEX.md](docs/events/INDEX.md) | All events A–Z, with payloads and availability. |
+| [docs/widgets/INDEX.md](docs/widgets/INDEX.md) | Widget API: methods per frame/texture/font string/animation type. |
+| [docs/framexml/INDEX.md](docs/framexml/INDEX.md) | Functions defined in Lua by Blizzard's UI (`SetCVar`, utilities), with the source file and line. |
+| [docs/battlenet/game-data-apis.md](docs/battlenet/game-data-apis.md) | Battle.net Game Data and Profile **web** APIs (HTTP, not in-game), Retail and Classic namespaces. |
+| [docs/guides/classic-addon-cookbook.md](docs/guides/classic-addon-cookbook.md) | Hand-written notes: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
+| [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
+| [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
+| [tools/](tools/) | The generator. |
 
-Early research. Structure and content will grow as the documentation is written.
+## For Claude sessions using this repo
+
+1. Find the item: `grep -P "\tGetAuctionItemInfo\t" data/lookup.tsv` (or grep the name without anchors).
+   The third column tells you which flavors have it; the fourth is the file and anchor to open.
+2. Open that file and read the entry. Signatures in `docs/api` are Blizzard's. Signatures marked *wiki* or
+   *inferred from Blizzard UI* in `docs/globals` are secondary; check the linked wiki page when the details matter.
+3. Anything marked **unverified** is a guess. Test in game or check the wiki before relying on it.
+4. For a Classic addon, check the E/T/M letters, not just whether the function exists in Retail.
+
+## Regenerating
+
+```sh
+tools/fetch_sources.sh /tmp/wow-sources        # ~200 MB of git clones
+python3 -I tools/generate.py /tmp/wow-sources .
+```
+
+Sources: [Gethe/wow-ui-source](https://github.com/Gethe/wow-ui-source) (Blizzard's UI code and API export, per
+flavor branch), [Ketho/BlizzardInterfaceResources](https://github.com/Ketho/BlizzardInterfaceResources) (dumps
+of each client's globals, events and widget methods),
+[Ketho/vscode-wow-api](https://github.com/Ketho/vscode-wow-api) (wiki-derived signatures, MIT), and
+[FuzzyStatic/blizzard](https://github.com/FuzzyStatic/blizzard) (Battle.net endpoint list, MIT). The wiki is
+[warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API), the successor of Wowpedia.
