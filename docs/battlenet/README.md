@@ -35,14 +35,25 @@ From the portal pages:
   initially one hour, and a response can exceed 10 MB.
 - **Retail auctions:** per connected realm, plus region-wide `/data/wow/auctions/commodities`.
 
+## Classic namespaces
+
+From Blizzard's "World of Warcraft Classic Namespaces" page. Replace `{region}` with `us`, `eu`, `kr`, `tw` or
+`cn`, for example `static-classic1x-us`.
+
+| Game version | Static | Dynamic | Profile |
+|---|---|---|---|
+| Retail | `static-{region}` | `dynamic-{region}` | `profile-{region}` |
+| Classic Era | `static-classic1x-{region}` | `dynamic-classic1x-{region}` | `profile-classic1x-{region}` |
+| Mists of Pandaria Classic (progression) | `static-classic-{region}` | `dynamic-classic-{region}` | `profile-classic-{region}` |
+| Burning Crusade Classic (Anniversary) | `static-classicann-{region}` | `dynamic-classicann-{region}` | `profile-classicann-{region}` |
+
+The Classic game data and profile pages use the same paths for every Classic version; only the namespace changes.
+Character profile data updates when the character logs out; guild data updates at a regular interval.
+
 ## Not covered by the saved pages
 
 - **App token:** use the OAuth client-credentials flow (`POST https://oauth.battle.net/token` with
   `grant_type=client_credentials` and your client ID and secret), then send `Authorization: Bearer <token>`.
   This is from general knowledge; the portal's Getting Started guide wasn't among the saved pages.
-- **Which Classic namespace fits which realm type.** The portal points to a separate "World of Warcraft Classic
-  Namespaces" page, which wasn't saved. **Unverified:** the open-source Go client FuzzyStatic/blizzard uses
-  `*-classic-*` for progression Classic, `*-classic1x-*` for Classic Era, and `*-classicann-*` for Anniversary
-  realms, with the same paths as the Classic page.
 - **WoW Forever:** none of the pages mentions it, so whether Forever realms have web API data, and under which
   namespace, is unknown.
