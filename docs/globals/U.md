@@ -8,7 +8,7 @@
 | `UnitAffectingCombat` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitAffectingCombat(unit)` | [Blizzard docs](../api/Unit.md#unitaffectingcombat) |
 | `UnitAlliedRaceInfo` | ✓ | ✓ | · | · | · | `isAlliedRace, hasHeritageArmorUnlocked = UnitAlliedRaceInfo(unit)` | [Blizzard docs](../api/Unit.md#unitalliedraceinfo) |
 | `UnitArmor` | ✓ | ✓ | ✓ | ✓ | ✓ | `base, effective, real, bonus = UnitArmor(unit)` | [Blizzard docs](../api/Unit.md#unitarmor) |
-| `UnitAttackBothHands` | · | · | ✓ | ✓ | ✓ | `local mainHandAttackBase, mainHandAttackMod, offHandAttackBase, offHandAttackMod = UnitAttackBothHands(unit);` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/TBC/PaperDollFrame.lua:766`) · [wiki](https://warcraft.wiki.gg/wiki/API_UnitAttackBothHands) |
+| `UnitAttackBothHands` | · | · | ✓ | ✓ | ✓ | `mainBase, mainMod, offBase, offMod = UnitAttackBothHands(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitattackbothhands) |
 | `UnitAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackPower, posBuff, negBuff = UnitAttackPower(unit)` | [Blizzard docs](../api/Unit.md#unitattackpower) |
 | `UnitAttackSpeed` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackSpeed, offhandAttackSpeed, rangedAttackSpeed = UnitAttackSpeed(unit)` | [Blizzard docs](../api/Unit.md#unitattackspeed) |
 | `UnitBattlePetLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitBattlePetLevel(unit)` | [Blizzard docs](../api/Unit.md#unitbattlepetlevel) |
@@ -22,7 +22,7 @@
 | `UnitCastingInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, displayName, textureID, startTimeMs, endTimeMs, isTradeskill, castID, notInterruptible, castingSpellID, castBarID, delayTimeMs = UnitCastingInfo(unit)` | [Blizzard docs](../api/Unit.md#unitcastinginfo) |
 | `UnitChannelDuration` | ✓ | ✓ | ✓ | ✓ | ✓ | `duration = UnitChannelDuration(unit)` | [Blizzard docs](../api/Unit.md#unitchannelduration) |
 | `UnitChannelInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, displayName, textureID, startTimeMs, endTimeMs, isTradeskill, notInterruptible, spellID, isEmpowered, numEmpowerStages, castBarID = UnitChannelInfo(unit)` | [Blizzard docs](../api/Unit.md#unitchannelinfo) |
-| `UnitCharacterPoints` | · | · | ✓ | ✓ | ✓ | `local cp1, cp2 = UnitCharacterPoints("player");` | inferred from Blizzard UI (Era `Blizzard_TrainerUI/Blizzard_TrainerUI.lua:539`) · [wiki](https://warcraft.wiki.gg/wiki/API_UnitCharacterPoints) |
+| `UnitCharacterPoints` | · | · | ✓ | ✓ | ✓ | `talentPoints = UnitCharacterPoints(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitcharacterpoints) |
 | `UnitChromieTimeID` | ✓ | ✓ | · | · | · | `ID = UnitChromieTimeID(unit)` | [Blizzard docs](../api/Unit.md#unitchromietimeid) |
 | `UnitClass` | ✓ | ✓ | ✓ | ✓ | ✓ | `className, classFilename, classID = UnitClass(unit)` | [Blizzard docs](../api/Unit.md#unitclass) |
 | `UnitClassBase` | ✓ | ✓ | ✓ | ✓ | ✓ | `classFilename, classID = UnitClassBase(unit)` | [Blizzard docs](../api/Unit.md#unitclassbase) |
@@ -33,7 +33,7 @@
 | `UnitCreatureID` | ✓ | ✓ | ✓ | ✓ | ✓ | `creatureID = UnitCreatureID(unit)` | [Blizzard docs](../api/Unit.md#unitcreatureid) |
 | `UnitCreatureType` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, id = UnitCreatureType(unit)` | [Blizzard docs](../api/Unit.md#unitcreaturetype) |
 | `UnitDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, percent = UnitDamage(unit)` | [Blizzard docs](../api/Unit.md#unitdamage) |
-| `UnitDefense` | · | · | ✓ | ✓ | ✓ | `local base, modifier = UnitDefense(unit);` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/TBC/PaperDollFrame.lua:561`) · [wiki](https://warcraft.wiki.gg/wiki/API_UnitDefense) |
+| `UnitDefense` | · | · | ✓ | ✓ | ✓ | `baseDefense, armorDefense = UnitDefense(unit);` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitdefense) |
 | `UnitDefenseSkill` | ✓ | · | · | · | · | `base, modifier = UnitDefenseSkill(unit)` | [Blizzard docs](../api/Unit.md#unitdefenseskill) |
 | `UnitDetailedThreatSituation` | ✓ | ✓ | ✓ | ✓ | ✓ | `isTanking, status, scaledPercentage, rawPercentage, rawThreat = UnitDetailedThreatSituation(unit, mobGUID)` | [Blizzard docs](../api/Unit.md#unitdetailedthreatsituation) |
 | `UnitDistanceSquared` | ✓ | ✓ | ✓ | ✓ | ✓ | `distance, checkedDistance = UnitDistanceSquared(unit)` | [Blizzard docs](../api/Unit.md#unitdistancesquared) |
@@ -53,9 +53,9 @@
 | `UnitGroupRolesAssignedEnum` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGroupRolesAssignedEnum(unit?)` | [Blizzard docs](../api/Unit.md#unitgrouprolesassignedenum) |
 | `UnitGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGUID(unit)` | [Blizzard docs](../api/Unit.md#unitguid) |
 | `UnitHasEffectivelyTankAura` | ✓ | · | · | · | · | `result = UnitHasEffectivelyTankAura(unit?)` | [Blizzard docs](../api/Unit.md#unithaseffectivelytankaura) |
-| `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) |
-| `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) |
-| `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) |
+| `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) · [Wowpedia notes](../../docs/wowpedia/U.md#unithasincomingresurrection) |
+| `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgdeserter) |
+| `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgrandomcooldown) |
 | `UnitHasLootInteraction` | ✓ | · | · | · | · | `result = UnitHasLootInteraction(unit)` | [Blizzard docs](../api/Unit.md#unithaslootinteraction) |
 | `UnitHasMouseoverHighlight` | ✓ | · | · | · | · | `result = UnitHasMouseoverHighlight(unit)` | [Blizzard docs](../api/Unit.md#unithasmouseoverhighlight) |
 | `UnitHasPowerType` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasPower = UnitHasPowerType(unitToken, powerType)` | [Blizzard docs](../api/Unit.md#unithaspowertype) |
@@ -77,7 +77,7 @@
 | `UnitInParty` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInParty(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitinparty) |
 | `UnitInPartyIsAI` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInPartyIsAI(unit?)` | [Blizzard docs](../api/Unit.md#unitinpartyisai) |
 | `UnitInPartyShard` | ✓ | ✓ | · | · | · | `inPartyShard = UnitInPartyShard(unit)` | [Blizzard docs](../api/Unit.md#unitinpartyshard) |
-| `UnitInPhase` | · | · | ✓ | ✓ | ✓ |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_UnitInPhase) |
+| `UnitInPhase` | · | · | ✓ | ✓ | ✓ | `inPhase = UnitInPhase(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitinphase) |
 | `UnitInRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInRaid(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitinraid) |
 | `UnitInRange` | ✓ | ✓ | ✓ | ✓ | ✓ | `inRange, checkedRange = UnitInRange(unit)` | [Blizzard docs](../api/Unit.md#unitinrange) |
 | `UnitInSubgroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInSubgroup(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitinsubgroup) |
@@ -89,7 +89,7 @@
 | `UnitIsBattlePetCompanion` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsBattlePetCompanion(unit)` | [Blizzard docs](../api/Unit.md#unitisbattlepetcompanion) |
 | `UnitIsBossMob` | ✓ | ✓ | · | · | · | `result = UnitIsBossMob(unit)` | [Blizzard docs](../api/Unit.md#unitisbossmob) |
 | `UnitIsCharmed` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsCharmed(unit?)` | [Blizzard docs](../api/Unit.md#unitischarmed) |
-| `UnitIsCivilian` | · | · | ✓ | ✓ | ✓ | `if ( UnitIsCivilian("target") ) then` | inferred from Blizzard UI (Era `Blizzard_UnitFrame/Classic/TargetFrame.lua:413`) · [wiki](https://warcraft.wiki.gg/wiki/API_UnitIsCivilian) |
+| `UnitIsCivilian` | · | · | ✓ | ✓ | ✓ | `isCivilian = UnitIsCivilian(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitiscivilian) |
 | `UnitIsConnected` | ✓ | ✓ | ✓ | ✓ | ✓ | `isConnected = UnitIsConnected(unit)` | [Blizzard docs](../api/Unit.md#unitisconnected) |
 | `UnitIsControlling` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsControlling(unit)` | [Blizzard docs](../api/Unit.md#unitiscontrolling) |
 | `UnitIsCorpse` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsCorpse(unit?)` | [Blizzard docs](../api/Unit.md#unitiscorpse) |
@@ -155,11 +155,11 @@
 | `UnitPowerType` | ✓ | ✓ | ✓ | ✓ | ✓ | `powerType, powerTypeToken, rgbX, rgbY, rgbZ = UnitPowerType(unit, index)` | [Blizzard docs](../api/Unit.md#unitpowertype) |
 | `UnitPvpClassification` | ✓ | ✓ | ✓ | ✓ | ✓ | `classification = UnitPvpClassification(unit)` | [Blizzard docs](../api/Unit.md#unitpvpclassification) |
 | `UnitPVPName` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPVPName(unit)` | [Blizzard docs](../api/Unit.md#unitpvpname) |
-| `UnitPVPRank` | · | · | ✓ | ✓ | ✓ |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_UnitPVPRank) |
+| `UnitPVPRank` | · | · | ✓ | ✓ | ✓ | `rankID = UnitPVPRank(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitpvprank) |
 | `UnitQuestTrivialLevelRange` | ✓ | ✓ | · | · | · | `levelRange = UnitQuestTrivialLevelRange(unit)` | [Blizzard docs](../api/Unit.md#unitquesttriviallevelrange) |
 | `UnitQuestTrivialLevelRangeScaling` | ✓ | ✓ | · | · | · | `levelRange = UnitQuestTrivialLevelRangeScaling(unit)` | [Blizzard docs](../api/Unit.md#unitquesttriviallevelrangescaling) |
 | `UnitRace` | ✓ | ✓ | ✓ | ✓ | ✓ | `localizedRaceName, englishRaceName, raceID = UnitRace(unit)` | [Blizzard docs](../api/Unit.md#unitrace) |
-| `UnitRangedAttack` | · | · | ✓ | ✓ | ✓ | `local rangedAttackBase, rangedAttackMod = UnitRangedAttack(unit);` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/Cata/PaperDollFrame.lua:1341`) · [wiki](https://warcraft.wiki.gg/wiki/API_UnitRangedAttack) |
+| `UnitRangedAttack` | · | · | ✓ | ✓ | ✓ | `base, modifier = UnitRangedAttack(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitrangedattack) |
 | `UnitRangedAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackPower, posBuff, negBuff = UnitRangedAttackPower(unit)` | [Blizzard docs](../api/Unit.md#unitrangedattackpower) |
 | `UnitRangedDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `speed, minDamage, maxDamage, posBuff, negBuff, percent = UnitRangedDamage(unit)` | [Blizzard docs](../api/Unit.md#unitrangeddamage) |
 | `UnitReaction` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitReaction(unit, target)` | [Blizzard docs](../api/Unit.md#unitreaction) |
@@ -198,7 +198,7 @@
 | `UnitXP` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitXP(unit)` | [Blizzard docs](../api/Unit.md#unitxp) |
 | `UnitXPMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitXPMax(unit)` | [Blizzard docs](../api/Unit.md#unitxpmax) |
 | `UnlearnSpecialization` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnlearnSpecialization(specIndex, isPet)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnlearnSpecialization) |
-| `UnmuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnmuteSoundFile(sound)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnmuteSoundFile) |
+| `UnmuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnmuteSoundFile(sound)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnmuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/U.md#unmutesoundfile) |
 | `UnregisterEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnregisterEventCallback(eventName, callback)` | [Blizzard docs](../api/FrameScript.md#unregistereventcallback) |
 | `UnregisterUnitEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnregisterUnitEventCallback(eventName, callback, unit)` | [Blizzard docs](../api/FrameScript.md#unregisteruniteventcallback) |
 | `UpdateAddOnCPUUsage` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateAddOnCPUUsage()` | [Blizzard docs](../api/PerformanceScript.md#updateaddoncpuusage) |
@@ -206,9 +206,9 @@
 | `UpdateInventoryAlertStatus` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateInventoryAlertStatus()` | [wiki](https://warcraft.wiki.gg/wiki/API_UpdateInventoryAlertStatus) |
 | `UpdateWarGamesList` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateWarGamesList()` | [wiki](https://warcraft.wiki.gg/wiki/API_UpdateWarGamesList) |
 | `UpdateWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateWindow()` | [Blizzard docs](../api/Client.md#updatewindow) |
-| `UseAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseAction(slot, checkCursor?, onSelf?)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseAction) |
-| `UseInventoryItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseInventoryItem(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseInventoryItem) |
+| `UseAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseAction(slot, checkCursor?, onSelf?)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseAction) · [Wowpedia notes](../../docs/wowpedia/U.md#useaction) |
+| `UseInventoryItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseInventoryItem(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseInventoryItem) · [Wowpedia notes](../../docs/wowpedia/U.md#useinventoryitem) |
 | `UseQuestLogSpecialItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseQuestLogSpecialItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseQuestLogSpecialItem) |
-| `UseToy` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToy(itemId)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToy) |
-| `UseToyByName` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToyByName(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToyByName) |
+| `UseToy` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToy(itemId)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToy) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoy) |
+| `UseToyByName` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToyByName(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToyByName) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoybyname) |
 | `UseWorldMapActionButtonSpellOnQuest` | ✓ | ✓ | · | · | · | `UseWorldMapActionButtonSpellOnQuest()` | [wiki](https://warcraft.wiki.gg/wiki/API_UseWorldMapActionButtonSpellOnQuest) |

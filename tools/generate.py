@@ -199,7 +199,7 @@ def find_usages(src, names):
                 for m in pat.finditer(line):
                     n = m.group(1)
                     code = line.strip()
-                    if len(code) > 220 or code.startswith("--") or re.match(r"(local\s+)?function\b", code):
+                    if len(code) > 320 or code.startswith("--") or re.match(r"(local\s+)?function\b", code):
                         continue
                     before = line[:m.start(1)]
                     score = 0
@@ -546,7 +546,78 @@ def wiki_sig(name, w):
     return f"{rets} = {call}" if rets else call
 
 
-def render_globals(ketho, merged, wiki, out_dir, lookup):
+def load_wowpedia(root):
+    """data/wowpedia-api.json (from tools/wowpedia_extract.py) keyed by the names used in this repo."""
+    path = f"{root}/data/wowpedia-api.json"
+    if not os.path.exists(path):
+        return {}
+    raw = json.load(open(path))
+
+    def resolve(k, depth=0):
+        p = raw.get(k)
+        while p and "redirect" in p and depth < 5:
+            k, p, depth = p["redirect"], raw.get(p["redirect"]), depth + 1
+        return p
+
+    out = {}
+    for k in raw:
+        p = resolve(k)
+        if not p or "redirect" in p:
+            continue
+        if k.startswith("C ") and "." in k:
+            names = ["C_" + k[2:].replace(" ", "_")]
+        elif " " in k:
+            names = [k.replace(" ", "_"), k.split(" ", 1)[0] + ":" + k.split(" ", 1)[1].replace(" ", "_")]
+        else:
+            names = [k]
+        for n in names:
+            out.setdefault(n, p)
+    return out
+
+
+def render_wowpedia(names, pages, usages, out_dir):
+    """Detail pages for functions Blizzard does not document. names: {name: versions}."""
+    os.makedirs(out_dir, exist_ok=True)
+    by_letter = defaultdict(list)
+    for n in sorted(names, key=str.lower):
+        if n in pages and (pages[n].get("signature") or pages[n].get("sections") or pages[n].get("desc")):
+            by_letter[n[0].upper() if n[0].isalpha() else "_"].append(n)
+    done = {}
+    idx = ["# Wowpedia notes for functions Blizzard does not document", "",
+           "Signatures, arguments, returns, details and patch history for globals that have no Blizzard "
+           "documentation, taken from a Wowpedia XML dump (pages last edited mostly 2022–2023; Wowpedia's "
+           "community moved to warcraft.wiki.gg in 2023, so newer changes may be missing). Text is from Wowpedia "
+           "(https://wowpedia.fandom.com), CC BY-SA 3.0. Converted from wikitext automatically, so some formatting "
+           "is rough.", "",
+           "Each entry also shows the client availability from this repo and, when there is one, a real call from "
+           "Blizzard's own UI code, which is the best check that the wiki signature is still right.", "",
+           "| Letter | Functions |", "|---|---|"]
+    for letter, ns in sorted(by_letter.items()):
+        idx.append(f"| [{letter}]({letter}.md) | {len(ns)} |")
+        L = [f"# Wowpedia notes: {letter}", "", "[All letters](INDEX.md) · Source: Wowpedia, CC BY-SA 3.0", ""]
+        for n in ns:
+            p = pages[n]
+            L += [f"## {n}", "", f"**Versions:** {vtext(names[n])} `[{vcode(names[n])}]` · "
+                  f"Wowpedia page edited {p.get('edited', '?')}", ""]
+            if p.get("desc"):
+                L += [p["desc"], ""]
+            if p.get("signature"):
+                L += ["```lua"] + p["signature"] + ["```", ""]
+            if n in usages:
+                code, fl, where = usages[n]
+                L += [f"Blizzard UI call ({fl}, `{where}`):", "", "```lua", code, "```", ""]
+            for sec in ("Arguments", "Returns", "Values", "Details", "Triggers events", "Patch changes"):
+                if sec in p.get("sections", {}):
+                    L += [f"**{sec}**", "", p["sections"][sec], ""]
+            done[n] = f"docs/wowpedia/{letter}.md#{slug(n)}"
+        with open(f"{out_dir}/{letter}.md", "w") as fh:
+            fh.write("\n".join(L) + "\n")
+    with open(f"{out_dir}/INDEX.md", "w") as fh:
+        fh.write("\n".join(idx) + "\n")
+    return done
+
+
+def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_names=None):
     # name -> documented system key
     documented = {}
     for key, s in merged.systems.items():
@@ -571,7 +642,12 @@ def render_globals(ketho, merged, wiki, out_dir, lookup):
             continue
         by_letter[n[0].upper() if n[0].isalpha() else "_"].append(n)
     os.makedirs(out_dir, exist_ok=True)
-    usages = find_usages(SRC, [n for n in allnames if n not in documented and n not in wiki and "." not in n])
+    usages = find_usages(SRC, [n for n in set(allnames) | set(extra_names or {}) if n not in documented and "." not in n])
+    wp_names = {n: v for n, v in allnames.items() if n not in documented}
+    for n, v in (extra_names or {}).items():
+        wp_names.setdefault(n, v)
+    wp_done = render_wowpedia(wp_names, wowpedia or {}, usages, os.path.join(os.path.dirname(out_dir), "wowpedia"))
+    stats["wowpedia_pages"] = len(wp_done)
     index = ["# Global functions", "",
              "Every global function that exists in each client, documented by Blizzard or not "
              "(from Ketho's BlizzardInterfaceResources dumps). Documented `C_` namespace functions are not repeated "
@@ -581,6 +657,8 @@ def render_globals(ketho, merged, wiki, out_dir, lookup):
              "- **Blizzard docs**: the full signature from Blizzard's own export, linked.",
              "- **wiki**: signature from warcraft.wiki.gg via Ketho's annotations. It describes Retail; "
              "Classic clients usually match, but check the wiki page for Classic differences.",
+             "- **Wowpedia**: undocumented by Blizzard; signature from the Wowpedia dump, with a *Wowpedia notes* "
+             "link to arguments, returns, details and patch history ([../wowpedia/INDEX.md](../wowpedia/INDEX.md)).",
              "- **inferred from Blizzard UI**: undocumented, so the *Signature* column shows the most informative "
              "line where Blizzard's own UI code calls it (Classic code first). It shows real argument and return "
              "names, but it is a usage example, not a full signature.",
@@ -606,6 +684,10 @@ def render_globals(ketho, merged, wiki, out_dir, lookup):
                 sig = wiki_sig(n, wiki[n])
                 src = f"[wiki]({WIKI}API_{n})"
                 stats["wiki"] += 1
+            elif n in wp_done and wowpedia[n].get("signature"):
+                sig = wowpedia[n]["signature"][0]
+                src = f"Wowpedia"
+                stats["wowpedia"] += 1
             elif n in usages:
                 code, fl, where = usages[n]
                 sig = code
@@ -616,8 +698,10 @@ def render_globals(ketho, merged, wiki, out_dir, lookup):
                 src = f"none · [wiki]({WIKI}API_{n})"
                 stats["none"] += 1
             sig_cell = f"`{sig}`".replace("|", "/") if sig else ""
+            if n in wp_done:
+                src += f" · [Wowpedia notes](../../{wp_done[n]})"
             L.append(f"| `{n}` | {vmark(vers)} | {sig_cell} | {src} |")
-            lookup.append(("global", n, vcode(vers), f"docs/globals/{letter}.md"))
+            lookup.append(("global", n, vcode(vers), wp_done.get(n, f"docs/globals/{letter}.md")))
         with open(f"{out_dir}/{letter}.md", "w") as fh:
             fh.write("\n".join(L) + "\n")
     index += ["", "## Lua standard library available to addons", "",
@@ -813,7 +897,12 @@ def main(src, root):
     with open(f"{api_dir}/INDEX.md", "w") as fh:
         fh.write("\n".join(idx) + "\n")
 
-    gstats = render_globals(ketho, merged, wiki_funcs, f"{root}/docs/globals", lookup)
+    alias_names = defaultdict(set)
+    for fl in FKEYS:
+        for n in aliases[fl]:
+            alias_names[n].add(fl)
+    gstats = render_globals(ketho, merged, wiki_funcs, f"{root}/docs/globals", lookup,
+                            load_wowpedia(root), alias_names)
     nfx = render_framexml(ketho, defs, f"{root}/docs/framexml", lookup)
     nalias = render_aliases(aliases, f"{root}/docs/globals", lookup)
     nevents = render_events(ketho, merged, wiki_events, f"{root}/docs/events", lookup)

@@ -8,7 +8,9 @@ How to read the markers:
 
 - `[FRETM]` style codes come from the generated data (`data/lookup.tsv`): F = WoW Forever, R = Retail, E = Classic Era,
   T = Anniversary/TBC client, M = MoP Classic; `-` = not in that client, lowercase = only in Blizzard's export.
-- **Unverified** means the detail is from memory or the wiki, not from Blizzard's export or the client dumps.
+- **Unverified** means the detail is from memory, not from Blizzard's export, the client dumps, Blizzard's UI
+  code or Wowpedia. Details marked *Wowpedia* come from the May 2026 Wowpedia dump (most pages last edited
+  2022–2023), so they may predate the newest patches.
   Check the linked wiki page or test in game before depending on it.
 
 ## WoW Forever in one paragraph
@@ -59,10 +61,10 @@ clients (`[FRetM]`).
 
 | Function | Availability | Notes |
 |---|---|---|
-| `CanSendAuctionQuery()` | `[--ETM]` | Returns `canQuery, canQueryAll` (unverified return names). Queries are throttled. |
+| `CanSendAuctionQuery()` | `[--ETM]` | Returns `canQuery, canQueryAll` (Wowpedia). A normal query needs a short delay (under a second) after the last one; a getAll query is allowed about once every 15 minutes. |
 | `QueryAuctionItems(text, minLevel, maxLevel, page, usable, rarity, getAll, exactMatch, filterData)` | `[--ETM]` | Argument order as Blizzard's own Classic AuctionUI calls it. `getAll = true` returns the whole house in one go, but only about once every 15 minutes. |
 | `GetNumAuctionItems("list")` | `[--ETM]` | Returns `numBatchAuctions, totalAuctions`. `"owner"` and `"bidder"` are the other list types. |
-| `GetAuctionItemInfo("list", i)` | `[--ETM]` | Returns name, texture, count, quality, canUse, level, levelColHeader, minBid, minIncrement, buyoutPrice, bidAmount, highBidder, bidderFullName, owner, ownerFullName, saleStatus, itemID (order as Blizzard's Classic AuctionUI reads it), then `hasAllInfo` (unverified). |
+| `GetAuctionItemInfo("list", i)` | `[--ETM]` | Returns name, texture, count, quality, canUse, level, levelColHeader, minBid, minIncrement, buyoutPrice, bidAmount, highBidder, bidderFullName, owner, ownerFullName, saleStatus, itemID (order as Blizzard's Classic AuctionUI reads it), then `hasAllInfo`. All 18 names are exactly how Blizzard's Classic AuctionUI reads the `"list"` rows (`Blizzard_AuctionUI.lua:977`, Era), and it re-reads a row when `hasAllInfo` is false. |
 | `GetAuctionItemLink("list", i)` | `[--ETM]` | Item link for the row. |
 | `SortAuctionItems`, `SortAuctionClearSort` | `[--ETM]` | Server-side sort. |
 | `PlaceAuctionBid("list", i, copper)` | `[--ETM]` | Buying needs a hardware event (a click). |
@@ -71,12 +73,14 @@ clients (`[FRetM]`).
 Events: `AUCTION_HOUSE_SHOW`, `AUCTION_HOUSE_CLOSED`, `AUCTION_ITEM_LIST_UPDATE` (`[--ETM]`: fires when the
 current page, or a getAll result, is ready). Wiki: <https://warcraft.wiki.gg/wiki/API_QueryAuctionItems>.
 
-Scanning pattern (unverified details): on `AUCTION_HOUSE_SHOW`, poll `CanSendAuctionQuery()`, send a page query,
+Scanning pattern: on `AUCTION_HOUSE_SHOW`, poll `CanSendAuctionQuery()`, send a page query,
 wait for `AUCTION_ITEM_LIST_UPDATE`, read rows, then request the next page. For a getAll scan, rows may arrive
-without names (`hasAllInfo == false`); read them in chunks across frames to avoid disconnects.
+without names (`hasAllInfo == false`); read them in chunks across frames. Wowpedia warns that getAll can
+disconnect players on slow connections, and that search text over 63 bytes can disconnect too.
+[Wowpedia notes for QueryAuctionItems](../wowpedia/Q.md#queryauctionitems).
 
 Outside the game, the Battle.net API has Classic auction endpoints for each realm, refreshed about hourly; see
-[../battlenet/game-data-apis.md](../battlenet/game-data-apis.md).
+[../battlenet/classic-game-data-apis.md](../battlenet/classic-game-data-apis.md).
 
 ## Combat log and healing meters
 
@@ -90,9 +94,13 @@ Outside the game, the Battle.net API has Classic auction endpoints for each real
   <https://warcraft.wiki.gg/wiki/COMBAT_LOG_EVENT>.
 - Heals: `SPELL_HEAL` and `SPELL_PERIODIC_HEAL` continue with `spellId, spellName, spellSchool, amount,
   overhealing, absorbed, critical`. Effective healing is `amount - overhealing`. Absorbs show up as
-  `SPELL_ABSORBED` (unverified for Era).
-- **Unverified:** in Classic Era, `spellId` has historically been `0` in combat log events; match on `spellName`
-  there.
+  `SPELL_ABSORBED`, which fires *in addition* to the `SWING_MISSED`/`SPELL_MISSED` with missType `ABSORB`.
+  After the 11 base values it carries `[spellID, spellName, spellSchool]` (only when it replaces a
+  `SPELL_DAMAGE`), then `casterGUID, casterName, casterFlags, casterRaidFlags, absorbSpellId, absorbSpellName,
+  absorbSpellSchool, amount, critical`. Credit `amount` to the caster (the shield owner) for a healing meter.
+  (Wowpedia COMBAT_LOG_EVENT page, 2023; not checked separately for Era.)
+- In Classic Era, `spellId` is `0` in combat log events (Wowpedia, 2023: "Spell IDs are always 0 on vanilla");
+  match on `spellName` there. This may have changed in later 1.15 patches, so check once in game.
 - Ownership: test `sourceFlags` with `bit.band(flags, COMBATLOG_OBJECT_AFFILIATION_MINE) > 0`, or compare
   `sourceGUID` with `UnitGUID("player")`. For pets, map pet GUIDs to owners via `UnitGUID("pet")` and
   `UnitGUID("partypetN")`/`"raidpetN"`.
@@ -126,8 +134,9 @@ Outside the game, the Battle.net API has Classic auction endpoints for each real
 - `GetInboxItem(index, attachIndex)`, `GetInboxItemLink(index, attachIndex)`, `TakeInboxItem(index, attachIndex)`,
   `TakeInboxMoney(index)`, `AutoLootMailItem(index)`.
 - Sending: `ClickSendMailItemButton(i)` / `SetSendMailMoney(copper)` / `SendMail(recipient, subject, body)`.
-  Taking items quickly in a loop fails; wait for `MAIL_INBOX_UPDATE` or `MAIL_SUCCESS` between actions
-  (unverified timing).
+  `TakeInboxItem` only sends a request to the server and returns nothing; it can fail (bags full, unique
+  item...), so check afterwards (Wowpedia). Taking items quickly in a loop fails; wait for `MAIL_INBOX_UPDATE`
+  or `MAIL_SUCCESS` between actions (that timing is unverified).
 
 ## Sounds
 

@@ -14,40 +14,40 @@
 | `RegisterEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `RegisterEventCallback(eventName, callback)` | [Blizzard docs](../api/FrameScript.md#registereventcallback) |
 | `RegisterStaticConstants` | ✓ | ✓ | ✓ | ✓ | ✓ | `RegisterStaticConstants(table)` | [wiki](https://warcraft.wiki.gg/wiki/API_RegisterStaticConstants) |
 | `RegisterUnitEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `RegisterUnitEventCallback(eventName, callback, unit)` | [Blizzard docs](../api/FrameScript.md#registeruniteventcallback) |
-| `RejectProposal` | ✓ | ✓ | ✓ | ✓ | ✓ | `RejectProposal()` | [wiki](https://warcraft.wiki.gg/wiki/API_RejectProposal) |
+| `RejectProposal` | ✓ | ✓ | ✓ | ✓ | ✓ | `RejectProposal()` | [wiki](https://warcraft.wiki.gg/wiki/API_RejectProposal) · [Wowpedia notes](../../docs/wowpedia/R.md#rejectproposal) |
 | `ReleaseAction` | ✓ | ✓ | · | · | · | `ReleaseAction()` | [wiki](https://warcraft.wiki.gg/wiki/API_ReleaseAction) |
 | `RemoveAutoQuestPopUp` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveAutoQuestPopUp()` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveAutoQuestPopUp) |
-| `RemoveChatWindowChannel` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveChatWindowChannel(windowId, channelName)` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveChatWindowChannel) |
-| `RemoveChatWindowMessages` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveChatWindowMessages(index, messageGroup)` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveChatWindowMessages) |
+| `RemoveChatWindowChannel` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveChatWindowChannel(windowId, channelName)` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveChatWindowChannel) · [Wowpedia notes](../../docs/wowpedia/R.md#removechatwindowchannel) |
+| `RemoveChatWindowMessages` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveChatWindowMessages(index, messageGroup)` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveChatWindowMessages) · [Wowpedia notes](../../docs/wowpedia/R.md#removechatwindowmessages) |
 | `RemoveGlyphFromSocket` | · | · | · | · | ✓ | `RemoveGlyphFromSocket(data.id);` | inferred from Blizzard UI (Forever `Blizzard_StaticPopup_Game/Cata/StaticPopupGlyphs.lua:8`) · [wiki](https://warcraft.wiki.gg/wiki/API_RemoveGlyphFromSocket) |
-| `RemoveItemFromArtifact` | ✓ | ✓ | · | · | ✓ | `keystoneRemoved = RemoveItemFromArtifact()` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveItemFromArtifact) |
+| `RemoveItemFromArtifact` | ✓ | ✓ | · | · | ✓ | `keystoneRemoved = RemoveItemFromArtifact()` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveItemFromArtifact) · [Wowpedia notes](../../docs/wowpedia/R.md#removeitemfromartifact) |
 | `RemovePvpTalent` | ✓ | ✓ | · | · | · | `RemovePvpTalent()` | [wiki](https://warcraft.wiki.gg/wiki/API_RemovePvpTalent) |
-| `RemoveQuestWatch` | · | · | ✓ | ✓ | ✓ | `RemoveQuestWatch(GetQuestLogIndexByID(lowestID));` | inferred from Blizzard UI (Forever `Blizzard_UIPanels_Game/Vanilla/QuestLogFrame.lua:761`) · [wiki](https://warcraft.wiki.gg/wiki/API_RemoveQuestWatch) |
+| `RemoveQuestWatch` | · | · | ✓ | ✓ | ✓ | `RemoveQuestWatch(questIndex)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/R.md#removequestwatch) |
 | `RemoveRaidTargets` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveRaidTargets()` | [Blizzard docs](../api/RaidMarkers.md#removeraidtargets) |
 | `RemoveTalent` | ✓ | ✓ | ✓ | ✓ | ✓ | `RemoveTalent(talentID)` | [wiki](https://warcraft.wiki.gg/wiki/API_RemoveTalent) |
-| `RemoveTrackedAchievement` | · | · | ✓ | ✓ | ✓ | `RemoveTrackedAchievement(id);` | inferred from Blizzard UI (Forever `Blizzard_AchievementUI/Cata/Blizzard_AchievementUI.lua:928`) · [wiki](https://warcraft.wiki.gg/wiki/API_RemoveTrackedAchievement) |
-| `RenamePetition` | ✓ | ✓ | ✓ | ✓ | ✓ | `RenamePetition(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_RenamePetition) |
-| `RepairAllItems` | ✓ | ✓ | ✓ | ✓ | ✓ | `RepairAllItems(guildBankRepair?)` | [wiki](https://warcraft.wiki.gg/wiki/API_RepairAllItems) |
-| `ReplaceGuildMaster` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReplaceGuildMaster()` | [wiki](https://warcraft.wiki.gg/wiki/API_ReplaceGuildMaster) |
+| `RemoveTrackedAchievement` | · | · | ✓ | ✓ | ✓ | `RemoveTrackedAchievement(achievementId)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/R.md#removetrackedachievement) |
+| `RenamePetition` | ✓ | ✓ | ✓ | ✓ | ✓ | `RenamePetition(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_RenamePetition) · [Wowpedia notes](../../docs/wowpedia/R.md#renamepetition) |
+| `RepairAllItems` | ✓ | ✓ | ✓ | ✓ | ✓ | `RepairAllItems(guildBankRepair?)` | [wiki](https://warcraft.wiki.gg/wiki/API_RepairAllItems) · [Wowpedia notes](../../docs/wowpedia/R.md#repairallitems) |
+| `ReplaceGuildMaster` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReplaceGuildMaster()` | [wiki](https://warcraft.wiki.gg/wiki/API_ReplaceGuildMaster) · [Wowpedia notes](../../docs/wowpedia/R.md#replaceguildmaster) |
 | `RepopMe` | ✓ | ✓ | ✓ | ✓ | ✓ | `RepopMe()` | [Blizzard docs](../api/PlayerScript.md#repopme) |
 | `ReportBug` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportBug(description)` | [Blizzard docs](../api/Client.md#reportbug) |
 | `ReportPlayerIsPVPAFK` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportPlayerIsPVPAFK(unit)` | [Blizzard docs](../api/Unit.md#reportplayerispvpafk) |
 | `ReportSuggestion` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportSuggestion(description)` | [Blizzard docs](../api/Client.md#reportsuggestion) |
-| `RequestBattlefieldScoreData` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestBattlefieldScoreData()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestBattlefieldScoreData) |
-| `RequestBattlegroundInstanceInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestBattlegroundInstanceInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestBattlegroundInstanceInfo) |
+| `RequestBattlefieldScoreData` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestBattlefieldScoreData()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestBattlefieldScoreData) · [Wowpedia notes](../../docs/wowpedia/R.md#requestbattlefieldscoredata) |
+| `RequestBattlegroundInstanceInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestBattlegroundInstanceInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestBattlegroundInstanceInfo) · [Wowpedia notes](../../docs/wowpedia/R.md#requestbattlegroundinstanceinfo) |
 | `RequestBottomLeftActionBar` | ✓ | ✓ | · | · | · | `RequestBottomLeftActionBar()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestBottomLeftActionBar) |
 | `RequestGuildChallengeInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestGuildChallengeInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestGuildChallengeInfo) |
 | `RequestGuildPartyState` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestGuildPartyState()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestGuildPartyState) |
 | `RequestGuildRewards` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestGuildRewards()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestGuildRewards) |
-| `RequestInspectHonorData` | · | · | ✓ | ✓ | ✓ | `RequestInspectHonorData();` | inferred from Blizzard UI (Era `Blizzard_InspectUI/Classic/InspectPVPFrame.lua:18`) · [wiki](https://warcraft.wiki.gg/wiki/API_RequestInspectHonorData) |
-| `RequestInviteFromUnit` | · | · | ✓ | ✓ | ✓ | `RequestInviteFromUnit(msg);` | inferred from Blizzard UI (Era `Blizzard_ChatFrameBase/Classic/SlashCommandsOverrides.lua:188`) · [wiki](https://warcraft.wiki.gg/wiki/API_RequestInviteFromUnit) |
+| `RequestInspectHonorData` | · | · | ✓ | ✓ | ✓ | `RequestInspectHonorData()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/R.md#requestinspecthonordata) |
+| `RequestInviteFromUnit` | · | · | ✓ | ✓ | ✓ | `RequestInviteFromUnit(targetName)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/R.md#requestinvitefromunit) |
 | `RequestLFDPartyLockInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestLFDPartyLockInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestLFDPartyLockInfo) |
 | `RequestLFDPlayerLockInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestLFDPlayerLockInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestLFDPlayerLockInfo) |
 | `RequestPVPOptionsEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestPVPOptionsEnabled()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestPVPOptionsEnabled) |
 | `RequestPVPRewards` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestPVPRewards()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestPVPRewards) |
-| `RequestRaidInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestRaidInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestRaidInfo) |
-| `RequestRandomBattlegroundInstanceInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestRandomBattlegroundInstanceInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestRandomBattlegroundInstanceInfo) |
-| `RequestRatedInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestRatedInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestRatedInfo) |
+| `RequestRaidInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestRaidInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestRaidInfo) · [Wowpedia notes](../../docs/wowpedia/R.md#requestraidinfo) |
+| `RequestRandomBattlegroundInstanceInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestRandomBattlegroundInstanceInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestRandomBattlegroundInstanceInfo) · [Wowpedia notes](../../docs/wowpedia/R.md#requestrandombattlegroundinstanceinfo) |
+| `RequestRatedInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestRatedInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestRatedInfo) · [Wowpedia notes](../../docs/wowpedia/R.md#requestratedinfo) |
 | `RequestTimePlayed` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestTimePlayed()` | [Blizzard docs](../api/PlayerScript.md#requesttimeplayed) |
 | `RequeueSkirmish` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequeueSkirmish()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequeueSkirmish) |
 | `ResetChatColors` | ✓ | ✓ | ✓ | ✓ | ✓ | `ResetChatColors()` | [wiki](https://warcraft.wiki.gg/wiki/API_ResetChatColors) |
@@ -58,7 +58,7 @@
 | `ResetInstances` | ✓ | ✓ | ✓ | ✓ | ✓ | `ResetInstances()` | [Blizzard docs](../api/Instance.md#resetinstances) |
 | `ResetPreviewTalentPoints` | · | · | ✓ | ✓ | ✓ |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_ResetPreviewTalentPoints) |
 | `ResetSetMerchantFilter` | ✓ | ✓ | · | · | · | `ResetSetMerchantFilter()` | [wiki](https://warcraft.wiki.gg/wiki/API_ResetSetMerchantFilter) |
-| `ResetTutorials` | ✓ | ✓ | ✓ | ✓ | ✓ | `ResetTutorials()` | [wiki](https://warcraft.wiki.gg/wiki/API_ResetTutorials) |
+| `ResetTutorials` | ✓ | ✓ | ✓ | ✓ | ✓ | `ResetTutorials()` | [wiki](https://warcraft.wiki.gg/wiki/API_ResetTutorials) · [Wowpedia notes](../../docs/wowpedia/R.md#resettutorials) |
 | `ResetView` | ✓ | ✓ | ✓ | ✓ | ✓ | `ResetView(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_ResetView) |
 | `ResistancePercent` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = ResistancePercent(resistance, casterLevel)` | [Blizzard docs](../api/Unit.md#resistancepercent) |
 | `RespondInstanceLock` | ✓ | ✓ | ✓ | ✓ | ✓ | `RespondInstanceLock(acceptLock)` | [Blizzard docs](../api/PlayerScript.md#respondinstancelock) |
@@ -71,7 +71,7 @@
 | `ResurrectHasTimer` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = ResurrectHasTimer()` | [Blizzard docs](../api/PlayerScript.md#resurrecthastimer) |
 | `RetrieveCorpse` | ✓ | ✓ | ✓ | ✓ | ✓ | `RetrieveCorpse()` | [Blizzard docs](../api/PlayerScript.md#retrievecorpse) |
 | `ReturnInboxItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReturnInboxItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_ReturnInboxItem) |
-| `RollOnLoot` | ✓ | ✓ | ✓ | ✓ | ✓ | `RollOnLoot(rollID, rollType?)` | [wiki](https://warcraft.wiki.gg/wiki/API_RollOnLoot) |
-| `RunBinding` | ✓ | ✓ | ✓ | ✓ | ✓ | `RunBinding(command, up?)` | [wiki](https://warcraft.wiki.gg/wiki/API_RunBinding) |
-| `RunMacro` | ✓ | ✓ | ✓ | ✓ | ✓ | `RunMacro(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_RunMacro) |
+| `RollOnLoot` | ✓ | ✓ | ✓ | ✓ | ✓ | `RollOnLoot(rollID, rollType?)` | [wiki](https://warcraft.wiki.gg/wiki/API_RollOnLoot) · [Wowpedia notes](../../docs/wowpedia/R.md#rollonloot) |
+| `RunBinding` | ✓ | ✓ | ✓ | ✓ | ✓ | `RunBinding(command, up?)` | [wiki](https://warcraft.wiki.gg/wiki/API_RunBinding) · [Wowpedia notes](../../docs/wowpedia/R.md#runbinding) |
+| `RunMacro` | ✓ | ✓ | ✓ | ✓ | ✓ | `RunMacro(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_RunMacro) · [Wowpedia notes](../../docs/wowpedia/R.md#runmacro) |
 | `RunScript` | ✓ | ✓ | ✓ | ✓ | ✓ | `RunScript(text)` | [Blizzard docs](../api/FrameScript.md#runscript) |

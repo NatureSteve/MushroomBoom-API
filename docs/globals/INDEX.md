@@ -5,6 +5,7 @@ Every global function that exists in each client, documented by Blizzard or not 
 Each row says where the signature comes from:
 - **Blizzard docs**: the full signature from Blizzard's own export, linked.
 - **wiki**: signature from warcraft.wiki.gg via Ketho's annotations. It describes Retail; Classic clients usually match, but check the wiki page for Classic differences.
+- **Wowpedia**: undocumented by Blizzard; signature from the Wowpedia dump, with a *Wowpedia notes* link to arguments, returns, details and patch history ([../wowpedia/INDEX.md](../wowpedia/INDEX.md)).
 - **inferred from Blizzard UI**: undocumented, so the *Signature* column shows the most informative line where Blizzard's own UI code calls it (Classic code first). It shows real argument and return names, but it is a usage example, not a full signature.
 - **none**: undocumented and never called by Blizzard's UI. Read the wiki page linked, or the FrameXML source in Gethe/wow-ui-source.
 
@@ -229,4 +230,4 @@ Lua-defined compatibility globals (such as `CombatLogGetCurrentEventInfo`) are n
 | `wipe` | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `xpcall` | ✓ | ✓ | ✓ | ✓ | ✓ |
 
-Signature coverage: 5159 from Blizzard docs, 1863 from the wiki, 323 inferred from Blizzard's UI code, 92 with nothing.
+Signature coverage: 5159 from Blizzard docs, 1863 from the wiki, 114 inferred from Blizzard's UI code, 51 with nothing.

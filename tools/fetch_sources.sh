@@ -11,6 +11,4 @@ for b in forever live classic_era classic_anniversary classic; do
 done
 rm -rf vscode-wow-api
 git clone -q --depth 1 https://github.com/Ketho/vscode-wow-api vscode-wow-api
-rm -rf fz
-git clone -q --depth 1 https://github.com/FuzzyStatic/blizzard fz   # Battle.net endpoint list
 echo "sources ready in $DEST"

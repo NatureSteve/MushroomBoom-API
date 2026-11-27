@@ -36,10 +36,12 @@ that means in practice.
 | [docs/events/INDEX.md](docs/events/INDEX.md) | All events A–Z, with payloads and availability. |
 | [docs/widgets/INDEX.md](docs/widgets/INDEX.md) | Widget API: methods per frame/texture/font string/animation type. |
 | [docs/framexml/INDEX.md](docs/framexml/INDEX.md) | Functions defined in Lua by Blizzard's UI (`SetCVar`, utilities), with the source file and line. |
-| [docs/battlenet/game-data-apis.md](docs/battlenet/game-data-apis.md) | Battle.net Game Data and Profile **web** APIs (HTTP, not in-game), Retail and Classic namespaces. |
+| [docs/wowpedia/INDEX.md](docs/wowpedia/INDEX.md) | Wowpedia notes (signature, arguments, returns, details, patch history) for 1,155 functions Blizzard doesn't document, such as the Classic auction and crafting functions. From a Wowpedia dump, CC BY-SA 3.0. |
+| [docs/battlenet/README.md](docs/battlenet/README.md) | Battle.net Game Data and Profile **web** APIs (HTTP, not in-game), Retail and Classic, converted from Blizzard's developer portal pages. |
 | [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
 | [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
 | [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
+| [data/wowpedia-api.json](data/wowpedia-api.json) | The API pages of the Wowpedia dump, converted to Markdown fields (input to the generator). |
 | [tools/](tools/) | The generator. |
 
 ## For Claude sessions using this repo
@@ -59,9 +61,13 @@ tools/fetch_sources.sh /tmp/wow-sources        # ~200 MB of git clones
 python3 -I tools/generate.py /tmp/wow-sources .
 ```
 
+`data/wowpedia-api.json` is committed, so the dump isn't needed to regenerate. To refresh it from a new
+Wowpedia XML dump: `python3 -I tools/wowpedia_extract.py wowpedia_pages_current.xml data/wowpedia-api.json`.
+To refresh a Battle.net page from a saved copy of the portal: `python3 -I tools/bnet_from_html.py page.htm`.
+
 Sources: [Gethe/wow-ui-source](https://github.com/Gethe/wow-ui-source) (Blizzard's UI code and API export, per
 flavor branch), [Ketho/BlizzardInterfaceResources](https://github.com/Ketho/BlizzardInterfaceResources) (dumps
 of each client's globals, events and widget methods),
 [Ketho/vscode-wow-api](https://github.com/Ketho/vscode-wow-api) (wiki-derived signatures, MIT), and
-[FuzzyStatic/blizzard](https://github.com/FuzzyStatic/blizzard) (Battle.net endpoint list, MIT). The wiki is
+saved copies of Blizzard's developer portal (Battle.net web APIs), and a Wowpedia XML dump (May 2026). The wiki is
 [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft_API), the successor of Wowpedia.
