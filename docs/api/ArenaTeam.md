@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** ArenaTeam
 - **Source file(s):** `ArenaTeamDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AcceptArenaTeam](#acceptarenateam) | · | ✓ | ✓ | ✓ |
-| [ArenaTeamDisband](#arenateamdisband) | · | ✓ | ✓ | ✓ |
-| [ArenaTeamInviteByName](#arenateaminvitebyname) | · | ✓ | ✓ | ✓ |
-| [ArenaTeamLeave](#arenateamleave) | · | ✓ | ✓ | ✓ |
-| [ArenaTeamSetLeaderByName](#arenateamsetleaderbyname) | · | ✓ | ✓ | ✓ |
-| [ArenaTeamUninviteByName](#arenateamuninvitebyname) | · | ✓ | ✓ | ✓ |
-| [DeclineArenaTeam](#declinearenateam) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AcceptArenaTeam](#acceptarenateam) | · | · | ✓ | ✓ | ✓ |
+| [ArenaTeamDisband](#arenateamdisband) | · | · | ✓ | ✓ | ✓ |
+| [ArenaTeamInviteByName](#arenateaminvitebyname) | · | · | ✓ | ✓ | ✓ |
+| [ArenaTeamLeave](#arenateamleave) | · | · | ✓ | ✓ | ✓ |
+| [ArenaTeamSetLeaderByName](#arenateamsetleaderbyname) | · | · | ✓ | ✓ | ✓ |
+| [ArenaTeamUninviteByName](#arenateamuninvitebyname) | · | · | ✓ | ✓ | ✓ |
+| [DeclineArenaTeam](#declinearenateam) | · | · | ✓ | ✓ | ✓ |
 
 ### AcceptArenaTeam
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 AcceptArenaTeam()
@@ -29,7 +29,7 @@ AcceptArenaTeam()
 
 ### ArenaTeamDisband
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ArenaTeamDisband(index)
@@ -41,7 +41,7 @@ ArenaTeamDisband(index)
 
 ### ArenaTeamInviteByName
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ArenaTeamInviteByName(index, target)
@@ -54,7 +54,7 @@ ArenaTeamInviteByName(index, target)
 
 ### ArenaTeamLeave
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ArenaTeamLeave(index)
@@ -66,7 +66,7 @@ ArenaTeamLeave(index)
 
 ### ArenaTeamSetLeaderByName
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ArenaTeamSetLeaderByName(index, target)
@@ -79,7 +79,7 @@ ArenaTeamSetLeaderByName(index, target)
 
 ### ArenaTeamUninviteByName
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ArenaTeamUninviteByName(index, target)
@@ -92,7 +92,7 @@ ArenaTeamUninviteByName(index, target)
 
 ### DeclineArenaTeam
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 DeclineArenaTeam()

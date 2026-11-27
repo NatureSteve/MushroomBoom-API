@@ -5,30 +5,41 @@
 - **Blizzard system name(s):** StableInfo
 - **Source file(s):** `StableInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClosePetStables](#c_stableinfoclosepetstables) | ✓ | · | · | · |
-| [GetActivePetList](#c_stableinfogetactivepetlist) | ✓ | · | · | · |
-| [GetAvailablePetSpecInfos](#c_stableinfogetavailablepetspecinfos) | ✓ | · | · | · |
-| [GetNumActivePets](#c_stableinfogetnumactivepets) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumStablePets](#c_stableinfogetnumstablepets) | ✓ | ✓ | ✓ | ✓ |
-| [GetStablePetFoodTypes](#c_stableinfogetstablepetfoodtypes) | ✓ | · | · | · |
-| [GetStablePetInfo](#c_stableinfogetstablepetinfo) | ✓ | · | · | · |
-| [GetStabledPetList](#c_stableinfogetstabledpetlist) | ✓ | · | · | · |
-| [IsAtStableMaster](#c_stableinfoisatstablemaster) | ✓ | · | · | · |
-| [IsBonusPetSlotAvailable](#c_stableinfoisbonuspetslotavailable) | ✓ | · | · | · |
-| [IsPetFavorite](#c_stableinfoispetfavorite) | ✓ | · | · | · |
-| [PickupStablePet](#c_stableinfopickupstablepet) | ✓ | · | · | · |
-| [SetPetFavorite](#c_stableinfosetpetfavorite) | ✓ | · | · | · |
-| [SetPetSlot](#c_stableinfosetpetslot) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BuyStableSlot](#c_stableinfobuystableslot) | ✓ | · | · | · | · |
+| [ClosePetStables](#c_stableinfoclosepetstables) | ✓ | ✓ | · | · | · |
+| [GetActivePetList](#c_stableinfogetactivepetlist) | ✓ | ✓ | · | · | · |
+| [GetAvailablePetSpecInfos](#c_stableinfogetavailablepetspecinfos) | ✓ | ✓ | · | · | · |
+| [GetNextStableSlotCost](#c_stableinfogetnextstableslotcost) | ✓ | · | · | · | · |
+| [GetNumActivePets](#c_stableinfogetnumactivepets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumStablePets](#c_stableinfogetnumstablepets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumStableSlots](#c_stableinfogetnumstableslots) | ✓ | · | · | · | · |
+| [GetStablePetFoodTypes](#c_stableinfogetstablepetfoodtypes) | ✓ | ✓ | · | · | · |
+| [GetStablePetInfo](#c_stableinfogetstablepetinfo) | ✓ | ✓ | · | · | · |
+| [GetStabledPetList](#c_stableinfogetstabledpetlist) | ✓ | ✓ | · | · | · |
+| [IsAtStableMaster](#c_stableinfoisatstablemaster) | ✓ | ✓ | · | · | · |
+| [IsBonusPetSlotAvailable](#c_stableinfoisbonuspetslotavailable) | ✓ | ✓ | · | · | · |
+| [IsPetFavorite](#c_stableinfoispetfavorite) | ✓ | ✓ | · | · | · |
+| [PickupStablePet](#c_stableinfopickupstablepet) | ✓ | ✓ | · | · | · |
+| [SetPetFavorite](#c_stableinfosetpetfavorite) | ✓ | ✓ | · | · | · |
+| [SetPetSlot](#c_stableinfosetpetslot) | ✓ | ✓ | · | · | · |
+
+### C_StableInfo.BuyStableSlot
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_StableInfo.BuyStableSlot()
+```
 
 ### C_StableInfo.ClosePetStables
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_StableInfo.ClosePetStables()
@@ -36,7 +47,7 @@ C_StableInfo.ClosePetStables()
 
 ### C_StableInfo.GetActivePetList
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activePets = C_StableInfo.GetActivePetList()
@@ -48,7 +59,7 @@ activePets = C_StableInfo.GetActivePetList()
 
 ### C_StableInfo.GetAvailablePetSpecInfos
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 petSpecInfos = C_StableInfo.GetAvailablePetSpecInfos()
@@ -58,9 +69,21 @@ petSpecInfos = C_StableInfo.GetAvailablePetSpecInfos()
 |---|---|---|
 | `petSpecInfos` | [`PetSpecInfo[]`](#petspecinfo) |  |
 
+### C_StableInfo.GetNextStableSlotCost
+
+**Versions:** Forever `[F----]`
+
+```lua
+cost = C_StableInfo.GetNextStableSlotCost()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `cost` | `number` |  |
+
 ### C_StableInfo.GetNumActivePets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numActivePets = C_StableInfo.GetNumActivePets()
@@ -72,7 +95,7 @@ numActivePets = C_StableInfo.GetNumActivePets()
 
 ### C_StableInfo.GetNumStablePets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numStablePets = C_StableInfo.GetNumStablePets()
@@ -82,9 +105,21 @@ numStablePets = C_StableInfo.GetNumStablePets()
 |---|---|---|
 | `numStablePets` | `number` |  |
 
+### C_StableInfo.GetNumStableSlots
+
+**Versions:** Forever `[F----]`
+
+```lua
+numSlots = C_StableInfo.GetNumStableSlots()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `numSlots` | `number` |  |
+
 ### C_StableInfo.GetStablePetFoodTypes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 foodTypes = C_StableInfo.GetStablePetFoodTypes(index)
@@ -102,7 +137,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_StableInfo.GetStablePetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 petInfo = C_StableInfo.GetStablePetInfo(index)
@@ -120,7 +155,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_StableInfo.GetStabledPetList
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 stabledPets = C_StableInfo.GetStabledPetList()
@@ -132,7 +167,7 @@ stabledPets = C_StableInfo.GetStabledPetList()
 
 ### C_StableInfo.IsAtStableMaster
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAtStableMaster = C_StableInfo.IsAtStableMaster()
@@ -144,7 +179,7 @@ isAtStableMaster = C_StableInfo.IsAtStableMaster()
 
 ### C_StableInfo.IsBonusPetSlotAvailable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAvailable = C_StableInfo.IsBonusPetSlotAvailable()
@@ -156,7 +191,7 @@ isAvailable = C_StableInfo.IsBonusPetSlotAvailable()
 
 ### C_StableInfo.IsPetFavorite
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFavorite = C_StableInfo.IsPetFavorite(slot)
@@ -174,7 +209,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_StableInfo.PickupStablePet
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_StableInfo.PickupStablePet(index)
@@ -188,7 +223,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_StableInfo.SetPetFavorite
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_StableInfo.SetPetFavorite(slot, isFavorite)
@@ -203,7 +238,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_StableInfo.SetPetSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_StableInfo.SetPetSlot(index, slot)
@@ -218,18 +253,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PET_INFO_UPDATE](#pet_info_update) | ✓ | · | · | · |
-| [PET_STABLE_CLOSED](#pet_stable_closed) | ✓ | ✓ | ✓ | ✓ |
-| [PET_STABLE_FAVORITES_UPDATED](#pet_stable_favorites_updated) | ✓ | · | · | · |
-| [PET_STABLE_SHOW](#pet_stable_show) | ✓ | ✓ | ✓ | ✓ |
-| [PET_STABLE_UPDATE](#pet_stable_update) | ✓ | ✓ | ✓ | ✓ |
-| [PET_STABLE_UPDATE_PAPERDOLL](#pet_stable_update_paperdoll) | · | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PET_INFO_UPDATE](#pet_info_update) | ✓ | ✓ | · | · | · |
+| [PET_STABLE_CLOSED](#pet_stable_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_STABLE_FAVORITES_UPDATED](#pet_stable_favorites_updated) | ✓ | ✓ | · | · | · |
+| [PET_STABLE_SHOW](#pet_stable_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_STABLE_UPDATE](#pet_stable_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_STABLE_UPDATE_PAPERDOLL](#pet_stable_update_paperdoll) | · | · | ✓ | ✓ | ✓ |
 
 ### PET_INFO_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -237,7 +272,7 @@ Flags: `UniqueEvent`
 
 ### PET_STABLE_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -245,7 +280,7 @@ Flags: `SynchronousEvent`
 
 ### PET_STABLE_FAVORITES_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -253,7 +288,7 @@ Flags: `SynchronousEvent`
 
 ### PET_STABLE_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -261,7 +296,7 @@ Flags: `SynchronousEvent`
 
 ### PET_STABLE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -269,7 +304,7 @@ Flags: `SynchronousEvent`
 
 ### PET_STABLE_UPDATE_PAPERDOLL
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -279,7 +314,35 @@ Flags: `SynchronousEvent`
 
 ### PetInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `slotID` | `number` |  |
+| `icon` | `fileID` |  |
+| `name` | `string` |  |
+| `level` | `number` |  |
+| `familyName` | `string` |  |
+| `specialization` | `string` |  |
+| `type` | `string` |  |
+| `petAbilities` | `number[]` |  |
+| `specAbilities` | `number[]` |  |
+| `displayID` | `number` |  |
+| `isFavorite` | `bool` |  |
+| `isExotic` | `bool` |  |
+| `uiModelSceneID` | `number` | default `718` |
+| `petNumber` | `number` |  |
+| `creatureID` | `number` |  |
+| `specID` | `number` |  |
+| `loyaltyLevel` | `number` |  |
+| `loyaltyName` | `string` |  |
+| `happinessLevel` | `number` |  |
+| `experience` | `number` |  |
+| `experienceNeeded` | `number` |  |
+
+**In Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -302,7 +365,7 @@ Flags: `SynchronousEvent`
 
 ### PetSpecInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

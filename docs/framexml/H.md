@@ -2,118 +2,120 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `HandleModifiedItemClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ItemButton/Mainline/ItemButtonTemplate.lua:366` (Retail) |
-| `HandlePendingInviteConfirmation` | ✓ | · | · | · | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:140` (Retail) |
-| `HandlePendingInviteConfirmation_QuestSession` | ✓ | · | · | · | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:159` (Retail) |
-| `HandlePendingInviteConfirmation_StaticPopup` | ✓ | · | · | · | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:148` (Retail) |
-| `HandleQuestSessionInviteToPartyConfirmation` | ✓ | · | · | · | `Blizzard_FrameXML/QuestSession.lua:923` (Retail) |
-| `HasMessageType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1999` (Retail) |
-| `HasMessageTypeGroup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1983` (Retail) |
-| `HasTimePassed` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/TimeUtil.lua:19` (Retail) |
-| `HasUnseenCommunityInvitations` | · | ✓ | ✓ | ✓ | `Blizzard_MicroMenu/Classic/MainMenuBarMicroButtons.lua:156` (Era) |
-| `HealthBar_OnValueChanged` | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/HealthBar.lua:1` (Retail) |
-| `HelpFrame_EscapePressed` | ✓ | · | · | · | `Blizzard_HelpFrame/HelpFrame.lua:115` (Retail) |
-| `HelpFrame_IsGMTicketQueueActive` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:137` (Retail) |
-| `HelpFrame_ShowReportCheatingDialog` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:141` (Retail) |
-| `HelpOpenWebTicketButton_OnEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:153` (Retail) |
-| `HelpOpenWebTicketButton_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:190` (Retail) |
-| `HelpOpenWebTicketButton_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:179` (Retail) |
-| `HideAuctionHouseFrame` | ✓ | · | · | · | `Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseUI_Bootstrap.lua:12` (Retail) |
-| `HideBarberShopFrame` | ✓ | · | · | · | `Blizzard_BarbershopUI/Blizzard_BarberShopUI_Bootstrap.lua:12` (Retail) |
-| `HideBlackMarketFrame` | ✓ | · | · | · | `Blizzard_BlackMarketUI/Blizzard_BlackMarketUI_Bootstrap.lua:12` (Retail) |
-| `HideClassColors` | · | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Classic/ChatConfigFrame_Shared.lua:2595` (Era) |
-| `HideDropDownMenu` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/UIDropDownMenu.lua:1043` (Retail) |
-| `HideGarrisonFollowerAbilityTooltip` | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonFollowerTooltip.lua:98` (Retail) |
-| `HideGarrisonFollowerAbilityTooltipWithExtraDescriptionText` | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonFollowerTooltip.lua:113` (Retail) |
-| `HideGarrisonFollowerMissionAbilityTooltip` | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonFollowerTooltip.lua:128` (Retail) |
-| `HideGarrisonMissionFrames` | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:43` (Retail) |
-| `HideGarrisonShipyardFrame` | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:58` (Retail) |
-| `HideGossipFrame` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/GossipFrameAPI.lua:1` (Retail) |
-| `HideGuildBankFrame` | ✓ | · | · | · | `Blizzard_GuildBankUI/Blizzard_GuildBankUI_Bootstrap.lua:15` (Retail) |
-| `HideInstanceBootDialog` | ✓ | · | · | · | `Blizzard_StaticPopup_Game/GameDialogDefs.lua:113` (Retail) |
-| `HideInstanceLockDialog` | ✓ | · | · | · | `Blizzard_StaticPopup_Game/GameDialogDefs.lua:122` (Retail) |
-| `HideItemUpgradeFrame` | ✓ | · | · | · | `Blizzard_ItemUpgradeUI/Blizzard_ItemUpgradeUI_Bootstrap.lua:12` (Retail) |
-| `HideParentPanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:181` (Retail) |
-| `HidePreviewFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_StoreUI/Blizzard_Shared_StoreUIInsecure.lua:23` (Retail) |
-| `HideProfessionsCustomerOrdersFrame` | ✓ | · | · | · | `Blizzard_ProfessionsCustomerOrders/Blizzard_ProfessionsCustomerOrders_Bootstrap.lua:12` (Retail) |
-| `HideSummonConfirmationDialogs` | ✓ | · | · | · | `Blizzard_StaticPopup_Game/GameDialogDefs.lua:140` (Retail) |
-| `HideUIPanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_GlueParent/Mainline/GlueParent.lua:812` (Retail) |
-| `HonorAwardedAlertFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:643` (Retail) |
-| `HonorExhaustionTick_OnLoad` | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:319` (Retail) |
-| `HonorExhaustionToolTipText` | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:329` (Retail) |
-| `HonorFrame_GetCurrencyFrame` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/HonorFrame.lua:1` (Era) |
-| `HonorFrame_InitSpecificButton` | · | · | · | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:859` (MoP) |
-| `HonorFrame_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:666` (Era) |
-| `HonorFrame_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:602` (Era) |
-| `HonorFrame_OnShow` | · | ✓ | ✓ | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:661` (Era) |
-| `HonorFrame_SetGuild` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:101` (Era) |
-| `HonorFrame_SetLevel` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:97` (Era) |
-| `HonorFrame_Update` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:35` (Era) |
-| `HonorFrame_UpdateShown` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:26` (Era) |
-| `HonorFrameSpecificList_FindAndSelectBattleground` | · | · | · | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:907` (MoP) |
-| `HonorFrameSpecificList_Update` | · | · | · | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:886` (MoP) |
-| `HonorLevelUpBanner_OnEvent` | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:337` (Retail) |
-| `HonorLevelUpBanner_OnLoad` | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:333` (Retail) |
-| `HouseFinderFrame_LoadUI` | ✓ | · | · | · | `Blizzard_HousingHouseFinder/Blizzard_HousingHouseFinder_Bootstrap.lua:2` (Retail) |
-| `HousingBulletinBoardFrame_LoadUI` | ✓ | · | · | · | `Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard_Bootstrap.lua:2` (Retail) |
-| `HousingControls_LoadUI` | ✓ | · | · | · | `Blizzard_HousingControls/Blizzard_HousingControls_Bootstrap.lua:2` (Retail) |
-| `HousingFramesUtil.ActivateHouseEditorMode` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:70` (Retail) |
-| `HousingFramesUtil.HandleRotateBasicDecorSelectionLeftKeybind` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:221` (Retail) |
-| `HousingFramesUtil.HandleRotateBasicDecorSelectionRightKeybind` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:235` (Retail) |
-| `HousingFramesUtil.IsBlueprintCollectionAvailable` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:325` (Retail) |
-| `HousingFramesUtil.IsBlueprintOperationInProgress` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:291` (Retail) |
-| `HousingFramesUtil.IsHouseEditorModeAvailable` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:53` (Retail) |
-| `HousingFramesUtil.IsHousingMarketShopAvailable` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:9` (Retail) |
-| `HousingFramesUtil.LeaveHouseEditor` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:30` (Retail) |
-| `HousingFramesUtil.MoveLayoutCameraFloor` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:154` (Retail) |
-| `HousingFramesUtil.OpenFrameToTaskID` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:249` (Retail) |
-| `HousingFramesUtil.PreviewHousingCatalogEntryInfo` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:177` (Retail) |
-| `HousingFramesUtil.PreviewHousingCatalogEntryVariantID` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:192` (Retail) |
-| `HousingFramesUtil.PreviewHousingDecorID` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:201` (Retail) |
-| `HousingFramesUtil.PreviewHousingItem` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:213` (Retail) |
-| `HousingFramesUtil.RemoveSelectedDecor` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:129` (Retail) |
-| `HousingFramesUtil.RotateBasicDecorSelection` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:164` (Retail) |
-| `HousingFramesUtil.SetExpertDecorSubmode` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:84` (Retail) |
-| `HousingFramesUtil.SetFreePlaceEnabled` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:141` (Retail) |
-| `HousingFramesUtil.SetGridSnapEnabled` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:136` (Retail) |
-| `HousingFramesUtil.SetGridVisible` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:121` (Retail) |
-| `HousingFramesUtil.ShowBlueprintExport` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:301` (Retail) |
-| `HousingFramesUtil.ShowBlueprintImport` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:317` (Retail) |
-| `HousingFramesUtil.ShowBlueprintRoomExport` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:309` (Retail) |
-| `HousingFramesUtil.ShowFixtureDecorActionConfirmation` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:287` (Retail) |
-| `HousingFramesUtil.ToggleHouseEditor` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:39` (Retail) |
-| `HousingFramesUtil.ToggleHousingDashboard` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:105` (Retail) |
-| `HousingFramesUtil.TryOpenBlueprintCollection` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:333` (Retail) |
-| `HousingFramesUtil.ZoomLayoutCamera` | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:146` (Retail) |
-| `HousingItemEarnedAlertFrameSystem_SetUp` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:1473` (Retail) |
-| `HousingTutorialUtil.BoughtHouseQuestComplete` | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:51` (Retail) |
-| `HousingTutorialUtil.GetFrameFromData` | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:4` (Retail) |
-| `HousingTutorialUtil.HousingDecorQuestTutorialComplete` | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:47` (Retail) |
-| `HousingTutorialUtil.IsModeValidForTutorial` | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:56` (Retail) |
-| `HousingTutorialUtil.ResetAllDecorTutorials` | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:28` (Retail) |
-| `HybridMinimap_LoadUI` | ✓ | · | · | · | `Blizzard_HybridMinimap/Blizzard_HybridMinimap_Bootstrap.lua:2` (Retail) |
-| `HybridScrollBar_Disable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:325` (Retail) |
-| `HybridScrollFrame_CollapseButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:172` (Retail) |
-| `HybridScrollFrame_CreateButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:225` (Retail) |
-| `HybridScrollFrame_ExpandButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:166` (Retail) |
-| `HybridScrollFrame_GetButtonIndex` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:275` (Retail) |
-| `HybridScrollFrame_GetButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:279` (Retail) |
-| `HybridScrollFrame_GetOffset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:158` (Retail) |
-| `HybridScrollFrame_GetScrollPercentage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:112` (Retail) |
-| `HybridScrollFrame_GetVisiblePercentage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:103` (Retail) |
-| `HybridScrollFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:12` (Retail) |
-| `HybridScrollFrame_OnMouseWheel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:58` (Retail) |
-| `HybridScrollFrame_OnValueChanged` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:30` (Retail) |
-| `HybridScrollFrame_ScrollToIndex` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:292` (Retail) |
-| `HybridScrollFrame_SetDoNotHideScrollBar` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:283` (Retail) |
-| `HybridScrollFrame_SetOffset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:177` (Retail) |
-| `HybridScrollFrame_SetPercentageHeight` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:98` (Retail) |
-| `HybridScrollFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:121` (Retail) |
-| `HybridScrollFrame_UpdateButtonStates` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:35` (Retail) |
-| `HybridScrollFrameScrollButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:85` (Retail) |
-| `HybridScrollFrameScrollButton_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:72` (Retail) |
-| `HybridScrollFrameScrollChild_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:162` (Retail) |
-| `HybridScrollFrameScrollDown_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:23` (Retail) |
-| `HybridScrollFrameScrollUp_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:16` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `HandleModifiedItemClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ItemButton/Mainline/ItemButtonTemplate.lua:371` (Forever) |
+| `HandlePendingInviteConfirmation` | ✓ | ✓ | · | · | · | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:140` (Forever) |
+| `HandlePendingInviteConfirmation_QuestSession` | ✓ | ✓ | · | · | · | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:159` (Forever) |
+| `HandlePendingInviteConfirmation_StaticPopup` | ✓ | ✓ | · | · | · | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:148` (Forever) |
+| `HandleQuestSessionInviteToPartyConfirmation` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/QuestSession.lua:923` (Forever) |
+| `HasMessageType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:2013` (Forever) |
+| `HasMessageTypeGroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1997` (Forever) |
+| `HasMultiCastActionBar` | ✓ | · | · | · | · | `Blizzard_ActionBar/Shared/MultiCastActionBarFrame.lua:344` (Forever) |
+| `HasMultiCastActionPage` | ✓ | · | · | · | · | `Blizzard_ActionBar/Shared/MultiCastActionBarFrame.lua:348` (Forever) |
+| `HasTimePassed` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/TimeUtil.lua:19` (Forever) |
+| `HasUnseenCommunityInvitations` | · | · | ✓ | ✓ | ✓ | `Blizzard_MicroMenu/Classic/MainMenuBarMicroButtons.lua:156` (Era) |
+| `HealthBar_OnValueChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/HealthBar.lua:1` (Forever) |
+| `HelpFrame_EscapePressed` | ✓ | ✓ | · | · | · | `Blizzard_HelpFrame/HelpFrame.lua:115` (Forever) |
+| `HelpFrame_IsGMTicketQueueActive` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:137` (Forever) |
+| `HelpFrame_ShowReportCheatingDialog` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:141` (Forever) |
+| `HelpOpenWebTicketButton_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:153` (Forever) |
+| `HelpOpenWebTicketButton_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:190` (Forever) |
+| `HelpOpenWebTicketButton_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:179` (Forever) |
+| `HideAuctionHouseFrame` | ✓ | ✓ | · | · | · | `Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseUI_Bootstrap.lua:12` (Forever) |
+| `HideBarberShopFrame` | ✓ | ✓ | · | · | · | `Blizzard_BarbershopUI/Blizzard_BarberShopUI_Bootstrap.lua:12` (Forever) |
+| `HideBlackMarketFrame` | ✓ | ✓ | · | · | · | `Blizzard_BlackMarketUI/Blizzard_BlackMarketUI_Bootstrap.lua:12` (Forever) |
+| `HideClassColors` | · | · | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Classic/ChatConfigFrame_Shared.lua:2595` (Era) |
+| `HideDropDownMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/UIDropDownMenu.lua:1043` (Forever) |
+| `HideGarrisonFollowerAbilityTooltip` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonFollowerTooltip.lua:98` (Forever) |
+| `HideGarrisonFollowerAbilityTooltipWithExtraDescriptionText` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonFollowerTooltip.lua:113` (Forever) |
+| `HideGarrisonFollowerMissionAbilityTooltip` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonFollowerTooltip.lua:128` (Forever) |
+| `HideGarrisonMissionFrames` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:43` (Retail) |
+| `HideGarrisonShipyardFrame` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:58` (Retail) |
+| `HideGossipFrame` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/GossipFrameAPI.lua:1` (Forever) |
+| `HideGuildBankFrame` | ✓ | ✓ | · | · | · | `Blizzard_GuildBankUI/Blizzard_GuildBankUI_Bootstrap.lua:15` (Forever) |
+| `HideInstanceBootDialog` | ✓ | ✓ | · | · | · | `Blizzard_StaticPopup_Game/GameDialogDefs.lua:113` (Forever) |
+| `HideInstanceLockDialog` | ✓ | ✓ | · | · | · | `Blizzard_StaticPopup_Game/GameDialogDefs.lua:122` (Forever) |
+| `HideItemUpgradeFrame` | ✓ | ✓ | · | · | · | `Blizzard_ItemUpgradeUI/Blizzard_ItemUpgradeUI_Bootstrap.lua:12` (Forever) |
+| `HideParentPanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:189` (Forever) |
+| `HidePreviewFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_StoreUI/Blizzard_Shared_StoreUIInsecure.lua:23` (Forever) |
+| `HideProfessionsCustomerOrdersFrame` | ✓ | ✓ | · | · | · | `Blizzard_ProfessionsCustomerOrders/Blizzard_ProfessionsCustomerOrders_Bootstrap.lua:12` (Forever) |
+| `HideSummonConfirmationDialogs` | ✓ | ✓ | · | · | · | `Blizzard_StaticPopup_Game/GameDialogDefs.lua:140` (Forever) |
+| `HideUIPanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GlueParent/Mainline/GlueParent.lua:803` (Forever) |
+| `HonorAwardedAlertFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:643` (Forever) |
+| `HonorExhaustionTick_OnLoad` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:319` (Forever) |
+| `HonorExhaustionToolTipText` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:329` (Forever) |
+| `HonorFrame_GetCurrencyFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/HonorFrame.lua:1` (Era) |
+| `HonorFrame_InitSpecificButton` | · | · | · | · | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:859` (MoP) |
+| `HonorFrame_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:666` (Era) |
+| `HonorFrame_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:602` (Era) |
+| `HonorFrame_OnShow` | · | · | ✓ | ✓ | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:661` (Era) |
+| `HonorFrame_SetGuild` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:101` (Era) |
+| `HonorFrame_SetLevel` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:97` (Era) |
+| `HonorFrame_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:35` (Era) |
+| `HonorFrame_UpdateShown` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/HonorFrame_Shared.lua:26` (Era) |
+| `HonorFrameSpecificList_FindAndSelectBattleground` | · | · | · | · | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:907` (MoP) |
+| `HonorFrameSpecificList_Update` | · | · | · | · | ✓ | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua:886` (MoP) |
+| `HonorLevelUpBanner_OnEvent` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:337` (Forever) |
+| `HonorLevelUpBanner_OnLoad` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/PVPHonorSystem.lua:333` (Forever) |
+| `HouseFinderFrame_LoadUI` | · | ✓ | · | · | · | `Blizzard_HousingHouseFinder/Blizzard_HousingHouseFinder_Bootstrap.lua:2` (Retail) |
+| `HousingBulletinBoardFrame_LoadUI` | · | ✓ | · | · | · | `Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard_Bootstrap.lua:2` (Retail) |
+| `HousingControls_LoadUI` | · | ✓ | · | · | · | `Blizzard_HousingControls/Blizzard_HousingControls_Bootstrap.lua:2` (Retail) |
+| `HousingFramesUtil.ActivateHouseEditorMode` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:70` (Retail) |
+| `HousingFramesUtil.HandleRotateBasicDecorSelectionLeftKeybind` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:221` (Retail) |
+| `HousingFramesUtil.HandleRotateBasicDecorSelectionRightKeybind` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:235` (Retail) |
+| `HousingFramesUtil.IsBlueprintCollectionAvailable` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:325` (Retail) |
+| `HousingFramesUtil.IsBlueprintOperationInProgress` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:291` (Retail) |
+| `HousingFramesUtil.IsHouseEditorModeAvailable` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:53` (Retail) |
+| `HousingFramesUtil.IsHousingMarketShopAvailable` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:9` (Retail) |
+| `HousingFramesUtil.LeaveHouseEditor` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:30` (Retail) |
+| `HousingFramesUtil.MoveLayoutCameraFloor` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:154` (Retail) |
+| `HousingFramesUtil.OpenFrameToTaskID` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:249` (Retail) |
+| `HousingFramesUtil.PreviewHousingCatalogEntryInfo` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:177` (Retail) |
+| `HousingFramesUtil.PreviewHousingCatalogEntryVariantID` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:192` (Retail) |
+| `HousingFramesUtil.PreviewHousingDecorID` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:201` (Retail) |
+| `HousingFramesUtil.PreviewHousingItem` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:213` (Retail) |
+| `HousingFramesUtil.RemoveSelectedDecor` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:129` (Retail) |
+| `HousingFramesUtil.RotateBasicDecorSelection` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:164` (Retail) |
+| `HousingFramesUtil.SetExpertDecorSubmode` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:84` (Retail) |
+| `HousingFramesUtil.SetFreePlaceEnabled` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:141` (Retail) |
+| `HousingFramesUtil.SetGridSnapEnabled` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:136` (Retail) |
+| `HousingFramesUtil.SetGridVisible` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:121` (Retail) |
+| `HousingFramesUtil.ShowBlueprintExport` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:301` (Retail) |
+| `HousingFramesUtil.ShowBlueprintImport` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:317` (Retail) |
+| `HousingFramesUtil.ShowBlueprintRoomExport` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:309` (Retail) |
+| `HousingFramesUtil.ShowFixtureDecorActionConfirmation` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:287` (Retail) |
+| `HousingFramesUtil.ToggleHouseEditor` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:39` (Retail) |
+| `HousingFramesUtil.ToggleHousingDashboard` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:105` (Retail) |
+| `HousingFramesUtil.TryOpenBlueprintCollection` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:333` (Retail) |
+| `HousingFramesUtil.ZoomLayoutCamera` | · | ✓ | · | · | · | `Blizzard_HousingEventHandler/Blizzard_HousingEventHandler.lua:146` (Retail) |
+| `HousingItemEarnedAlertFrameSystem_SetUp` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:1483` (Forever) |
+| `HousingTutorialUtil.BoughtHouseQuestComplete` | · | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:51` (Retail) |
+| `HousingTutorialUtil.GetFrameFromData` | · | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:4` (Retail) |
+| `HousingTutorialUtil.HousingDecorQuestTutorialComplete` | · | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:47` (Retail) |
+| `HousingTutorialUtil.IsModeValidForTutorial` | · | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:56` (Retail) |
+| `HousingTutorialUtil.ResetAllDecorTutorials` | · | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsUtil.lua:28` (Retail) |
+| `HybridMinimap_LoadUI` | ✓ | ✓ | · | · | · | `Blizzard_HybridMinimap/Blizzard_HybridMinimap_Bootstrap.lua:2` (Forever) |
+| `HybridScrollBar_Disable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:325` (Forever) |
+| `HybridScrollFrame_CollapseButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:172` (Forever) |
+| `HybridScrollFrame_CreateButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:225` (Forever) |
+| `HybridScrollFrame_ExpandButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:166` (Forever) |
+| `HybridScrollFrame_GetButtonIndex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:275` (Forever) |
+| `HybridScrollFrame_GetButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:279` (Forever) |
+| `HybridScrollFrame_GetOffset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:158` (Forever) |
+| `HybridScrollFrame_GetScrollPercentage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:112` (Forever) |
+| `HybridScrollFrame_GetVisiblePercentage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:103` (Forever) |
+| `HybridScrollFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:12` (Forever) |
+| `HybridScrollFrame_OnMouseWheel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:58` (Forever) |
+| `HybridScrollFrame_OnValueChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:30` (Forever) |
+| `HybridScrollFrame_ScrollToIndex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:292` (Forever) |
+| `HybridScrollFrame_SetDoNotHideScrollBar` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:283` (Forever) |
+| `HybridScrollFrame_SetOffset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:177` (Forever) |
+| `HybridScrollFrame_SetPercentageHeight` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:98` (Forever) |
+| `HybridScrollFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:121` (Forever) |
+| `HybridScrollFrame_UpdateButtonStates` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:35` (Forever) |
+| `HybridScrollFrameScrollButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:85` (Forever) |
+| `HybridScrollFrameScrollButton_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:72` (Forever) |
+| `HybridScrollFrameScrollChild_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:162` (Forever) |
+| `HybridScrollFrameScrollDown_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:23` (Forever) |
+| `HybridScrollFrameScrollUp_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/HybridScrollFrame.lua:16` (Forever) |

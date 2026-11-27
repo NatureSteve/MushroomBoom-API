@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** SimpleColorSelectAPI
 - **Source file(s):** `SimpleColorSelectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearColorWheelTexture](#objclearcolorwheeltexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorAlpha](#objgetcoloralpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorAlphaTexture](#objgetcoloralphatexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorAlphaThumbTexture](#objgetcoloralphathumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorHSV](#objgetcolorhsv) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorRGB](#objgetcolorrgb) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorValueTexture](#objgetcolorvaluetexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorValueThumbTexture](#objgetcolorvaluethumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorWheelTexture](#objgetcolorwheeltexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetColorWheelThumbTexture](#objgetcolorwheelthumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorAlpha](#objsetcoloralpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorAlphaTexture](#objsetcoloralphatexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorAlphaThumbTexture](#objsetcoloralphathumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorHSV](#objsetcolorhsv) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorRGB](#objsetcolorrgb) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorValueTexture](#objsetcolorvaluetexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorValueThumbTexture](#objsetcolorvaluethumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorWheelTexture](#objsetcolorwheeltexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorWheelThumbTexture](#objsetcolorwheelthumbtexture) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearColorWheelTexture](#objclearcolorwheeltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorAlpha](#objgetcoloralpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorAlphaTexture](#objgetcoloralphatexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorAlphaThumbTexture](#objgetcoloralphathumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorHSV](#objgetcolorhsv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorRGB](#objgetcolorrgb) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorValueTexture](#objgetcolorvaluetexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorValueThumbTexture](#objgetcolorvaluethumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorWheelTexture](#objgetcolorwheeltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetColorWheelThumbTexture](#objgetcolorwheelthumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorAlpha](#objsetcoloralpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorAlphaTexture](#objsetcoloralphatexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorAlphaThumbTexture](#objsetcoloralphathumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorHSV](#objsetcolorhsv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorRGB](#objsetcolorrgb) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorValueTexture](#objsetcolorvaluetexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorValueThumbTexture](#objsetcolorvaluethumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorWheelTexture](#objsetcolorwheeltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorWheelThumbTexture](#objsetcolorwheelthumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearColorWheelTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearColorWheelTexture()
@@ -41,7 +41,7 @@ obj:ClearColorWheelTexture()
 
 ### GetColorAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 alpha = obj:GetColorAlpha()
@@ -53,7 +53,7 @@ alpha = obj:GetColorAlpha()
 
 ### GetColorAlphaTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetColorAlphaTexture()
@@ -65,7 +65,7 @@ texture = obj:GetColorAlphaTexture()
 
 ### GetColorAlphaThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetColorAlphaThumbTexture()
@@ -77,7 +77,7 @@ texture = obj:GetColorAlphaThumbTexture()
 
 ### GetColorHSV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hsvX, hsvY, hsvZ = obj:GetColorHSV()
@@ -91,7 +91,7 @@ hsvX, hsvY, hsvZ = obj:GetColorHSV()
 
 ### GetColorRGB
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rgbR, rgbG, rgbB = obj:GetColorRGB()
@@ -105,7 +105,7 @@ rgbR, rgbG, rgbB = obj:GetColorRGB()
 
 ### GetColorValueTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetColorValueTexture()
@@ -117,7 +117,7 @@ texture = obj:GetColorValueTexture()
 
 ### GetColorValueThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetColorValueThumbTexture()
@@ -129,7 +129,7 @@ texture = obj:GetColorValueThumbTexture()
 
 ### GetColorWheelTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetColorWheelTexture()
@@ -141,7 +141,7 @@ texture = obj:GetColorWheelTexture()
 
 ### GetColorWheelThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetColorWheelThumbTexture()
@@ -153,7 +153,7 @@ texture = obj:GetColorWheelThumbTexture()
 
 ### SetColorAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorAlpha(alpha)
@@ -167,7 +167,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetColorAlphaTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorAlphaTexture(texture)
@@ -181,7 +181,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetColorAlphaThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorAlphaThumbTexture(texture)
@@ -195,7 +195,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetColorHSV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorHSV(hsvX, hsvY, hsvZ)
@@ -211,7 +211,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetColorRGB
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorRGB(rgbR, rgbG, rgbB)
@@ -227,7 +227,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetColorValueTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorValueTexture(texture)
@@ -241,7 +241,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetColorValueThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorValueThumbTexture(texture)
@@ -255,7 +255,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetColorWheelTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorWheelTexture(texture)
@@ -269,7 +269,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetColorWheelThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorWheelThumbTexture(texture)

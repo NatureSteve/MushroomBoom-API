@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** QuestInfoSystem
 - **Source file(s):** `QuestInfoSystemDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetQuestClassification](#c_questinfosystemgetquestclassification) | ✓ | · | · | · |
-| [GetQuestHasShortExpirationWarning](#c_questinfosystemgetquesthasshortexpirationwarning) | ✓ | ✓ | ✓ | · |
-| [GetQuestLogRewardFavor](#c_questinfosystemgetquestlogrewardfavor) | ✓ | · | · | · |
-| [GetQuestRewardCurrencies](#c_questinfosystemgetquestrewardcurrencies) | ✓ | · | · | · |
-| [GetQuestRewardSpellInfo](#c_questinfosystemgetquestrewardspellinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestRewardSpells](#c_questinfosystemgetquestrewardspells) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestShouldToastCompletion](#c_questinfosystemgetquestshouldtoastcompletion) | ✓ | ✓ | ✓ | ✓ |
-| [HasQuestRewardCurrencies](#c_questinfosystemhasquestrewardcurrencies) | ✓ | ✓ | ✓ | ✓ |
-| [HasQuestRewardSpells](#c_questinfosystemhasquestrewardspells) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetQuestClassification](#c_questinfosystemgetquestclassification) | ✓ | ✓ | · | · | · |
+| [GetQuestHasShortExpirationWarning](#c_questinfosystemgetquesthasshortexpirationwarning) | ✓ | ✓ | ✓ | ✓ | · |
+| [GetQuestLogRewardFavor](#c_questinfosystemgetquestlogrewardfavor) | ✓ | ✓ | · | · | · |
+| [GetQuestRewardCurrencies](#c_questinfosystemgetquestrewardcurrencies) | ✓ | ✓ | · | · | · |
+| [GetQuestRewardSpellInfo](#c_questinfosystemgetquestrewardspellinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestRewardSpells](#c_questinfosystemgetquestrewardspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestShouldToastCompletion](#c_questinfosystemgetquestshouldtoastcompletion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasQuestRewardCurrencies](#c_questinfosystemhasquestrewardcurrencies) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasQuestRewardSpells](#c_questinfosystemhasquestrewardspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_QuestInfoSystem.GetQuestClassification
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 classification = C_QuestInfoSystem.GetQuestClassification(questID?, questInfoID?)
@@ -42,7 +42,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.GetQuestHasShortExpirationWarning
 
-**Versions:** Retail, Era, TBC `[RET-]`
+**Versions:** Forever, Retail, Era, TBC `[FRET-]`
 
 ```lua
 hasShortExpirationWarning = C_QuestInfoSystem.GetQuestHasShortExpirationWarning(questID?)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.GetQuestLogRewardFavor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 amount = C_QuestInfoSystem.GetQuestLogRewardFavor(questID?, clampFavorToCycleCap?)
@@ -79,7 +79,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.GetQuestRewardCurrencies
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questRewardCurrencyInfo = C_QuestInfoSystem.GetQuestRewardCurrencies(questID?)
@@ -97,7 +97,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.GetQuestRewardSpellInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_QuestInfoSystem.GetQuestRewardSpellInfo(questID?, spellID)
@@ -116,7 +116,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.GetQuestRewardSpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellIDs = C_QuestInfoSystem.GetQuestRewardSpells(questID?)
@@ -134,7 +134,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.GetQuestShouldToastCompletion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldToast = C_QuestInfoSystem.GetQuestShouldToastCompletion(questID?)
@@ -152,7 +152,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.HasQuestRewardCurrencies
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasQuestRewardCurrencies = C_QuestInfoSystem.HasQuestRewardCurrencies(questID?)
@@ -170,7 +170,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestInfoSystem.HasQuestRewardSpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasRewardSpells = C_QuestInfoSystem.HasQuestRewardSpells(questID?)

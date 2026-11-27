@@ -5,32 +5,32 @@
 - **Blizzard system name(s):** CombatAudioAlert
 - **Source file(s):** `CombatAudioAlertDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddToKnownTargetingList](#c_combataudioalertaddtoknowntargetinglist) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategoryVoice](#c_combataudioalertgetcategoryvoice) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategoryVolume](#c_combataudioalertgetcategoryvolume) | ✓ | ✓ | ✓ | ✓ |
-| [GetFormatSetting](#c_combataudioalertgetformatsetting) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpeakerSpeed](#c_combataudioalertgetspeakerspeed) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecSetting](#c_combataudioalertgetspecsetting) | ✓ | ✓ | ✓ | ✓ |
-| [GetThrottle](#c_combataudioalertgetthrottle) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_combataudioalertisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveFromKnownTargetingList](#c_combataudioalertremovefromknowntargetinglist) | ✓ | ✓ | ✓ | ✓ |
-| [SetCategoryVoice](#c_combataudioalertsetcategoryvoice) | ✓ | ✓ | ✓ | ✓ |
-| [SetCategoryVolume](#c_combataudioalertsetcategoryvolume) | ✓ | ✓ | ✓ | ✓ |
-| [SetFormatSetting](#c_combataudioalertsetformatsetting) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpeakerSpeed](#c_combataudioalertsetspeakerspeed) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpecSetting](#c_combataudioalertsetspecsetting) | ✓ | ✓ | ✓ | ✓ |
-| [SetThrottle](#c_combataudioalertsetthrottle) | ✓ | ✓ | ✓ | ✓ |
-| [SpeakText](#c_combataudioalertspeaktext) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddToKnownTargetingList](#c_combataudioalertaddtoknowntargetinglist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategoryVoice](#c_combataudioalertgetcategoryvoice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategoryVolume](#c_combataudioalertgetcategoryvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFormatSetting](#c_combataudioalertgetformatsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpeakerSpeed](#c_combataudioalertgetspeakerspeed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecSetting](#c_combataudioalertgetspecsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetThrottle](#c_combataudioalertgetthrottle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_combataudioalertisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveFromKnownTargetingList](#c_combataudioalertremovefromknowntargetinglist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCategoryVoice](#c_combataudioalertsetcategoryvoice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCategoryVolume](#c_combataudioalertsetcategoryvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFormatSetting](#c_combataudioalertsetformatsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpeakerSpeed](#c_combataudioalertsetspeakerspeed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpecSetting](#c_combataudioalertsetspecsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetThrottle](#c_combataudioalertsetthrottle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SpeakText](#c_combataudioalertspeaktext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_CombatAudioAlert.AddToKnownTargetingList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 added = C_CombatAudioAlert.AddToKnownTargetingList(unit)
@@ -48,7 +48,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.GetCategoryVoice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 voice = C_CombatAudioAlert.GetCategoryVoice(category)
@@ -66,7 +66,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.GetCategoryVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 volume = C_CombatAudioAlert.GetCategoryVolume(category)
@@ -84,7 +84,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.GetFormatSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatVal = C_CombatAudioAlert.GetFormatSetting(unit, alertType)
@@ -103,7 +103,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.GetSpeakerSpeed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 speed = C_CombatAudioAlert.GetSpeakerSpeed()
@@ -115,7 +115,7 @@ speed = C_CombatAudioAlert.GetSpeakerSpeed()
 
 ### C_CombatAudioAlert.GetSpecSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CombatAudioAlert.GetSpecSetting(setting)
@@ -133,7 +133,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.GetThrottle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 throttle = C_CombatAudioAlert.GetThrottle(throttleType)
@@ -151,7 +151,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_CombatAudioAlert.IsEnabled()
@@ -163,7 +163,7 @@ isEnabled = C_CombatAudioAlert.IsEnabled()
 
 ### C_CombatAudioAlert.RemoveFromKnownTargetingList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 removed = C_CombatAudioAlert.RemoveFromKnownTargetingList(unit)
@@ -181,7 +181,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SetCategoryVoice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_CombatAudioAlert.SetCategoryVoice(category, newVal)
@@ -200,7 +200,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SetCategoryVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_CombatAudioAlert.SetCategoryVolume(category, newVal)
@@ -219,7 +219,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SetFormatSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_CombatAudioAlert.SetFormatSetting(unit, alertType, newVal)
@@ -239,7 +239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SetSpeakerSpeed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_CombatAudioAlert.SetSpeakerSpeed(newVal)
@@ -257,7 +257,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SetSpecSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_CombatAudioAlert.SetSpecSetting(setting, newVal)
@@ -276,7 +276,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SetThrottle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_CombatAudioAlert.SetThrottle(throttleType, newVal)
@@ -295,9 +295,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatAudioAlert.SpeakText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 utteranceID = C_CombatAudioAlert.SpeakText(text, category, allowOverlap)

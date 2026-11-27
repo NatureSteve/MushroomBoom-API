@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** NamePlateConstants
 - **Source file(s):** `NamePlateConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.NamePlateCastBarDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -28,7 +28,7 @@ Lua: `Enum.NamePlateCastBarDisplay`
 
 Lua: `Enum.NamePlateEnemyNpcAuraDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -41,7 +41,7 @@ Lua: `Enum.NamePlateEnemyNpcAuraDisplay`
 
 Lua: `Enum.NamePlateEnemyPlayerAuraDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -54,7 +54,7 @@ Lua: `Enum.NamePlateEnemyPlayerAuraDisplay`
 
 Lua: `Enum.NamePlateFriendlyPlayerAuraDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -67,7 +67,7 @@ Lua: `Enum.NamePlateFriendlyPlayerAuraDisplay`
 
 Lua: `Enum.NamePlateInfoDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -80,7 +80,7 @@ Lua: `Enum.NamePlateInfoDisplay`
 
 Lua: `Enum.NamePlateSimplifiedType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -94,7 +94,7 @@ Lua: `Enum.NamePlateSimplifiedType`
 
 Lua: `Enum.NamePlateSize`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -108,7 +108,7 @@ Lua: `Enum.NamePlateSize`
 
 Lua: `Enum.NamePlateStackType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -120,7 +120,7 @@ Lua: `Enum.NamePlateStackType`
 
 Lua: `Enum.NamePlateStyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -136,7 +136,7 @@ Lua: `Enum.NamePlateStyle`
 
 Lua: `Enum.NamePlateThreatDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -149,7 +149,7 @@ Lua: `Enum.NamePlateThreatDisplay`
 
 Lua: `Enum.NamePlateType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

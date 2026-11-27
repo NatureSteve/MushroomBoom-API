@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** FrameAPIScenarioPOI
 - **Source file(s):** `FrameAPIScenarioPOIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetScenarioTooltipText](#objgetscenariotooltiptext) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateMouseOverTooltip](#objupdatemouseovertooltip) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetScenarioTooltipText](#objgetscenariotooltiptext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateMouseOverTooltip](#objupdatemouseovertooltip) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetScenarioTooltipText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tooltipText = obj:GetScenarioTooltipText()
@@ -28,7 +28,7 @@ tooltipText = obj:GetScenarioTooltipText()
 
 ### UpdateMouseOverTooltip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasTooltip = obj:UpdateMouseOverTooltip(x, y)

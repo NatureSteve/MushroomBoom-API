@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** EndOfMatchUI
 - **Source file(s):** `EndOfMatchUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetEndOfMatchDetails](#c_endofmatchuigetendofmatchdetails) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetEndOfMatchDetails](#c_endofmatchuigetendofmatchdetails) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EndOfMatchUI.GetEndOfMatchDetails
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 matchDetails = C_EndOfMatchUI.GetEndOfMatchDetails()
@@ -27,13 +27,13 @@ matchDetails = C_EndOfMatchUI.GetEndOfMatchDetails()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SHOW_END_OF_MATCH_UI](#show_end_of_match_ui) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SHOW_END_OF_MATCH_UI](#show_end_of_match_ui) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SHOW_END_OF_MATCH_UI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -45,7 +45,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.EndOfMatchType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -54,7 +54,7 @@ Lua: `Enum.EndOfMatchType`
 
 ### MatchDetail
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -65,7 +65,7 @@ Lua: `Enum.EndOfMatchType`
 
 Lua: `Enum.MatchDetailType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -75,7 +75,7 @@ Lua: `Enum.MatchDetailType`
 
 ### MatchDetails
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

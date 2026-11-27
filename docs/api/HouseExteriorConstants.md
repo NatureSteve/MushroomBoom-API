@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** HouseExteriorConstants
 - **Source file(s):** `HouseExteriorConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### HouseExteriorSizeOption
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -21,7 +21,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HouseExteriorSizeOptionsInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -30,9 +30,9 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HouseExteriorTypeOption
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail, Era, TBC:**
+**In Forever, Retail, Era, TBC:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -53,7 +53,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HouseExteriorTypeOptionsInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -62,7 +62,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HousingCoreFixtureInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -73,9 +73,9 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HousingFixtureOption
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail, Era, TBC:**
+**In Forever, Retail, Era, TBC:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -102,7 +102,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HousingFixturePointInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

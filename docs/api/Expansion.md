@@ -5,39 +5,40 @@
 - **Blizzard system name(s):** Expansion
 - **Source file(s):** `ExpansionDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanUpgradeToCurrentExpansion](#canupgradetocurrentexpansion) | ✓ | ✓ | ✓ | ✓ |
-| [DoesCurrentLocaleSellExpansionLevels](#doescurrentlocalesellexpansionlevels) | ✓ | ✓ | ✓ | ✓ |
-| [GetAccountExpansionLevel](#getaccountexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetClientDisplayExpansionLevel](#getclientdisplayexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentRegionName](#getcurrentregionname) | ✓ | · | · | · |
-| [GetExpansionDisplayInfo](#getexpansiondisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetExpansionForLevel](#getexpansionforlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetExpansionLevel](#getexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetExpansionTrialInfo](#getexpansiontrialinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxLevelForExpansionLevel](#getmaxlevelforexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxLevelForLatestExpansion](#getmaxlevelforlatestexpansion) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxLevelForPlayerExpansion](#getmaxlevelforplayerexpansion) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaximumExpansionLevel](#getmaximumexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinimumExpansionLevel](#getminimumexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumExpansions](#getnumexpansions) | ✓ | ✓ | ✓ | ✓ |
-| [GetServerExpansionLevel](#getserverexpansionlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetUpgradeExpansionLevel](#getupgradeexpansionlevel) | ✓ | · | · | · |
-| [IsDemonHunterAvailable](#isdemonhunteravailable) | ✓ | · | · | · |
-| [IsExpansionTrial](#isexpansiontrial) | ✓ | ✓ | ✓ | ✓ |
-| [IsTrialAccount](#istrialaccount) | ✓ | ✓ | ✓ | ✓ |
-| [IsVeteranTrialAccount](#isveterantrialaccount) | ✓ | ✓ | ✓ | ✓ |
-| [SendSubscriptionInterstitialResponse](#sendsubscriptioninterstitialresponse) | ✓ | · | · | · |
-| [ShouldShowExpansionUpgradeBanner](#shouldshowexpansionupgradebanner) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanUpgradeToCurrentExpansion](#canupgradetocurrentexpansion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesCurrentLocaleSellExpansionLevels](#doescurrentlocalesellexpansionlevels) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAccountExpansionLevel](#getaccountexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClientDisplayExpansionLevel](#getclientdisplayexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCreditsDisplayInfo](#getcreditsdisplayinfo) | ✓ | · | · | · | · |
+| [GetCurrentRegionName](#getcurrentregionname) | ✓ | ✓ | · | · | · |
+| [GetExpansionDisplayInfo](#getexpansiondisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExpansionForLevel](#getexpansionforlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExpansionLevel](#getexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExpansionTrialInfo](#getexpansiontrialinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxLevelForExpansionLevel](#getmaxlevelforexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxLevelForLatestExpansion](#getmaxlevelforlatestexpansion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxLevelForPlayerExpansion](#getmaxlevelforplayerexpansion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaximumExpansionLevel](#getmaximumexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinimumExpansionLevel](#getminimumexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumExpansions](#getnumexpansions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetServerExpansionLevel](#getserverexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUpgradeExpansionLevel](#getupgradeexpansionlevel) | ✓ | ✓ | · | · | · |
+| [IsDemonHunterAvailable](#isdemonhunteravailable) | ✓ | ✓ | · | · | · |
+| [IsExpansionTrial](#isexpansiontrial) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTrialAccount](#istrialaccount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsVeteranTrialAccount](#isveterantrialaccount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendSubscriptionInterstitialResponse](#sendsubscriptioninterstitialresponse) | ✓ | ✓ | · | · | · |
+| [ShouldShowExpansionUpgradeBanner](#shouldshowexpansionupgradebanner) | ✓ | ✓ | · | · | · |
 
 ### CanUpgradeToCurrentExpansion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUpgradeExpansion = CanUpgradeToCurrentExpansion()
@@ -49,7 +50,7 @@ canUpgradeExpansion = CanUpgradeToCurrentExpansion()
 
 ### DoesCurrentLocaleSellExpansionLevels
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 regionSellsExpansions = DoesCurrentLocaleSellExpansionLevels()
@@ -61,7 +62,7 @@ regionSellsExpansions = DoesCurrentLocaleSellExpansionLevels()
 
 ### GetAccountExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 expansionLevel = GetAccountExpansionLevel()
@@ -73,7 +74,7 @@ expansionLevel = GetAccountExpansionLevel()
 
 ### GetClientDisplayExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 expansionLevel = GetClientDisplayExpansionLevel()
@@ -83,9 +84,21 @@ expansionLevel = GetClientDisplayExpansionLevel()
 |---|---|---|
 | `expansionLevel` | `number` |  |
 
+### GetCreditsDisplayInfo
+
+**Versions:** Forever `[F----]`
+
+```lua
+info = GetCreditsDisplayInfo()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `info` | [`CreditsDisplayInfo[]`](#creditsdisplayinfo) |  |
+
 ### GetCurrentRegionName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 regionName = GetCurrentRegionName()
@@ -97,7 +110,7 @@ regionName = GetCurrentRegionName()
 
 ### GetExpansionDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = GetExpansionDisplayInfo(expansionLevel, desiredReleaseType?)
@@ -116,7 +129,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetExpansionForLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 expansionLevel = GetExpansionForLevel(playerLevel)
@@ -134,7 +147,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 expansionLevel = GetExpansionLevel()
@@ -146,7 +159,7 @@ expansionLevel = GetExpansionLevel()
 
 ### GetExpansionTrialInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isExpansionTrialAccount, expansionTrialRemainingSeconds = GetExpansionTrialInfo()
@@ -159,7 +172,7 @@ isExpansionTrialAccount, expansionTrialRemainingSeconds = GetExpansionTrialInfo(
 
 ### GetMaxLevelForExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLevel = GetMaxLevelForExpansionLevel(expansionLevel)
@@ -179,7 +192,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetMaxLevelForLatestExpansion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLevel = GetMaxLevelForLatestExpansion()
@@ -191,7 +204,7 @@ maxLevel = GetMaxLevelForLatestExpansion()
 
 ### GetMaxLevelForPlayerExpansion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLevel = GetMaxLevelForPlayerExpansion()
@@ -203,7 +216,7 @@ maxLevel = GetMaxLevelForPlayerExpansion()
 
 ### GetMaximumExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 expansionLevel = GetMaximumExpansionLevel()
@@ -215,7 +228,7 @@ expansionLevel = GetMaximumExpansionLevel()
 
 ### GetMinimumExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 expansionLevel = GetMinimumExpansionLevel()
@@ -227,7 +240,7 @@ expansionLevel = GetMinimumExpansionLevel()
 
 ### GetNumExpansions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numExpansions = GetNumExpansions()
@@ -239,7 +252,7 @@ numExpansions = GetNumExpansions()
 
 ### GetServerExpansionLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 serverExpansionLevel = GetServerExpansionLevel()
@@ -251,7 +264,7 @@ serverExpansionLevel = GetServerExpansionLevel()
 
 ### GetUpgradeExpansionLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 upgradeExpansionLevel = GetUpgradeExpansionLevel()
@@ -263,7 +276,7 @@ upgradeExpansionLevel = GetUpgradeExpansionLevel()
 
 ### IsDemonHunterAvailable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 available = IsDemonHunterAvailable()
@@ -275,7 +288,7 @@ available = IsDemonHunterAvailable()
 
 ### IsExpansionTrial
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isExpansionTrialAccount = IsExpansionTrial()
@@ -287,7 +300,7 @@ isExpansionTrialAccount = IsExpansionTrial()
 
 ### IsTrialAccount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTrialAccount = IsTrialAccount()
@@ -299,7 +312,7 @@ isTrialAccount = IsTrialAccount()
 
 ### IsVeteranTrialAccount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVeteranTrialAccount = IsVeteranTrialAccount()
@@ -311,7 +324,7 @@ isVeteranTrialAccount = IsVeteranTrialAccount()
 
 ### SendSubscriptionInterstitialResponse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 SendSubscriptionInterstitialResponse(response)
@@ -325,7 +338,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### ShouldShowExpansionUpgradeBanner
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showUpgradeBanner = ShouldShowExpansionUpgradeBanner()
@@ -337,15 +350,15 @@ showUpgradeBanner = ShouldShowExpansionUpgradeBanner()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MAX_EXPANSION_LEVEL_UPDATED](#max_expansion_level_updated) | ✓ | ✓ | ✓ | ✓ |
-| [MIN_EXPANSION_LEVEL_UPDATED](#min_expansion_level_updated) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_SUBSCRIPTION_INTERSTITIAL](#show_subscription_interstitial) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MAX_EXPANSION_LEVEL_UPDATED](#max_expansion_level_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MIN_EXPANSION_LEVEL_UPDATED](#min_expansion_level_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_SUBSCRIPTION_INTERSTITIAL](#show_subscription_interstitial) | ✓ | ✓ | · | · | · |
 
 ### MAX_EXPANSION_LEVEL_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -353,7 +366,7 @@ Flags: `SynchronousEvent`
 
 ### MIN_EXPANSION_LEVEL_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -361,7 +374,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_SUBSCRIPTION_INTERSTITIAL
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -371,9 +384,23 @@ Flags: `SynchronousEvent`
 
 ## Types (enums, structures, constants)
 
+### CreditsDisplayInfo
+
+*Structure* · **Versions:** Forever `[F----]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `isDefault` | `bool` |  |
+| `creditsFileID` | `number` |  |
+| `keyArt` | `string` |  |
+| `background` | `string` |  |
+| `name` | `string` |  |
+| `logo` | `fileID` |  |
+| `soundKit` | `number?` |  |
+
 ### ExpansionDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -389,7 +416,7 @@ Flags: `SynchronousEvent`
 
 ### ExpansionDisplayInfoFeature
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -400,7 +427,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.SubscriptionInterstitialResponseType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -412,7 +439,18 @@ Lua: `Enum.SubscriptionInterstitialResponseType`
 
 Lua: `Enum.SubscriptionInterstitialType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Standard` | 0 |
+| `LeftNpeArea` | 1 |
+| `MaxLevel` | 2 |
+| `SubscriptionPeriod` | 3 |
+
+**In Retail:**
 
 | Name | Value |
 |---|---|

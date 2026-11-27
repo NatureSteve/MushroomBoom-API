@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** LuaCurveObjectBaseAPI
 - **Source file(s):** `LuaCurveObjectBaseAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetType](#objgettype) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [SetType](#objsettype) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetType](#objgettype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetType](#objsettype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curveType = obj:GetType()
@@ -31,7 +31,7 @@ curveType = obj:GetType()
 
 ### HasSecretValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretValues = obj:HasSecretValues()
@@ -47,7 +47,7 @@ Flags: `ReturnsNeverSecret`
 
 ### SetType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetType(type)

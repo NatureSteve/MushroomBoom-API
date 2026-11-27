@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** FrameAPITabardModel
 - **Source file(s):** `FrameAPITabardModelDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetLowerBackgroundFileName](#objgetlowerbackgroundfilename) | ✓ | ✓ | ✓ | ✓ |
-| [GetLowerBorderFile](#objgetlowerborderfile) | ✓ | ✓ | ✓ | ✓ |
-| [GetLowerEmblemFile](#objgetloweremblemfile) | ✓ | · | · | · |
-| [GetLowerEmblemFileName](#objgetloweremblemfilename) | · | ✓ | ✓ | ✓ |
-| [GetUpperBackgroundFileName](#objgetupperbackgroundfilename) | ✓ | ✓ | ✓ | ✓ |
-| [GetUpperBorderFile](#objgetupperborderfile) | ✓ | ✓ | ✓ | ✓ |
-| [GetUpperEmblemFile](#objgetupperemblemfile) | ✓ | · | · | · |
-| [GetUpperEmblemFileName](#objgetupperemblemfilename) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetLowerBackgroundFileName](#objgetlowerbackgroundfilename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLowerBorderFile](#objgetlowerborderfile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLowerEmblemFile](#objgetloweremblemfile) | ✓ | ✓ | · | · | · |
+| [GetLowerEmblemFileName](#objgetloweremblemfilename) | · | · | ✓ | ✓ | ✓ |
+| [GetUpperBackgroundFileName](#objgetupperbackgroundfilename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUpperBorderFile](#objgetupperborderfile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUpperEmblemFile](#objgetupperemblemfile) | ✓ | ✓ | · | · | · |
+| [GetUpperEmblemFileName](#objgetupperemblemfilename) | · | · | ✓ | ✓ | ✓ |
 
 ### GetLowerBackgroundFileName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 file = obj:GetLowerBackgroundFileName()
@@ -46,7 +46,7 @@ path = obj:GetLowerBackgroundFileName()
 
 ### GetLowerBorderFile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 file = obj:GetLowerBorderFile()
@@ -58,7 +58,7 @@ file = obj:GetLowerBorderFile()
 
 ### GetLowerEmblemFile
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 file = obj:GetLowerEmblemFile()
@@ -70,7 +70,7 @@ file = obj:GetLowerEmblemFile()
 
 ### GetLowerEmblemFileName
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 path = obj:GetLowerEmblemFileName()
@@ -82,9 +82,9 @@ path = obj:GetLowerEmblemFileName()
 
 ### GetUpperBackgroundFileName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 file = obj:GetUpperBackgroundFileName()
@@ -106,7 +106,7 @@ path = obj:GetUpperBackgroundFileName()
 
 ### GetUpperBorderFile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 file = obj:GetUpperBorderFile()
@@ -118,7 +118,7 @@ file = obj:GetUpperBorderFile()
 
 ### GetUpperEmblemFile
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 file = obj:GetUpperEmblemFile()
@@ -130,7 +130,7 @@ file = obj:GetUpperEmblemFile()
 
 ### GetUpperEmblemFileName
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 path = obj:GetUpperEmblemFileName()

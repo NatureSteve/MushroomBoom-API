@@ -5,39 +5,39 @@
 - **Blizzard system name(s):** SimpleHTMLAPI
 - **Source file(s):** `SimpleHTMLAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetContentHeight](#objgetcontentheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetHyperlinkFormat](#objgethyperlinkformat) | ✓ | ✓ | ✓ | ✓ |
-| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextData](#objgettextdata) | ✓ | ✓ | ✓ | ✓ |
-| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetHyperlinkFormat](#objsethyperlinkformat) | ✓ | ✓ | ✓ | ✓ |
-| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetContentHeight](#objgetcontentheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHyperlinkFormat](#objgethyperlinkformat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextData](#objgettextdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHyperlinkFormat](#objsethyperlinkformat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetContentHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = obj:GetContentHeight()
@@ -49,7 +49,7 @@ height = obj:GetContentHeight()
 
 ### GetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontFile, height, flags = obj:GetFont(textType)
@@ -69,7 +69,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetFontObject(textType)
@@ -87,7 +87,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetHyperlinkFormat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 format = obj:GetHyperlinkFormat()
@@ -99,7 +99,7 @@ format = obj:GetHyperlinkFormat()
 
 ### GetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 wordWrap = obj:GetIndentedWordWrap(textType)
@@ -117,7 +117,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyH = obj:GetJustifyH(textType)
@@ -135,7 +135,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyV = obj:GetJustifyV(textType)
@@ -153,7 +153,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetShadowColor(textType)
@@ -174,7 +174,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetShadowOffset(textType)
@@ -193,7 +193,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spacing = obj:GetSpacing(textType)
@@ -211,7 +211,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetTextColor(textType)
@@ -232,7 +232,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetTextData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 content = obj:GetTextData()
@@ -246,7 +246,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Text']`
 
 ### SetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFont(textType, fontFile, height, flags)
@@ -263,7 +263,7 @@ Flags: `RequiresValidFontAsset`, `RequiresValidFontHeight`, `SecretArguments=All
 
 ### SetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontObject(textType, font)
@@ -278,7 +278,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHyperlinkFormat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHyperlinkFormat(format)
@@ -292,7 +292,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIndentedWordWrap(textType, wordWrap)
@@ -307,7 +307,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyH(textType, justifyH)
@@ -322,7 +322,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyV(textType, justifyV)
@@ -337,7 +337,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowColor(textType, colorR, colorG, colorB, a?)
@@ -355,7 +355,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowOffset(textType, offsetX, offsetY)
@@ -371,7 +371,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpacing(textType, spacing)
@@ -386,7 +386,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetText(text, ignoreMarkup)
@@ -401,7 +401,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextColor(textType, colorR, colorG, colorB, a?)

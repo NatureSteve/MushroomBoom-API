@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** UnitRole
 - **Source file(s):** `UnitRoleDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreClassRolesSoftSuggestions](#areclassrolessoftsuggestions) | ✓ | ✓ | ✓ | ✓ |
-| [CanShowSetRoleButton](#canshowsetrolebutton) | ✓ | ✓ | ✓ | ✓ |
-| [InitiateRolePoll](#initiaterolepoll) | ✓ | ✓ | ✓ | ✓ |
-| [UnitGetAvailableRoles](#unitgetavailableroles) | ✓ | ✓ | ✓ | ✓ |
-| [UnitSetRole](#unitsetrole) | ✓ | ✓ | ✓ | ✓ |
-| [UnitSetRoleEnum](#unitsetroleenum) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreClassRolesSoftSuggestions](#areclassrolessoftsuggestions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanShowSetRoleButton](#canshowsetrolebutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InitiateRolePoll](#initiaterolepoll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnitGetAvailableRoles](#unitgetavailableroles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnitSetRole](#unitsetrole) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnitSetRoleEnum](#unitsetroleenum) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AreClassRolesSoftSuggestions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = AreClassRolesSoftSuggestions()
@@ -34,7 +34,7 @@ result = AreClassRolesSoftSuggestions()
 
 ### CanShowSetRoleButton
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CanShowSetRoleButton()
@@ -46,7 +46,7 @@ result = CanShowSetRoleButton()
 
 ### InitiateRolePoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = InitiateRolePoll()
@@ -58,7 +58,7 @@ result = InitiateRolePoll()
 
 ### UnitGetAvailableRoles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tank, healer, dps = UnitGetAvailableRoles(unit)
@@ -78,7 +78,7 @@ Flags: `MayReturnNothing`, `SecretWhenUnitIdentityRestricted`, `SecretArguments=
 
 ### UnitSetRole
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = UnitSetRole(unit, roleStr?)
@@ -97,7 +97,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### UnitSetRoleEnum
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = UnitSetRoleEnum(unit, role?)
@@ -116,14 +116,14 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ROLE_CHANGED_INFORM](#role_changed_inform) | ✓ | ✓ | ✓ | ✓ |
-| [ROLE_POLL_BEGIN](#role_poll_begin) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ROLE_CHANGED_INFORM](#role_changed_inform) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ROLE_POLL_BEGIN](#role_poll_begin) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ROLE_CHANGED_INFORM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -136,7 +136,7 @@ Flags: `SynchronousEvent`
 
 ### ROLE_POLL_BEGIN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** AccountInfo
 - **Source file(s):** `AccountInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetIDFromBattleNetAccountGUID](#c_accountinfogetidfrombattlenetaccountguid) | ✓ | ✓ | ✓ | ✓ |
-| [IsGUIDBattleNetAccountType](#c_accountinfoisguidbattlenetaccounttype) | ✓ | ✓ | ✓ | ✓ |
-| [IsGUIDRelatedToLocalAccount](#c_accountinfoisguidrelatedtolocalaccount) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetIDFromBattleNetAccountGUID](#c_accountinfogetidfrombattlenetaccountguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGUIDBattleNetAccountType](#c_accountinfoisguidbattlenetaccounttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGUIDRelatedToLocalAccount](#c_accountinfoisguidrelatedtolocalaccount) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AccountInfo.GetIDFromBattleNetAccountGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 battleNetAccountID = C_AccountInfo.GetIDFromBattleNetAccountGUID(battleNetAccountGUID)
@@ -35,7 +35,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountInfo.IsGUIDBattleNetAccountType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBNet = C_AccountInfo.IsGUIDBattleNetAccountType(guid)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountInfo.IsGUIDRelatedToLocalAccount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLocalUser = C_AccountInfo.IsGUIDRelatedToLocalAccount(guid)

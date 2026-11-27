@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** WorldLootObject
 - **Source file(s):** `WorldLootObjectDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DoesSlotMatchInventoryType](#c_worldlootobjectdoesslotmatchinventorytype) | ✓ | · | · | · |
-| [GetWorldLootObjectDistanceSquared](#c_worldlootobjectgetworldlootobjectdistancesquared) | ✓ | · | · | · |
-| [GetWorldLootObjectInfo](#c_worldlootobjectgetworldlootobjectinfo) | ✓ | · | · | · |
-| [GetWorldLootObjectInfoByGUID](#c_worldlootobjectgetworldlootobjectinfobyguid) | ✓ | · | · | · |
-| [IsWorldLootObject](#c_worldlootobjectisworldlootobject) | ✓ | · | · | · |
-| [IsWorldLootObjectByGUID](#c_worldlootobjectisworldlootobjectbyguid) | ✓ | · | · | · |
-| [IsWorldLootObjectInRange](#c_worldlootobjectisworldlootobjectinrange) | ✓ | · | · | · |
-| [OnWorldLootObjectClick](#c_worldlootobjectonworldlootobjectclick) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DoesSlotMatchInventoryType](#c_worldlootobjectdoesslotmatchinventorytype) | ✓ | ✓ | · | · | · |
+| [GetWorldLootObjectDistanceSquared](#c_worldlootobjectgetworldlootobjectdistancesquared) | ✓ | ✓ | · | · | · |
+| [GetWorldLootObjectInfo](#c_worldlootobjectgetworldlootobjectinfo) | ✓ | ✓ | · | · | · |
+| [GetWorldLootObjectInfoByGUID](#c_worldlootobjectgetworldlootobjectinfobyguid) | ✓ | ✓ | · | · | · |
+| [IsWorldLootObject](#c_worldlootobjectisworldlootobject) | ✓ | ✓ | · | · | · |
+| [IsWorldLootObjectByGUID](#c_worldlootobjectisworldlootobjectbyguid) | ✓ | ✓ | · | · | · |
+| [IsWorldLootObjectInRange](#c_worldlootobjectisworldlootobjectinrange) | ✓ | ✓ | · | · | · |
+| [OnWorldLootObjectClick](#c_worldlootobjectonworldlootobjectclick) | ✓ | ✓ | · | · | · |
 
 ### C_WorldLootObject.DoesSlotMatchInventoryType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matches = C_WorldLootObject.DoesSlotMatchInventoryType(slot, inventoryType)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.GetWorldLootObjectDistanceSquared
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 distanceSquared = C_WorldLootObject.GetWorldLootObjectDistanceSquared(unitToken)
@@ -59,7 +59,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.GetWorldLootObjectInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_WorldLootObject.GetWorldLootObjectInfo(unitToken)
@@ -77,7 +77,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.GetWorldLootObjectInfoByGUID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_WorldLootObject.GetWorldLootObjectInfoByGUID(objectGUID)
@@ -95,7 +95,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.IsWorldLootObject
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWorldLootObject = C_WorldLootObject.IsWorldLootObject(unitToken)
@@ -113,7 +113,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.IsWorldLootObjectByGUID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWorldLootObject = C_WorldLootObject.IsWorldLootObjectByGUID(guid)
@@ -131,7 +131,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.IsWorldLootObjectInRange
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWorldLootObjectInRange = C_WorldLootObject.IsWorldLootObjectInRange(unitToken)
@@ -149,7 +149,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WorldLootObject.OnWorldLootObjectClick
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_WorldLootObject.OnWorldLootObjectClick(unitToken, isLeftClick)
@@ -164,13 +164,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [WORLD_LOOT_OBJECT_INFO_UPDATED](#world_loot_object_info_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [WORLD_LOOT_OBJECT_INFO_UPDATED](#world_loot_object_info_updated) | ✓ | ✓ | · | · | · |
 
 ### WORLD_LOOT_OBJECT_INFO_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -182,7 +182,7 @@ Flags: `SynchronousEvent`
 
 ### WorldLootObjectInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

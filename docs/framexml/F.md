@@ -2,354 +2,357 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `FadingFrame_CopyTextScalingTime` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:74` (Retail) |
-| `FadingFrame_CopyTimes` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:112` (Retail) |
-| `FadingFrame_GetRemainingTime` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:50` (Retail) |
-| `FadingFrame_GetTextScalingMinHeight` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:62` (Retail) |
-| `FadingFrame_InitSlot` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:103` (Retail) |
-| `FadingFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:13` (Retail) |
-| `FadingFrame_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:27` (Retail) |
-| `FadingFrame_SetFadeInTime` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:1` (Retail) |
-| `FadingFrame_SetFadeOutTime` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:9` (Retail) |
-| `FadingFrame_SetHoldTime` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:5` (Retail) |
-| `FadingFrame_SetTextScaling` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:55` (Retail) |
-| `FadingFrame_Show` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:21` (Retail) |
-| `FadingFrame_StartTextScaling` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:66` (Retail) |
-| `FadingFrame_StopTextScaling` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:70` (Retail) |
-| `FadingFrame_UpdateTextScaling` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:78` (Retail) |
-| `FauxScrollFrame_GetChildFrames` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:147` (Retail) |
-| `FauxScrollFrame_GetOffset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:235` (Retail) |
-| `FauxScrollFrame_OnVerticalScroll` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:226` (Retail) |
-| `FauxScrollFrame_SetOffset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:239` (Retail) |
-| `FauxScrollFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:157` (Retail) |
-| `FCF_CancelWindowColorSettings` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:925` (Retail) |
-| `FCF_CanOpenNewWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:35` (Retail) |
-| `FCF_CheckShowChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1867` (Retail) |
-| `FCF_ClearFullScreenFrame` | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:264` (Retail) |
-| `FCF_Close` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1574` (Retail) |
-| `FCF_CopyChatSettings` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:307` (Retail) |
-| `FCF_CreateMinimizedFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1788` (Retail) |
-| `FCF_DockFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1438` (Retail) |
-| `FCF_DockUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1428` (Retail) |
-| `FCF_FadeInChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1051` (Retail) |
-| `FCF_FadeInScrollbar` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1026` (Retail) |
-| `FCF_FadeOutChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1084` (Retail) |
-| `FCF_FadeOutScrollbar` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1036` (Retail) |
-| `FCF_FlagMinimizedPositionReset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1862` (Retail) |
-| `FCF_FlashTab` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1629` (Retail) |
-| `FCF_GetButtonSide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1424` (Retail) |
-| `FCF_GetChatFrameByID` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:883` (Retail) |
-| `FCF_GetChatWindowInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:284` (Retail) |
-| `FCF_GetCurrentChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:887` (Retail) |
-| `FCF_GetCurrentChatFrameID` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:879` (Retail) |
-| `FCF_GetCurrentFullScreenFrame` | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:280` (Retail) |
-| `FCF_GetNextOpenChatWindowIndex` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:25` (Retail) |
-| `FCF_GetNumActiveChatFrames` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:510` (Retail) |
-| `FCF_HideOnFadeFinished` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1333` (Retail) |
-| `FCF_IsChatWindowIndexActive` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:4` (Retail) |
-| `FCF_IsChatWindowIndexReserved` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:1` (Retail) |
-| `FCF_IsValidChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1337` (Retail) |
-| `FCF_IterateActiveChatWindows` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:14` (Retail) |
-| `FCF_MaximizeFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1770` (Retail) |
-| `FCF_MinimizeFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1748` (Retail) |
-| `FCF_NewChatWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:795` (Retail) |
-| `FCF_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1120` (Retail) |
-| `FCF_OpenNewWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:520` (Retail) |
-| `FCF_OpenTemporaryWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:696` (Retail) |
-| `FCF_PopInWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1557` (Retail) |
-| `FCF_RedockAllWindows` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:799` (Retail) |
-| `FCF_RemoveAllMessagesFromChanSender` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:777` (Retail) |
-| `FCF_RenameChatWindow_Popup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:791` (Retail) |
-| `FCF_ResetAllWindows` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:803` (Retail) |
-| `FCF_ResetChatWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1656` (Retail) |
-| `FCF_ResetChatWindows` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1670` (Retail) |
-| `FCF_RestoreChatsToFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1606` (Retail) |
-| `FCF_RestorePositionAndDimensions` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1192` (Retail) |
-| `FCF_SaveDock` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1551` (Retail) |
-| `FCF_SavePositionAndDimensions` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1165` (Retail) |
-| `FCF_SelectDockFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1490` (Retail) |
-| `FCF_Set_NormalChat` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1636` (Retail) |
-| `FCF_SetButtonSide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1368` (Retail) |
-| `FCF_SetChatWindowBackGroundColor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:893` (Retail) |
-| `FCF_SetChatWindowFontSize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:904` (Retail) |
-| `FCF_SetChatWindowOpacity` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:899` (Retail) |
-| `FCF_SetExpandedUninteractable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1006` (Retail) |
-| `FCF_SetFullScreenFrame` | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:255` (Retail) |
-| `FCF_SetLocked` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:990` (Retail) |
-| `FCF_SetTabPosition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1545` (Retail) |
-| `FCF_SetTemporaryWindowType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:603` (Retail) |
-| `FCF_SetUninteractable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1016` (Retail) |
-| `FCF_SetWindowAlpha` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:867` (Retail) |
-| `FCF_SetWindowColor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:846` (Retail) |
-| `FCF_SetWindowName` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:807` (Retail) |
-| `FCF_StartAlertFlash` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1394` (Retail) |
-| `FCF_StopAlertFlash` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1409` (Retail) |
-| `FCF_StopDragging` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1215` (Retail) |
-| `FCF_StripChatMsg` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:935` (Retail) |
-| `FCF_Tab_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1505` (Retail) |
-| `FCF_Tab_SetupMenu` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:378` (Retail) |
-| `FCF_TabCompare` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1432` (Retail) |
-| `FCF_ToggleLock` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:952` (Retail) |
-| `FCF_ToggleLockOnDockedFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:943` (Retail) |
-| `FCF_ToggleUninteractable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:997` (Retail) |
-| `FCF_UnDockFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1475` (Retail) |
-| `FCF_UpdateButtonSide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1350` (Retail) |
-| `FCF_UpdateChatFrameParent` | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:272` (Retail) |
-| `FCF_UpdateResizeButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:984` (Retail) |
-| `FCF_UpdateScrollbarAnchors` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:969` (Retail) |
-| `FCFClickAnywhereButton_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1731` (Retail) |
-| `FCFClickAnywhereButton_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1723` (Retail) |
-| `FCFClickAnywhereButton_UpdateState` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1739` (Retail) |
-| `FCFDock_AddChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1937` (Retail) |
-| `FCFDock_CalculateTabSize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2109` (Retail) |
-| `FCFDock_ForceReanchoring` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1928` (Retail) |
-| `FCFDock_GetChatFrames` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1890` (Retail) |
-| `FCFDock_GetInsertIndex` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2165` (Retail) |
-| `FCFDock_GetNewTabAnchor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2018` (Retail) |
-| `FCFDock_GetSelectedWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2014` (Retail) |
-| `FCFDock_HasDockedChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2002` (Retail) |
-| `FCFDock_HideInsertHighlight` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2230` (Retail) |
-| `FCFDock_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1883` (Retail) |
-| `FCFDock_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1878` (Retail) |
-| `FCFDock_OnPrimarySizeChanged` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1910` (Retail) |
-| `FCFDock_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1920` (Retail) |
-| `FCFDock_PlaceInsertHighlight` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2203` (Retail) |
-| `FCFDock_RemoveChatFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1976` (Retail) |
-| `FCFDock_ScrollToSelectedTab` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2137` (Retail) |
-| `FCFDock_SelectWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2006` (Retail) |
-| `FCFDock_SetDirty` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2234` (Retail) |
-| `FCFDock_SetPrimary` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1894` (Retail) |
-| `FCFDock_UpdateTabs` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2022` (Retail) |
-| `FCFDockOverflow_CloseLists` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:44` (Retail) |
-| `FCFDockOverflowButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2318` (Retail) |
-| `FCFDockOverflowButton_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2328` (Retail) |
-| `FCFDockOverflowButton_UpdatePulseState` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2285` (Retail) |
-| `FCFDockOverflowList_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2334` (Retail) |
-| `FCFDockOverflowListButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2399` (Retail) |
-| `FCFDockOverflowListButton_SetValue` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2367` (Retail) |
-| `FCFDockScrollFrame_GetLeftmostTab` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2256` (Retail) |
-| `FCFDockScrollFrame_GetScrollDistanceNeeded` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2238` (Retail) |
-| `FCFDockScrollFrame_JumpToTab` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2260` (Retail) |
-| `FCFDockScrollFrame_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2148` (Retail) |
-| `FCFManager_GetChatTarget` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2437` (Retail) |
-| `FCFManager_GetNumDedicatedFrames` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2431` (Retail) |
-| `FCFManager_RegisterDedicatedFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2412` (Retail) |
-| `FCFManager_ShouldSuppressMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2451` (Retail) |
-| `FCFManager_ShouldSuppressMessageFlash` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2466` (Retail) |
-| `FCFManager_StopFlashOnDedicatedWindows` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2481` (Retail) |
-| `FCFManager_UnregisterDedicatedFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2423` (Retail) |
-| `FCFMin_UpdateColors` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1839` (Retail) |
-| `FCFTab_OnDragStop` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1260` (Retail) |
-| `FCFTab_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1234` (Retail) |
-| `FCFTab_UpdateAlpha` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1306` (Retail) |
-| `FCFTab_UpdateColors` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1266` (Retail) |
-| `FindInTable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:331` (Retail) |
-| `FindInTableIf` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:341` (Retail) |
-| `FindSortedIndex` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:380` (Retail) |
-| `FindValueInTableIf` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:351` (Retail) |
-| `FitToParent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:251` (Retail) |
-| `Flags_CreateMask` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:1` (Retail) |
-| `Flags_CreateMaskFromTable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:10` (Retail) |
-| `FlagsUtil.Combine` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:45` (Retail) |
-| `FlagsUtil.IsAnySet` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:37` (Retail) |
-| `FlagsUtil.IsAnythingSet` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:41` (Retail) |
-| `FlagsUtil.IsSet` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:33` (Retail) |
-| `FlagsUtil.MakeFlags` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:25` (Retail) |
-| `FlightMap_LoadUI` | ✓ | · | · | · | `Blizzard_FlightMap/Blizzard_FlightMap_Bootstrap.lua:2` (Retail) |
-| `FloatingBattlePet_Show` | ✓ | · | · | ✓ | `Blizzard_FrameXML/FloatingPetBattleTooltip.lua:60` (Retail) |
-| `FloatingBattlePet_Toggle` | ✓ | · | · | ✓ | `Blizzard_FrameXML/FloatingPetBattleTooltip.lua:51` (Retail) |
-| `FloatingChatFrame_OnMouseScroll` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:159` (Retail) |
-| `FloatingChatFrame_SetupScrolling` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:134` (Retail) |
-| `FloatingChatFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:320` (Retail) |
-| `FloatingChatFrame_UpdateBackgroundAnchors` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:116` (Retail) |
-| `FloatingChatFrame_UpdateScroll` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:167` (Retail) |
-| `FloatingChatFrameManager_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2500` (Retail) |
-| `FloatingChatFrameManager_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2491` (Retail) |
-| `FloatingGarrisonFollower_Show` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:23` (Retail) |
-| `FloatingGarrisonFollower_Toggle` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:9` (Retail) |
-| `FloatingGarrisonFollowerAbility_Show` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:556` (Retail) |
-| `FloatingGarrisonFollowerAbility_Toggle` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:547` (Retail) |
-| `FloatingGarrisonMission_Show` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:634` (Retail) |
-| `FloatingGarrisonMission_Toggle` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:624` (Retail) |
-| `FloatingGarrisonMissionTooltip_OnEvent` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:703` (Retail) |
-| `FloatingGarrisonMissionTooltip_OnHide` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:699` (Retail) |
-| `FloatingGarrisonMissionTooltip_OnShow` | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:695` (Retail) |
-| `FloatingPetBattleAbility_Show` | ✓ | · | · | ✓ | `Blizzard_FrameXML/FloatingPetBattleTooltip.lua:37` (Retail) |
-| `FlowContainer_AddLineBreak` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:46` (Retail) |
-| `FlowContainer_AddObject` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:40` (Retail) |
-| `FlowContainer_AddPrimarySpacer` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:58` (Retail) |
-| `FlowContainer_AddSpacer` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:52` (Retail) |
-| `FlowContainer_BeginAtomicAdd` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:64` (Retail) |
-| `FlowContainer_DoLayout` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:125` (Retail) |
-| `FlowContainer_EndAtomicAdd` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:70` (Retail) |
-| `FlowContainer_GetUsedBounds` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:93` (Retail) |
-| `FlowContainer_Initialize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:1` (Retail) |
-| `FlowContainer_PauseUpdates` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:11` (Retail) |
-| `FlowContainer_RemoveAllObjects` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:88` (Retail) |
-| `FlowContainer_RemoveObject` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:76` (Retail) |
-| `FlowContainer_ResumeUpdates` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:15` (Retail) |
-| `FlowContainer_SetHorizontalSpacing` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:30` (Retail) |
-| `FlowContainer_SetMaxPerLine` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:25` (Retail) |
-| `FlowContainer_SetOrientation` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:20` (Retail) |
-| `FlowContainer_SetStartingOffset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:101` (Retail) |
-| `FlowContainer_SetVerticalSpacing` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:35` (Retail) |
-| `FocusFrame_OpenMenu` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Mainline/TargetFrame.lua:1095` (Retail) |
-| `FormatBindingKeyIntoText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/BindingUtil.lua:175` (Retail) |
-| `FormatDisplayCopper` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:118` (Retail) |
-| `FormatFraction` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:137` (Retail) |
-| `FormatLargeNumber` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:40` (Retail) |
-| `FormatPaperDollTooltipStat` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/PaperDollFrame.lua:1802` (Retail) |
-| `FormatPercentage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:122` (Retail) |
-| `FormatPercentageRounded` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:132` (Retail) |
-| `FormatPriceStrings` | ✓ | ✓ | ✓ | ✓ | `Blizzard_CatalogShopSharedTemplates/Blizzard_CatalogShop_SharedProductCards.lua:13` (Retail) |
-| `FormatProfession` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/SpellBookProfessions.lua:62` (MoP) |
-| `FormatShortDate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/TimeUtil.lua:484` (Retail) |
-| `FormattingUtil.AddLeadingZeroes` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:212` (Retail) |
-| `FormattingUtil.GetCostString` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:190` (Retail) |
-| `FormattingUtil.GetItemCostString` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:203` (Retail) |
-| `FormatUnreadMailTooltip` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:180` (Retail) |
-| `FormatValueWithSign` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:35` (Retail) |
-| `FrameDeltaLerp` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:64` (Retail) |
-| `FrameTemplate_SetAtticHeight` | ✓ | · | · | · | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:49` (Retail) |
-| `FrameTemplate_SetButtonBarHeight` | ✓ | · | · | · | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:56` (Retail) |
-| `FrameUtil.CreateFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:154` (Retail) |
-| `FrameUtil.DialogStyleGlobalMouseDown` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:69` (Retail) |
-| `FrameUtil.GetRootParent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:143` (Retail) |
-| `FrameUtil.InitFrameAnimTransition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:594` (Retail) |
-| `FrameUtil.ReflectStandardScriptHandlers` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:108` (Retail) |
-| `FrameUtil.RegisterForTopLevelParentChanged` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:574` (Retail) |
-| `FrameUtil.RegisterForVariablesLoaded` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:127` (Retail) |
-| `FrameUtil.RegisterFrameForEventCallbackFields` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:62` (Retail) |
-| `FrameUtil.RegisterFrameForEventCallbacks` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:50` (Retail) |
-| `FrameUtil.RegisterFrameForEvents` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:32` (Retail) |
-| `FrameUtil.RegisterFrameForUnitEvents` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:44` (Retail) |
-| `FrameUtil.RegisterUpdateFunction` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:10` (Retail) |
-| `FrameUtil.SetParentMaintainRenderLayering` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:562` (Retail) |
-| `FrameUtil.SpecializeFrameWithMixins` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:104` (Retail) |
-| `FrameUtil.UnregisterFrameForEventCallbacks` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:56` (Retail) |
-| `FrameUtil.UnregisterFrameForEvents` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:38` (Retail) |
-| `FrameUtil.UnregisterUpdateFunction` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:27` (Retail) |
-| `FrameUtil.UpdateScaleForFit` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:161` (Retail) |
-| `FrameUtil.UpdateScaleForFitSpecific` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:168` (Retail) |
-| `FrameUtil.UpdateTopLevelParent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:581` (Retail) |
-| `FreeTimerTrackerTimer` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:78` (Retail) |
-| `FriendsFrame_BattlenetInvite` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2173` (Era) |
-| `FriendsFrame_BattlenetInviteByIndex` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2433` (Retail) |
-| `FriendsFrame_CheckBattlenetStatus` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1733` (Retail) |
-| `FriendsFrame_CheckDethroneStatus` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:237` (Era) |
-| `FriendsFrame_CheckQuickJoinHelpTip` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1523` (Retail) |
-| `FriendsFrame_ClickSummonButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:187` (Retail) |
-| `FriendsFrame_FriendButtonSetSelection` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1934` (Retail) |
-| `FriendsFrame_GetBestUIPanelWidth` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:101` (Retail) |
-| `FriendsFrame_GetBNetAccountNameAndStatus` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1781` (Retail) |
-| `FriendsFrame_GetDisplayedInviteTypeAndGuid` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2565` (Retail) |
-| `FriendsFrame_GetFormattedCharacterName` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1771` (Retail) |
-| `FriendsFrame_GetInviteRestriction` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2591` (Retail) |
-| `FriendsFrame_GetInviteRestrictionText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2632` (Retail) |
-| `FriendsFrame_GetLastOnline` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1710` (Retail) |
-| `FriendsFrame_GetLastOnlineText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1821` (Retail) |
-| `FriendsFrame_GetPlayerGUIDFromIndex` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2554` (Retail) |
-| `FriendsFrame_GroupInvite` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1442` (Retail) |
-| `FriendsFrame_HideAllPotentialSubFrames` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:90` (Retail) |
-| `FriendsFrame_InviteOrRequestToJoin` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2417` (Retail) |
-| `FriendsFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1218` (Retail) |
-| `FriendsFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:519` (Retail) |
-| `FriendsFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:287` (Retail) |
-| `FriendsFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:400` (Retail) |
-| `FriendsFrame_RemoveFriend` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1425` (Retail) |
-| `FriendsFrame_SelectFriend` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1319` (Retail) |
-| `FriendsFrame_SelectSquelched` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1346` (Retail) |
-| `FriendsFrame_SendMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1432` (Retail) |
-| `FriendsFrame_SetupTravelPassDropdown` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2468` (Retail) |
-| `FriendsFrame_ShouldShowGuildTab` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3332` (Era) |
-| `FriendsFrame_ShouldShowSummonButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:121` (Retail) |
-| `FriendsFrame_ShowBNDropdown` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:228` (Retail) |
-| `FriendsFrame_ShowDropdown` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:204` (Retail) |
-| `FriendsFrame_ShowSubFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:73` (Retail) |
-| `FriendsFrame_SummonButton_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:117` (Retail) |
-| `FriendsFrame_SummonButton_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:154` (Retail) |
-| `FriendsFrame_UnBlock` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1421` (Retail) |
-| `FriendsFrame_UnIgnore` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1415` (Retail) |
-| `FriendsFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:449` (Retail) |
-| `FriendsFrame_UpdateFriendButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1942` (Retail) |
-| `FriendsFrame_UpdateFriendInviteButton` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1921` (Retail) |
-| `FriendsFrame_UpdateFriendInviteHeaderButton` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1888` (Retail) |
-| `FriendsFrame_UpdateFriends` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1358` (Era) |
-| `FriendsFrame_UpdateGuildTabVisibility` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3315` (Era) |
-| `FriendsFrame_UpdateInsetVisibility` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:505` (Retail) |
-| `FriendsFrame_UpdatePartyInviteButton` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1904` (Retail) |
-| `FriendsFrame_UpdatePartyInviteHeaderButton` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1915` (Retail) |
-| `FriendsFrame_UpdateQuickJoinTab` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:514` (Retail) |
-| `FriendsFrame_UpdateUIPanelWidth` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:113` (Retail) |
-| `FriendsFrame_UpdateVisibleTabs` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3308` (Era) |
-| `FriendsFrameAddFriendButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1095` (Era) |
-| `FriendsFrameBattlenetFrame_HideBroadcastFrame` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1622` (Era) |
-| `FriendsFrameBattlenetFrame_HideSubFrames` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2131` (Retail) |
-| `FriendsFrameBattlenetFrame_SetBroadcast` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1650` (Era) |
-| `FriendsFrameBattlenetFrame_ShowBroadcastFrame` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1615` (Era) |
-| `FriendsFrameBattlenetFrame_UpdateBroadcast` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1633` (Era) |
-| `FriendsFrameBroadcastInput_OnClearPressed` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1589` (Era) |
-| `FriendsFrameBroadcastInput_OnEnterPressed` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1579` (Era) |
-| `FriendsFrameBroadcastInput_OnEscapePressed` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1585` (Era) |
-| `FriendsFrameBroadcastInput_UpdateDisplay` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1594` (Era) |
-| `FriendsFrameFriendButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1051` (Era) |
-| `FriendsFrameGuildStatusButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2884` (Era) |
-| `FriendsFrameIgnoreButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2076` (Era) |
-| `FriendsFrameIgnorePlayerButton_OnClick` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1401` (Retail) |
-| `FriendsFrameMuteButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1385` (Retail) |
-| `FriendsFrameSendMessageButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1369` (Retail) |
-| `FriendsFrameTooltip_SetLine` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2136` (Retail) |
-| `FriendsFrameTooltip_Show` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1659` (Era) |
-| `FriendsFrameUnsquelchButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1390` (Retail) |
-| `FriendsFrameWhoButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1147` (Era) |
-| `FriendsFriendsButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2070` (Era) |
-| `FriendsFriendsFrame_Close` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2089` (Era) |
-| `FriendsFriendsFrame_Reset` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2148` (Era) |
-| `FriendsFriendsFrame_SendRequest` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2081` (Era) |
-| `FriendsFriendsFrame_Show` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFriendsFrame.lua:273` (Retail) |
-| `FriendsFriendsList_Update` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2005` (Era) |
-| `FriendsList_CanWhisperFriend` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:784` (Retail) |
-| `FriendsList_CheckRIDWarning` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:911` (Retail) |
-| `FriendsList_ClosePendingInviteDialogs` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:778` (Retail) |
-| `FriendsList_GetScrollFrameTopButton` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:653` (Era) |
-| `FriendsList_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:799` (Retail) |
-| `FriendsListFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:727` (Retail) |
-| `FriendsListFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:710` (Retail) |
-| `FriendsListFrame_SetInviteHeaderAnimPlaying` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:731` (Retail) |
-| `FriendsListFrame_ToggleInvites` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:740` (Retail) |
-| `FriendsListUtil.BuildCharacterClassDisplayText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:383` (Retail) |
-| `FriendsListUtil.BuildCharacterLevelDisplayText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:373` (Retail) |
-| `FriendsListUtil.BuildCharacterNameDisplayText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:358` (Retail) |
-| `FriendsListUtil.BuildFriendNameDisplayText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:344` (Retail) |
-| `FriendsListUtil.BuildLocationDisplayText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:426` (Retail) |
-| `FriendsListUtil.BuildTooltipBroadcastText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:454` (Retail) |
-| `FriendsListUtil.GameStateUsesFactions` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:30` (Retail) |
-| `FriendsListUtil.GetBattleNetFriendGameAccountInfoIfExactlyOneDirectInviteTargetExists` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:168` (Retail) |
-| `FriendsListUtil.GetBattleNetFriendInviteInfo` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:501` (Retail) |
-| `FriendsListUtil.GetBattleNetFriendInviteTypeLabel` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:484` (Retail) |
-| `FriendsListUtil.GetBattleNetFriendPartyInviteRestriction` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:124` (Retail) |
-| `FriendsListUtil.GetBattleNetFriendPartyInviteRestrictionText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:223` (Retail) |
-| `FriendsListUtil.GetFormattedCharacterName` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:313` (Retail) |
-| `FriendsListUtil.GetFriendAccountNameText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:350` (Retail) |
-| `FriendsListUtil.GetFriendNameColorForFriendType` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:332` (Retail) |
-| `FriendsListUtil.GetFriendNameDisplayColor` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:336` (Retail) |
-| `FriendsListUtil.GetFriendNameOfflineDisplayColor` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:328` (Retail) |
-| `FriendsListUtil.GetGameAccountPartyInviteRestriction` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:68` (Retail) |
-| `FriendsListUtil.GetLastOnlineText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:298` (Retail) |
-| `FriendsListUtil.GetRegionName` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:446` (Retail) |
-| `FriendsListUtil.GetRelativeTimeText` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:267` (Retail) |
-| `FriendsListUtil.HasMultipleGameAccounts` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:564` (Retail) |
-| `FriendsListUtil.InviteOrRequestToJoin` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:533` (Retail) |
-| `FriendsListUtil.IsPlayingDifferentWoWProject` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:10` (Retail) |
-| `FriendsListUtil.IsPlayingSameWoWProject` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:18` (Retail) |
-| `FriendsListUtil.IsPlayingWoW` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:2` (Retail) |
-| `FriendsListUtil.IsRequestInviteType` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:494` (Retail) |
-| `FriendsListUtil.IsTitleFriend` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:26` (Retail) |
-| `FriendsListUtil.ShouldShowRichPresenceOnly` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:227` (Retail) |
-| `FriendsTabHeader_ClickTab` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:595` (Era) |
-| `FriendsTabHeader_ResizeTabs` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:602` (Era) |
-| `FullResourcePulse_OnEvent` | ✓ | · | · | · | `Blizzard_UnitFrame/Mainline/BuilderSpenderFrame.lua:217` (Retail) |
-| `FunctionUtil.CheckInvokeMethod` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:131` (Retail) |
-| `FunctionUtil.SafeInvokeMethod` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:139` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `FadingFrame_CopyTextScalingTime` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:74` (Forever) |
+| `FadingFrame_CopyTimes` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:112` (Forever) |
+| `FadingFrame_GetRemainingTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:50` (Forever) |
+| `FadingFrame_GetTextScalingMinHeight` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:62` (Forever) |
+| `FadingFrame_InitSlot` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:103` (Forever) |
+| `FadingFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:13` (Forever) |
+| `FadingFrame_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:27` (Forever) |
+| `FadingFrame_SetFadeInTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:1` (Forever) |
+| `FadingFrame_SetFadeOutTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:9` (Forever) |
+| `FadingFrame_SetHoldTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:5` (Forever) |
+| `FadingFrame_SetTextScaling` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:55` (Forever) |
+| `FadingFrame_Show` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/FadingFrame.lua:21` (Forever) |
+| `FadingFrame_StartTextScaling` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:66` (Forever) |
+| `FadingFrame_StopTextScaling` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:70` (Forever) |
+| `FadingFrame_UpdateTextScaling` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/FadingFrame.lua:78` (Forever) |
+| `FauxScrollFrame_GetChildFrames` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:147` (Forever) |
+| `FauxScrollFrame_GetOffset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:235` (Forever) |
+| `FauxScrollFrame_OnVerticalScroll` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:226` (Forever) |
+| `FauxScrollFrame_SetOffset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:239` (Forever) |
+| `FauxScrollFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/SecureScrollTemplates.lua:157` (Forever) |
+| `FCF_CancelWindowColorSettings` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1110` (Forever) |
+| `FCF_CanOpenNewWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:35` (Forever) |
+| `FCF_CheckShowChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2067` (Forever) |
+| `FCF_ClearFullScreenFrame` | ✓ | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:427` (Forever) |
+| `FCF_Close` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1765` (Forever) |
+| `FCF_CopyChatSettings` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:470` (Forever) |
+| `FCF_CreateMinimizedFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1988` (Forever) |
+| `FCF_DockFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1625` (Forever) |
+| `FCF_DockUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1615` (Forever) |
+| `FCF_FadeInChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1236` (Forever) |
+| `FCF_FadeInScrollbar` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1211` (Forever) |
+| `FCF_FadeOutChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1269` (Forever) |
+| `FCF_FadeOutScrollbar` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1221` (Forever) |
+| `FCF_FlagMinimizedPositionReset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2062` (Forever) |
+| `FCF_FlashTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1822` (Forever) |
+| `FCF_GetButtonSide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1611` (Forever) |
+| `FCF_GetChatFrameByID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1068` (Forever) |
+| `FCF_GetChatWindowInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:447` (Forever) |
+| `FCF_GetCurrentChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1072` (Forever) |
+| `FCF_GetCurrentChatFrameID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1064` (Forever) |
+| `FCF_GetCurrentFullScreenFrame` | ✓ | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:443` (Forever) |
+| `FCF_GetNextOpenChatWindowIndex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:25` (Forever) |
+| `FCF_GetNumActiveChatFrames` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:695` (Forever) |
+| `FCF_HideOnFadeFinished` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1520` (Forever) |
+| `FCF_IsChatWindowIndexActive` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:4` (Forever) |
+| `FCF_IsChatWindowIndexReserved` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:1` (Forever) |
+| `FCF_IsValidChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1524` (Forever) |
+| `FCF_IterateActiveChatWindows` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:14` (Forever) |
+| `FCF_MaximizeFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1970` (Forever) |
+| `FCF_MinimizeFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1948` (Forever) |
+| `FCF_NewChatWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:980` (Forever) |
+| `FCF_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1305` (Forever) |
+| `FCF_OpenNewWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:705` (Forever) |
+| `FCF_OpenTemporaryWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:881` (Forever) |
+| `FCF_PopInWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1748` (Forever) |
+| `FCF_RedockAllWindows` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:984` (Forever) |
+| `FCF_RemoveAllMessagesFromChanSender` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:962` (Forever) |
+| `FCF_RenameChatWindow_Popup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:976` (Forever) |
+| `FCF_ResetAllWindows` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:988` (Forever) |
+| `FCF_ResetChatWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1849` (Forever) |
+| `FCF_ResetChatWindows` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1863` (Forever) |
+| `FCF_RestoreChatsToFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1799` (Forever) |
+| `FCF_RestorePositionAndDimensions` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1379` (Forever) |
+| `FCF_SaveDock` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1742` (Forever) |
+| `FCF_SavePositionAndDimensions` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1352` (Forever) |
+| `FCF_SelectDockFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1677` (Forever) |
+| `FCF_Set_NormalChat` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1829` (Forever) |
+| `FCF_SetButtonSide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1555` (Forever) |
+| `FCF_SetChatWindowBackGroundColor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1078` (Forever) |
+| `FCF_SetChatWindowFontSize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1089` (Forever) |
+| `FCF_SetChatWindowOpacity` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1084` (Forever) |
+| `FCF_SetExpandedUninteractable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1191` (Forever) |
+| `FCF_SetFullScreenFrame` | ✓ | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:418` (Forever) |
+| `FCF_SetLocked` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1175` (Forever) |
+| `FCF_SetTabPosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1736` (Forever) |
+| `FCF_SetTemporaryWindowType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:788` (Forever) |
+| `FCF_SetUninteractable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1201` (Forever) |
+| `FCF_SetWindowAlpha` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1052` (Forever) |
+| `FCF_SetWindowColor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1031` (Forever) |
+| `FCF_SetWindowName` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:992` (Forever) |
+| `FCF_StartAlertFlash` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1581` (Forever) |
+| `FCF_StopAlertFlash` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1596` (Forever) |
+| `FCF_StopDragging` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1402` (Forever) |
+| `FCF_StripChatMsg` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1120` (Forever) |
+| `FCF_Tab_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1696` (Forever) |
+| `FCF_Tab_SetupMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:541` (Forever) |
+| `FCF_TabCompare` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1619` (Forever) |
+| `FCF_ToggleLock` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1137` (Forever) |
+| `FCF_ToggleLockOnDockedFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1128` (Forever) |
+| `FCF_ToggleUninteractable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1182` (Forever) |
+| `FCF_UnDockFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1662` (Forever) |
+| `FCF_UpdateButtonSide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1537` (Forever) |
+| `FCF_UpdateChatFrameParent` | ✓ | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:435` (Forever) |
+| `FCF_UpdateResizeButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1169` (Forever) |
+| `FCF_UpdateScrollbarAnchors` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1154` (Forever) |
+| `FCFClickAnywhereButton_OnEvent` | · | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1731` (Retail) |
+| `FCFClickAnywhereButton_OnLoad` | · | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1723` (Retail) |
+| `FCFClickAnywhereButton_UpdateState` | · | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1739` (Retail) |
+| `FCFDock_AddChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2210` (Forever) |
+| `FCFDock_CalculateTabSize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2439` (Forever) |
+| `FCFDock_ForceReanchoring` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2201` (Forever) |
+| `FCFDock_GetChatFrames` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2163` (Forever) |
+| `FCFDock_GetInsertIndex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2500` (Forever) |
+| `FCFDock_GetNewTabAnchor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2317` (Forever) |
+| `FCFDock_GetSelectedWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2313` (Forever) |
+| `FCFDock_HasDockedChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2293` (Forever) |
+| `FCFDock_HideInsertHighlight` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2565` (Forever) |
+| `FCFDock_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2156` (Forever) |
+| `FCFDock_OnLoad` | · | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1878` (Retail) |
+| `FCFDock_OnPrimarySizeChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2183` (Forever) |
+| `FCFDock_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2193` (Forever) |
+| `FCFDock_PlaceInsertHighlight` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2538` (Forever) |
+| `FCFDock_RemoveChatFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2260` (Forever) |
+| `FCFDock_ScrollToSelectedTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2472` (Forever) |
+| `FCFDock_SelectWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2297` (Forever) |
+| `FCFDock_SetDirty` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2569` (Forever) |
+| `FCFDock_SetPrimary` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2167` (Forever) |
+| `FCFDock_UpdateTabs` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2321` (Forever) |
+| `FCFDockOverflow_CloseLists` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/FloatingChatFrame.lua:39` (Forever) |
+| `FCFDockOverflowButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2653` (Forever) |
+| `FCFDockOverflowButton_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2663` (Forever) |
+| `FCFDockOverflowButton_UpdatePulseState` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2620` (Forever) |
+| `FCFDockOverflowList_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2669` (Forever) |
+| `FCFDockOverflowListButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2734` (Forever) |
+| `FCFDockOverflowListButton_SetValue` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2702` (Forever) |
+| `FCFDockScrollFrame_GetLeftmostTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2591` (Forever) |
+| `FCFDockScrollFrame_GetScrollDistanceNeeded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2573` (Forever) |
+| `FCFDockScrollFrame_JumpToTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2595` (Forever) |
+| `FCFDockScrollFrame_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2483` (Forever) |
+| `FCFManager_GetChatTarget` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2783` (Forever) |
+| `FCFManager_GetNumDedicatedFrames` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2777` (Forever) |
+| `FCFManager_RegisterDedicatedFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2758` (Forever) |
+| `FCFManager_ShouldSuppressMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2797` (Forever) |
+| `FCFManager_ShouldSuppressMessageFlash` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2812` (Forever) |
+| `FCFManager_StopFlashOnDedicatedWindows` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2827` (Forever) |
+| `FCFManager_UnregisterDedicatedFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2769` (Forever) |
+| `FCFMin_UpdateColors` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2039` (Forever) |
+| `FCFTab_GetChatTabByID` | ✓ | · | · | · | · | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1692` (Forever) |
+| `FCFTab_OnDragStop` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1447` (Forever) |
+| `FCFTab_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1421` (Forever) |
+| `FCFTab_UpdateAlpha` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1493` (Forever) |
+| `FCFTab_UpdateColors` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:1453` (Forever) |
+| `FindInTable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:331` (Forever) |
+| `FindInTableIf` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:341` (Forever) |
+| `FindSortedIndex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:380` (Forever) |
+| `FindValueInTableIf` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:351` (Forever) |
+| `FitToParent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:280` (Forever) |
+| `Flags_CreateMask` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:1` (Forever) |
+| `Flags_CreateMaskFromTable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:10` (Forever) |
+| `FlagsUtil.Combine` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:45` (Forever) |
+| `FlagsUtil.IsAnySet` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:37` (Forever) |
+| `FlagsUtil.IsAnythingSet` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:41` (Forever) |
+| `FlagsUtil.IsSet` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:33` (Forever) |
+| `FlagsUtil.MakeFlags` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/Flags.lua:25` (Forever) |
+| `FlightMap_LoadUI` | ✓ | ✓ | · | · | · | `Blizzard_FlightMap/Blizzard_FlightMap_Bootstrap.lua:2` (Forever) |
+| `FloatingBattlePet_Show` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/FloatingPetBattleTooltip.lua:11` (Forever) |
+| `FloatingBattlePet_Toggle` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/FloatingPetBattleTooltip.lua:2` (Forever) |
+| `FloatingChatFrame_OnMouseScroll` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:320` (Forever) |
+| `FloatingChatFrame_SetupScrolling` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:295` (Forever) |
+| `FloatingChatFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:483` (Forever) |
+| `FloatingChatFrame_UpdateBackgroundAnchors` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:277` (Forever) |
+| `FloatingChatFrame_UpdateScroll` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:328` (Forever) |
+| `FloatingChatFrameManager_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2846` (Forever) |
+| `FloatingChatFrameManager_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/FloatingChatFrame.lua:2837` (Forever) |
+| `FloatingGarrisonFollower_Show` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:23` (Forever) |
+| `FloatingGarrisonFollower_Toggle` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:9` (Forever) |
+| `FloatingGarrisonFollowerAbility_Show` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:556` (Forever) |
+| `FloatingGarrisonFollowerAbility_Toggle` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:547` (Forever) |
+| `FloatingGarrisonMission_Show` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:634` (Forever) |
+| `FloatingGarrisonMission_Toggle` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:624` (Forever) |
+| `FloatingGarrisonMissionTooltip_OnEvent` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:703` (Forever) |
+| `FloatingGarrisonMissionTooltip_OnHide` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:699` (Forever) |
+| `FloatingGarrisonMissionTooltip_OnShow` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/FloatingGarrisonFollowerTooltip.lua:695` (Forever) |
+| `FloatingPetBattleAbility_Show` | · | ✓ | · | · | ✓ | `Blizzard_FrameXML/FloatingPetBattleTooltip.lua:37` (Retail) |
+| `FlowContainer_AddLineBreak` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:46` (Forever) |
+| `FlowContainer_AddObject` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:40` (Forever) |
+| `FlowContainer_AddPrimarySpacer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:58` (Forever) |
+| `FlowContainer_AddSpacer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:52` (Forever) |
+| `FlowContainer_BeginAtomicAdd` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:64` (Forever) |
+| `FlowContainer_DoLayout` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:125` (Forever) |
+| `FlowContainer_EndAtomicAdd` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:70` (Forever) |
+| `FlowContainer_GetUsedBounds` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:93` (Forever) |
+| `FlowContainer_Initialize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:1` (Forever) |
+| `FlowContainer_PauseUpdates` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:11` (Forever) |
+| `FlowContainer_RemoveAllObjects` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:88` (Forever) |
+| `FlowContainer_RemoveObject` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:76` (Forever) |
+| `FlowContainer_ResumeUpdates` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:15` (Forever) |
+| `FlowContainer_SetHorizontalSpacing` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:30` (Forever) |
+| `FlowContainer_SetMaxPerLine` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:25` (Forever) |
+| `FlowContainer_SetOrientation` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:20` (Forever) |
+| `FlowContainer_SetStartingOffset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:101` (Forever) |
+| `FlowContainer_SetVerticalSpacing` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/FlowContainer.lua:35` (Forever) |
+| `FocusFrame_OpenMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Mainline/TargetFrame.lua:1151` (Forever) |
+| `FormatBindingKeyIntoText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/BindingUtil.lua:175` (Forever) |
+| `FormatDisplayCopper` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:118` (Forever) |
+| `FormatFraction` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:137` (Forever) |
+| `FormatLargeNumber` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:40` (Forever) |
+| `FormatPaperDollTooltipStat` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Camelot/PaperDollFrame.lua:2296` (Forever) |
+| `FormatPercentage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:122` (Forever) |
+| `FormatPercentageRounded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:132` (Forever) |
+| `FormatPriceStrings` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_CatalogShopSharedTemplates/Blizzard_CatalogShop_SharedProductCards.lua:13` (Forever) |
+| `FormatProfession` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/SpellBookProfessions.lua:62` (MoP) |
+| `FormatShortDate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/TimeUtil.lua:484` (Forever) |
+| `FormattingUtil.AddLeadingZeroes` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:212` (Forever) |
+| `FormattingUtil.GetCostString` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:190` (Forever) |
+| `FormattingUtil.GetItemCostString` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:203` (Forever) |
+| `FormatUnreadMailTooltip` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:180` (Forever) |
+| `FormatValueWithSign` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:35` (Forever) |
+| `FrameDeltaLerp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:64` (Forever) |
+| `FrameTemplate_SetAtticHeight` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:49` (Forever) |
+| `FrameTemplate_SetButtonBarHeight` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:56` (Forever) |
+| `FrameUtil.CreateFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:154` (Forever) |
+| `FrameUtil.DialogStyleGlobalMouseDown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:69` (Forever) |
+| `FrameUtil.GetRootParent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:143` (Forever) |
+| `FrameUtil.GetScreenQuadrant` | ✓ | · | · | · | · | `Blizzard_SharedXMLBase/FrameUtil.lua:244` (Forever) |
+| `FrameUtil.InitFrameAnimTransition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:623` (Forever) |
+| `FrameUtil.ReflectStandardScriptHandlers` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:108` (Forever) |
+| `FrameUtil.RegisterForTopLevelParentChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:603` (Forever) |
+| `FrameUtil.RegisterForVariablesLoaded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:127` (Forever) |
+| `FrameUtil.RegisterFrameForEventCallbackFields` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:62` (Forever) |
+| `FrameUtil.RegisterFrameForEventCallbacks` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:50` (Forever) |
+| `FrameUtil.RegisterFrameForEvents` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:32` (Forever) |
+| `FrameUtil.RegisterFrameForUnitEvents` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:44` (Forever) |
+| `FrameUtil.RegisterUpdateFunction` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:10` (Forever) |
+| `FrameUtil.SetParentMaintainRenderLayering` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:591` (Forever) |
+| `FrameUtil.SpecializeFrameWithMixins` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:104` (Forever) |
+| `FrameUtil.UnregisterFrameForEventCallbacks` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:56` (Forever) |
+| `FrameUtil.UnregisterFrameForEvents` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:38` (Forever) |
+| `FrameUtil.UnregisterUpdateFunction` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:27` (Forever) |
+| `FrameUtil.UpdateScaleForFit` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:161` (Forever) |
+| `FrameUtil.UpdateScaleForFitSpecific` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:168` (Forever) |
+| `FrameUtil.UpdateTopLevelParent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:610` (Forever) |
+| `FreeTimerTrackerTimer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:78` (Forever) |
+| `FriendsFrame_BattlenetInvite` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2173` (Era) |
+| `FriendsFrame_BattlenetInviteByIndex` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2152` (Forever) |
+| `FriendsFrame_CheckBattlenetStatus` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1474` (Forever) |
+| `FriendsFrame_CheckDethroneStatus` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:237` (Era) |
+| `FriendsFrame_CheckQuickJoinHelpTip` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1319` (Forever) |
+| `FriendsFrame_ClickSummonButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:181` (Forever) |
+| `FriendsFrame_FriendButtonSetSelection` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1675` (Forever) |
+| `FriendsFrame_GetBestUIPanelWidth` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:95` (Forever) |
+| `FriendsFrame_GetBNetAccountNameAndStatus` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1522` (Forever) |
+| `FriendsFrame_GetDisplayedInviteTypeAndGuid` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2284` (Forever) |
+| `FriendsFrame_GetFormattedCharacterName` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1512` (Forever) |
+| `FriendsFrame_GetInviteRestriction` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2310` (Forever) |
+| `FriendsFrame_GetInviteRestrictionText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2353` (Forever) |
+| `FriendsFrame_GetLastOnline` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1451` (Forever) |
+| `FriendsFrame_GetLastOnlineText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1562` (Forever) |
+| `FriendsFrame_GetPlayerGUIDFromIndex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2273` (Forever) |
+| `FriendsFrame_GroupInvite` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1242` (Forever) |
+| `FriendsFrame_HideAllPotentialSubFrames` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:84` (Forever) |
+| `FriendsFrame_InviteOrRequestToJoin` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2136` (Forever) |
+| `FriendsFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1021` (Forever) |
+| `FriendsFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:487` (Forever) |
+| `FriendsFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:281` (Forever) |
+| `FriendsFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:376` (Forever) |
+| `FriendsFrame_RemoveFriend` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1225` (Forever) |
+| `FriendsFrame_SelectFriend` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1119` (Forever) |
+| `FriendsFrame_SelectSquelched` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1146` (Forever) |
+| `FriendsFrame_SendMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1232` (Forever) |
+| `FriendsFrame_SetupTravelPassDropdown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2187` (Forever) |
+| `FriendsFrame_ShouldShowGuildTab` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3332` (Era) |
+| `FriendsFrame_ShouldShowSummonButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:115` (Forever) |
+| `FriendsFrame_ShowBNDropdown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:223` (Forever) |
+| `FriendsFrame_ShowDropdown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:198` (Forever) |
+| `FriendsFrame_ShowSubFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:67` (Forever) |
+| `FriendsFrame_SummonButton_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:111` (Forever) |
+| `FriendsFrame_SummonButton_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:148` (Forever) |
+| `FriendsFrame_UnBlock` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1221` (Forever) |
+| `FriendsFrame_UnIgnore` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1215` (Forever) |
+| `FriendsFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:424` (Forever) |
+| `FriendsFrame_UpdateFriendButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1683` (Forever) |
+| `FriendsFrame_UpdateFriendInviteButton` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1662` (Forever) |
+| `FriendsFrame_UpdateFriendInviteHeaderButton` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1629` (Forever) |
+| `FriendsFrame_UpdateFriends` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1358` (Era) |
+| `FriendsFrame_UpdateGuildTabVisibility` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3315` (Era) |
+| `FriendsFrame_UpdateInsetVisibility` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:473` (Forever) |
+| `FriendsFrame_UpdatePartyInviteButton` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1645` (Forever) |
+| `FriendsFrame_UpdatePartyInviteHeaderButton` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1656` (Forever) |
+| `FriendsFrame_UpdateQuickJoinTab` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:482` (Forever) |
+| `FriendsFrame_UpdateUIPanelWidth` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:107` (Forever) |
+| `FriendsFrame_UpdateVisibleTabs` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3308` (Era) |
+| `FriendsFrameAddFriendButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1095` (Era) |
+| `FriendsFrameBattlenetFrame_HideBroadcastFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1622` (Era) |
+| `FriendsFrameBattlenetFrame_HideSubFrames` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1872` (Forever) |
+| `FriendsFrameBattlenetFrame_SetBroadcast` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1650` (Era) |
+| `FriendsFrameBattlenetFrame_ShowBroadcastFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1615` (Era) |
+| `FriendsFrameBattlenetFrame_UpdateBroadcast` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1633` (Era) |
+| `FriendsFrameBroadcastInput_OnClearPressed` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1589` (Era) |
+| `FriendsFrameBroadcastInput_OnEnterPressed` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1579` (Era) |
+| `FriendsFrameBroadcastInput_OnEscapePressed` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1585` (Era) |
+| `FriendsFrameBroadcastInput_UpdateDisplay` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1594` (Era) |
+| `FriendsFrameFriendButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1051` (Era) |
+| `FriendsFrameGuildStatusButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2884` (Era) |
+| `FriendsFrameIgnoreButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2076` (Era) |
+| `FriendsFrameIgnorePlayerButton_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1201` (Forever) |
+| `FriendsFrameMuteButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1185` (Forever) |
+| `FriendsFrameSendMessageButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1169` (Forever) |
+| `FriendsFrameTooltip_SetLine` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1877` (Forever) |
+| `FriendsFrameTooltip_Show` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1659` (Era) |
+| `FriendsFrameUnsquelchButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1190` (Forever) |
+| `FriendsFrameWhoButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:1147` (Era) |
+| `FriendsFriendsButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2070` (Era) |
+| `FriendsFriendsFrame_Close` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2089` (Era) |
+| `FriendsFriendsFrame_Reset` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2148` (Era) |
+| `FriendsFriendsFrame_SendRequest` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2081` (Era) |
+| `FriendsFriendsFrame_Show` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFriendsFrame.lua:273` (Forever) |
+| `FriendsFriendsList_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2005` (Era) |
+| `FriendsList_CanWhisperFriend` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:753` (Forever) |
+| `FriendsList_CheckRIDWarning` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:880` (Forever) |
+| `FriendsList_ClosePendingInviteDialogs` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:747` (Forever) |
+| `FriendsList_GetScrollFrameTopButton` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:653` (Era) |
+| `FriendsList_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:768` (Forever) |
+| `FriendsListFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:695` (Forever) |
+| `FriendsListFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:678` (Forever) |
+| `FriendsListFrame_SetInviteHeaderAnimPlaying` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:699` (Forever) |
+| `FriendsListFrame_ToggleInvites` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:708` (Forever) |
+| `FriendsListUtil.BuildCharacterClassDisplayText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:391` (Forever) |
+| `FriendsListUtil.BuildCharacterLevelDisplayText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:381` (Forever) |
+| `FriendsListUtil.BuildCharacterNameDisplayText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:366` (Forever) |
+| `FriendsListUtil.BuildFriendNameDisplayText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:352` (Forever) |
+| `FriendsListUtil.BuildLocationDisplayText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:434` (Forever) |
+| `FriendsListUtil.BuildTooltipBroadcastText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:462` (Forever) |
+| `FriendsListUtil.CanAddFriendRequestSenderToBattleNetBlockList` | ✓ | · | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:30` (Forever) |
+| `FriendsListUtil.GameStateUsesFactions` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:43` (Forever) |
+| `FriendsListUtil.GetBattleNetFriendGameAccountInfoIfExactlyOneDirectInviteTargetExists` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:176` (Forever) |
+| `FriendsListUtil.GetBattleNetFriendInviteInfo` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:509` (Forever) |
+| `FriendsListUtil.GetBattleNetFriendInviteTypeLabel` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:492` (Forever) |
+| `FriendsListUtil.GetBattleNetFriendPartyInviteRestriction` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:132` (Forever) |
+| `FriendsListUtil.GetBattleNetFriendPartyInviteRestrictionText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:231` (Forever) |
+| `FriendsListUtil.GetFormattedCharacterName` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:321` (Forever) |
+| `FriendsListUtil.GetFriendAccountNameText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:358` (Forever) |
+| `FriendsListUtil.GetFriendNameColorForFriendType` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:340` (Forever) |
+| `FriendsListUtil.GetFriendNameDisplayColor` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:344` (Forever) |
+| `FriendsListUtil.GetFriendNameOfflineDisplayColor` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:336` (Forever) |
+| `FriendsListUtil.GetGameAccountPartyInviteRestriction` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:77` (Forever) |
+| `FriendsListUtil.GetLastOnlineText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:306` (Forever) |
+| `FriendsListUtil.GetRegionName` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:454` (Forever) |
+| `FriendsListUtil.GetRelativeTimeText` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:275` (Forever) |
+| `FriendsListUtil.HasMultipleGameAccounts` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:572` (Forever) |
+| `FriendsListUtil.InviteOrRequestToJoin` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:541` (Forever) |
+| `FriendsListUtil.IsPlayingDifferentWoWProject` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:10` (Forever) |
+| `FriendsListUtil.IsPlayingSameWoWProject` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:18` (Forever) |
+| `FriendsListUtil.IsPlayingWoW` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:2` (Forever) |
+| `FriendsListUtil.IsRequestInviteType` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:502` (Forever) |
+| `FriendsListUtil.IsTitleFriend` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:26` (Forever) |
+| `FriendsListUtil.ShouldShowRichPresenceOnly` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsListUtil.lua:235` (Forever) |
+| `FriendsTabHeader_ClickTab` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:595` (Era) |
+| `FriendsTabHeader_ResizeTabs` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:602` (Era) |
+| `FullResourcePulse_OnEvent` | ✓ | ✓ | · | · | · | `Blizzard_UnitFrame/Mainline/BuilderSpenderFrame.lua:217` (Forever) |
+| `FunctionUtil.CheckInvokeMethod` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:131` (Forever) |
+| `FunctionUtil.SafeInvokeMethod` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:139` (Forever) |

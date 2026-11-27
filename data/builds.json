@@ -1,4 +1,9 @@
 {
+  "forever": {
+    "branch": "forever",
+    "label": "WoW Forever (modern Mainline client, Classic-level content; project WOW_PROJECT_CAMELOT)",
+    "build": "1.60.1 (71139) 2026-11-25 19:16:23 +0000"
+  },
   "retail": {
     "branch": "live",
     "label": "Retail (The War Within / Midnight line)",

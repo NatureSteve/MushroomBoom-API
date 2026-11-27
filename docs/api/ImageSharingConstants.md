@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** ImageSharingConstants
 - **Source file(s):** `ImageSharingConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.ImageSharingResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -37,7 +37,7 @@ Lua: `Enum.ImageSharingResult`
 
 Lua: `Enum.PhotoSharingStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -55,7 +55,7 @@ Lua: `Enum.PhotoSharingStatus`
 
 Lua: `Enum.PhotoSharingUploadStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** TraitConstants
 - **Source file(s):** `TraitConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.NodeOpFailureReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -45,11 +45,26 @@ Lua: `Enum.NodeOpFailureReason`
 | `AccountDataNoMatch` | 25 |
 | `NotEnoughRanksInEntry` | 26 |
 
+### RespecType
+
+Lua: `Enum.RespecType`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Talents` | 0 |
+| `Glyphs` | 1 |
+| `SetPrimarySpecialization` | 2 |
+| `PetTalents` | 3 |
+| `Legacy` | 4 |
+| `Specialization` | 5 |
+
 ### SharedStringFlag
 
 Lua: `Enum.SharedStringFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -59,7 +74,18 @@ Lua: `Enum.SharedStringFlag`
 
 Lua: `Enum.TraitCombatConfigFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `ActiveForSpec` | 1 |
+| `StarterBuild` | 2 |
+| `SharedActionBars` | 4 |
+| `SecondarySpec` | 8 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -71,7 +97,7 @@ Lua: `Enum.TraitCombatConfigFlags`
 
 Lua: `Enum.TraitCondFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -83,7 +109,7 @@ Lua: `Enum.TraitCondFlag`
 
 Lua: `Enum.TraitConditionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -98,7 +124,7 @@ Lua: `Enum.TraitConditionType`
 
 Lua: `Enum.TraitConfigDbState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -111,7 +137,19 @@ Lua: `Enum.TraitConfigDbState`
 
 Lua: `Enum.TraitConfigType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Invalid` | 0 |
+| `Combat` | 1 |
+| `Profession` | 2 |
+| `Generic` | 3 |
+| `CamelotCombat` | 4 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -122,7 +160,7 @@ Lua: `Enum.TraitConfigType`
 
 ### TraitConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -136,7 +174,7 @@ Lua: `Enum.TraitConfigType`
 
 Lua: `Enum.TraitCurrencyFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -149,7 +187,7 @@ Lua: `Enum.TraitCurrencyFlag`
 
 Lua: `Enum.TraitCurrencyType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -162,7 +200,7 @@ Lua: `Enum.TraitCurrencyType`
 
 Lua: `Enum.TraitDefinitionSubType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -176,7 +214,7 @@ Lua: `Enum.TraitDefinitionSubType`
 
 Lua: `Enum.TraitEdgeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -191,7 +229,7 @@ Lua: `Enum.TraitEdgeType`
 
 Lua: `Enum.TraitEdgeVisualStyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -202,7 +240,7 @@ Lua: `Enum.TraitEdgeVisualStyle`
 
 Lua: `Enum.TraitNodeEntryType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -226,7 +264,7 @@ Lua: `Enum.TraitNodeEntryType`
 
 Lua: `Enum.TraitNodeFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -244,7 +282,7 @@ Lua: `Enum.TraitNodeFlag`
 
 Lua: `Enum.TraitNodeGroupFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -254,7 +292,7 @@ Lua: `Enum.TraitNodeGroupFlag`
 
 Lua: `Enum.TraitNodeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -267,7 +305,7 @@ Lua: `Enum.TraitNodeType`
 
 Lua: `Enum.TraitPointsOperationType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -279,7 +317,7 @@ Lua: `Enum.TraitPointsOperationType`
 
 Lua: `Enum.TraitSystemFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -292,7 +330,7 @@ Lua: `Enum.TraitSystemFlag`
 
 Lua: `Enum.TraitSystemVariationType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -303,9 +341,21 @@ Lua: `Enum.TraitSystemVariationType`
 
 Lua: `Enum.TraitTreeFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
 | `CannotRefund` | 1 |
 | `HideSingleRankNumbers` | 2 |
+
+### TraitVendorResetFailureReason
+
+Lua: `Enum.TraitVendorResetFailureReason`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `DataError` | 1 |
+| `ClassPointDeficit` | 2 |

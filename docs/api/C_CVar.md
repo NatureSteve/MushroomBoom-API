@@ -5,26 +5,28 @@
 - **Blizzard system name(s):** CVarScripts
 - **Source file(s):** `CVarDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreCVarsLoaded](#c_cvararecvarsloaded) | ✓ | · | · | · |
-| [GetCVar](#c_cvargetcvar) | ✓ | ✓ | ✓ | ✓ |
-| [GetCVarBitfield](#c_cvargetcvarbitfield) | ✓ | ✓ | ✓ | ✓ |
-| [GetCVarBool](#c_cvargetcvarbool) | ✓ | ✓ | ✓ | ✓ |
-| [GetCVarDefault](#c_cvargetcvardefault) | ✓ | ✓ | ✓ | ✓ |
-| [GetCVarInfo](#c_cvargetcvarinfo) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterCVar](#c_cvarregistercvar) | ✓ | ✓ | ✓ | ✓ |
-| [ResetTestCVars](#c_cvarresettestcvars) | ✓ | ✓ | ✓ | ✓ |
-| [SetCVar](#c_cvarsetcvar) | ✓ | ✓ | ✓ | ✓ |
-| [SetCVarBitfield](#c_cvarsetcvarbitfield) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreCVarsLoaded](#c_cvararecvarsloaded) | ✓ | ✓ | · | · | · |
+| [GetCVar](#c_cvargetcvar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCVarBitfield](#c_cvargetcvarbitfield) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCVarBool](#c_cvargetcvarbool) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCVarDefault](#c_cvargetcvardefault) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCVarInfo](#c_cvargetcvarinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterCVar](#c_cvarregistercvar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveTempCVar](#c_cvarremovetempcvar) | ✓ | · | · | · | · |
+| [ResetTestCVars](#c_cvarresettestcvars) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCVar](#c_cvarsetcvar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCVarBitfield](#c_cvarsetcvarbitfield) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTempCVar](#c_cvarsettempcvar) | ✓ | · | · | · | · |
 
 ### C_CVar.AreCVarsLoaded
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 loaded = C_CVar.AreCVarsLoaded()
@@ -36,7 +38,7 @@ loaded = C_CVar.AreCVarsLoaded()
 
 ### C_CVar.GetCVar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CVar.GetCVar(name)
@@ -54,7 +56,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_CVar.GetCVarBitfield
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CVar.GetCVarBitfield(name, index)
@@ -73,7 +75,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_CVar.GetCVarBool
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CVar.GetCVarBool(name)
@@ -91,7 +93,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_CVar.GetCVarDefault
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 defaultValue = C_CVar.GetCVarDefault(name)
@@ -109,7 +111,7 @@ Flags: `RequiresValidAndPublicCVar`, `SecretArguments=NotAllowed`
 
 ### C_CVar.GetCVarInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value, defaultValue, isStoredServerAccount, isStoredServerCharacter, isLockedFromUser, isSecure, isReadOnly = C_CVar.GetCVarInfo(name)
@@ -133,7 +135,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_CVar.RegisterCVar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CVar.RegisterCVar(name, value?)
@@ -146,9 +148,23 @@ C_CVar.RegisterCVar(name, value?)
 
 Flags: `SecretArguments=NotAllowed`
 
+### C_CVar.RemoveTempCVar
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_CVar.RemoveTempCVar(name)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+
+Flags: `RequiresValidAndPublicCVar`, `RequiresNonReadOnlyCVar`, `RequiresNonSecureCVar`, `SecretArguments=NotAllowed`
+
 ### C_CVar.ResetTestCVars
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CVar.ResetTestCVars()
@@ -156,9 +172,9 @@ C_CVar.ResetTestCVars()
 
 ### C_CVar.SetCVar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success = C_CVar.SetCVar(name, value?)
@@ -195,9 +211,9 @@ Flags: `IsValidAndPublic`, `IsNotReadOnly`, `IsNotSecure`
 
 ### C_CVar.SetCVarBitfield
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success = C_CVar.SetCVarBitfield(name, index, value)
@@ -234,11 +250,26 @@ success = C_CVar.SetCVarBitfield(name, index, value, scriptCVar?)
 
 Flags: `IsValidAndPublic`, `IsNotReadOnly`, `IsNotSecure`, `IsIndexInRange`
 
+### C_CVar.SetTempCVar
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_CVar.SetTempCVar(name, value?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `value` | `cstring?` |  |
+
+Flags: `RequiresValidAndPublicCVar`, `RequiresNonReadOnlyCVar`, `RequiresNonSecureCVar`, `SecretArguments=NotAllowed`
+
 ## Types (enums, structures, constants)
 
 ### CVarInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -254,13 +285,13 @@ Flags: `IsValidAndPublic`, `IsNotReadOnly`, `IsNotSecure`, `IsIndexInRange`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `IsIndexInRange` | Precondition | ReturnNothing | · | ✓ | ✓ | ✓ |
-| `IsNotReadOnly` | Precondition | ReturnNothing | · | ✓ | ✓ | ✓ |
-| `IsNotSecure` | Precondition | ReturnNothing | · | ✓ | ✓ | ✓ |
-| `IsValidAndPublic` | Precondition | ReturnNothing | · | ✓ | ✓ | ✓ |
-| `RequiresIndexInRange` | Precondition | Error | ✓ | · | · | · |
-| `RequiresNonReadOnlyCVar` | Precondition | ReturnNothing | ✓ | · | · | · |
-| `RequiresNonSecureCVar` | Precondition | ReturnNothing | ✓ | · | · | · |
-| `RequiresValidAndPublicCVar` | Precondition | ReturnNothing | ✓ | · | · | · |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `IsIndexInRange` | Precondition | ReturnNothing | · | · | ✓ | ✓ | ✓ |
+| `IsNotReadOnly` | Precondition | ReturnNothing | · | · | ✓ | ✓ | ✓ |
+| `IsNotSecure` | Precondition | ReturnNothing | · | · | ✓ | ✓ | ✓ |
+| `IsValidAndPublic` | Precondition | ReturnNothing | · | · | ✓ | ✓ | ✓ |
+| `RequiresIndexInRange` | Precondition | Error | ✓ | ✓ | · | · | · |
+| `RequiresNonReadOnlyCVar` | Precondition | ReturnNothing | ✓ | ✓ | · | · | · |
+| `RequiresNonSecureCVar` | Precondition | ReturnNothing | ✓ | ✓ | · | · | · |
+| `RequiresValidAndPublicCVar` | Precondition | ReturnNothing | ✓ | ✓ | · | · | · |

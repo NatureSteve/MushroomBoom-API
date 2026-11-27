@@ -5,53 +5,53 @@
 - **Blizzard system name(s):** SecondsFormatterAPI
 - **Source file(s):** `SecondsFormatterAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanApproximate](#objcanapproximate) | ✓ | ✓ | ✓ | ✓ |
-| [CanRoundUpIntervals](#objcanroundupintervals) | ✓ | ✓ | ✓ | ✓ |
-| [CanRoundUpLastUnit](#objcanrounduplastunit) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateDesiredUnitCount](#objevaluatedesiredunitcount) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateMaxInterval](#objevaluatemaxinterval) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateMinInterval](#objevaluatemininterval) | ✓ | ✓ | ✓ | ✓ |
-| [Format](#objformat) | ✓ | ✓ | ✓ | ✓ |
-| [FormatZero](#objformatzero) | ✓ | ✓ | ✓ | ✓ |
-| [GetApproximationSeconds](#objgetapproximationseconds) | ✓ | ✓ | ✓ | ✓ |
-| [GetConvertToLower](#objgetconverttolower) | ✓ | ✓ | ✓ | ✓ |
-| [GetDefaultAbbreviation](#objgetdefaultabbreviation) | ✓ | ✓ | ✓ | ✓ |
-| [GetDesiredUnitCount](#objgetdesiredunitcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetDesiredUnitCountCurve](#objgetdesiredunitcountcurve) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxInterval](#objgetmaxinterval) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxIntervalCurve](#objgetmaxintervalcurve) | ✓ | ✓ | ✓ | ✓ |
-| [GetMillisecondsThreshold](#objgetmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinInterval](#objgetmininterval) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinIntervalCurve](#objgetminintervalcurve) | ✓ | ✓ | ✓ | ✓ |
-| [GetRounding](#objgetrounding) | ✓ | · | · | · |
-| [GetStripIntervalWhitespace](#objgetstripintervalwhitespace) | ✓ | ✓ | ✓ | ✓ |
-| [Reset](#objreset) | ✓ | ✓ | ✓ | ✓ |
-| [SetApproximationSeconds](#objsetapproximationseconds) | ✓ | ✓ | ✓ | ✓ |
-| [SetCanRoundUpIntervals](#objsetcanroundupintervals) | ✓ | ✓ | ✓ | ✓ |
-| [SetCanRoundUpLastUnit](#objsetcanrounduplastunit) | ✓ | ✓ | ✓ | ✓ |
-| [SetConvertToLower](#objsetconverttolower) | ✓ | ✓ | ✓ | ✓ |
-| [SetDefaultAbbreviation](#objsetdefaultabbreviation) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesiredUnitCount](#objsetdesiredunitcount) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesiredUnitCountCurve](#objsetdesiredunitcountcurve) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaxInterval](#objsetmaxinterval) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaxIntervalCurve](#objsetmaxintervalcurve) | ✓ | ✓ | ✓ | ✓ |
-| [SetMillisecondsThreshold](#objsetmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ |
-| [SetMinInterval](#objsetmininterval) | ✓ | ✓ | ✓ | ✓ |
-| [SetMinIntervalCurve](#objsetminintervalcurve) | ✓ | ✓ | ✓ | ✓ |
-| [SetRounding](#objsetrounding) | ✓ | · | · | · |
-| [SetStripIntervalWhitespace](#objsetstripintervalwhitespace) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanApproximate](#objcanapproximate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanRoundUpIntervals](#objcanroundupintervals) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanRoundUpLastUnit](#objcanrounduplastunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateDesiredUnitCount](#objevaluatedesiredunitcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateMaxInterval](#objevaluatemaxinterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateMinInterval](#objevaluatemininterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Format](#objformat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FormatZero](#objformatzero) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetApproximationSeconds](#objgetapproximationseconds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetConvertToLower](#objgetconverttolower) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDefaultAbbreviation](#objgetdefaultabbreviation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDesiredUnitCount](#objgetdesiredunitcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDesiredUnitCountCurve](#objgetdesiredunitcountcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxInterval](#objgetmaxinterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxIntervalCurve](#objgetmaxintervalcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMillisecondsThreshold](#objgetmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinInterval](#objgetmininterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinIntervalCurve](#objgetminintervalcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRounding](#objgetrounding) | ✓ | ✓ | · | · | · |
+| [GetStripIntervalWhitespace](#objgetstripintervalwhitespace) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Reset](#objreset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetApproximationSeconds](#objsetapproximationseconds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCanRoundUpIntervals](#objsetcanroundupintervals) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCanRoundUpLastUnit](#objsetcanrounduplastunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetConvertToLower](#objsetconverttolower) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDefaultAbbreviation](#objsetdefaultabbreviation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesiredUnitCount](#objsetdesiredunitcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesiredUnitCountCurve](#objsetdesiredunitcountcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaxInterval](#objsetmaxinterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaxIntervalCurve](#objsetmaxintervalcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMillisecondsThreshold](#objsetmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMinInterval](#objsetmininterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMinIntervalCurve](#objsetminintervalcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRounding](#objsetrounding) | ✓ | ✓ | · | · | · |
+| [SetStripIntervalWhitespace](#objsetstripintervalwhitespace) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanApproximate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 canApproximate = obj:CanApproximate(seconds)
@@ -87,7 +87,7 @@ canApproximate = obj:CanApproximate(seconds)
 
 ### CanRoundUpIntervals
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canRound = obj:CanRoundUpIntervals()
@@ -101,7 +101,7 @@ canRound = obj:CanRoundUpIntervals()
 
 ### CanRoundUpLastUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canRound = obj:CanRoundUpLastUnit()
@@ -115,9 +115,9 @@ canRound = obj:CanRoundUpLastUnit()
 
 ### EvaluateDesiredUnitCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 count = obj:EvaluateDesiredUnitCount(seconds)
@@ -153,9 +153,9 @@ count = obj:EvaluateDesiredUnitCount(seconds)
 
 ### EvaluateMaxInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 interval = obj:EvaluateMaxInterval(seconds)
@@ -191,9 +191,9 @@ interval = obj:EvaluateMaxInterval(seconds)
 
 ### EvaluateMinInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 interval = obj:EvaluateMinInterval(seconds)
@@ -229,9 +229,9 @@ interval = obj:EvaluateMinInterval(seconds)
 
 ### Format
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 formattedSeconds = obj:Format(seconds, abbreviation?)
@@ -269,7 +269,7 @@ formattedSeconds = obj:Format(seconds, abbreviation?)
 
 ### FormatZero
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formattedSeconds = obj:FormatZero(abbreviation?)
@@ -289,9 +289,9 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetApproximationSeconds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 approximationSeconds = obj:GetApproximationSeconds()
@@ -317,7 +317,7 @@ approximationSeconds = obj:GetApproximationSeconds()
 
 ### GetConvertToLower
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 convert = obj:GetConvertToLower()
@@ -331,7 +331,7 @@ convert = obj:GetConvertToLower()
 
 ### GetDefaultAbbreviation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 abbreviation = obj:GetDefaultAbbreviation()
@@ -345,7 +345,7 @@ abbreviation = obj:GetDefaultAbbreviation()
 
 ### GetDesiredUnitCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = obj:GetDesiredUnitCount()
@@ -359,7 +359,7 @@ count = obj:GetDesiredUnitCount()
 
 ### GetDesiredUnitCountCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curve = obj:GetDesiredUnitCountCurve()
@@ -373,7 +373,7 @@ curve = obj:GetDesiredUnitCountCurve()
 
 ### GetMaxInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 interval = obj:GetMaxInterval()
@@ -387,7 +387,7 @@ interval = obj:GetMaxInterval()
 
 ### GetMaxIntervalCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curve = obj:GetMaxIntervalCurve()
@@ -401,9 +401,9 @@ curve = obj:GetMaxIntervalCurve()
 
 ### GetMillisecondsThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 threshold = obj:GetMillisecondsThreshold()
@@ -429,7 +429,7 @@ threshold = obj:GetMillisecondsThreshold()
 
 ### GetMinInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 interval = obj:GetMinInterval()
@@ -443,7 +443,7 @@ interval = obj:GetMinInterval()
 
 ### GetMinIntervalCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curve = obj:GetMinIntervalCurve()
@@ -457,7 +457,7 @@ curve = obj:GetMinIntervalCurve()
 
 ### GetRounding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rounding = obj:GetRounding()
@@ -471,7 +471,7 @@ rounding = obj:GetRounding()
 
 ### GetStripIntervalWhitespace
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 strip = obj:GetStripIntervalWhitespace()
@@ -485,7 +485,7 @@ strip = obj:GetStripIntervalWhitespace()
 
 ### Reset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Reset()
@@ -495,9 +495,9 @@ obj:Reset()
 
 ### SetApproximationSeconds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetApproximationSeconds(seconds)
@@ -525,7 +525,7 @@ obj:SetApproximationSeconds(seconds)
 
 ### SetCanRoundUpIntervals
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCanRoundUpIntervals(canRound)
@@ -541,7 +541,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCanRoundUpLastUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCanRoundUpLastUnit(canRound)
@@ -557,7 +557,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetConvertToLower
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetConvertToLower(convert)
@@ -573,7 +573,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDefaultAbbreviation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDefaultAbbreviation(abbreviation)
@@ -589,7 +589,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDesiredUnitCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesiredUnitCount(count)
@@ -605,7 +605,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDesiredUnitCountCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesiredUnitCountCurve(curve)
@@ -621,7 +621,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaxInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaxInterval(interval)
@@ -637,7 +637,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaxIntervalCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaxIntervalCurve(curve)
@@ -653,9 +653,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMillisecondsThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetMillisecondsThreshold(threshold)
@@ -683,7 +683,7 @@ obj:SetMillisecondsThreshold(threshold)
 
 ### SetMinInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMinInterval(interval)
@@ -699,7 +699,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMinIntervalCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMinIntervalCurve(curve)
@@ -715,7 +715,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRounding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRounding(rounding)
@@ -731,7 +731,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStripIntervalWhitespace
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStripIntervalWhitespace(strip)

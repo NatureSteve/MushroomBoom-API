@@ -1,24 +1,24 @@
 # SimpleAnimRadialProgressAPI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Kind:** script object / widget API (methods called as `object:Name(...)`)
 - **Blizzard system name(s):** SimpleAnimRadialProgressAPI
 - **Source file(s):** `SimpleAnimRadialProgressAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFromPercent](#objgetfrompercent) | ✓ | · | · | · |
-| [GetToPercent](#objgettopercent) | ✓ | · | · | · |
-| [SetFromPercent](#objsetfrompercent) | ✓ | · | · | · |
-| [SetToPercent](#objsettopercent) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFromPercent](#objgetfrompercent) | ✓ | ✓ | · | · | · |
+| [GetToPercent](#objgettopercent) | ✓ | ✓ | · | · | · |
+| [SetFromPercent](#objsetfrompercent) | ✓ | ✓ | · | · | · |
+| [SetToPercent](#objsettopercent) | ✓ | ✓ | · | · | · |
 
 ### GetFromPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 percent = obj:GetFromPercent()
@@ -30,7 +30,7 @@ percent = obj:GetFromPercent()
 
 ### GetToPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 percent = obj:GetToPercent()
@@ -42,7 +42,7 @@ percent = obj:GetToPercent()
 
 ### SetFromPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetFromPercent(percent)
@@ -56,7 +56,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetToPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetToPercent(percent)

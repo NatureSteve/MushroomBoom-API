@@ -5,27 +5,27 @@
 - **Blizzard system name(s):** LuaColorCurveObjectAPI
 - **Source file(s):** `LuaColorCurveObjectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddPoint](#objaddpoint) | ✓ | ✓ | ✓ | ✓ |
-| [ClearPoints](#objclearpoints) | ✓ | ✓ | ✓ | ✓ |
-| [Copy](#objcopy) | ✓ | ✓ | ✓ | ✓ |
-| [Evaluate](#objevaluate) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateUnpacked](#objevaluateunpacked) | ✓ | ✓ | ✓ | ✓ |
-| [GetPoint](#objgetpoint) | ✓ | ✓ | ✓ | ✓ |
-| [GetPointCount](#objgetpointcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetPoints](#objgetpoints) | ✓ | ✓ | ✓ | ✓ |
-| [RemovePoint](#objremovepoint) | ✓ | ✓ | ✓ | ✓ |
-| [SetPoints](#objsetpoints) | ✓ | ✓ | ✓ | ✓ |
-| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddPoint](#objaddpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearPoints](#objclearpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Copy](#objcopy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Evaluate](#objevaluate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateUnpacked](#objevaluateunpacked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPoint](#objgetpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPointCount](#objgetpointcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPoints](#objgetpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemovePoint](#objremovepoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPoints](#objsetpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddPoint(x, y)
@@ -42,7 +42,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ClearPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearPoints()
@@ -52,7 +52,7 @@ obj:ClearPoints()
 
 ### Copy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curve = obj:Copy()
@@ -68,7 +68,7 @@ Flags: `ReturnsNeverSecret`
 
 ### Evaluate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 y = obj:Evaluate(x)
@@ -88,7 +88,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### EvaluateUnpacked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 yR, yG, yB, yA = obj:EvaluateUnpacked(x)
@@ -111,7 +111,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point = obj:GetPoint(index)
@@ -131,7 +131,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetPointCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = obj:GetPointCount()
@@ -145,7 +145,7 @@ count = obj:GetPointCount()
 
 ### GetPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point = obj:GetPoints()
@@ -159,7 +159,7 @@ point = obj:GetPoints()
 
 ### RemovePoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RemovePoint(index)
@@ -175,7 +175,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPoints(point)
@@ -191,7 +191,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetToDefaults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToDefaults()
@@ -203,7 +203,7 @@ obj:SetToDefaults()
 
 ### LuaColorCurvePoint
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

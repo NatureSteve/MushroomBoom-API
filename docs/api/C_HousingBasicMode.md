@@ -5,38 +5,38 @@
 - **Blizzard system name(s):** HousingBasicModeUI
 - **Source file(s):** `HousingBasicModeUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelActiveEditing](#c_housingbasicmodecancelactiveediting) | ✓ | ✓ | ✓ | ✓ |
-| [CommitDecorMovement](#c_housingbasicmodecommitdecormovement) | ✓ | ✓ | ✓ | ✓ |
-| [CommitHouseExteriorPosition](#c_housingbasicmodecommithouseexteriorposition) | ✓ | ✓ | ✓ | ✓ |
-| [FinishPlacingNewDecor](#c_housingbasicmodefinishplacingnewdecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetHoveredDecorInfo](#c_housingbasicmodegethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedDecorInfo](#c_housingbasicmodegetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsDecorSelected](#c_housingbasicmodeisdecorselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsFreePlaceEnabled](#c_housingbasicmodeisfreeplaceenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsGridSnapEnabled](#c_housingbasicmodeisgridsnapenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsGridVisible](#c_housingbasicmodeisgridvisible) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorHovered](#c_housingbasicmodeishouseexteriorhovered) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorSelected](#c_housingbasicmodeishouseexteriorselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsHoveringDecor](#c_housingbasicmodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlacingNewDecor](#c_housingbasicmodeisplacingnewdecor) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveSelectedDecor](#c_housingbasicmoderemoveselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [RotateDecor](#c_housingbasicmoderotatedecor) | ✓ | ✓ | ✓ | ✓ |
-| [RotateHouseExterior](#c_housingbasicmoderotatehouseexterior) | ✓ | ✓ | ✓ | ✓ |
-| [SetFreePlaceEnabled](#c_housingbasicmodesetfreeplaceenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetGridSnapEnabled](#c_housingbasicmodesetgridsnapenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetGridVisible](#c_housingbasicmodesetgridvisible) | ✓ | ✓ | ✓ | ✓ |
-| [StartPlacingNewDecor](#c_housingbasicmodestartplacingnewdecor) | ✓ | ✓ | ✓ | ✓ |
-| [StartPlacingPreviewDecor](#c_housingbasicmodestartplacingpreviewdecor) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelActiveEditing](#c_housingbasicmodecancelactiveediting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CommitDecorMovement](#c_housingbasicmodecommitdecormovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CommitHouseExteriorPosition](#c_housingbasicmodecommithouseexteriorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FinishPlacingNewDecor](#c_housingbasicmodefinishplacingnewdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHoveredDecorInfo](#c_housingbasicmodegethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedDecorInfo](#c_housingbasicmodegetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDecorSelected](#c_housingbasicmodeisdecorselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFreePlaceEnabled](#c_housingbasicmodeisfreeplaceenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGridSnapEnabled](#c_housingbasicmodeisgridsnapenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGridVisible](#c_housingbasicmodeisgridvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorHovered](#c_housingbasicmodeishouseexteriorhovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorSelected](#c_housingbasicmodeishouseexteriorselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHoveringDecor](#c_housingbasicmodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlacingNewDecor](#c_housingbasicmodeisplacingnewdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveSelectedDecor](#c_housingbasicmoderemoveselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RotateDecor](#c_housingbasicmoderotatedecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RotateHouseExterior](#c_housingbasicmoderotatehouseexterior) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFreePlaceEnabled](#c_housingbasicmodesetfreeplaceenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGridSnapEnabled](#c_housingbasicmodesetgridsnapenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGridVisible](#c_housingbasicmodesetgridvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartPlacingNewDecor](#c_housingbasicmodestartplacingnewdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartPlacingPreviewDecor](#c_housingbasicmodestartplacingpreviewdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingBasicMode.CancelActiveEditing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.CancelActiveEditing()
@@ -46,7 +46,7 @@ C_HousingBasicMode.CancelActiveEditing()
 
 ### C_HousingBasicMode.CommitDecorMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.CommitDecorMovement()
@@ -56,7 +56,7 @@ C_HousingBasicMode.CommitDecorMovement()
 
 ### C_HousingBasicMode.CommitHouseExteriorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.CommitHouseExteriorPosition()
@@ -66,7 +66,7 @@ C_HousingBasicMode.CommitHouseExteriorPosition()
 
 ### C_HousingBasicMode.FinishPlacingNewDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.FinishPlacingNewDecor()
@@ -74,7 +74,7 @@ C_HousingBasicMode.FinishPlacingNewDecor()
 
 ### C_HousingBasicMode.GetHoveredDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingBasicMode.GetHoveredDecorInfo()
@@ -88,7 +88,7 @@ info = C_HousingBasicMode.GetHoveredDecorInfo()
 
 ### C_HousingBasicMode.GetSelectedDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingBasicMode.GetSelectedDecorInfo()
@@ -102,7 +102,7 @@ info = C_HousingBasicMode.GetSelectedDecorInfo()
 
 ### C_HousingBasicMode.IsDecorSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedDecor = C_HousingBasicMode.IsDecorSelected()
@@ -116,7 +116,7 @@ hasSelectedDecor = C_HousingBasicMode.IsDecorSelected()
 
 ### C_HousingBasicMode.IsFreePlaceEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 freePlaceEnabled = C_HousingBasicMode.IsFreePlaceEnabled()
@@ -130,7 +130,7 @@ freePlaceEnabled = C_HousingBasicMode.IsFreePlaceEnabled()
 
 ### C_HousingBasicMode.IsGridSnapEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isGridSnapEnabled = C_HousingBasicMode.IsGridSnapEnabled()
@@ -142,7 +142,7 @@ isGridSnapEnabled = C_HousingBasicMode.IsGridSnapEnabled()
 
 ### C_HousingBasicMode.IsGridVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gridVisible = C_HousingBasicMode.IsGridVisible()
@@ -154,7 +154,7 @@ gridVisible = C_HousingBasicMode.IsGridVisible()
 
 ### C_HousingBasicMode.IsHouseExteriorHovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorHovered = C_HousingBasicMode.IsHouseExteriorHovered()
@@ -168,7 +168,7 @@ isHouseExteriorHovered = C_HousingBasicMode.IsHouseExteriorHovered()
 
 ### C_HousingBasicMode.IsHouseExteriorSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorSelected = C_HousingBasicMode.IsHouseExteriorSelected()
@@ -182,7 +182,7 @@ isHouseExteriorSelected = C_HousingBasicMode.IsHouseExteriorSelected()
 
 ### C_HousingBasicMode.IsHoveringDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHoveringDecor = C_HousingBasicMode.IsHoveringDecor()
@@ -196,7 +196,7 @@ isHoveringDecor = C_HousingBasicMode.IsHoveringDecor()
 
 ### C_HousingBasicMode.IsPlacingNewDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasPendingDecor = C_HousingBasicMode.IsPlacingNewDecor()
@@ -208,7 +208,7 @@ hasPendingDecor = C_HousingBasicMode.IsPlacingNewDecor()
 
 ### C_HousingBasicMode.RemoveSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.RemoveSelectedDecor()
@@ -218,7 +218,7 @@ C_HousingBasicMode.RemoveSelectedDecor()
 
 ### C_HousingBasicMode.RotateDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.RotateDecor(rotDegrees)
@@ -234,7 +234,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBasicMode.RotateHouseExterior
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.RotateHouseExterior(rotDegrees)
@@ -250,7 +250,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBasicMode.SetFreePlaceEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.SetFreePlaceEnabled(freePlaceEnabled)
@@ -266,7 +266,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBasicMode.SetGridSnapEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.SetGridSnapEnabled(isGridSnapEnabled)
@@ -280,7 +280,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBasicMode.SetGridVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.SetGridVisible(gridVisible)
@@ -294,7 +294,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBasicMode.StartPlacingNewDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.StartPlacingNewDecor(catalogEntryVariantID)
@@ -308,7 +308,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBasicMode.StartPlacingPreviewDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingBasicMode.StartPlacingPreviewDecor(decorRecordID, bundleCatalogShopProductID?)
@@ -323,18 +323,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED](#housing_basic_mode_hovered_target_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED](#housing_basic_mode_placement_flags_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED](#housing_basic_mode_selected_target_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED](#housing_decor_free_place_status_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_GRID_SNAP_OCCURRED](#housing_decor_grid_snap_occurred) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED](#housing_decor_grid_snap_status_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED](#housing_basic_mode_hovered_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED](#housing_basic_mode_placement_flags_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED](#housing_basic_mode_selected_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED](#housing_decor_free_place_status_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_GRID_SNAP_OCCURRED](#housing_decor_grid_snap_occurred) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED](#housing_decor_grid_snap_status_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSING_BASIC_MODE_HOVERED_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -345,7 +345,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BASIC_MODE_PLACEMENT_FLAGS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -356,7 +356,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BASIC_MODE_SELECTED_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -368,7 +368,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_FREE_PLACE_STATUS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -378,7 +378,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_GRID_SNAP_OCCURRED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -386,7 +386,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_GRID_SNAP_STATUS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -400,7 +400,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.HousingBasicModeTargetType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** RecruitAFriendShared
 - **Source file(s):** `RecruitAFriendSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.RafLinkType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -26,7 +26,7 @@ Lua: `Enum.RafLinkType`
 
 Lua: `Enum.RecruitAFriendFailure`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -46,7 +46,7 @@ Lua: `Enum.RecruitAFriendFailure`
 
 Lua: `Enum.RecruitAFriendRewardsVersion`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

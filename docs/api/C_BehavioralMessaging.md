@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** BehavioralMessaging
 - **Source file(s):** `BehavioralMessagingDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SendNotificationReceipt](#c_behavioralmessagingsendnotificationreceipt) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SendNotificationReceipt](#c_behavioralmessagingsendnotificationreceipt) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_BehavioralMessaging.SendNotificationReceipt
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_BehavioralMessaging.SendNotificationReceipt(dbId, openTimeSeconds, readTimeSeconds)
@@ -31,13 +31,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BEHAVIORAL_NOTIFICATION](#behavioral_notification) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BEHAVIORAL_NOTIFICATION](#behavioral_notification) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BEHAVIORAL_NOTIFICATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

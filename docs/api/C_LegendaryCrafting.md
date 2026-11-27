@@ -1,40 +1,40 @@
 # C_LegendaryCrafting
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_LegendaryCrafting` (functions are called as `C_LegendaryCrafting.Name(...)`)
 - **Blizzard system name(s):** LegendaryCrafting
 - **Source file(s):** `LegendaryCraftingDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseRuneforgeInteraction](#c_legendarycraftingcloseruneforgeinteraction) | ✓ | · | · | · |
-| [CraftRuneforgeLegendary](#c_legendarycraftingcraftruneforgelegendary) | ✓ | · | · | · |
-| [GetRuneforgeItemPreviewInfo](#c_legendarycraftinggetruneforgeitempreviewinfo) | ✓ | · | · | · |
-| [GetRuneforgeLegendaryComponentInfo](#c_legendarycraftinggetruneforgelegendarycomponentinfo) | ✓ | · | · | · |
-| [GetRuneforgeLegendaryCost](#c_legendarycraftinggetruneforgelegendarycost) | ✓ | · | · | · |
-| [GetRuneforgeLegendaryCraftSpellID](#c_legendarycraftinggetruneforgelegendarycraftspellid) | ✓ | · | · | · |
-| [GetRuneforgeLegendaryCurrencies](#c_legendarycraftinggetruneforgelegendarycurrencies) | ✓ | · | · | · |
-| [GetRuneforgeLegendaryUpgradeCost](#c_legendarycraftinggetruneforgelegendaryupgradecost) | ✓ | · | · | · |
-| [GetRuneforgeModifierInfo](#c_legendarycraftinggetruneforgemodifierinfo) | ✓ | · | · | · |
-| [GetRuneforgeModifiers](#c_legendarycraftinggetruneforgemodifiers) | ✓ | · | · | · |
-| [GetRuneforgePowerInfo](#c_legendarycraftinggetruneforgepowerinfo) | ✓ | · | · | · |
-| [GetRuneforgePowerSlots](#c_legendarycraftinggetruneforgepowerslots) | ✓ | · | · | · |
-| [GetRuneforgePowers](#c_legendarycraftinggetruneforgepowers) | ✓ | · | · | · |
-| [GetRuneforgePowersByClassSpecAndCovenant](#c_legendarycraftinggetruneforgepowersbyclassspecandcovenant) | ✓ | · | · | · |
-| [IsRuneforgeLegendary](#c_legendarycraftingisruneforgelegendary) | ✓ | · | · | · |
-| [IsRuneforgeLegendaryMaxLevel](#c_legendarycraftingisruneforgelegendarymaxlevel) | ✓ | · | · | · |
-| [IsUpgradeItemValidForRuneforgeLegendary](#c_legendarycraftingisupgradeitemvalidforruneforgelegendary) | ✓ | · | · | · |
-| [IsValidRuneforgeBaseItem](#c_legendarycraftingisvalidruneforgebaseitem) | ✓ | · | · | · |
-| [MakeRuneforgeCraftDescription](#c_legendarycraftingmakeruneforgecraftdescription) | ✓ | · | · | · |
-| [UpgradeRuneforgeLegendary](#c_legendarycraftingupgraderuneforgelegendary) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseRuneforgeInteraction](#c_legendarycraftingcloseruneforgeinteraction) | ✓ | ✓ | · | · | · |
+| [CraftRuneforgeLegendary](#c_legendarycraftingcraftruneforgelegendary) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeItemPreviewInfo](#c_legendarycraftinggetruneforgeitempreviewinfo) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeLegendaryComponentInfo](#c_legendarycraftinggetruneforgelegendarycomponentinfo) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeLegendaryCost](#c_legendarycraftinggetruneforgelegendarycost) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeLegendaryCraftSpellID](#c_legendarycraftinggetruneforgelegendarycraftspellid) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeLegendaryCurrencies](#c_legendarycraftinggetruneforgelegendarycurrencies) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeLegendaryUpgradeCost](#c_legendarycraftinggetruneforgelegendaryupgradecost) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeModifierInfo](#c_legendarycraftinggetruneforgemodifierinfo) | ✓ | ✓ | · | · | · |
+| [GetRuneforgeModifiers](#c_legendarycraftinggetruneforgemodifiers) | ✓ | ✓ | · | · | · |
+| [GetRuneforgePowerInfo](#c_legendarycraftinggetruneforgepowerinfo) | ✓ | ✓ | · | · | · |
+| [GetRuneforgePowerSlots](#c_legendarycraftinggetruneforgepowerslots) | ✓ | ✓ | · | · | · |
+| [GetRuneforgePowers](#c_legendarycraftinggetruneforgepowers) | ✓ | ✓ | · | · | · |
+| [GetRuneforgePowersByClassSpecAndCovenant](#c_legendarycraftinggetruneforgepowersbyclassspecandcovenant) | ✓ | ✓ | · | · | · |
+| [IsRuneforgeLegendary](#c_legendarycraftingisruneforgelegendary) | ✓ | ✓ | · | · | · |
+| [IsRuneforgeLegendaryMaxLevel](#c_legendarycraftingisruneforgelegendarymaxlevel) | ✓ | ✓ | · | · | · |
+| [IsUpgradeItemValidForRuneforgeLegendary](#c_legendarycraftingisupgradeitemvalidforruneforgelegendary) | ✓ | ✓ | · | · | · |
+| [IsValidRuneforgeBaseItem](#c_legendarycraftingisvalidruneforgebaseitem) | ✓ | ✓ | · | · | · |
+| [MakeRuneforgeCraftDescription](#c_legendarycraftingmakeruneforgecraftdescription) | ✓ | ✓ | · | · | · |
+| [UpgradeRuneforgeLegendary](#c_legendarycraftingupgraderuneforgelegendary) | ✓ | ✓ | · | · | · |
 
 ### C_LegendaryCrafting.CloseRuneforgeInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LegendaryCrafting.CloseRuneforgeInteraction()
@@ -42,7 +42,7 @@ C_LegendaryCrafting.CloseRuneforgeInteraction()
 
 ### C_LegendaryCrafting.CraftRuneforgeLegendary
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LegendaryCrafting.CraftRuneforgeLegendary(description)
@@ -56,7 +56,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgeItemPreviewInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_LegendaryCrafting.GetRuneforgeItemPreviewInfo(baseItem, runeforgePowerID?, modifiers?)
@@ -76,7 +76,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgeLegendaryComponentInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 componentInfo = C_LegendaryCrafting.GetRuneforgeLegendaryComponentInfo(runeforgeLegendary)
@@ -94,7 +94,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgeLegendaryCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cost = C_LegendaryCrafting.GetRuneforgeLegendaryCost(baseItem)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgeLegendaryCraftSpellID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_LegendaryCrafting.GetRuneforgeLegendaryCraftSpellID()
@@ -124,7 +124,7 @@ spellID = C_LegendaryCrafting.GetRuneforgeLegendaryCraftSpellID()
 
 ### C_LegendaryCrafting.GetRuneforgeLegendaryCurrencies
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencies = C_LegendaryCrafting.GetRuneforgeLegendaryCurrencies()
@@ -136,7 +136,7 @@ currencies = C_LegendaryCrafting.GetRuneforgeLegendaryCurrencies()
 
 ### C_LegendaryCrafting.GetRuneforgeLegendaryUpgradeCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cost = C_LegendaryCrafting.GetRuneforgeLegendaryUpgradeCost(runeforgeLegendary, upgradeItem)
@@ -155,7 +155,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgeModifierInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, description = C_LegendaryCrafting.GetRuneforgeModifierInfo(baseItem, powerID?, addedModifierIndex, modifiers)
@@ -177,7 +177,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgeModifiers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 modifiedReagentItemIDs = C_LegendaryCrafting.GetRuneforgeModifiers()
@@ -189,7 +189,7 @@ modifiedReagentItemIDs = C_LegendaryCrafting.GetRuneforgeModifiers()
 
 ### C_LegendaryCrafting.GetRuneforgePowerInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 power = C_LegendaryCrafting.GetRuneforgePowerInfo(runeforgePowerID)
@@ -207,7 +207,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgePowerSlots
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slotNames = C_LegendaryCrafting.GetRuneforgePowerSlots(runeforgePowerID)
@@ -225,7 +225,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgePowers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 primaryRuneforgePowerIDs, otherRuneforgePowerIDs = C_LegendaryCrafting.GetRuneforgePowers(baseItem?, filter?)
@@ -245,7 +245,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.GetRuneforgePowersByClassSpecAndCovenant
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 runeforgePowerIDs = C_LegendaryCrafting.GetRuneforgePowersByClassSpecAndCovenant(classID?, specID?, covenantID?, filter?)
@@ -266,7 +266,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.IsRuneforgeLegendary
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRuneforgeLegendary = C_LegendaryCrafting.IsRuneforgeLegendary(item)
@@ -284,7 +284,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.IsRuneforgeLegendaryMaxLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMaxLevel = C_LegendaryCrafting.IsRuneforgeLegendaryMaxLevel(runeforgeLegendary)
@@ -302,7 +302,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.IsUpgradeItemValidForRuneforgeLegendary
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isValid = C_LegendaryCrafting.IsUpgradeItemValidForRuneforgeLegendary(runeforgeLegendary, upgradeItem)
@@ -321,7 +321,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.IsValidRuneforgeBaseItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isValid = C_LegendaryCrafting.IsValidRuneforgeBaseItem(baseItem)
@@ -339,7 +339,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.MakeRuneforgeCraftDescription
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_LegendaryCrafting.MakeRuneforgeCraftDescription(baseItem, runeforgePowerID, modifiers)
@@ -359,7 +359,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LegendaryCrafting.UpgradeRuneforgeLegendary
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LegendaryCrafting.UpgradeRuneforgeLegendary(runeforgeLegendary, upgradeItem)
@@ -374,16 +374,16 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [NEW_RUNEFORGE_POWER_ADDED](#new_runeforge_power_added) | ✓ | · | · | · |
-| [RUNEFORGE_LEGENDARY_CRAFTING_CLOSED](#runeforge_legendary_crafting_closed) | ✓ | · | · | · |
-| [RUNEFORGE_LEGENDARY_CRAFTING_OPENED](#runeforge_legendary_crafting_opened) | ✓ | · | · | · |
-| [RUNEFORGE_POWER_INFO_UPDATED](#runeforge_power_info_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [NEW_RUNEFORGE_POWER_ADDED](#new_runeforge_power_added) | ✓ | ✓ | · | · | · |
+| [RUNEFORGE_LEGENDARY_CRAFTING_CLOSED](#runeforge_legendary_crafting_closed) | ✓ | ✓ | · | · | · |
+| [RUNEFORGE_LEGENDARY_CRAFTING_OPENED](#runeforge_legendary_crafting_opened) | ✓ | ✓ | · | · | · |
+| [RUNEFORGE_POWER_INFO_UPDATED](#runeforge_power_info_updated) | ✓ | ✓ | · | · | · |
 
 ### NEW_RUNEFORGE_POWER_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -393,7 +393,7 @@ Flags: `SynchronousEvent`
 
 ### RUNEFORGE_LEGENDARY_CRAFTING_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -401,7 +401,7 @@ Flags: `SynchronousEvent`
 
 ### RUNEFORGE_LEGENDARY_CRAFTING_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -411,7 +411,7 @@ Flags: `SynchronousEvent`
 
 ### RUNEFORGE_POWER_INFO_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

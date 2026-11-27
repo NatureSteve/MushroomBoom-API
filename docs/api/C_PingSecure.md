@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** PingManagerSecure
 - **Source file(s):** `PingManagerSecureDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearHitTestPingInfo](#c_pingsecureclearhittestpinginfo) | ◦ | · | · | · |
-| [CreateFrame](#c_pingsecurecreateframe) | ◦ | · | · | · |
-| [DisplayError](#c_pingsecuredisplayerror) | ◦ | · | · | · |
-| [GetTargetPingReceiver](#c_pingsecuregettargetpingreceiver) | ◦ | · | · | · |
-| [SendHitTestPing](#c_pingsecuresendhittestping) | ◦ | · | · | · |
-| [SendPlayerItemPing](#c_pingsecuresendplayeritemping) | ◦ | · | · | · |
-| [SendPlayerSpellCategoryPing](#c_pingsecuresendplayerspellcategoryping) | ◦ | · | · | · |
-| [SendPlayerSpellPing](#c_pingsecuresendplayerspellping) | ◦ | · | · | · |
-| [SendUnitPing](#c_pingsecuresendunitping) | ◦ | · | · | · |
-| [SetHitTestPingTarget](#c_pingsecuresethittestpingtarget) | ◦ | · | · | · |
-| [SetHitTestTargetAndSendPing](#c_pingsecuresethittesttargetandsendping) | ◦ | · | · | · |
-| [SetPendingPingOffScreenCallback](#c_pingsecuresetpendingpingoffscreencallback) | ◦ | · | · | · |
-| [SetPingCooldownStartedCallback](#c_pingsecuresetpingcooldownstartedcallback) | ◦ | · | · | · |
-| [SetPingPinFrameAddedCallback](#c_pingsecuresetpingpinframeaddedcallback) | ◦ | · | · | · |
-| [SetPingPinFrameRemovedCallback](#c_pingsecuresetpingpinframeremovedcallback) | ◦ | · | · | · |
-| [SetPingPinFrameScreenClampStateUpdatedCallback](#c_pingsecuresetpingpinframescreenclampstateupdatedcallback) | ◦ | · | · | · |
-| [SetPingRadialWheelCreatedCallback](#c_pingsecuresetpingradialwheelcreatedcallback) | ◦ | · | · | · |
-| [SetSendMacroPingCallback](#c_pingsecuresetsendmacropingcallback) | ◦ | · | · | · |
-| [SetTogglePingListenerCallback](#c_pingsecuresettogglepinglistenercallback) | ◦ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearHitTestPingInfo](#c_pingsecureclearhittestpinginfo) | ◦ | ◦ | · | · | · |
+| [CreateFrame](#c_pingsecurecreateframe) | ◦ | ◦ | · | · | · |
+| [DisplayError](#c_pingsecuredisplayerror) | ◦ | ◦ | · | · | · |
+| [GetTargetPingReceiver](#c_pingsecuregettargetpingreceiver) | ◦ | ◦ | · | · | · |
+| [SendHitTestPing](#c_pingsecuresendhittestping) | ◦ | ◦ | · | · | · |
+| [SendPlayerItemPing](#c_pingsecuresendplayeritemping) | ◦ | ◦ | · | · | · |
+| [SendPlayerSpellCategoryPing](#c_pingsecuresendplayerspellcategoryping) | ◦ | ◦ | · | · | · |
+| [SendPlayerSpellPing](#c_pingsecuresendplayerspellping) | ◦ | ◦ | · | · | · |
+| [SendUnitPing](#c_pingsecuresendunitping) | ◦ | ◦ | · | · | · |
+| [SetHitTestPingTarget](#c_pingsecuresethittestpingtarget) | ◦ | ◦ | · | · | · |
+| [SetHitTestTargetAndSendPing](#c_pingsecuresethittesttargetandsendping) | ◦ | ◦ | · | · | · |
+| [SetPendingPingOffScreenCallback](#c_pingsecuresetpendingpingoffscreencallback) | ◦ | ◦ | · | · | · |
+| [SetPingCooldownStartedCallback](#c_pingsecuresetpingcooldownstartedcallback) | ◦ | ◦ | · | · | · |
+| [SetPingPinFrameAddedCallback](#c_pingsecuresetpingpinframeaddedcallback) | ◦ | ◦ | · | · | · |
+| [SetPingPinFrameRemovedCallback](#c_pingsecuresetpingpinframeremovedcallback) | ◦ | ◦ | · | · | · |
+| [SetPingPinFrameScreenClampStateUpdatedCallback](#c_pingsecuresetpingpinframescreenclampstateupdatedcallback) | ◦ | ◦ | · | · | · |
+| [SetPingRadialWheelCreatedCallback](#c_pingsecuresetpingradialwheelcreatedcallback) | ◦ | ◦ | · | · | · |
+| [SetSendMacroPingCallback](#c_pingsecuresetsendmacropingcallback) | ◦ | ◦ | · | · | · |
+| [SetTogglePingListenerCallback](#c_pingsecuresettogglepinglistenercallback) | ◦ | ◦ | · | · | · |
 
 ### C_PingSecure.ClearHitTestPingInfo
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.ClearHitTestPingInfo()
@@ -43,7 +43,7 @@ Flags: `HasRestrictions`
 
 ### C_PingSecure.CreateFrame
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.CreateFrame()
@@ -53,7 +53,7 @@ Flags: `HasRestrictions`
 
 ### C_PingSecure.DisplayError
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.DisplayError(error)
@@ -67,7 +67,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.GetTargetPingReceiver
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 frame = C_PingSecure.GetTargetPingReceiver(mousePosX, mousePosY)
@@ -86,7 +86,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SendHitTestPing
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 result = C_PingSecure.SendHitTestPing(type?)
@@ -104,7 +104,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SendPlayerItemPing
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 result = C_PingSecure.SendPlayerItemPing(itemID)
@@ -122,7 +122,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SendPlayerSpellCategoryPing
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 result = C_PingSecure.SendPlayerSpellCategoryPing(spellCategoryID)
@@ -140,7 +140,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SendPlayerSpellPing
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 result = C_PingSecure.SendPlayerSpellPing(spellID)
@@ -158,7 +158,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SendUnitPing
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 result = C_PingSecure.SendUnitPing(target, type?, isPlayerResource?)
@@ -178,7 +178,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetHitTestPingTarget
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 state = C_PingSecure.SetHitTestPingTarget(mousePosX, mousePosY, forcePointPing?)
@@ -198,7 +198,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetHitTestTargetAndSendPing
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 result = C_PingSecure.SetHitTestTargetAndSendPing()
@@ -212,7 +212,7 @@ Flags: `HasRestrictions`
 
 ### C_PingSecure.SetPendingPingOffScreenCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetPendingPingOffScreenCallback(cb)
@@ -226,7 +226,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetPingCooldownStartedCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetPingCooldownStartedCallback(cb)
@@ -240,7 +240,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetPingPinFrameAddedCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetPingPinFrameAddedCallback(cb)
@@ -254,7 +254,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetPingPinFrameRemovedCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetPingPinFrameRemovedCallback(cb)
@@ -268,7 +268,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetPingPinFrameScreenClampStateUpdatedCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetPingPinFrameScreenClampStateUpdatedCallback(cb)
@@ -282,7 +282,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetPingRadialWheelCreatedCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetPingRadialWheelCreatedCallback(cb)
@@ -296,7 +296,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetSendMacroPingCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetSendMacroPingCallback(cb)
@@ -310,7 +310,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PingSecure.SetTogglePingListenerCallback
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_PingSecure.SetTogglePingListenerCallback(cb)
@@ -324,14 +324,14 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [UNIT_PING_PIN_ADDED](#unit_ping_pin_added) | ✓ | · | · | · |
-| [UNIT_PING_PIN_REMOVED](#unit_ping_pin_removed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [UNIT_PING_PIN_ADDED](#unit_ping_pin_added) | ✓ | ✓ | · | · | · |
+| [UNIT_PING_PIN_REMOVED](#unit_ping_pin_removed) | ✓ | ✓ | · | · | · |
 
 ### UNIT_PING_PIN_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -342,7 +342,7 @@ Flags: `SynchronousEvent`, `HasRestrictions`
 
 ### UNIT_PING_PIN_REMOVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -354,7 +354,7 @@ Flags: `SynchronousEvent`, `HasRestrictions`
 
 ### PendingPingOffScreenCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function()
@@ -362,7 +362,7 @@ function()
 
 ### PingActionCooldownUIInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -371,7 +371,7 @@ function()
 
 ### PingActionUIInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -383,7 +383,7 @@ function()
 
 ### PingCooldownStartedCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(info: PingCooldownInfo)
@@ -391,7 +391,7 @@ function(info: PingCooldownInfo)
 
 ### PingPinFrameAddedCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(region: ScriptRegion, uiTextureKit: textureKit, isWorldPoint: bool, actionInfo: PingActionUIInfo?)
@@ -399,7 +399,7 @@ function(region: ScriptRegion, uiTextureKit: textureKit, isWorldPoint: bool, act
 
 ### PingPinFrameRemovedCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(region: ScriptRegion)
@@ -407,7 +407,7 @@ function(region: ScriptRegion)
 
 ### PingPinFrameScreenClampStateUpdatedCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(region: ScriptRegion, state: bool)
@@ -415,7 +415,7 @@ function(region: ScriptRegion, state: bool)
 
 ### PingRadialWheelCreatedCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(region: ScriptRegion)
@@ -423,7 +423,7 @@ function(region: ScriptRegion)
 
 ### SendMacroPingCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(macroInfo: PingMacroInfo)
@@ -431,7 +431,7 @@ function(macroInfo: PingMacroInfo)
 
 ### SendPingResult
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -440,7 +440,7 @@ function(macroInfo: PingMacroInfo)
 
 ### TogglePingListenerCallback
 
-*CallbackType* · **Versions:** Retail `[R---]`
+*CallbackType* · **Versions:** Forever, Retail `[FR---]`
 
 ```lua
 function(down: bool)

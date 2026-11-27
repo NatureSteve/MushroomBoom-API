@@ -1,22 +1,22 @@
 # C_ZoneAbility
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ZoneAbility` (functions are called as `C_ZoneAbility.Name(...)`)
 - **Blizzard system name(s):** ZoneAbility
 - **Source file(s):** `ZoneAbilityDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveAbilities](#c_zoneabilitygetactiveabilities) | ✓ | · | · | · |
-| [GetZoneAbilityIcon](#c_zoneabilitygetzoneabilityicon) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveAbilities](#c_zoneabilitygetactiveabilities) | ✓ | ✓ | · | · | · |
+| [GetZoneAbilityIcon](#c_zoneabilitygetzoneabilityicon) | ✓ | ✓ | · | · | · |
 
 ### C_ZoneAbility.GetActiveAbilities
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 zoneAbilities = C_ZoneAbility.GetActiveAbilities()
@@ -28,7 +28,7 @@ zoneAbilities = C_ZoneAbility.GetActiveAbilities()
 
 ### C_ZoneAbility.GetZoneAbilityIcon
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 zoneAbilityIconID = C_ZoneAbility.GetZoneAbilityIcon(zoneAbilitySpellID)
@@ -48,7 +48,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ZoneAbilityInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** SecondsFormatterShared
 - **Source file(s):** `SecondsFormatterSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.SecondsFormatterAbbreviation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +25,7 @@ Lua: `Enum.SecondsFormatterAbbreviation`
 
 Lua: `Enum.SecondsFormatterInterval`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -38,7 +38,7 @@ Lua: `Enum.SecondsFormatterInterval`
 
 Lua: `Enum.SecondsFormatterIntervalWhitespace`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -50,7 +50,7 @@ Lua: `Enum.SecondsFormatterIntervalWhitespace`
 
 Lua: `Enum.SecondsFormatterRounding`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

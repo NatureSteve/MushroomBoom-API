@@ -1,22 +1,22 @@
 # C_ArdenwealdGardening
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ArdenwealdGardening` (functions are called as `C_ArdenwealdGardening.Name(...)`)
 - **Blizzard system name(s):** ArdenwealdGardening
 - **Source file(s):** `ArdenwealdGardeningDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetGardenData](#c_ardenwealdgardeninggetgardendata) | ✓ | · | · | · |
-| [IsGardenAccessible](#c_ardenwealdgardeningisgardenaccessible) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetGardenData](#c_ardenwealdgardeninggetgardendata) | ✓ | ✓ | · | · | · |
+| [IsGardenAccessible](#c_ardenwealdgardeningisgardenaccessible) | ✓ | ✓ | · | · | · |
 
 ### C_ArdenwealdGardening.GetGardenData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 data = C_ArdenwealdGardening.GetGardenData()
@@ -28,7 +28,7 @@ data = C_ArdenwealdGardening.GetGardenData()
 
 ### C_ArdenwealdGardening.IsGardenAccessible
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 accessible = C_ArdenwealdGardening.IsGardenAccessible()
@@ -42,7 +42,7 @@ accessible = C_ArdenwealdGardening.IsGardenAccessible()
 
 ### ArdenwealdGardenData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** LuaTableUtil
 - **Source file(s):** `LuaTableUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FindIndexedMismatch](#c_tableutilfindindexedmismatch) | · | ✓ | ✓ | ✓ |
-| [count](#c_tableutilcount) | · | ◦ | ◦ | ◦ |
-| [create](#c_tableutilcreate) | · | ◦ | ◦ | ◦ |
-| [freeze](#c_tableutilfreeze) | · | ◦ | ◦ | ◦ |
-| [isfrozen](#c_tableutilisfrozen) | · | ◦ | ◦ | ◦ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FindIndexedMismatch](#c_tableutilfindindexedmismatch) | · | · | ✓ | ✓ | ✓ |
+| [count](#c_tableutilcount) | · | · | ◦ | ◦ | ◦ |
+| [create](#c_tableutilcreate) | · | · | ◦ | ◦ | ◦ |
+| [freeze](#c_tableutilfreeze) | · | · | ◦ | ◦ | ◦ |
+| [isfrozen](#c_tableutilisfrozen) | · | · | ◦ | ◦ | ◦ |
 
 ### C_TableUtil.FindIndexedMismatch
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 index = C_TableUtil.FindIndexedMismatch(t1, t2)
@@ -38,7 +38,7 @@ index = C_TableUtil.FindIndexedMismatch(t1, t2)
 
 ### C_TableUtil.count
 
-**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[-etm]`
+**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[--etm]`
 
 ```lua
 numTableNodes, numArrayNodes, maxArrayIndex = C_TableUtil.count(table)
@@ -58,7 +58,7 @@ Flags: `MayReturnNothing`, `Namespace=table`
 
 ### C_TableUtil.create
 
-**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[-etm]`
+**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[--etm]`
 
 ```lua
 table = C_TableUtil.create(arraySizeHint, nodeSizeHint)
@@ -77,7 +77,7 @@ Flags: `Namespace=table`
 
 ### C_TableUtil.freeze
 
-**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[-etm]`
+**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[--etm]`
 
 ```lua
 C_TableUtil.freeze(table)
@@ -93,7 +93,7 @@ Flags: `Namespace=table`
 
 ### C_TableUtil.isfrozen
 
-**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[-etm]`
+**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[--etm]`
 
 ```lua
 frozen = C_TableUtil.isfrozen(table)

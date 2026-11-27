@@ -5,62 +5,62 @@
 - **Blizzard system name(s):** HousingCatalogSearcherAPI
 - **Source file(s):** `HousingCatalogSearcherAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllSearchItems](#objgetallsearchitems) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogSearchResults](#objgetcatalogsearchresults) | ✓ | ✓ | ✓ | ✓ |
-| [GetEditorModeContext](#objgeteditormodecontext) | ✓ | ✓ | ✓ | ✓ |
-| [GetFilterTagStatus](#objgetfiltertagstatus) | ✓ | ✓ | ✓ | ✓ |
-| [GetFilteredCategoryID](#objgetfilteredcategoryid) | ✓ | ✓ | ✓ | ✓ |
-| [GetFilteredSubcategoryID](#objgetfilteredsubcategoryid) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumSearchItems](#objgetnumsearchitems) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchCount](#objgetsearchcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchText](#objgetsearchtext) | ✓ | ✓ | ✓ | ✓ |
-| [GetSortType](#objgetsorttype) | ✓ | ✓ | ✓ | ✓ |
-| [IsAllowedIndoorsActive](#objisallowedindoorsactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsAllowedOutdoorsActive](#objisallowedoutdoorsactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsBaseVariantOnlyActive](#objisbasevariantonlyactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsCollectedActive](#objiscollectedactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsCustomizableOnlyActive](#objiscustomizableonlyactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsFirstAcquisitionBonusOnlyActive](#objisfirstacquisitionbonusonlyactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsSearchInProgress](#objissearchinprogress) | ✓ | ✓ | ✓ | ✓ |
-| [IsStoredOnlyActive](#objisstoredonlyactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsUncollectedActive](#objisuncollectedactive) | ✓ | ✓ | ✓ | ✓ |
-| [RunSearch](#objrunsearch) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllInFilterTagGroup](#objsetallinfiltertaggroup) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllowedIndoors](#objsetallowedindoors) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllowedOutdoors](#objsetallowedoutdoors) | ✓ | ✓ | ✓ | ✓ |
-| [SetAutoUpdateOnParamChanges](#objsetautoupdateonparamchanges) | ✓ | ✓ | ✓ | ✓ |
-| [SetBaseVariantOnly](#objsetbasevariantonly) | ✓ | ✓ | ✓ | ✓ |
-| [SetCollected](#objsetcollected) | ✓ | ✓ | ✓ | ✓ |
-| [SetCustomizableOnly](#objsetcustomizableonly) | ✓ | ✓ | ✓ | ✓ |
-| [SetEditorModeContext](#objseteditormodecontext) | ✓ | ✓ | ✓ | ✓ |
-| [SetFilterTagStatus](#objsetfiltertagstatus) | ✓ | ✓ | ✓ | ✓ |
-| [SetFilteredCategoryID](#objsetfilteredcategoryid) | ✓ | ✓ | ✓ | ✓ |
-| [SetFilteredSubcategoryID](#objsetfilteredsubcategoryid) | ✓ | ✓ | ✓ | ✓ |
-| [SetFirstAcquisitionBonusOnly](#objsetfirstacquisitionbonusonly) | ✓ | ✓ | ✓ | ✓ |
-| [SetResultsUpdatedCallback](#objsetresultsupdatedcallback) | ✓ | ✓ | ✓ | ✓ |
-| [SetSearchText](#objsetsearchtext) | ✓ | ✓ | ✓ | ✓ |
-| [SetSortType](#objsetsorttype) | ✓ | ✓ | ✓ | ✓ |
-| [SetStoredOnly](#objsetstoredonly) | ✓ | ✓ | ✓ | ✓ |
-| [SetUncollected](#objsetuncollected) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleAllowedIndoors](#objtoggleallowedindoors) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleAllowedOutdoors](#objtoggleallowedoutdoors) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleBaseVariantOnly](#objtogglebasevariantonly) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleCollected](#objtogglecollected) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleCustomizableOnly](#objtogglecustomizableonly) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleFilterTag](#objtogglefiltertag) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleFirstAcquisitionBonusOnly](#objtogglefirstacquisitionbonusonly) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleStoredOnly](#objtogglestoredonly) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleUncollected](#objtoggleuncollected) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllSearchItems](#objgetallsearchitems) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogSearchResults](#objgetcatalogsearchresults) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEditorModeContext](#objgeteditormodecontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFilterTagStatus](#objgetfiltertagstatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFilteredCategoryID](#objgetfilteredcategoryid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFilteredSubcategoryID](#objgetfilteredsubcategoryid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumSearchItems](#objgetnumsearchitems) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchCount](#objgetsearchcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchText](#objgetsearchtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSortType](#objgetsorttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAllowedIndoorsActive](#objisallowedindoorsactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAllowedOutdoorsActive](#objisallowedoutdoorsactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBaseVariantOnlyActive](#objisbasevariantonlyactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCollectedActive](#objiscollectedactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCustomizableOnlyActive](#objiscustomizableonlyactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFirstAcquisitionBonusOnlyActive](#objisfirstacquisitionbonusonlyactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSearchInProgress](#objissearchinprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsStoredOnlyActive](#objisstoredonlyactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUncollectedActive](#objisuncollectedactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RunSearch](#objrunsearch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllInFilterTagGroup](#objsetallinfiltertaggroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllowedIndoors](#objsetallowedindoors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllowedOutdoors](#objsetallowedoutdoors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAutoUpdateOnParamChanges](#objsetautoupdateonparamchanges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBaseVariantOnly](#objsetbasevariantonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCollected](#objsetcollected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCustomizableOnly](#objsetcustomizableonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEditorModeContext](#objseteditormodecontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFilterTagStatus](#objsetfiltertagstatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFilteredCategoryID](#objsetfilteredcategoryid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFilteredSubcategoryID](#objsetfilteredsubcategoryid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFirstAcquisitionBonusOnly](#objsetfirstacquisitionbonusonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetResultsUpdatedCallback](#objsetresultsupdatedcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSearchText](#objsetsearchtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSortType](#objsetsorttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStoredOnly](#objsetstoredonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUncollected](#objsetuncollected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleAllowedIndoors](#objtoggleallowedindoors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleAllowedOutdoors](#objtoggleallowedoutdoors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleBaseVariantOnly](#objtogglebasevariantonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleCollected](#objtogglecollected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleCustomizableOnly](#objtogglecustomizableonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleFilterTag](#objtogglefiltertag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleFirstAcquisitionBonusOnly](#objtogglefirstacquisitionbonusonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleStoredOnly](#objtogglestoredonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleUncollected](#objtoggleuncollected) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetAllSearchItems
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 matchingEntryVariantIDs = obj:GetAllSearchItems()
@@ -74,7 +74,7 @@ matchingEntryVariantIDs = obj:GetAllSearchItems()
 
 ### GetCatalogSearchResults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 matchingEntryVariantIDs = obj:GetCatalogSearchResults()
@@ -88,7 +88,7 @@ matchingEntryVariantIDs = obj:GetCatalogSearchResults()
 
 ### GetEditorModeContext
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 editorModeContext = obj:GetEditorModeContext()
@@ -100,7 +100,7 @@ editorModeContext = obj:GetEditorModeContext()
 
 ### GetFilterTagStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active = obj:GetFilterTagStatus(groupID, tagID)
@@ -119,7 +119,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetFilteredCategoryID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryID = obj:GetFilteredCategoryID()
@@ -131,7 +131,7 @@ categoryID = obj:GetFilteredCategoryID()
 
 ### GetFilteredSubcategoryID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 subcategoryID = obj:GetFilteredSubcategoryID()
@@ -143,7 +143,7 @@ subcategoryID = obj:GetFilteredSubcategoryID()
 
 ### GetNumSearchItems
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numSearchItems = obj:GetNumSearchItems()
@@ -157,7 +157,7 @@ numSearchItems = obj:GetNumSearchItems()
 
 ### GetSearchCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 searchCount = obj:GetSearchCount()
@@ -171,7 +171,7 @@ searchCount = obj:GetSearchCount()
 
 ### GetSearchText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 searchText = obj:GetSearchText()
@@ -183,7 +183,7 @@ searchText = obj:GetSearchText()
 
 ### GetSortType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sortType = obj:GetSortType()
@@ -195,7 +195,7 @@ sortType = obj:GetSortType()
 
 ### IsAllowedIndoorsActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsAllowedIndoorsActive()
@@ -207,7 +207,7 @@ isActive = obj:IsAllowedIndoorsActive()
 
 ### IsAllowedOutdoorsActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsAllowedOutdoorsActive()
@@ -219,7 +219,7 @@ isActive = obj:IsAllowedOutdoorsActive()
 
 ### IsBaseVariantOnlyActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsBaseVariantOnlyActive()
@@ -231,7 +231,7 @@ isActive = obj:IsBaseVariantOnlyActive()
 
 ### IsCollectedActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsCollectedActive()
@@ -243,7 +243,7 @@ isActive = obj:IsCollectedActive()
 
 ### IsCustomizableOnlyActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsCustomizableOnlyActive()
@@ -255,7 +255,7 @@ isActive = obj:IsCustomizableOnlyActive()
 
 ### IsFirstAcquisitionBonusOnlyActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsFirstAcquisitionBonusOnlyActive()
@@ -267,7 +267,7 @@ isActive = obj:IsFirstAcquisitionBonusOnlyActive()
 
 ### IsSearchInProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSearchInProgress = obj:IsSearchInProgress()
@@ -279,7 +279,7 @@ isSearchInProgress = obj:IsSearchInProgress()
 
 ### IsStoredOnlyActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsStoredOnlyActive()
@@ -291,7 +291,7 @@ isActive = obj:IsStoredOnlyActive()
 
 ### IsUncollectedActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsUncollectedActive()
@@ -303,7 +303,7 @@ isActive = obj:IsUncollectedActive()
 
 ### RunSearch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RunSearch()
@@ -313,7 +313,7 @@ obj:RunSearch()
 
 ### SetAllInFilterTagGroup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAllInFilterTagGroup(groupID, active)
@@ -330,7 +330,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAllowedIndoors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAllowedIndoors(isActive)
@@ -346,7 +346,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAllowedOutdoors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAllowedOutdoors(isActive)
@@ -362,7 +362,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAutoUpdateOnParamChanges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAutoUpdateOnParamChanges(autoUpdateActive)
@@ -378,7 +378,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBaseVariantOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBaseVariantOnly(isActive)
@@ -394,7 +394,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCollected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCollected(isActive)
@@ -410,7 +410,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCustomizableOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCustomizableOnly(isActive)
@@ -426,7 +426,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetEditorModeContext
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEditorModeContext(editorModeContext?)
@@ -442,7 +442,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFilterTagStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFilterTagStatus(groupID, tagID, active)
@@ -460,7 +460,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFilteredCategoryID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFilteredCategoryID(categoryID?)
@@ -476,7 +476,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFilteredSubcategoryID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFilteredSubcategoryID(subcategoryID?)
@@ -492,7 +492,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFirstAcquisitionBonusOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFirstAcquisitionBonusOnly(isActive)
@@ -508,7 +508,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetResultsUpdatedCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetResultsUpdatedCallback(callback)
@@ -522,7 +522,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSearchText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSearchText(searchText?)
@@ -538,7 +538,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSortType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSortType(sortType)
@@ -552,7 +552,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStoredOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStoredOnly(isActive)
@@ -568,7 +568,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUncollected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUncollected(isActive)
@@ -584,7 +584,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ToggleAllowedIndoors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleAllowedIndoors()
@@ -592,7 +592,7 @@ obj:ToggleAllowedIndoors()
 
 ### ToggleAllowedOutdoors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleAllowedOutdoors()
@@ -600,7 +600,7 @@ obj:ToggleAllowedOutdoors()
 
 ### ToggleBaseVariantOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleBaseVariantOnly()
@@ -608,7 +608,7 @@ obj:ToggleBaseVariantOnly()
 
 ### ToggleCollected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleCollected()
@@ -616,7 +616,7 @@ obj:ToggleCollected()
 
 ### ToggleCustomizableOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleCustomizableOnly()
@@ -624,7 +624,7 @@ obj:ToggleCustomizableOnly()
 
 ### ToggleFilterTag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleFilterTag(groupID, tagID)
@@ -639,7 +639,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ToggleFirstAcquisitionBonusOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleFirstAcquisitionBonusOnly()
@@ -647,7 +647,7 @@ obj:ToggleFirstAcquisitionBonusOnly()
 
 ### ToggleStoredOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleStoredOnly()
@@ -655,7 +655,7 @@ obj:ToggleStoredOnly()
 
 ### ToggleUncollected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleUncollected()
@@ -665,7 +665,7 @@ obj:ToggleUncollected()
 
 ### HousingCatalogSearchResultsUpdatedCallback
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function()

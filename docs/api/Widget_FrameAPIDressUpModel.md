@@ -5,38 +5,38 @@
 - **Blizzard system name(s):** FrameAPIDressUpModel
 - **Source file(s):** `FrameAPIDressUpModelDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Dress](#objdress) | ✓ | ✓ | ✓ | ✓ |
-| [GetAutoDress](#objgetautodress) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemModifiedAppearanceID](#objgetitemmodifiedappearanceid) | · | ✓ | ✓ | ✓ |
-| [GetItemTransmogInfo](#objgetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemTransmogInfoList](#objgetitemtransmoginfolist) | ✓ | ✓ | ✓ | ✓ |
-| [GetObeyHideInTransmogFlag](#objgetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ |
-| [GetSheathed](#objgetsheathed) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellItemEnchantmentID](#objgetspellitemenchantmentid) | · | ✓ | ✓ | ✓ |
-| [GetUseTransmogChoices](#objgetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ |
-| [GetUseTransmogSkin](#objgetusetransmogskin) | ✓ | ✓ | ✓ | ✓ |
-| [IsGeoReady](#objisgeoready) | ✓ | ✓ | ✓ | ✓ |
-| [IsSlotAllowed](#objisslotallowed) | ✓ | ✓ | ✓ | ✓ |
-| [IsSlotVisible](#objisslotvisible) | ✓ | ✓ | ✓ | ✓ |
-| [SetAutoDress](#objsetautodress) | ✓ | ✓ | ✓ | ✓ |
-| [SetItemTransmogInfo](#objsetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [SetObeyHideInTransmogFlag](#objsetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ |
-| [SetSheathed](#objsetsheathed) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseTransmogChoices](#objsetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseTransmogSkin](#objsetusetransmogskin) | ✓ | ✓ | ✓ | ✓ |
-| [TryOn](#objtryon) | ✓ | ✓ | ✓ | ✓ |
-| [Undress](#objundress) | ✓ | ✓ | ✓ | ✓ |
-| [UndressSlot](#objundressslot) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Dress](#objdress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAutoDress](#objgetautodress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemModifiedAppearanceID](#objgetitemmodifiedappearanceid) | · | · | ✓ | ✓ | ✓ |
+| [GetItemTransmogInfo](#objgetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemTransmogInfoList](#objgetitemtransmoginfolist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetObeyHideInTransmogFlag](#objgetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSheathed](#objgetsheathed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellItemEnchantmentID](#objgetspellitemenchantmentid) | · | · | ✓ | ✓ | ✓ |
+| [GetUseTransmogChoices](#objgetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUseTransmogSkin](#objgetusetransmogskin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGeoReady](#objisgeoready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSlotAllowed](#objisslotallowed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSlotVisible](#objisslotvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAutoDress](#objsetautodress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetItemTransmogInfo](#objsetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetObeyHideInTransmogFlag](#objsetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSheathed](#objsetsheathed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseTransmogChoices](#objsetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseTransmogSkin](#objsetusetransmogskin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TryOn](#objtryon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Undress](#objundress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UndressSlot](#objundressslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### Dress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Dress()
@@ -44,7 +44,7 @@ obj:Dress()
 
 ### GetAutoDress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:GetAutoDress()
@@ -56,7 +56,7 @@ enabled = obj:GetAutoDress()
 
 ### GetItemModifiedAppearanceID
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 itemModAppearanceID = obj:GetItemModifiedAppearanceID(invSlot)
@@ -72,7 +72,7 @@ itemModAppearanceID = obj:GetItemModifiedAppearanceID(invSlot)
 
 ### GetItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemTransmogInfo = obj:GetItemTransmogInfo(inventorySlot)
@@ -90,7 +90,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetItemTransmogInfoList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 infoList = obj:GetItemTransmogInfoList()
@@ -102,7 +102,7 @@ infoList = obj:GetItemTransmogInfoList()
 
 ### GetObeyHideInTransmogFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:GetObeyHideInTransmogFlag()
@@ -114,7 +114,7 @@ enabled = obj:GetObeyHideInTransmogFlag()
 
 ### GetSheathed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sheathed = obj:GetSheathed()
@@ -126,7 +126,7 @@ sheathed = obj:GetSheathed()
 
 ### GetSpellItemEnchantmentID
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 spellItemEnchantID = obj:GetSpellItemEnchantmentID(invSlot)
@@ -142,7 +142,7 @@ spellItemEnchantID = obj:GetSpellItemEnchantmentID(invSlot)
 
 ### GetUseTransmogChoices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:GetUseTransmogChoices()
@@ -154,7 +154,7 @@ enabled = obj:GetUseTransmogChoices()
 
 ### GetUseTransmogSkin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:GetUseTransmogSkin()
@@ -166,7 +166,7 @@ enabled = obj:GetUseTransmogSkin()
 
 ### IsGeoReady
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ready = obj:IsGeoReady()
@@ -178,9 +178,9 @@ ready = obj:IsGeoReady()
 
 ### IsSlotAllowed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 allowed = obj:IsSlotAllowed(slot)
@@ -212,9 +212,9 @@ allowed = obj:IsSlotAllowed(inventorySlots)
 
 ### IsSlotVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 visible = obj:IsSlotVisible(slot)
@@ -246,7 +246,7 @@ visible = obj:IsSlotVisible(inventorySlots)
 
 ### SetAutoDress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAutoDress(enabled)
@@ -260,7 +260,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:SetItemTransmogInfo(itemTransmogInfo, inventorySlot?, ignoreChildItems)
@@ -280,7 +280,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetObeyHideInTransmogFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetObeyHideInTransmogFlag(enabled)
@@ -294,9 +294,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSheathed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetSheathed(sheathed, hideWeapons)
@@ -321,7 +321,7 @@ obj:SetSheathed(sheathed)
 
 ### SetUseTransmogChoices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseTransmogChoices(enabled)
@@ -335,7 +335,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseTransmogSkin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseTransmogSkin(enabled)
@@ -349,9 +349,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TryOn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 result = obj:TryOn(linkOrItemModifiedAppearanceID, handSlotName?, spellEnchantID?)
@@ -383,7 +383,7 @@ obj:TryOn(linkOrItemModifiedAppearanceID, handSlotName?, spellEnchantID?)
 
 ### Undress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Undress()
@@ -391,7 +391,7 @@ obj:Undress()
 
 ### UndressSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UndressSlot(inventorySlot)

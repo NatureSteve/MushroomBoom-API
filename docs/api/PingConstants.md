@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** PingConstants
 - **Source file(s):** `PingConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.PingMode`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -24,7 +24,7 @@ Lua: `Enum.PingMode`
 
 Lua: `Enum.PingResult`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -42,7 +42,7 @@ Lua: `Enum.PingResult`
 
 Lua: `Enum.PingSetTargetState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -54,9 +54,9 @@ Lua: `Enum.PingSetTargetState`
 
 Lua: `Enum.PingSubjectType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -86,7 +86,7 @@ Lua: `Enum.PingSubjectType`
 
 Lua: `Enum.PingTargetOption`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -98,7 +98,7 @@ Lua: `Enum.PingTargetOption`
 
 Lua: `Enum.PingTargetType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -110,7 +110,7 @@ Lua: `Enum.PingTargetType`
 
 Lua: `Enum.PingTypeFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

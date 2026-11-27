@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** CharacterSelectionConstants
 - **Source file(s):** `CharacterSelectionConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.WarbandEventState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -30,7 +30,7 @@ Lua: `Enum.WarbandEventState`
 
 Lua: `Enum.WarbandGroupFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -41,7 +41,7 @@ Lua: `Enum.WarbandGroupFlags`
 
 Lua: `Enum.WarbandPlacementDisplayInfoType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -53,7 +53,7 @@ Lua: `Enum.WarbandPlacementDisplayInfoType`
 
 Lua: `Enum.WarbandSceneAnimationEvent`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -72,7 +72,7 @@ Lua: `Enum.WarbandSceneAnimationEvent`
 
 Lua: `Enum.WarbandSceneAnimationSheatheState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -84,7 +84,7 @@ Lua: `Enum.WarbandSceneAnimationSheatheState`
 
 Lua: `Enum.WarbandSceneAnimationStandState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -102,7 +102,7 @@ Lua: `Enum.WarbandSceneAnimationStandState`
 
 Lua: `Enum.WarbandSceneAnimationStandStateFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -120,7 +120,7 @@ Lua: `Enum.WarbandSceneAnimationStandStateFlags`
 
 Lua: `Enum.WarbandScenePlacementType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

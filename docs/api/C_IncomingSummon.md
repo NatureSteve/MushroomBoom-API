@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** IncomingSummon
 - **Source file(s):** `IncomingSummonDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HasIncomingSummon](#c_incomingsummonhasincomingsummon) | ✓ | ✓ | ✓ | ✓ |
-| [IncomingSummonStatus](#c_incomingsummonincomingsummonstatus) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HasIncomingSummon](#c_incomingsummonhasincomingsummon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IncomingSummonStatus](#c_incomingsummonincomingsummonstatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_IncomingSummon.HasIncomingSummon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 summon = C_IncomingSummon.HasIncomingSummon(unit)
@@ -34,7 +34,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_IncomingSummon.IncomingSummonStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 status = C_IncomingSummon.IncomingSummonStatus(unit)
@@ -56,7 +56,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 Lua: `Enum.SummonStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

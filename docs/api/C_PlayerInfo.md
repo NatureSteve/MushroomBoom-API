@@ -5,56 +5,57 @@
 - **Blizzard system name(s):** PlayerInfo, PlayerLocationInfo
 - **Source file(s):** `PlayerInfoDocumentation.lua`, `PlayerLocationDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanPlayerEnterChromieTime](#c_playerinfocanplayerenterchromietime) | ✓ | · | · | · |
-| [CanPlayerUseAreaLoot](#c_playerinfocanplayerusearealoot) | ✓ | · | · | · |
-| [CanPlayerUseMountEquipment](#c_playerinfocanplayerusemountequipment) | ✓ | · | · | · |
-| [CanUseItem](#c_playerinfocanuseitem) | ✓ | ✓ | ✓ | ✓ |
-| [GUIDIsPlayer](#c_playerinfoguidisplayer) | ✓ | ✓ | ✓ | ✓ |
-| [GetAlternateFormInfo](#c_playerinfogetalternateforminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetClass](#c_playerinfogetclass) | ✓ | ✓ | ✓ | ✓ |
-| [GetContentDifficultyCreatureForPlayer](#c_playerinfogetcontentdifficultycreatureforplayer) | ✓ | · | · | · |
-| [GetContentDifficultyQuestForPlayer](#c_playerinfogetcontentdifficultyquestforplayer) | ✓ | · | · | · |
-| [GetDisplayID](#c_playerinfogetdisplayid) | ✓ | ✓ | ✓ | ✓ |
-| [GetGlidingInfo](#c_playerinfogetglidinginfo) | ✓ | · | · | · |
-| [GetInstancesUnlockedAtLevel](#c_playerinfogetinstancesunlockedatlevel) | ✓ | · | · | · |
-| [GetName](#c_playerinfogetname) | ✓ | ✓ | ✓ | ✓ |
-| [GetNativeDisplayID](#c_playerinfogetnativedisplayid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPetStableCreatureDisplayInfoID](#c_playerinfogetpetstablecreaturedisplayinfoid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerCharacterData](#c_playerinfogetplayercharacterdata) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerMythicPlusRatingSummary](#c_playerinfogetplayermythicplusratingsummary) | ✓ | · | · | · |
-| [GetRace](#c_playerinfogetrace) | ✓ | ✓ | ✓ | ✓ |
-| [GetSex](#c_playerinfogetsex) | ✓ | ✓ | ✓ | ✓ |
-| [HasAccountInventoryLock](#c_playerinfohasaccountinventorylock) | ✓ | · | · | · |
-| [HasVisibleInvSlot](#c_playerinfohasvisibleinvslot) | ✓ | ✓ | ✓ | ✓ |
-| [IsAccountBankEnabled](#c_playerinfoisaccountbankenabled) | ✓ | · | · | · |
-| [IsCharacterBankEnabled](#c_playerinfoischaracterbankenabled) | ✓ | · | · | · |
-| [IsConnected](#c_playerinfoisconnected) | ✓ | ✓ | ✓ | ✓ |
-| [IsDisplayRaceNative](#c_playerinfoisdisplayracenative) | ✓ | ✓ | ✓ | ✓ |
-| [IsExpansionLandingPageUnlockedForPlayer](#c_playerinfoisexpansionlandingpageunlockedforplayer) | ✓ | · | · | · |
-| [IsMirrorImage](#c_playerinfoismirrorimage) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerEligibleForNPE](#c_playerinfoisplayereligiblefornpe) | ✓ | · | · | · |
-| [IsPlayerEligibleForNPEv2](#c_playerinfoisplayereligiblefornpev2) | ✓ | · | · | · |
-| [IsPlayerInChromieTime](#c_playerinfoisplayerinchromietime) | ✓ | · | · | · |
-| [IsPlayerInRPE](#c_playerinfoisplayerinrpe) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerInTimerunningHeroicWorldTier](#c_playerinfoisplayerintimerunningheroicworldtier) | ✓ | · | · | · |
-| [IsPlayerNPERestricted](#c_playerinfoisplayernperestricted) | ✓ | ✓ | ✓ | ✓ |
-| [IsReturningCharacter](#c_playerinfoisreturningcharacter) | ✓ | · | · | · |
-| [IsSelfFoundActive](#c_playerinfoisselffoundactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsTradingPostAvailable](#c_playerinfoistradingpostavailable) | ✓ | · | · | · |
-| [IsTravelersLogAvailable](#c_playerinfoistravelerslogavailable) | ✓ | · | · | · |
-| [IsTutorialsTabAvailable](#c_playerinfoistutorialstabavailable) | ✓ | · | · | · |
-| [IsXPUserDisabled](#c_playerinfoisxpuserdisabled) | · | ✓ | ✓ | ✓ |
-| [UnitIsSameServer](#c_playerinfounitissameserver) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanPlayerEnterChromieTime](#c_playerinfocanplayerenterchromietime) | ✓ | ✓ | · | · | · |
+| [CanPlayerUseAreaLoot](#c_playerinfocanplayerusearealoot) | ✓ | ✓ | · | · | · |
+| [CanPlayerUseMountEquipment](#c_playerinfocanplayerusemountequipment) | ✓ | ✓ | · | · | · |
+| [CanUseItem](#c_playerinfocanuseitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GUIDIsPlayer](#c_playerinfoguidisplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAlternateFormInfo](#c_playerinfogetalternateforminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClass](#c_playerinfogetclass) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContentDifficultyCreatureForPlayer](#c_playerinfogetcontentdifficultycreatureforplayer) | ✓ | ✓ | · | · | · |
+| [GetContentDifficultyQuestForPlayer](#c_playerinfogetcontentdifficultyquestforplayer) | ✓ | ✓ | · | · | · |
+| [GetDisplayID](#c_playerinfogetdisplayid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGlidingInfo](#c_playerinfogetglidinginfo) | ✓ | ✓ | · | · | · |
+| [GetInstancesUnlockedAtLevel](#c_playerinfogetinstancesunlockedatlevel) | ✓ | ✓ | · | · | · |
+| [GetName](#c_playerinfogetname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNativeDisplayID](#c_playerinfogetnativedisplayid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPetStableCreatureDisplayInfoID](#c_playerinfogetpetstablecreaturedisplayinfoid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerCharacterData](#c_playerinfogetplayercharacterdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerMythicPlusRatingSummary](#c_playerinfogetplayermythicplusratingsummary) | ✓ | ✓ | · | · | · |
+| [GetRace](#c_playerinfogetrace) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSex](#c_playerinfogetsex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAccountInventoryLock](#c_playerinfohasaccountinventorylock) | ✓ | ✓ | · | · | · |
+| [HasVisibleInvSlot](#c_playerinfohasvisibleinvslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAccountBankEnabled](#c_playerinfoisaccountbankenabled) | ✓ | ✓ | · | · | · |
+| [IsCharacterBankEnabled](#c_playerinfoischaracterbankenabled) | ✓ | ✓ | · | · | · |
+| [IsConnected](#c_playerinfoisconnected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDisplayRaceNative](#c_playerinfoisdisplayracenative) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsExpansionLandingPageUnlockedForPlayer](#c_playerinfoisexpansionlandingpageunlockedforplayer) | ✓ | ✓ | · | · | · |
+| [IsMirrorImage](#c_playerinfoismirrorimage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerEligibleForNPE](#c_playerinfoisplayereligiblefornpe) | ✓ | ✓ | · | · | · |
+| [IsPlayerEligibleForNPEv2](#c_playerinfoisplayereligiblefornpev2) | ✓ | ✓ | · | · | · |
+| [IsPlayerInChromieTime](#c_playerinfoisplayerinchromietime) | ✓ | ✓ | · | · | · |
+| [IsPlayerInRPE](#c_playerinfoisplayerinrpe) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerInTimerunningHeroicWorldTier](#c_playerinfoisplayerintimerunningheroicworldtier) | ✓ | ✓ | · | · | · |
+| [IsPlayerNPERestricted](#c_playerinfoisplayernperestricted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsReturningCharacter](#c_playerinfoisreturningcharacter) | ✓ | ✓ | · | · | · |
+| [IsSelfFoundActive](#c_playerinfoisselffoundactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTradingPostAvailable](#c_playerinfoistradingpostavailable) | ✓ | ✓ | · | · | · |
+| [IsTravelersLogAvailable](#c_playerinfoistravelerslogavailable) | ✓ | ✓ | · | · | · |
+| [IsTutorialsTabAvailable](#c_playerinfoistutorialstabavailable) | ✓ | ✓ | · | · | · |
+| [IsXPUserDisabled](#c_playerinfoisxpuserdisabled) | · | · | ✓ | ✓ | ✓ |
+| [ShouldDisplaySurname](#c_playerinfoshoulddisplaysurname) | ✓ | · | · | · | · |
+| [UnitIsSameServer](#c_playerinfounitissameserver) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_PlayerInfo.CanPlayerEnterChromieTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canEnter = C_PlayerInfo.CanPlayerEnterChromieTime()
@@ -66,7 +67,7 @@ canEnter = C_PlayerInfo.CanPlayerEnterChromieTime()
 
 ### C_PlayerInfo.CanPlayerUseAreaLoot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUseAreaLoot = C_PlayerInfo.CanPlayerUseAreaLoot()
@@ -78,7 +79,7 @@ canUseAreaLoot = C_PlayerInfo.CanPlayerUseAreaLoot()
 
 ### C_PlayerInfo.CanPlayerUseMountEquipment
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUseMountEquipment, failureReason = C_PlayerInfo.CanPlayerUseMountEquipment()
@@ -91,7 +92,7 @@ canUseMountEquipment, failureReason = C_PlayerInfo.CanPlayerUseMountEquipment()
 
 ### C_PlayerInfo.CanUseItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUseable = C_PlayerInfo.CanUseItem(itemID)
@@ -109,7 +110,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GUIDIsPlayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPlayer = C_PlayerInfo.GUIDIsPlayer(guid)
@@ -127,7 +128,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetAlternateFormInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAlternateForm, inAlternateForm = C_PlayerInfo.GetAlternateFormInfo()
@@ -140,7 +141,7 @@ hasAlternateForm, inAlternateForm = C_PlayerInfo.GetAlternateFormInfo()
 
 ### C_PlayerInfo.GetClass
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 className, classFilename, classID = C_PlayerInfo.GetClass(playerLocation)
@@ -160,7 +161,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetContentDifficultyCreatureForPlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 difficulty = C_PlayerInfo.GetContentDifficultyCreatureForPlayer(unitToken)
@@ -178,7 +179,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetContentDifficultyQuestForPlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 difficulty = C_PlayerInfo.GetContentDifficultyQuestForPlayer(questID)
@@ -196,7 +197,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetDisplayID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displayID = C_PlayerInfo.GetDisplayID()
@@ -208,7 +209,7 @@ displayID = C_PlayerInfo.GetDisplayID()
 
 ### C_PlayerInfo.GetGlidingInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isGliding, canGlide, forwardSpeed = C_PlayerInfo.GetGlidingInfo()
@@ -222,7 +223,7 @@ isGliding, canGlide, forwardSpeed = C_PlayerInfo.GetGlidingInfo()
 
 ### C_PlayerInfo.GetInstancesUnlockedAtLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 dungeonID = C_PlayerInfo.GetInstancesUnlockedAtLevel(level, isRaid)
@@ -241,7 +242,25 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+name = C_PlayerInfo.GetName(playerLocation)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `playerLocation` | `PlayerLocation (PlayerLocationMixin)` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `name` | `string` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 name = C_PlayerInfo.GetName(playerLocation)
@@ -259,7 +278,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetNativeDisplayID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 nativeDisplayID = C_PlayerInfo.GetNativeDisplayID()
@@ -271,7 +290,7 @@ nativeDisplayID = C_PlayerInfo.GetNativeDisplayID()
 
 ### C_PlayerInfo.GetPetStableCreatureDisplayInfoID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureDisplayInfoID = C_PlayerInfo.GetPetStableCreatureDisplayInfoID(index)
@@ -289,7 +308,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetPlayerCharacterData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 characterData = C_PlayerInfo.GetPlayerCharacterData()
@@ -303,7 +322,7 @@ Flags: `MayReturnNothing`
 
 ### C_PlayerInfo.GetPlayerMythicPlusRatingSummary
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 ratingSummary = C_PlayerInfo.GetPlayerMythicPlusRatingSummary(playerToken)
@@ -323,7 +342,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetRace
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 raceID = C_PlayerInfo.GetRace(playerLocation)
@@ -341,7 +360,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetSex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sex = C_PlayerInfo.GetSex(playerLocation)
@@ -359,7 +378,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.HasAccountInventoryLock
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAccountInventoryLock = C_PlayerInfo.HasAccountInventoryLock()
@@ -371,7 +390,7 @@ hasAccountInventoryLock = C_PlayerInfo.HasAccountInventoryLock()
 
 ### C_PlayerInfo.HasVisibleInvSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVisible = C_PlayerInfo.HasVisibleInvSlot(slot)
@@ -389,7 +408,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.IsAccountBankEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAccountBankEnabled = C_PlayerInfo.IsAccountBankEnabled()
@@ -401,7 +420,7 @@ isAccountBankEnabled = C_PlayerInfo.IsAccountBankEnabled()
 
 ### C_PlayerInfo.IsCharacterBankEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCharacterBankEnabled = C_PlayerInfo.IsCharacterBankEnabled()
@@ -413,7 +432,7 @@ isCharacterBankEnabled = C_PlayerInfo.IsCharacterBankEnabled()
 
 ### C_PlayerInfo.IsConnected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isConnected = C_PlayerInfo.IsConnected(playerLocation?)
@@ -431,7 +450,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.IsDisplayRaceNative
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDisplayRaceNative = C_PlayerInfo.IsDisplayRaceNative()
@@ -443,7 +462,7 @@ isDisplayRaceNative = C_PlayerInfo.IsDisplayRaceNative()
 
 ### C_PlayerInfo.IsExpansionLandingPageUnlockedForPlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isUnlocked = C_PlayerInfo.IsExpansionLandingPageUnlockedForPlayer(expansionID)
@@ -461,7 +480,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.IsMirrorImage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMirrorImage = C_PlayerInfo.IsMirrorImage()
@@ -473,7 +492,7 @@ isMirrorImage = C_PlayerInfo.IsMirrorImage()
 
 ### C_PlayerInfo.IsPlayerEligibleForNPE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEligible, failureReason = C_PlayerInfo.IsPlayerEligibleForNPE()
@@ -486,7 +505,7 @@ isEligible, failureReason = C_PlayerInfo.IsPlayerEligibleForNPE()
 
 ### C_PlayerInfo.IsPlayerEligibleForNPEv2
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEligible, failureReason = C_PlayerInfo.IsPlayerEligibleForNPEv2()
@@ -499,7 +518,7 @@ isEligible, failureReason = C_PlayerInfo.IsPlayerEligibleForNPEv2()
 
 ### C_PlayerInfo.IsPlayerInChromieTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 inChromieTime = C_PlayerInfo.IsPlayerInChromieTime()
@@ -511,7 +530,7 @@ inChromieTime = C_PlayerInfo.IsPlayerInChromieTime()
 
 ### C_PlayerInfo.IsPlayerInRPE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInRPE = C_PlayerInfo.IsPlayerInRPE()
@@ -523,7 +542,7 @@ isInRPE = C_PlayerInfo.IsPlayerInRPE()
 
 ### C_PlayerInfo.IsPlayerInTimerunningHeroicWorldTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 inTimerunningHeroicWorldTier = C_PlayerInfo.IsPlayerInTimerunningHeroicWorldTier()
@@ -535,7 +554,7 @@ inTimerunningHeroicWorldTier = C_PlayerInfo.IsPlayerInTimerunningHeroicWorldTier
 
 ### C_PlayerInfo.IsPlayerNPERestricted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRestricted = C_PlayerInfo.IsPlayerNPERestricted()
@@ -547,7 +566,7 @@ isRestricted = C_PlayerInfo.IsPlayerNPERestricted()
 
 ### C_PlayerInfo.IsReturningCharacter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isReturning = C_PlayerInfo.IsReturningCharacter()
@@ -559,7 +578,7 @@ isReturning = C_PlayerInfo.IsReturningCharacter()
 
 ### C_PlayerInfo.IsSelfFoundActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active = C_PlayerInfo.IsSelfFoundActive()
@@ -571,7 +590,7 @@ active = C_PlayerInfo.IsSelfFoundActive()
 
 ### C_PlayerInfo.IsTradingPostAvailable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAvailable = C_PlayerInfo.IsTradingPostAvailable()
@@ -583,7 +602,7 @@ isAvailable = C_PlayerInfo.IsTradingPostAvailable()
 
 ### C_PlayerInfo.IsTravelersLogAvailable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAvailable = C_PlayerInfo.IsTravelersLogAvailable()
@@ -595,7 +614,7 @@ isAvailable = C_PlayerInfo.IsTravelersLogAvailable()
 
 ### C_PlayerInfo.IsTutorialsTabAvailable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAvailable = C_PlayerInfo.IsTutorialsTabAvailable()
@@ -607,7 +626,7 @@ isAvailable = C_PlayerInfo.IsTutorialsTabAvailable()
 
 ### C_PlayerInfo.IsXPUserDisabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 isDisabled = C_PlayerInfo.IsXPUserDisabled()
@@ -617,9 +636,21 @@ isDisabled = C_PlayerInfo.IsXPUserDisabled()
 |---|---|---|
 | `isDisabled` | `bool` |  |
 
+### C_PlayerInfo.ShouldDisplaySurname
+
+**Versions:** Forever `[F----]`
+
+```lua
+display = C_PlayerInfo.ShouldDisplaySurname()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `display` | `bool` |  |
+
 ### C_PlayerInfo.UnitIsSameServer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 unitIsSameServer = C_PlayerInfo.UnitIsSameServer(playerLocation)
@@ -639,7 +670,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### MythicPlusRatingMapSummary
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -652,7 +683,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 > Specific information about a completed mythic plus run.
 ### MythicPlusRatingSummary
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

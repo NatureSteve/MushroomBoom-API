@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** SimpleControlPointAPI
 - **Source file(s):** `SimpleControlPointAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetOffset](#objgetoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetOrder](#objgetorder) | ✓ | ✓ | ✓ | ✓ |
-| [SetOffset](#objsetoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetOrder](#objsetorder) | ✓ | ✓ | ✓ | ✓ |
-| [SetParent](#objsetparent) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetOffset](#objgetoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOrder](#objgetorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOffset](#objsetoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOrder](#objsetorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetParent](#objsetparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetOffset()
@@ -32,7 +32,7 @@ offsetX, offsetY = obj:GetOffset()
 
 ### GetOrder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 order = obj:GetOrder()
@@ -44,7 +44,7 @@ order = obj:GetOrder()
 
 ### SetOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOffset(offsetX, offsetY)
@@ -59,7 +59,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetOrder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOrder(order)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetParent(parent, order?)

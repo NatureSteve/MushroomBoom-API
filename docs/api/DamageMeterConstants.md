@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** DamageMeterConstants
 - **Source file(s):** `DamageMeterConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.DamageMeterCombineSessionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -26,7 +26,7 @@ Lua: `Enum.DamageMeterCombineSessionType`
 
 Lua: `Enum.DamageMeterOverrideType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -40,7 +40,7 @@ Lua: `Enum.DamageMeterOverrideType`
 
 Lua: `Enum.DamageMeterSessionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -52,7 +52,7 @@ Lua: `Enum.DamageMeterSessionType`
 
 Lua: `Enum.DamageMeterSourceDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -64,7 +64,7 @@ Lua: `Enum.DamageMeterSourceDisplayType`
 
 Lua: `Enum.DamageMeterSpellDetailsDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -78,7 +78,7 @@ Lua: `Enum.DamageMeterSpellDetailsDisplayType`
 
 Lua: `Enum.DamageMeterStorageType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -96,7 +96,7 @@ Lua: `Enum.DamageMeterStorageType`
 
 Lua: `Enum.DamageMeterType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

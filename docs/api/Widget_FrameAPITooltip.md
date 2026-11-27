@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** FrameAPITooltip
 - **Source file(s):** `FrameAPITooltipDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddFontStrings](#objaddfontstrings) | ✓ | · | · | · |
-| [ClearPadding](#objclearpadding) | ✓ | · | · | · |
-| [GetLeftLine](#objgetleftline) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinimumWidth](#objgetminimumwidth) | ✓ | ✓ | ✓ | ✓ |
-| [GetPadding](#objgetpadding) | ✓ | · | · | · |
-| [GetRightLine](#objgetrightline) | ✓ | ✓ | ✓ | ✓ |
-| [SetMinimumWidth](#objsetminimumwidth) | ✓ | ✓ | ✓ | ✓ |
-| [SetPadding](#objsetpadding) | ✓ | · | · | · |
-| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddFontStrings](#objaddfontstrings) | ✓ | ✓ | · | · | · |
+| [ClearPadding](#objclearpadding) | ✓ | ✓ | · | · | · |
+| [GetLeftLine](#objgetleftline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinimumWidth](#objgetminimumwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPadding](#objgetpadding) | ✓ | ✓ | · | · | · |
+| [GetRightLine](#objgetrightline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMinimumWidth](#objsetminimumwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPadding](#objsetpadding) | ✓ | ✓ | · | · | · |
+| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddFontStrings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:AddFontStrings(leftFontString, rightFontString)
@@ -38,7 +38,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`, `Checks
 
 ### ClearPadding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:ClearPadding()
@@ -48,7 +48,7 @@ obj:ClearPadding()
 
 ### GetLeftLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 leftFontString = obj:GetLeftLine(line)
@@ -66,7 +66,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetMinimumWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width, forced = obj:GetMinimumWidth()
@@ -81,7 +81,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.MinimumWidth']`
 
 ### GetPadding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 right, bottom, left, top = obj:GetPadding()
@@ -98,7 +98,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Padding']`
 
 ### GetRightLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rightFontString = obj:GetRightLine(line)
@@ -116,7 +116,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMinimumWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMinimumWidth(width, force)
@@ -131,7 +131,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.MinimumWidth']`, `SecretArg
 
 ### SetPadding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetPadding(right, bottom, left?, top?)
@@ -148,7 +148,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Padding']`, `SecretArgument
 
 ### SetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetText(text, colorR, colorG, colorB, alpha, wrap)

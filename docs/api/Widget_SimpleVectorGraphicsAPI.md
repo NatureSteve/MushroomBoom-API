@@ -1,24 +1,24 @@
 # SimpleVectorGraphicsAPI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Kind:** script object / widget API (methods called as `object:Name(...)`)
 - **Blizzard system name(s):** SimpleVectorGraphicsAPI
 - **Source file(s):** `SimpleVectorGraphicsAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearSVG](#objclearsvg) | ✓ | · | · | · |
-| [GetSVGFileID](#objgetsvgfileid) | ✓ | · | · | · |
-| [HasSVG](#objhassvg) | ✓ | · | · | · |
-| [SetSVG](#objsetsvg) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearSVG](#objclearsvg) | ✓ | ✓ | · | · | · |
+| [GetSVGFileID](#objgetsvgfileid) | ✓ | ✓ | · | · | · |
+| [HasSVG](#objhassvg) | ✓ | ✓ | · | · | · |
+| [SetSVG](#objsetsvg) | ✓ | ✓ | · | · | · |
 
 ### ClearSVG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:ClearSVG()
@@ -26,7 +26,7 @@ obj:ClearSVG()
 
 ### GetSVGFileID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 svgFile = obj:GetSVGFileID()
@@ -38,7 +38,7 @@ svgFile = obj:GetSVGFileID()
 
 ### HasSVG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSVG = obj:HasSVG()
@@ -50,7 +50,7 @@ hasSVG = obj:HasSVG()
 
 ### SetSVG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:SetSVG(svgAsset)

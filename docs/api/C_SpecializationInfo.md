@@ -5,43 +5,47 @@
 - **Blizzard system name(s):** SpecializationInfo
 - **Source file(s):** `SpecializationInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanPlayerUsePVPTalentUI](#c_specializationinfocanplayerusepvptalentui) | ✓ | · | · | · |
-| [CanPlayerUseTalentSpecUI](#c_specializationinfocanplayerusetalentspecui) | ✓ | ✓ | ✓ | ✓ |
-| [CanPlayerUseTalentUI](#c_specializationinfocanplayerusetalentui) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveSpecGroup](#c_specializationinfogetactivespecgroup) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllSelectedPvpTalentIDs](#c_specializationinfogetallselectedpvptalentids) | ✓ | · | · | · |
-| [GetClassIDFromSpecID](#c_specializationinfogetclassidfromspecid) | ✓ | · | · | · |
-| [GetInspectSelectedPvpTalent](#c_specializationinfogetinspectselectedpvptalent) | ✓ | · | · | · |
-| [GetInspectSpecialization](#c_specializationinfogetinspectspecialization) | ✓ | · | · | · |
-| [GetNumSpecializationsForClassID](#c_specializationinfogetnumspecializationsforclassid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPvpTalentAlertStatus](#c_specializationinfogetpvptalentalertstatus) | ✓ | · | · | · |
-| [GetPvpTalentInfo](#c_specializationinfogetpvptalentinfo) | ✓ | · | · | · |
-| [GetPvpTalentSlotInfo](#c_specializationinfogetpvptalentslotinfo) | ✓ | · | · | · |
-| [GetPvpTalentSlotUnlockLevel](#c_specializationinfogetpvptalentslotunlocklevel) | ✓ | · | · | · |
-| [GetPvpTalentUnlockLevel](#c_specializationinfogetpvptalentunlocklevel) | ✓ | · | · | · |
-| [GetSpecIDs](#c_specializationinfogetspecids) | ✓ | · | · | · |
-| [GetSpecialization](#c_specializationinfogetspecialization) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecializationInfo](#c_specializationinfogetspecializationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecializationMasterySpells](#c_specializationinfogetspecializationmasteryspells) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellsDisplay](#c_specializationinfogetspellsdisplay) | ✓ | · | · | · |
-| [GetTalentInfo](#c_specializationinfogettalentinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsInitialized](#c_specializationinfoisinitialized) | ✓ | ✓ | ✓ | ✓ |
-| [IsPvpTalentLocked](#c_specializationinfoispvptalentlocked) | ✓ | · | · | · |
-| [MatchesCurrentSpecSet](#c_specializationinfomatchescurrentspecset) | ✓ | · | · | · |
-| [SetActiveSpecGroup](#c_specializationinfosetactivespecgroup) | · | ✓ | ✓ | ✓ |
-| [SetPetSpecialization](#c_specializationinfosetpetspecialization) | ✓ | · | · | · |
-| [SetPvpTalentLocked](#c_specializationinfosetpvptalentlocked) | ✓ | · | · | · |
-| [SetSpecialization](#c_specializationinfosetspecialization) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanPlayerUsePVPTalentUI](#c_specializationinfocanplayerusepvptalentui) | ✓ | ✓ | · | · | · |
+| [CanPlayerUseTalentSpecUI](#c_specializationinfocanplayerusetalentspecui) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPlayerUseTalentUI](#c_specializationinfocanplayerusetalentui) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveSpecGroup](#c_specializationinfogetactivespecgroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllClassIDs](#c_specializationinfogetallclassids) | ✓ | · | · | · | · |
+| [GetAllSelectedPvpTalentIDs](#c_specializationinfogetallselectedpvptalentids) | ✓ | ✓ | · | · | · |
+| [GetClassIDFromSpecID](#c_specializationinfogetclassidfromspecid) | ✓ | ✓ | · | · | · |
+| [GetCombatConfigIDForSpecGroup](#c_specializationinfogetcombatconfigidforspecgroup) | ✓ | · | · | · | · |
+| [GetInspectSelectedPvpTalent](#c_specializationinfogetinspectselectedpvptalent) | ✓ | ✓ | · | · | · |
+| [GetInspectSpecialization](#c_specializationinfogetinspectspecialization) | ✓ | ✓ | · | · | · |
+| [GetNumSpecializationsForClassID](#c_specializationinfogetnumspecializationsforclassid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPvpTalentAlertStatus](#c_specializationinfogetpvptalentalertstatus) | ✓ | ✓ | · | · | · |
+| [GetPvpTalentInfo](#c_specializationinfogetpvptalentinfo) | ✓ | ✓ | · | · | · |
+| [GetPvpTalentSlotInfo](#c_specializationinfogetpvptalentslotinfo) | ✓ | ✓ | · | · | · |
+| [GetPvpTalentSlotUnlockLevel](#c_specializationinfogetpvptalentslotunlocklevel) | ✓ | ✓ | · | · | · |
+| [GetPvpTalentUnlockLevel](#c_specializationinfogetpvptalentunlocklevel) | ✓ | ✓ | · | · | · |
+| [GetSpecIDs](#c_specializationinfogetspecids) | ✓ | ✓ | · | · | · |
+| [GetSpecialization](#c_specializationinfogetspecialization) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecializationInfo](#c_specializationinfogetspecializationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecializationMasterySpells](#c_specializationinfogetspecializationmasteryspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellsDisplay](#c_specializationinfogetspellsdisplay) | ✓ | ✓ | · | · | · |
+| [GetTalentInfo](#c_specializationinfogettalentinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPlayerEarnedATalentPoint](#c_specializationinfohasplayerearnedatalentpoint) | ✓ | · | · | · | · |
+| [IsInitialized](#c_specializationinfoisinitialized) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPvpTalentLocked](#c_specializationinfoispvptalentlocked) | ✓ | ✓ | · | · | · |
+| [IsSpecSelectionEnabled](#c_specializationinfoisspecselectionenabled) | ✓ | · | · | · | · |
+| [MatchesCurrentSpecSet](#c_specializationinfomatchescurrentspecset) | ✓ | ✓ | · | · | · |
+| [SetActiveSpecGroup](#c_specializationinfosetactivespecgroup) | ✓ | · | ✓ | ✓ | ✓ |
+| [SetPetSpecialization](#c_specializationinfosetpetspecialization) | ✓ | ✓ | · | · | · |
+| [SetPvpTalentLocked](#c_specializationinfosetpvptalentlocked) | ✓ | ✓ | · | · | · |
+| [SetSpecialization](#c_specializationinfosetspecialization) | ✓ | ✓ | · | · | · |
 
 ### C_SpecializationInfo.CanPlayerUsePVPTalentUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUse, failureReason = C_SpecializationInfo.CanPlayerUsePVPTalentUI()
@@ -54,7 +58,7 @@ canUse, failureReason = C_SpecializationInfo.CanPlayerUsePVPTalentUI()
 
 ### C_SpecializationInfo.CanPlayerUseTalentSpecUI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_SpecializationInfo.CanPlayerUseTalentSpecUI()
@@ -67,7 +71,7 @@ canUse, failureReason = C_SpecializationInfo.CanPlayerUseTalentSpecUI()
 
 ### C_SpecializationInfo.CanPlayerUseTalentUI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_SpecializationInfo.CanPlayerUseTalentUI()
@@ -80,7 +84,7 @@ canUse, failureReason = C_SpecializationInfo.CanPlayerUseTalentUI()
 
 ### C_SpecializationInfo.GetActiveSpecGroup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 groupIndex = C_SpecializationInfo.GetActiveSpecGroup(isInspect?, isPet?)
@@ -97,9 +101,21 @@ groupIndex = C_SpecializationInfo.GetActiveSpecGroup(isInspect?, isPet?)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpecializationInfo.GetAllClassIDs
+
+**Versions:** Forever `[F----]`
+
+```lua
+allClassIDs = C_SpecializationInfo.GetAllClassIDs()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `allClassIDs` | `number[]` |  |
+
 ### C_SpecializationInfo.GetAllSelectedPvpTalentIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 selectedPvpTalentIDs = C_SpecializationInfo.GetAllSelectedPvpTalentIDs()
@@ -111,7 +127,7 @@ selectedPvpTalentIDs = C_SpecializationInfo.GetAllSelectedPvpTalentIDs()
 
 ### C_SpecializationInfo.GetClassIDFromSpecID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 classID = C_SpecializationInfo.GetClassIDFromSpecID(specID)
@@ -127,9 +143,27 @@ classID = C_SpecializationInfo.GetClassIDFromSpecID(specID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpecializationInfo.GetCombatConfigIDForSpecGroup
+
+**Versions:** Forever `[F----]`
+
+```lua
+configID = C_SpecializationInfo.GetCombatConfigIDForSpecGroup(groupIndex)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `groupIndex` | `luaIndex` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `configID` | `number?` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_SpecializationInfo.GetInspectSelectedPvpTalent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 selectedTalentID = C_SpecializationInfo.GetInspectSelectedPvpTalent(inspectedUnit, talentIndex)
@@ -148,7 +182,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetInspectSpecialization
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specializationID = C_SpecializationInfo.GetInspectSpecialization(unit)
@@ -166,7 +200,7 @@ Flags: `SecretWhenUnitIdentityRestricted`, `SecretArguments=AllowedWhenUntainted
 
 ### C_SpecializationInfo.GetNumSpecializationsForClassID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specCount = C_SpecializationInfo.GetNumSpecializationsForClassID(classID)
@@ -184,7 +218,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetPvpTalentAlertStatus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasUnspentSlot, hasNewTalent = C_SpecializationInfo.GetPvpTalentAlertStatus()
@@ -197,7 +231,7 @@ hasUnspentSlot, hasNewTalent = C_SpecializationInfo.GetPvpTalentAlertStatus()
 
 ### C_SpecializationInfo.GetPvpTalentInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 talentInfo = C_SpecializationInfo.GetPvpTalentInfo(talentID)
@@ -215,7 +249,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetPvpTalentSlotInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slotInfo = C_SpecializationInfo.GetPvpTalentSlotInfo(talentIndex)
@@ -233,7 +267,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetPvpTalentSlotUnlockLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 requiredLevel = C_SpecializationInfo.GetPvpTalentSlotUnlockLevel(talentIndex)
@@ -251,7 +285,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetPvpTalentUnlockLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 requiredLevel = C_SpecializationInfo.GetPvpTalentUnlockLevel(talentID)
@@ -269,7 +303,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetSpecIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specIDs = C_SpecializationInfo.GetSpecIDs(specSetID)
@@ -287,7 +321,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetSpecialization
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specializationIndex = C_SpecializationInfo.GetSpecialization(isInspect?, isPet?, specGroupIndex?)
@@ -307,7 +341,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetSpecializationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specId, name, description, icon, role, primaryStat, pointsSpent, background, previewPointsSpent, isUnlocked = C_SpecializationInfo.GetSpecializationInfo(specializationIndex, isInspect, isPet, inspectTarget?, sex?, groupIndex?, classID?)
@@ -340,7 +374,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetSpecializationMasterySpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellIDs = C_SpecializationInfo.GetSpecializationMasterySpells(specializationIndex, isInspect?, isPet?)
@@ -360,7 +394,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetSpellsDisplay
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_SpecializationInfo.GetSpellsDisplay(specializationID)
@@ -378,7 +412,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetTalentInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_SpecializationInfo.GetTalentInfo(query)
@@ -394,9 +428,21 @@ result = C_SpecializationInfo.GetTalentInfo(query)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpecializationInfo.HasPlayerEarnedATalentPoint
+
+**Versions:** Forever `[F----]`
+
+```lua
+hasEarned = C_SpecializationInfo.HasPlayerEarnedATalentPoint()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasEarned` | `bool` |  |
+
 ### C_SpecializationInfo.IsInitialized
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSpecializationDataInitialized = C_SpecializationInfo.IsInitialized()
@@ -408,7 +454,7 @@ isSpecializationDataInitialized = C_SpecializationInfo.IsInitialized()
 
 ### C_SpecializationInfo.IsPvpTalentLocked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 locked = C_SpecializationInfo.IsPvpTalentLocked(talentID)
@@ -424,9 +470,27 @@ locked = C_SpecializationInfo.IsPvpTalentLocked(talentID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpecializationInfo.IsSpecSelectionEnabled
+
+**Versions:** Forever `[F----]`
+
+```lua
+enabled = C_SpecializationInfo.IsSpecSelectionEnabled(classID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `classID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_SpecializationInfo.MatchesCurrentSpecSet
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matches = C_SpecializationInfo.MatchesCurrentSpecSet(specSetID)
@@ -444,7 +508,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.SetActiveSpecGroup
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
 
 ```lua
 C_SpecializationInfo.SetActiveSpecGroup(groupIndex)
@@ -454,9 +518,11 @@ C_SpecializationInfo.SetActiveSpecGroup(groupIndex)
 |---|---|---|
 | `groupIndex` | `luaIndex` |  |
 
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_SpecializationInfo.SetPetSpecialization
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpecializationInfo.SetPetSpecialization(specIndex, petNumber?)
@@ -471,7 +537,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.SetPvpTalentLocked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpecializationInfo.SetPvpTalentLocked(talentID, locked)
@@ -486,7 +552,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.SetSpecialization
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_SpecializationInfo.SetSpecialization(specIndex)
@@ -504,22 +570,22 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACTIVE_TALENT_GROUP_CHANGED](#active_talent_group_changed) | ✓ | ✓ | ✓ | ✓ |
-| [CONFIRM_PET_UNLEARN](#confirm_pet_unlearn) | ✓ | ✓ | ✓ | ✓ |
-| [CONFIRM_TALENT_WIPE](#confirm_talent_wipe) | ✓ | ✓ | ✓ | ✓ |
-| [PET_SPECIALIZATION_CHANGED](#pet_specialization_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_LEARN_PVP_TALENT_FAILED](#player_learn_pvp_talent_failed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_LEARN_TALENT_FAILED](#player_learn_talent_failed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_PVP_TALENT_UPDATE](#player_pvp_talent_update) | ✓ | · | · | · |
-| [PLAYER_TALENT_UPDATE](#player_talent_update) | ✓ | ✓ | ✓ | ✓ |
-| [SPEC_INVOLUNTARILY_CHANGED](#spec_involuntarily_changed) | ✓ | ✓ | ✓ | ✓ |
-| [TALENTS_INVOLUNTARILY_RESET](#talents_involuntarily_reset) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACTIVE_TALENT_GROUP_CHANGED](#active_talent_group_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONFIRM_PET_UNLEARN](#confirm_pet_unlearn) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONFIRM_TALENT_WIPE](#confirm_talent_wipe) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_SPECIALIZATION_CHANGED](#pet_specialization_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_LEARN_PVP_TALENT_FAILED](#player_learn_pvp_talent_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_LEARN_TALENT_FAILED](#player_learn_talent_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_PVP_TALENT_UPDATE](#player_pvp_talent_update) | ✓ | ✓ | · | · | · |
+| [PLAYER_TALENT_UPDATE](#player_talent_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPEC_INVOLUNTARILY_CHANGED](#spec_involuntarily_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TALENTS_INVOLUNTARILY_RESET](#talents_involuntarily_reset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACTIVE_TALENT_GROUP_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -530,7 +596,7 @@ Flags: `SynchronousEvent`
 
 ### CONFIRM_PET_UNLEARN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -540,7 +606,7 @@ Flags: `SynchronousEvent`
 
 ### CONFIRM_TALENT_WIPE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -551,7 +617,7 @@ Flags: `SynchronousEvent`
 
 ### PET_SPECIALIZATION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -559,7 +625,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_LEARN_PVP_TALENT_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -567,7 +633,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_LEARN_TALENT_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -575,7 +641,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_PVP_TALENT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -583,7 +649,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_TALENT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -591,7 +657,7 @@ Flags: `SynchronousEvent`
 
 ### SPEC_INVOLUNTARILY_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -601,7 +667,7 @@ Flags: `SynchronousEvent`
 
 ### TALENTS_INVOLUNTARILY_RESET
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -613,7 +679,7 @@ Flags: `SynchronousEvent`
 
 ### PvpTalentInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -631,9 +697,9 @@ Flags: `SynchronousEvent`
 
 ### PvpTalentSlotInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -652,7 +718,7 @@ Flags: `SynchronousEvent`
 
 ### SpecializationInfoOutput
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -669,7 +735,7 @@ Flags: `SynchronousEvent`
 
 ### SpecializationInfoQuery
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -683,7 +749,7 @@ Flags: `SynchronousEvent`
 
 ### TalentInfoQuery
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -698,7 +764,7 @@ Flags: `SynchronousEvent`
 
 ### TalentInfoResult
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

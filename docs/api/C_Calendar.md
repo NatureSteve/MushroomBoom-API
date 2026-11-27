@@ -5,106 +5,106 @@
 - **Blizzard system name(s):** Calendar
 - **Source file(s):** `CalendarDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddEvent](#c_calendaraddevent) | ✓ | ✓ | ✓ | ✓ |
-| [AreNamesReady](#c_calendararenamesready) | ✓ | ✓ | ✓ | ✓ |
-| [CanAddEvent](#c_calendarcanaddevent) | ✓ | ✓ | ✓ | ✓ |
-| [CanSendInvite](#c_calendarcansendinvite) | ✓ | ✓ | ✓ | ✓ |
-| [CloseEvent](#c_calendarcloseevent) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventCanComplain](#c_calendarcontextmenueventcancomplain) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventCanEdit](#c_calendarcontextmenueventcanedit) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventCanRemove](#c_calendarcontextmenueventcanremove) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventClipboard](#c_calendarcontextmenueventclipboard) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventCopy](#c_calendarcontextmenueventcopy) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventGetCalendarType](#c_calendarcontextmenueventgetcalendartype) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventPaste](#c_calendarcontextmenueventpaste) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventRemove](#c_calendarcontextmenueventremove) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuEventSignUp](#c_calendarcontextmenueventsignup) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuGetEventIndex](#c_calendarcontextmenugeteventindex) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuInviteAvailable](#c_calendarcontextmenuinviteavailable) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuInviteDecline](#c_calendarcontextmenuinvitedecline) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuInviteRemove](#c_calendarcontextmenuinviteremove) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuInviteTentative](#c_calendarcontextmenuinvitetentative) | ✓ | ✓ | ✓ | ✓ |
-| [ContextMenuSelectEvent](#c_calendarcontextmenuselectevent) | ✓ | ✓ | ✓ | ✓ |
-| [CreateCommunitySignUpEvent](#c_calendarcreatecommunitysignupevent) | ✓ | ✓ | ✓ | ✓ |
-| [CreateGuildAnnouncementEvent](#c_calendarcreateguildannouncementevent) | ✓ | ✓ | ✓ | ✓ |
-| [CreateGuildSignUpEvent](#c_calendarcreateguildsignupevent) | ✓ | ✓ | ✓ | ✓ |
-| [CreatePlayerEvent](#c_calendarcreateplayerevent) | ✓ | ✓ | ✓ | ✓ |
-| [EventAvailable](#c_calendareventavailable) | ✓ | ✓ | ✓ | ✓ |
-| [EventCanEdit](#c_calendareventcanedit) | ✓ | ✓ | ✓ | ✓ |
-| [EventClearAutoApprove](#c_calendareventclearautoapprove) | ✓ | ✓ | ✓ | ✓ |
-| [EventClearLocked](#c_calendareventclearlocked) | ✓ | ✓ | ✓ | ✓ |
-| [EventClearModerator](#c_calendareventclearmoderator) | ✓ | ✓ | ✓ | ✓ |
-| [EventDecline](#c_calendareventdecline) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetCalendarType](#c_calendareventgetcalendartype) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetClubId](#c_calendareventgetclubid) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetInvite](#c_calendareventgetinvite) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetInviteResponseTime](#c_calendareventgetinviteresponsetime) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetInviteSortCriterion](#c_calendareventgetinvitesortcriterion) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetSelectedInvite](#c_calendareventgetselectedinvite) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetStatusOptions](#c_calendareventgetstatusoptions) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetTextures](#c_calendareventgettextures) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetTypes](#c_calendareventgettypes) | ✓ | ✓ | ✓ | ✓ |
-| [EventGetTypesDisplayOrdered](#c_calendareventgettypesdisplayordered) | ✓ | ✓ | ✓ | ✓ |
-| [EventHasPendingInvite](#c_calendareventhaspendinginvite) | ✓ | ✓ | ✓ | ✓ |
-| [EventHaveSettingsChanged](#c_calendareventhavesettingschanged) | ✓ | ✓ | ✓ | ✓ |
-| [EventInvite](#c_calendareventinvite) | ✓ | ✓ | ✓ | ✓ |
-| [EventRemoveInvite](#c_calendareventremoveinvite) | ✓ | ✓ | ✓ | ✓ |
-| [EventRemoveInviteByGuid](#c_calendareventremoveinvitebyguid) | ✓ | ✓ | ✓ | ✓ |
-| [EventSelectInvite](#c_calendareventselectinvite) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetAutoApprove](#c_calendareventsetautoapprove) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetClubId](#c_calendareventsetclubid) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetDate](#c_calendareventsetdate) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetDescription](#c_calendareventsetdescription) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetInviteStatus](#c_calendareventsetinvitestatus) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetLocked](#c_calendareventsetlocked) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetModerator](#c_calendareventsetmoderator) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetTextureID](#c_calendareventsettextureid) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetTime](#c_calendareventsettime) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetTitle](#c_calendareventsettitle) | ✓ | ✓ | ✓ | ✓ |
-| [EventSetType](#c_calendareventsettype) | ✓ | ✓ | ✓ | ✓ |
-| [EventSignUp](#c_calendareventsignup) | ✓ | ✓ | ✓ | ✓ |
-| [EventSortInvites](#c_calendareventsortinvites) | ✓ | ✓ | ✓ | ✓ |
-| [EventTentative](#c_calendareventtentative) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubCalendarEvents](#c_calendargetclubcalendarevents) | ✓ | ✓ | ✓ | ✓ |
-| [GetDayEvent](#c_calendargetdayevent) | ✓ | ✓ | ✓ | ✓ |
-| [GetDefaultGuildFilter](#c_calendargetdefaultguildfilter) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventIndex](#c_calendargeteventindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventIndexInfo](#c_calendargeteventindexinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventInfo](#c_calendargeteventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFirstPendingInvite](#c_calendargetfirstpendinginvite) | ✓ | ✓ | ✓ | ✓ |
-| [GetGuildEventInfo](#c_calendargetguildeventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetGuildEventSelectionInfo](#c_calendargetguildeventselectioninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetHolidayInfo](#c_calendargetholidayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxCreateDate](#c_calendargetmaxcreatedate) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinDate](#c_calendargetmindate) | ✓ | ✓ | ✓ | ✓ |
-| [GetMonthInfo](#c_calendargetmonthinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetNextClubId](#c_calendargetnextclubid) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumDayEvents](#c_calendargetnumdayevents) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumGuildEvents](#c_calendargetnumguildevents) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumInvites](#c_calendargetnuminvites) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumPendingInvites](#c_calendargetnumpendinginvites) | ✓ | ✓ | ✓ | ✓ |
-| [GetRaidInfo](#c_calendargetraidinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsActionPending](#c_calendarisactionpending) | ✓ | ✓ | ✓ | ✓ |
-| [IsEventOpen](#c_calendariseventopen) | ✓ | ✓ | ✓ | ✓ |
-| [MassInviteCommunity](#c_calendarmassinvitecommunity) | ✓ | ✓ | ✓ | ✓ |
-| [MassInviteGuild](#c_calendarmassinviteguild) | ✓ | ✓ | ✓ | ✓ |
-| [OpenCalendar](#c_calendaropencalendar) | ✓ | ✓ | ✓ | ✓ |
-| [OpenEvent](#c_calendaropenevent) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveEvent](#c_calendarremoveevent) | ✓ | ✓ | ✓ | ✓ |
-| [SetAbsMonth](#c_calendarsetabsmonth) | ✓ | ✓ | ✓ | ✓ |
-| [SetMonth](#c_calendarsetmonth) | ✓ | ✓ | ✓ | ✓ |
-| [SetNextClubId](#c_calendarsetnextclubid) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateEvent](#c_calendarupdateevent) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddEvent](#c_calendaraddevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AreNamesReady](#c_calendararenamesready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanAddEvent](#c_calendarcanaddevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanSendInvite](#c_calendarcansendinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CloseEvent](#c_calendarcloseevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventCanComplain](#c_calendarcontextmenueventcancomplain) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventCanEdit](#c_calendarcontextmenueventcanedit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventCanRemove](#c_calendarcontextmenueventcanremove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventClipboard](#c_calendarcontextmenueventclipboard) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventCopy](#c_calendarcontextmenueventcopy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventGetCalendarType](#c_calendarcontextmenueventgetcalendartype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventPaste](#c_calendarcontextmenueventpaste) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventRemove](#c_calendarcontextmenueventremove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuEventSignUp](#c_calendarcontextmenueventsignup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuGetEventIndex](#c_calendarcontextmenugeteventindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuInviteAvailable](#c_calendarcontextmenuinviteavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuInviteDecline](#c_calendarcontextmenuinvitedecline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuInviteRemove](#c_calendarcontextmenuinviteremove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuInviteTentative](#c_calendarcontextmenuinvitetentative) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContextMenuSelectEvent](#c_calendarcontextmenuselectevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateCommunitySignUpEvent](#c_calendarcreatecommunitysignupevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateGuildAnnouncementEvent](#c_calendarcreateguildannouncementevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateGuildSignUpEvent](#c_calendarcreateguildsignupevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreatePlayerEvent](#c_calendarcreateplayerevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventAvailable](#c_calendareventavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventCanEdit](#c_calendareventcanedit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventClearAutoApprove](#c_calendareventclearautoapprove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventClearLocked](#c_calendareventclearlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventClearModerator](#c_calendareventclearmoderator) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventDecline](#c_calendareventdecline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetCalendarType](#c_calendareventgetcalendartype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetClubId](#c_calendareventgetclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetInvite](#c_calendareventgetinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetInviteResponseTime](#c_calendareventgetinviteresponsetime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetInviteSortCriterion](#c_calendareventgetinvitesortcriterion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetSelectedInvite](#c_calendareventgetselectedinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetStatusOptions](#c_calendareventgetstatusoptions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetTextures](#c_calendareventgettextures) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetTypes](#c_calendareventgettypes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventGetTypesDisplayOrdered](#c_calendareventgettypesdisplayordered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventHasPendingInvite](#c_calendareventhaspendinginvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventHaveSettingsChanged](#c_calendareventhavesettingschanged) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventInvite](#c_calendareventinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventRemoveInvite](#c_calendareventremoveinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventRemoveInviteByGuid](#c_calendareventremoveinvitebyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSelectInvite](#c_calendareventselectinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetAutoApprove](#c_calendareventsetautoapprove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetClubId](#c_calendareventsetclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetDate](#c_calendareventsetdate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetDescription](#c_calendareventsetdescription) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetInviteStatus](#c_calendareventsetinvitestatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetLocked](#c_calendareventsetlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetModerator](#c_calendareventsetmoderator) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetTextureID](#c_calendareventsettextureid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetTime](#c_calendareventsettime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetTitle](#c_calendareventsettitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSetType](#c_calendareventsettype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSignUp](#c_calendareventsignup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventSortInvites](#c_calendareventsortinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EventTentative](#c_calendareventtentative) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubCalendarEvents](#c_calendargetclubcalendarevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDayEvent](#c_calendargetdayevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDefaultGuildFilter](#c_calendargetdefaultguildfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventIndex](#c_calendargeteventindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventIndexInfo](#c_calendargeteventindexinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventInfo](#c_calendargeteventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFirstPendingInvite](#c_calendargetfirstpendinginvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGuildEventInfo](#c_calendargetguildeventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGuildEventSelectionInfo](#c_calendargetguildeventselectioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHolidayInfo](#c_calendargetholidayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxCreateDate](#c_calendargetmaxcreatedate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinDate](#c_calendargetmindate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMonthInfo](#c_calendargetmonthinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNextClubId](#c_calendargetnextclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumDayEvents](#c_calendargetnumdayevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumGuildEvents](#c_calendargetnumguildevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumInvites](#c_calendargetnuminvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumPendingInvites](#c_calendargetnumpendinginvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRaidInfo](#c_calendargetraidinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsActionPending](#c_calendarisactionpending) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEventOpen](#c_calendariseventopen) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MassInviteCommunity](#c_calendarmassinvitecommunity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MassInviteGuild](#c_calendarmassinviteguild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenCalendar](#c_calendaropencalendar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenEvent](#c_calendaropenevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveEvent](#c_calendarremoveevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAbsMonth](#c_calendarsetabsmonth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMonth](#c_calendarsetmonth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNextClubId](#c_calendarsetnextclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateEvent](#c_calendarupdateevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Calendar.AddEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.AddEvent()
@@ -114,7 +114,7 @@ Flags: `HasRestrictions`
 
 ### C_Calendar.AreNamesReady
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ready = C_Calendar.AreNamesReady()
@@ -126,7 +126,7 @@ ready = C_Calendar.AreNamesReady()
 
 ### C_Calendar.CanAddEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canAddEvent = C_Calendar.CanAddEvent()
@@ -138,7 +138,7 @@ canAddEvent = C_Calendar.CanAddEvent()
 
 ### C_Calendar.CanSendInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canSendInvite = C_Calendar.CanSendInvite()
@@ -150,7 +150,7 @@ canSendInvite = C_Calendar.CanSendInvite()
 
 ### C_Calendar.CloseEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.CloseEvent()
@@ -158,7 +158,7 @@ C_Calendar.CloseEvent()
 
 ### C_Calendar.ContextMenuEventCanComplain
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canComplain = C_Calendar.ContextMenuEventCanComplain(offsetMonths, monthDay, eventIndex)
@@ -178,7 +178,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.ContextMenuEventCanEdit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canEdit = C_Calendar.ContextMenuEventCanEdit(offsetMonths, monthDay, eventIndex)
@@ -198,7 +198,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.ContextMenuEventCanRemove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canRemove = C_Calendar.ContextMenuEventCanRemove(offsetMonths, monthDay, eventIndex)
@@ -218,7 +218,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.ContextMenuEventClipboard
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 exists = C_Calendar.ContextMenuEventClipboard()
@@ -230,7 +230,7 @@ exists = C_Calendar.ContextMenuEventClipboard()
 
 ### C_Calendar.ContextMenuEventCopy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuEventCopy()
@@ -238,7 +238,7 @@ C_Calendar.ContextMenuEventCopy()
 
 ### C_Calendar.ContextMenuEventGetCalendarType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 calendarType = C_Calendar.ContextMenuEventGetCalendarType()
@@ -250,7 +250,7 @@ calendarType = C_Calendar.ContextMenuEventGetCalendarType()
 
 ### C_Calendar.ContextMenuEventPaste
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuEventPaste(offsetMonths, monthDay)
@@ -265,7 +265,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.ContextMenuEventRemove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuEventRemove()
@@ -273,7 +273,7 @@ C_Calendar.ContextMenuEventRemove()
 
 ### C_Calendar.ContextMenuEventSignUp
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuEventSignUp()
@@ -281,7 +281,7 @@ C_Calendar.ContextMenuEventSignUp()
 
 ### C_Calendar.ContextMenuGetEventIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.ContextMenuGetEventIndex()
@@ -295,7 +295,7 @@ Flags: `MayReturnNothing`
 
 ### C_Calendar.ContextMenuInviteAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuInviteAvailable()
@@ -303,7 +303,7 @@ C_Calendar.ContextMenuInviteAvailable()
 
 ### C_Calendar.ContextMenuInviteDecline
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuInviteDecline()
@@ -311,7 +311,7 @@ C_Calendar.ContextMenuInviteDecline()
 
 ### C_Calendar.ContextMenuInviteRemove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuInviteRemove()
@@ -319,7 +319,7 @@ C_Calendar.ContextMenuInviteRemove()
 
 ### C_Calendar.ContextMenuInviteTentative
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuInviteTentative()
@@ -327,7 +327,7 @@ C_Calendar.ContextMenuInviteTentative()
 
 ### C_Calendar.ContextMenuSelectEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.ContextMenuSelectEvent(offsetMonths, monthDay, eventIndex)
@@ -343,7 +343,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.CreateCommunitySignUpEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.CreateCommunitySignUpEvent()
@@ -351,7 +351,7 @@ C_Calendar.CreateCommunitySignUpEvent()
 
 ### C_Calendar.CreateGuildAnnouncementEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.CreateGuildAnnouncementEvent()
@@ -359,7 +359,7 @@ C_Calendar.CreateGuildAnnouncementEvent()
 
 ### C_Calendar.CreateGuildSignUpEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.CreateGuildSignUpEvent()
@@ -367,7 +367,7 @@ C_Calendar.CreateGuildSignUpEvent()
 
 ### C_Calendar.CreatePlayerEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.CreatePlayerEvent()
@@ -375,7 +375,7 @@ C_Calendar.CreatePlayerEvent()
 
 ### C_Calendar.EventAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventAvailable()
@@ -383,7 +383,7 @@ C_Calendar.EventAvailable()
 
 ### C_Calendar.EventCanEdit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canEdit = C_Calendar.EventCanEdit()
@@ -395,7 +395,7 @@ canEdit = C_Calendar.EventCanEdit()
 
 ### C_Calendar.EventClearAutoApprove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventClearAutoApprove()
@@ -403,7 +403,7 @@ C_Calendar.EventClearAutoApprove()
 
 ### C_Calendar.EventClearLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventClearLocked()
@@ -411,7 +411,7 @@ C_Calendar.EventClearLocked()
 
 ### C_Calendar.EventClearModerator
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventClearModerator(inviteIndex)
@@ -425,7 +425,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventDecline
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventDecline()
@@ -433,7 +433,7 @@ C_Calendar.EventDecline()
 
 ### C_Calendar.EventGetCalendarType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 calendarType = C_Calendar.EventGetCalendarType()
@@ -445,7 +445,7 @@ calendarType = C_Calendar.EventGetCalendarType()
 
 ### C_Calendar.EventGetClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.EventGetClubId()
@@ -457,7 +457,7 @@ info = C_Calendar.EventGetClubId()
 
 ### C_Calendar.EventGetInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.EventGetInvite(eventIndex)
@@ -475,7 +475,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_Calendar.EventGetInviteResponseTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 time = C_Calendar.EventGetInviteResponseTime(eventIndex)
@@ -493,7 +493,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_Calendar.EventGetInviteSortCriterion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 criterion, reverse = C_Calendar.EventGetInviteSortCriterion()
@@ -506,7 +506,7 @@ criterion, reverse = C_Calendar.EventGetInviteSortCriterion()
 
 ### C_Calendar.EventGetSelectedInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inviteIndex = C_Calendar.EventGetSelectedInvite()
@@ -518,7 +518,7 @@ inviteIndex = C_Calendar.EventGetSelectedInvite()
 
 ### C_Calendar.EventGetStatusOptions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 options = C_Calendar.EventGetStatusOptions(eventIndex)
@@ -536,7 +536,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventGetTextures
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textures = C_Calendar.EventGetTextures(eventType)
@@ -554,7 +554,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventGetTypes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 types = C_Calendar.EventGetTypes()
@@ -566,7 +566,7 @@ types = C_Calendar.EventGetTypes()
 
 ### C_Calendar.EventGetTypesDisplayOrdered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 infos = C_Calendar.EventGetTypesDisplayOrdered()
@@ -578,7 +578,7 @@ infos = C_Calendar.EventGetTypesDisplayOrdered()
 
 ### C_Calendar.EventHasPendingInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasPendingInvite = C_Calendar.EventHasPendingInvite()
@@ -590,7 +590,7 @@ hasPendingInvite = C_Calendar.EventHasPendingInvite()
 
 ### C_Calendar.EventHaveSettingsChanged
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 haveSettingsChanged = C_Calendar.EventHaveSettingsChanged()
@@ -602,7 +602,7 @@ haveSettingsChanged = C_Calendar.EventHaveSettingsChanged()
 
 ### C_Calendar.EventInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventInvite(name)
@@ -616,7 +616,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventRemoveInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventRemoveInvite(inviteIndex)
@@ -630,7 +630,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventRemoveInviteByGuid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventRemoveInviteByGuid(guid)
@@ -644,7 +644,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSelectInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSelectInvite(inviteIndex)
@@ -658,7 +658,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetAutoApprove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetAutoApprove()
@@ -666,7 +666,7 @@ C_Calendar.EventSetAutoApprove()
 
 ### C_Calendar.EventSetClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetClubId(clubId?)
@@ -680,7 +680,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetDate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetDate(month, monthDay, year)
@@ -696,7 +696,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetDescription
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetDescription(description)
@@ -710,7 +710,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetInviteStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetInviteStatus(eventIndex, status)
@@ -725,7 +725,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetLocked()
@@ -733,7 +733,7 @@ C_Calendar.EventSetLocked()
 
 ### C_Calendar.EventSetModerator
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetModerator(inviteIndex)
@@ -747,7 +747,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetTextureID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetTextureID(textureIndex)
@@ -761,7 +761,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetTime(hour, minute)
@@ -776,7 +776,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetTitle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetTitle(title)
@@ -790,7 +790,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSetType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSetType(typeIndex)
@@ -804,7 +804,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventSignUp
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSignUp()
@@ -812,7 +812,7 @@ C_Calendar.EventSignUp()
 
 ### C_Calendar.EventSortInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventSortInvites(criterion, reverse)
@@ -827,7 +827,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.EventTentative
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.EventTentative()
@@ -835,7 +835,7 @@ C_Calendar.EventTentative()
 
 ### C_Calendar.GetClubCalendarEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 events = C_Calendar.GetClubCalendarEvents(clubId, startTime, endTime)
@@ -855,7 +855,7 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetDayEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 event = C_Calendar.GetDayEvent(monthOffset, monthDay, index)
@@ -875,7 +875,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_Calendar.GetDefaultGuildFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.GetDefaultGuildFilter()
@@ -887,7 +887,7 @@ info = C_Calendar.GetDefaultGuildFilter()
 
 ### C_Calendar.GetEventIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.GetEventIndex()
@@ -901,7 +901,7 @@ Flags: `MayReturnNothing`
 
 ### C_Calendar.GetEventIndexInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 eventIndexInfo = C_Calendar.GetEventIndexInfo(eventID, monthOffset?, monthDay?)
@@ -921,7 +921,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.GetEventInfo()
@@ -935,7 +935,7 @@ Flags: `MayReturnNothing`
 
 ### C_Calendar.GetFirstPendingInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 firstPendingInvite = C_Calendar.GetFirstPendingInvite(offsetMonths, monthDay)
@@ -954,7 +954,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetGuildEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.GetGuildEventInfo(index)
@@ -972,7 +972,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetGuildEventSelectionInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.GetGuildEventSelectionInfo(index)
@@ -990,7 +990,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetHolidayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 event = C_Calendar.GetHolidayInfo(monthOffset, monthDay, index)
@@ -1010,7 +1010,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetMaxCreateDate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxCreateDate = C_Calendar.GetMaxCreateDate()
@@ -1022,7 +1022,7 @@ maxCreateDate = C_Calendar.GetMaxCreateDate()
 
 ### C_Calendar.GetMinDate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minDate = C_Calendar.GetMinDate()
@@ -1034,7 +1034,7 @@ minDate = C_Calendar.GetMinDate()
 
 ### C_Calendar.GetMonthInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 monthInfo = C_Calendar.GetMonthInfo(offsetMonths)
@@ -1052,7 +1052,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetNextClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubId = C_Calendar.GetNextClubId()
@@ -1064,7 +1064,7 @@ clubId = C_Calendar.GetNextClubId()
 
 ### C_Calendar.GetNumDayEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numDayEvents = C_Calendar.GetNumDayEvents(offsetMonths, monthDay)
@@ -1083,7 +1083,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.GetNumGuildEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numGuildEvents = C_Calendar.GetNumGuildEvents()
@@ -1095,7 +1095,7 @@ numGuildEvents = C_Calendar.GetNumGuildEvents()
 
 ### C_Calendar.GetNumInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 num = C_Calendar.GetNumInvites()
@@ -1107,7 +1107,7 @@ num = C_Calendar.GetNumInvites()
 
 ### C_Calendar.GetNumPendingInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 num = C_Calendar.GetNumPendingInvites()
@@ -1119,7 +1119,7 @@ num = C_Calendar.GetNumPendingInvites()
 
 ### C_Calendar.GetRaidInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Calendar.GetRaidInfo(offsetMonths, monthDay, eventIndex)
@@ -1139,7 +1139,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.IsActionPending
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 actionPending = C_Calendar.IsActionPending()
@@ -1151,7 +1151,7 @@ actionPending = C_Calendar.IsActionPending()
 
 ### C_Calendar.IsEventOpen
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOpen = C_Calendar.IsEventOpen()
@@ -1163,7 +1163,7 @@ isOpen = C_Calendar.IsEventOpen()
 
 ### C_Calendar.MassInviteCommunity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.MassInviteCommunity(clubId, minLevel, maxLevel, maxRankOrder?)
@@ -1180,7 +1180,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.MassInviteGuild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.MassInviteGuild(minLevel, maxLevel, maxRankOrder)
@@ -1196,7 +1196,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.OpenCalendar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.OpenCalendar()
@@ -1204,7 +1204,7 @@ C_Calendar.OpenCalendar()
 
 ### C_Calendar.OpenEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_Calendar.OpenEvent(offsetMonths, monthDay, index)
@@ -1224,7 +1224,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.RemoveEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.RemoveEvent()
@@ -1232,7 +1232,7 @@ C_Calendar.RemoveEvent()
 
 ### C_Calendar.SetAbsMonth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.SetAbsMonth(month, year)
@@ -1247,7 +1247,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.SetMonth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.SetMonth(offsetMonths)
@@ -1261,7 +1261,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.SetNextClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.SetNextClubId(clubId?)
@@ -1275,7 +1275,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Calendar.UpdateEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Calendar.UpdateEvent()
@@ -1285,25 +1285,25 @@ Flags: `HasRestrictions`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CALENDAR_ACTION_PENDING](#calendar_action_pending) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_CLOSE_EVENT](#calendar_close_event) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_EVENT_ALARM](#calendar_event_alarm) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_NEW_EVENT](#calendar_new_event) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_OPEN_EVENT](#calendar_open_event) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_ERROR](#calendar_update_error) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_ERROR_WITH_COUNT](#calendar_update_error_with_count) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME](#calendar_update_error_with_player_name) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_EVENT](#calendar_update_event) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_EVENT_LIST](#calendar_update_event_list) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_GUILD_EVENTS](#calendar_update_guild_events) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_INVITE_LIST](#calendar_update_invite_list) | ✓ | ✓ | ✓ | ✓ |
-| [CALENDAR_UPDATE_PENDING_INVITES](#calendar_update_pending_invites) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CALENDAR_ACTION_PENDING](#calendar_action_pending) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_CLOSE_EVENT](#calendar_close_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_EVENT_ALARM](#calendar_event_alarm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_NEW_EVENT](#calendar_new_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_OPEN_EVENT](#calendar_open_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_ERROR](#calendar_update_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_ERROR_WITH_COUNT](#calendar_update_error_with_count) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME](#calendar_update_error_with_player_name) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_EVENT](#calendar_update_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_EVENT_LIST](#calendar_update_event_list) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_GUILD_EVENTS](#calendar_update_guild_events) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_INVITE_LIST](#calendar_update_invite_list) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CALENDAR_UPDATE_PENDING_INVITES](#calendar_update_pending_invites) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CALENDAR_ACTION_PENDING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1313,7 +1313,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_CLOSE_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1321,7 +1321,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_EVENT_ALARM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1333,7 +1333,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_NEW_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1343,7 +1343,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_OPEN_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1353,7 +1353,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1363,7 +1363,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_ERROR_WITH_COUNT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1374,7 +1374,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_ERROR_WITH_PLAYER_NAME
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1385,7 +1385,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1393,7 +1393,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_EVENT_LIST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1401,7 +1401,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### CALENDAR_UPDATE_GUILD_EVENTS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1409,7 +1409,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_INVITE_LIST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1419,7 +1419,7 @@ Flags: `SynchronousEvent`
 
 ### CALENDAR_UPDATE_PENDING_INVITES
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1429,7 +1429,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarDayEvent
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1457,7 +1457,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarEventIndexInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1467,7 +1467,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarEventInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1490,7 +1490,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarEventInviteInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1508,7 +1508,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarEventStatusOption
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1517,7 +1517,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarEventTextureInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1530,7 +1530,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarEventTypeDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1539,7 +1539,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarGuildEventInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1559,7 +1559,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarGuildFilterInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1569,7 +1569,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarHolidayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1581,7 +1581,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarMonthInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1592,7 +1592,7 @@ Flags: `SynchronousEvent`
 
 ### CalendarRaidInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

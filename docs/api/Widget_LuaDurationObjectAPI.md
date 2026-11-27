@@ -5,47 +5,47 @@
 - **Blizzard system name(s):** LuaDurationObjectAPI
 - **Source file(s):** `LuaDurationObjectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Assign](#objassign) | ✓ | ✓ | ✓ | ✓ |
-| [Copy](#objcopy) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateElapsedDuration](#objevaluateelapsedduration) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateElapsedPercent](#objevaluateelapsedpercent) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateRemainingDuration](#objevaluateremainingduration) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateRemainingPercent](#objevaluateremainingpercent) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateTotalDuration](#objevaluatetotalduration) | ✓ | ✓ | ✓ | ✓ |
-| [FormatElapsedDuration](#objformatelapsedduration) | ✓ | ✓ | ✓ | ✓ |
-| [FormatRemainingDuration](#objformatremainingduration) | ✓ | ✓ | ✓ | ✓ |
-| [FormatTotalDuration](#objformattotalduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetClock](#objgetclock) | ✓ | ✓ | ✓ | ✓ |
-| [GetClockTime](#objgetclocktime) | ✓ | ✓ | ✓ | ✓ |
-| [GetElapsedDuration](#objgetelapsedduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetElapsedPercent](#objgetelapsedpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetEndTime](#objgetendtime) | ✓ | ✓ | ✓ | ✓ |
-| [GetModRate](#objgetmodrate) | ✓ | ✓ | ✓ | ✓ |
-| [GetRemainingDuration](#objgetremainingduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetRemainingPercent](#objgetremainingpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetStartTime](#objgetstarttime) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalDuration](#objgettotalduration) | ✓ | ✓ | ✓ | ✓ |
-| [HasExpired](#objhasexpired) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [HasStarted](#objhasstarted) | ✓ | ✓ | ✓ | ✓ |
-| [IsActive](#objisactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsZero](#objiszero) | ✓ | ✓ | ✓ | ✓ |
-| [Reset](#objreset) | ✓ | ✓ | ✓ | ✓ |
-| [SetClock](#objsetclock) | ✓ | ✓ | ✓ | ✓ |
-| [SetTimeFromEnd](#objsettimefromend) | ✓ | ✓ | ✓ | ✓ |
-| [SetTimeFromStart](#objsettimefromstart) | ✓ | ✓ | ✓ | ✓ |
-| [SetTimeSpan](#objsettimespan) | ✓ | ✓ | ✓ | ✓ |
-| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Assign](#objassign) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Copy](#objcopy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateElapsedDuration](#objevaluateelapsedduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateElapsedPercent](#objevaluateelapsedpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateRemainingDuration](#objevaluateremainingduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateRemainingPercent](#objevaluateremainingpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateTotalDuration](#objevaluatetotalduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FormatElapsedDuration](#objformatelapsedduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FormatRemainingDuration](#objformatremainingduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FormatTotalDuration](#objformattotalduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClock](#objgetclock) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClockTime](#objgetclocktime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetElapsedDuration](#objgetelapsedduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetElapsedPercent](#objgetelapsedpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEndTime](#objgetendtime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModRate](#objgetmodrate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRemainingDuration](#objgetremainingduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRemainingPercent](#objgetremainingpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStartTime](#objgetstarttime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalDuration](#objgettotalduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasExpired](#objhasexpired) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasStarted](#objhasstarted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsActive](#objisactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsZero](#objiszero) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Reset](#objreset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClock](#objsetclock) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTimeFromEnd](#objsettimefromend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTimeFromStart](#objsettimefromstart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTimeSpan](#objsettimespan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### Assign
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Assign(other)
@@ -61,7 +61,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Copy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 copy = obj:Copy()
@@ -77,7 +77,7 @@ Flags: `ReturnsNeverSecret`
 
 ### EvaluateElapsedDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateElapsedDuration(curve, modifier)
@@ -98,7 +98,7 @@ Flags: `SecretWhenCurveSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### EvaluateElapsedPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateElapsedPercent(curve, modifier)
@@ -119,7 +119,7 @@ Flags: `SecretWhenCurveSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### EvaluateRemainingDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateRemainingDuration(curve, modifier)
@@ -140,7 +140,7 @@ Flags: `SecretWhenCurveSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### EvaluateRemainingPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateRemainingPercent(curve, modifier)
@@ -161,7 +161,7 @@ Flags: `SecretWhenCurveSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### EvaluateTotalDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateTotalDuration(curve, modifier)
@@ -182,7 +182,7 @@ Flags: `SecretWhenCurveSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### FormatElapsedDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatted = obj:FormatElapsedDuration(formatter, modifier)
@@ -203,7 +203,7 @@ Flags: `SecretWhenNumericFormatterSecret`, `SecretArguments=AllowedWhenUntainted
 
 ### FormatRemainingDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatted = obj:FormatRemainingDuration(formatter, modifier)
@@ -224,7 +224,7 @@ Flags: `SecretWhenNumericFormatterSecret`, `SecretArguments=AllowedWhenUntainted
 
 ### FormatTotalDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatted = obj:FormatTotalDuration(formatter, modifier)
@@ -245,7 +245,7 @@ Flags: `SecretWhenNumericFormatterSecret`, `SecretArguments=AllowedWhenUntainted
 
 ### GetClock
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clock = obj:GetClock()
@@ -259,7 +259,7 @@ clock = obj:GetClock()
 
 ### GetClockTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clockTime = obj:GetClockTime()
@@ -273,9 +273,9 @@ clockTime = obj:GetClockTime()
 
 ### GetElapsedDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 elapsedDuration = obj:GetElapsedDuration(modifier)
@@ -311,7 +311,7 @@ elapsedDuration = obj:GetElapsedDuration(modifier)
 
 ### GetElapsedPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 elapsedPercent = obj:GetElapsedPercent(modifier)
@@ -331,7 +331,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetEndTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 endTime = obj:GetEndTime(modifier)
@@ -351,7 +351,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetModRate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modRate = obj:GetModRate()
@@ -365,9 +365,9 @@ modRate = obj:GetModRate()
 
 ### GetRemainingDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 remainingDuration = obj:GetRemainingDuration(modifier)
@@ -403,7 +403,7 @@ remainingDuration = obj:GetRemainingDuration(modifier)
 
 ### GetRemainingPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 remainingPercent = obj:GetRemainingPercent(modifier)
@@ -423,7 +423,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetStartTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime = obj:GetStartTime(modifier)
@@ -443,9 +443,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetTotalDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 totalDuration = obj:GetTotalDuration(modifier)
@@ -481,7 +481,7 @@ totalDuration = obj:GetTotalDuration(modifier)
 
 ### HasExpired
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasExpired = obj:HasExpired(modifier)
@@ -501,7 +501,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### HasSecretValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretValues = obj:HasSecretValues()
@@ -517,7 +517,7 @@ Flags: `ReturnsNeverSecret`
 
 ### HasStarted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasStarted = obj:HasStarted(modifier)
@@ -537,7 +537,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = obj:IsActive(modifier)
@@ -557,7 +557,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsZero
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isZero = obj:IsZero()
@@ -571,7 +571,7 @@ isZero = obj:IsZero()
 
 ### Reset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Reset()
@@ -581,7 +581,7 @@ obj:Reset()
 
 ### SetClock
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetClock(clock?)
@@ -597,9 +597,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTimeFromEnd
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetTimeFromEnd(endTime, duration, modRate)
@@ -631,9 +631,9 @@ obj:SetTimeFromEnd(endTime, duration, modRate)
 
 ### SetTimeFromStart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetTimeFromStart(startTime, duration, modRate)
@@ -665,7 +665,7 @@ obj:SetTimeFromStart(startTime, duration, modRate)
 
 ### SetTimeSpan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTimeSpan(startTime, endTime)
@@ -682,7 +682,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetToDefaults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToDefaults()

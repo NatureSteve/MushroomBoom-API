@@ -5,73 +5,73 @@
 - **Blizzard system name(s):** SimpleFontStringAPI
 - **Source file(s):** `SimpleFontStringAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CalculateScreenAreaFromCharacterSpan](#objcalculatescreenareafromcharacterspan) | ✓ | ✓ | ✓ | ✓ |
-| [CanNonSpaceWrap](#objcannonspacewrap) | ✓ | ✓ | ✓ | ✓ |
-| [CanWordWrap](#objcanwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAlphaGradient](#objclearalphagradient) | ✓ | ✓ | ✓ | ✓ |
-| [ClearText](#objcleartext) | ✓ | ✓ | ✓ | ✓ |
-| [FindCharacterIndexAtCoordinate](#objfindcharacterindexatcoordinate) | ✓ | ✓ | ✓ | ✓ |
-| [GetAlphaGradient](#objgetalphagradient) | ✓ | ✓ | ✓ | ✓ |
-| [GetFieldSize](#objgetfieldsize) | ✓ | ✓ | ✓ | ✓ |
-| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontHeight](#objgetfontheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [GetLineHeight](#objgetlineheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxLines](#objgetmaxlines) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumLines](#objgetnumlines) | ✓ | ✓ | ✓ | ✓ |
-| [GetRotation](#objgetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [GetScaleAnimationMode](#objgetscaleanimationmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetSmoothScaling](#objgetsmoothscaling) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [GetStringHeight](#objgetstringheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetStringWidth](#objgetstringwidth) | ✓ | ✓ | ✓ | ✓ |
-| [GetText](#objgettext) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextScale](#objgettextscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetUnboundedStringWidth](#objgetunboundedstringwidth) | ✓ | ✓ | ✓ | ✓ |
-| [GetUnboundedStringWidthForText](#objgetunboundedstringwidthfortext) | ✓ | ✓ | ✓ | ✓ |
-| [GetWrappedWidth](#objgetwrappedwidth) | ✓ | ✓ | ✓ | ✓ |
-| [IsTruncated](#objistruncated) | ✓ | ✓ | ✓ | ✓ |
-| [OnColorsUpdated](#objoncolorsupdated) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlphaGradient](#objsetalphagradient) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesaturateEmbeddedTextures](#objsetdesaturateembeddedtextures) | ✓ | · | · | · |
-| [SetFixedColor](#objsetfixedcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontHeight](#objsetfontheight) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetFormattedText](#objsetformattedtext) | ✓ | ✓ | ✓ | ✓ |
-| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaxLines](#objsetmaxlines) | ✓ | ✓ | ✓ | ✓ |
-| [SetNonSpaceWrap](#objsetnonspacewrap) | ✓ | ✓ | ✓ | ✓ |
-| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [SetScaleAnimationMode](#objsetscaleanimationmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetSmoothScaling](#objsetsmoothscaling) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextHeight](#objsettextheight) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextScale](#objsettextscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextToFit](#objsettexttofit) | ✓ | ✓ | ✓ | ✓ |
-| [SetWordWrap](#objsetwordwrap) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CalculateScreenAreaFromCharacterSpan](#objcalculatescreenareafromcharacterspan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanNonSpaceWrap](#objcannonspacewrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanWordWrap](#objcanwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAlphaGradient](#objclearalphagradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearText](#objcleartext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindCharacterIndexAtCoordinate](#objfindcharacterindexatcoordinate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAlphaGradient](#objgetalphagradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFieldSize](#objgetfieldsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontHeight](#objgetfontheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLineHeight](#objgetlineheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxLines](#objgetmaxlines) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumLines](#objgetnumlines) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRotation](#objgetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScaleAnimationMode](#objgetscaleanimationmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSmoothScaling](#objgetsmoothscaling) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStringHeight](#objgetstringheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStringWidth](#objgetstringwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetText](#objgettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextScale](#objgettextscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUnboundedStringWidth](#objgetunboundedstringwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUnboundedStringWidthForText](#objgetunboundedstringwidthfortext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWrappedWidth](#objgetwrappedwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTruncated](#objistruncated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnColorsUpdated](#objoncolorsupdated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlphaGradient](#objsetalphagradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesaturateEmbeddedTextures](#objsetdesaturateembeddedtextures) | ✓ | ✓ | · | · | · |
+| [SetFixedColor](#objsetfixedcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontHeight](#objsetfontheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFormattedText](#objsetformattedtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaxLines](#objsetmaxlines) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNonSpaceWrap](#objsetnonspacewrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScaleAnimationMode](#objsetscaleanimationmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSmoothScaling](#objsetsmoothscaling) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextHeight](#objsettextheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextScale](#objsettextscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextToFit](#objsettexttofit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetWordWrap](#objsetwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CalculateScreenAreaFromCharacterSpan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 areas = obj:CalculateScreenAreaFromCharacterSpan(leftIndex, rightIndex)
@@ -90,7 +90,7 @@ Flags: `RequiresFontStringTextAccess`, `SecretWhenAnchoringSecret`, `SecretRetur
 
 ### CanNonSpaceWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 wrap = obj:CanNonSpaceWrap()
@@ -102,7 +102,7 @@ wrap = obj:CanNonSpaceWrap()
 
 ### CanWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 wrap = obj:CanWordWrap()
@@ -114,7 +114,7 @@ wrap = obj:CanWordWrap()
 
 ### ClearAlphaGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearAlphaGradient()
@@ -122,7 +122,7 @@ obj:ClearAlphaGradient()
 
 ### ClearText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearText()
@@ -134,7 +134,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### FindCharacterIndexAtCoordinate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 characterIndex, inside = obj:FindCharacterIndexAtCoordinate(x, y)
@@ -154,7 +154,7 @@ Flags: `MayReturnNothing`, `RequiresFontStringTextAccess`, `SecretWhenAnchoringS
 
 ### GetAlphaGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 start, length = obj:GetAlphaGradient()
@@ -167,7 +167,7 @@ start, length = obj:GetAlphaGradient()
 
 ### GetFieldSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fieldSize = obj:GetFieldSize()
@@ -179,7 +179,7 @@ fieldSize = obj:GetFieldSize()
 
 ### GetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontFile, fontHeight, flags = obj:GetFont()
@@ -193,7 +193,7 @@ fontFile, fontHeight, flags = obj:GetFont()
 
 ### GetFontHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = obj:GetFontHeight(calculated)
@@ -211,7 +211,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetFontObject()
@@ -223,7 +223,7 @@ font = obj:GetFontObject()
 
 ### GetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 wrap = obj:GetIndentedWordWrap()
@@ -235,7 +235,7 @@ wrap = obj:GetIndentedWordWrap()
 
 ### GetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyH = obj:GetJustifyH()
@@ -247,7 +247,7 @@ justifyH = obj:GetJustifyH()
 
 ### GetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyV = obj:GetJustifyV()
@@ -259,7 +259,7 @@ justifyV = obj:GetJustifyV()
 
 ### GetLineHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lineHeight = obj:GetLineHeight()
@@ -271,7 +271,7 @@ lineHeight = obj:GetLineHeight()
 
 ### GetMaxLines
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLines = obj:GetMaxLines()
@@ -283,7 +283,7 @@ maxLines = obj:GetMaxLines()
 
 ### GetNumLines
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numLines = obj:GetNumLines()
@@ -297,7 +297,7 @@ Flags: `SecretWhenAnchoringSecret`
 
 ### GetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 radians = obj:GetRotation()
@@ -309,7 +309,7 @@ radians = obj:GetRotation()
 
 ### GetScaleAnimationMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scaleAnimationMode = obj:GetScaleAnimationMode()
@@ -321,7 +321,7 @@ scaleAnimationMode = obj:GetScaleAnimationMode()
 
 ### GetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetShadowColor()
@@ -336,7 +336,7 @@ colorR, colorG, colorB, colorA = obj:GetShadowColor()
 
 ### GetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetShadowOffset()
@@ -349,7 +349,7 @@ offsetX, offsetY = obj:GetShadowOffset()
 
 ### GetSmoothScaling
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 smoothScaling = obj:GetSmoothScaling()
@@ -361,7 +361,7 @@ smoothScaling = obj:GetSmoothScaling()
 
 ### GetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spacing = obj:GetSpacing()
@@ -373,7 +373,7 @@ spacing = obj:GetSpacing()
 
 ### GetStringHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = obj:GetStringHeight()
@@ -387,7 +387,7 @@ Flags: `SecretWhenAnchoringSecret`
 
 ### GetStringWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetStringWidth()
@@ -401,7 +401,7 @@ Flags: `SecretWhenAnchoringSecret`
 
 ### GetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = obj:GetText()
@@ -415,7 +415,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Text']`
 
 ### GetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetTextColor()
@@ -432,7 +432,7 @@ Flags: `MayReturnNothing`, `SecretReturnsForAspect=['Enum.SecretAspect.VertexCol
 
 ### GetTextScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textScale = obj:GetTextScale()
@@ -444,7 +444,7 @@ textScale = obj:GetTextScale()
 
 ### GetUnboundedStringWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetUnboundedStringWidth()
@@ -458,7 +458,7 @@ Flags: `SecretWhenAnchoringSecret`
 
 ### GetUnboundedStringWidthForText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetUnboundedStringWidthForText(text)
@@ -476,7 +476,7 @@ Flags: `SecretWhenAnchoringSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetWrappedWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetWrappedWidth()
@@ -490,7 +490,7 @@ Flags: `SecretWhenAnchoringSecret`
 
 ### IsTruncated
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTruncated = obj:IsTruncated()
@@ -504,7 +504,7 @@ Flags: `SecretWhenAnchoringSecret`
 
 ### OnColorsUpdated
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:OnColorsUpdated()
@@ -512,7 +512,7 @@ obj:OnColorsUpdated()
 
 ### SetAlphaGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isWithinText = obj:SetAlphaGradient(start, length)
@@ -531,7 +531,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDesaturateEmbeddedTextures
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetDesaturateEmbeddedTextures(desaturate)
@@ -545,7 +545,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFixedColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFixedColor(fixedColor)
@@ -559,7 +559,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetFont(fontFile, fontHeight, flags?)
@@ -579,7 +579,7 @@ Flags: `RequiresValidFontAsset`, `RequiresValidFontHeight`, `SecretArguments=All
 
 ### SetFontHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontHeight(height)
@@ -593,7 +593,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontObject(font)
@@ -607,7 +607,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFormattedText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFormattedText(text)
@@ -621,7 +621,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIndentedWordWrap(wrap)
@@ -635,7 +635,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyH(justifyH)
@@ -649,7 +649,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyV(justifyV)
@@ -663,7 +663,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaxLines
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaxLines(maxLines)
@@ -677,7 +677,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNonSpaceWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNonSpaceWrap(wrap)
@@ -691,7 +691,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRotation(radians)
@@ -705,7 +705,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetScaleAnimationMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScaleAnimationMode(scaleAnimationMode)
@@ -719,7 +719,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowColor(colorR, colorG, colorB, a?)
@@ -736,7 +736,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowOffset(offsetX, offsetY)
@@ -751,7 +751,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSmoothScaling
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSmoothScaling(smoothScaling)
@@ -765,7 +765,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpacing(spacing)
@@ -779,7 +779,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetText(text)
@@ -793,7 +793,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextColor(colorR, colorG, colorB, a?)
@@ -810,7 +810,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.VertexColor', 'Enum.SecretA
 
 ### SetTextHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextHeight(height)
@@ -824,7 +824,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextScale(textScale)
@@ -838,7 +838,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextToFit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextToFit(text)
@@ -852,7 +852,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetWordWrap(wrap)

@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** SimpleSliderAPI
 - **Source file(s):** `SimpleSliderAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ |
-| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinMaxValues](#objgetminmaxvalues) | ✓ | ✓ | ✓ | ✓ |
-| [GetObeyStepOnDrag](#objgetobeystepondrag) | ✓ | ✓ | ✓ | ✓ |
-| [GetOrientation](#objgetorientation) | ✓ | ✓ | ✓ | ✓ |
-| [GetStepsPerPage](#objgetstepsperpage) | ✓ | ✓ | ✓ | ✓ |
-| [GetThumbTexture](#objgetthumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetValue](#objgetvalue) | ✓ | ✓ | ✓ | ✓ |
-| [GetValueStep](#objgetvaluestep) | ✓ | ✓ | ✓ | ✓ |
-| [IsDraggingThumb](#objisdraggingthumb) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetMinMaxValues](#objsetminmaxvalues) | ✓ | ✓ | ✓ | ✓ |
-| [SetObeyStepOnDrag](#objsetobeystepondrag) | ✓ | ✓ | ✓ | ✓ |
-| [SetOrientation](#objsetorientation) | ✓ | ✓ | ✓ | ✓ |
-| [SetStepsPerPage](#objsetstepsperpage) | ✓ | ✓ | ✓ | ✓ |
-| [SetThumbTexture](#objsetthumbtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetValue](#objsetvalue) | ✓ | ✓ | ✓ | ✓ |
-| [SetValueStep](#objsetvaluestep) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinMaxValues](#objgetminmaxvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetObeyStepOnDrag](#objgetobeystepondrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOrientation](#objgetorientation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStepsPerPage](#objgetstepsperpage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetThumbTexture](#objgetthumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetValue](#objgetvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetValueStep](#objgetvaluestep) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDraggingThumb](#objisdraggingthumb) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMinMaxValues](#objsetminmaxvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetObeyStepOnDrag](#objsetobeystepondrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOrientation](#objsetorientation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStepsPerPage](#objsetstepsperpage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetThumbTexture](#objsetthumbtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetValue](#objsetvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetValueStep](#objsetvaluestep) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### Disable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Disable()
@@ -41,7 +41,7 @@ obj:Disable()
 
 ### Enable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Enable()
@@ -49,7 +49,7 @@ obj:Enable()
 
 ### GetMinMaxValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minValue, maxValue = obj:GetMinMaxValues()
@@ -62,7 +62,7 @@ minValue, maxValue = obj:GetMinMaxValues()
 
 ### GetObeyStepOnDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isObeyStepOnDrag = obj:GetObeyStepOnDrag()
@@ -74,7 +74,7 @@ isObeyStepOnDrag = obj:GetObeyStepOnDrag()
 
 ### GetOrientation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 orientation = obj:GetOrientation()
@@ -86,7 +86,7 @@ orientation = obj:GetOrientation()
 
 ### GetStepsPerPage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stepsPerPage = obj:GetStepsPerPage()
@@ -98,7 +98,7 @@ stepsPerPage = obj:GetStepsPerPage()
 
 ### GetThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetThumbTexture()
@@ -110,7 +110,7 @@ texture = obj:GetThumbTexture()
 
 ### GetValue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = obj:GetValue()
@@ -122,7 +122,7 @@ value = obj:GetValue()
 
 ### GetValueStep
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 valueStep = obj:GetValueStep()
@@ -134,7 +134,7 @@ valueStep = obj:GetValueStep()
 
 ### IsDraggingThumb
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDraggingThumb = obj:IsDraggingThumb()
@@ -146,7 +146,7 @@ isDraggingThumb = obj:IsDraggingThumb()
 
 ### IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsEnabled()
@@ -158,7 +158,7 @@ enabled = obj:IsEnabled()
 
 ### SetEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEnabled(enabled)
@@ -172,7 +172,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMinMaxValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMinMaxValues(minValue, maxValue)
@@ -187,7 +187,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetObeyStepOnDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetObeyStepOnDrag(obeyStepOnDrag)
@@ -201,7 +201,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetOrientation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOrientation(orientation)
@@ -215,7 +215,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStepsPerPage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStepsPerPage(stepsPerPage)
@@ -229,7 +229,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetThumbTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetThumbTexture(asset)
@@ -243,7 +243,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetValue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetValue(value, treatAsMouseEvent)
@@ -258,7 +258,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetValueStep
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetValueStep(valueStep)

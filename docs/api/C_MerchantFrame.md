@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** MerchantFrame
 - **Source file(s):** `MerchantFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetBuybackItemID](#c_merchantframegetbuybackitemid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInfo](#c_merchantframegetiteminfo) | ✓ | · | · | · |
-| [GetMerchantCurrencies](#c_merchantframegetmerchantcurrencies) | ✓ | · | · | · |
-| [GetNumJunkItems](#c_merchantframegetnumjunkitems) | ✓ | · | · | · |
-| [IsMerchantItemRefundable](#c_merchantframeismerchantitemrefundable) | ✓ | · | · | · |
-| [IsSellAllJunkEnabled](#c_merchantframeissellalljunkenabled) | ✓ | · | · | · |
-| [SellAllJunkItems](#c_merchantframesellalljunkitems) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetBuybackItemID](#c_merchantframegetbuybackitemid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInfo](#c_merchantframegetiteminfo) | ✓ | ✓ | · | · | · |
+| [GetMerchantCurrencies](#c_merchantframegetmerchantcurrencies) | ✓ | ✓ | · | · | · |
+| [GetNumJunkItems](#c_merchantframegetnumjunkitems) | ✓ | ✓ | · | · | · |
+| [IsMerchantItemRefundable](#c_merchantframeismerchantitemrefundable) | ✓ | ✓ | · | · | · |
+| [IsSellAllJunkEnabled](#c_merchantframeissellalljunkenabled) | ✓ | ✓ | · | · | · |
+| [SellAllJunkItems](#c_merchantframesellalljunkitems) | ✓ | ✓ | · | · | · |
 
 ### C_MerchantFrame.GetBuybackItemID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 buybackItemID = C_MerchantFrame.GetBuybackItemID(buybackSlotIndex)
@@ -39,7 +39,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MerchantFrame.GetItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_MerchantFrame.GetItemInfo(index)
@@ -57,7 +57,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MerchantFrame.GetMerchantCurrencies
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencies = C_MerchantFrame.GetMerchantCurrencies()
@@ -71,7 +71,7 @@ Flags: `MayReturnNothing`
 
 ### C_MerchantFrame.GetNumJunkItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numJunkItems = C_MerchantFrame.GetNumJunkItems()
@@ -83,7 +83,7 @@ numJunkItems = C_MerchantFrame.GetNumJunkItems()
 
 ### C_MerchantFrame.IsMerchantItemRefundable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 refundable = C_MerchantFrame.IsMerchantItemRefundable(index)
@@ -101,7 +101,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MerchantFrame.IsSellAllJunkEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enabled = C_MerchantFrame.IsSellAllJunkEnabled()
@@ -113,7 +113,7 @@ enabled = C_MerchantFrame.IsSellAllJunkEnabled()
 
 ### C_MerchantFrame.SellAllJunkItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_MerchantFrame.SellAllJunkItems()
@@ -121,16 +121,16 @@ C_MerchantFrame.SellAllJunkItems()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MERCHANT_CLOSED](#merchant_closed) | ✓ | ✓ | ✓ | ✓ |
-| [MERCHANT_FILTER_ITEM_UPDATE](#merchant_filter_item_update) | ✓ | ✓ | ✓ | ✓ |
-| [MERCHANT_SHOW](#merchant_show) | ✓ | ✓ | ✓ | ✓ |
-| [MERCHANT_UPDATE](#merchant_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MERCHANT_CLOSED](#merchant_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MERCHANT_FILTER_ITEM_UPDATE](#merchant_filter_item_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MERCHANT_SHOW](#merchant_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MERCHANT_UPDATE](#merchant_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### MERCHANT_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -138,7 +138,7 @@ Flags: `SynchronousEvent`
 
 ### MERCHANT_FILTER_ITEM_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -148,7 +148,7 @@ Flags: `SynchronousEvent`
 
 ### MERCHANT_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -156,7 +156,7 @@ Flags: `SynchronousEvent`
 
 ### MERCHANT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -166,7 +166,7 @@ Flags: `SynchronousEvent`
 
 ### MerchantItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

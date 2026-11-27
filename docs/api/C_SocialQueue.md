@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** SocialQueue, SocialQueueSystemStatus
 - **Source file(s):** `SocialQueueDocumentation.lua`, `SocialQueueSystemStatusDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllGroups](#c_socialqueuegetallgroups) | ✓ | · | · | · |
-| [GetConfig](#c_socialqueuegetconfig) | ✓ | · | · | · |
-| [GetGroupForPlayer](#c_socialqueuegetgroupforplayer) | ✓ | · | · | · |
-| [GetGroupInfo](#c_socialqueuegetgroupinfo) | ✓ | · | · | · |
-| [GetGroupMembers](#c_socialqueuegetgroupmembers) | ✓ | · | · | · |
-| [GetGroupQueues](#c_socialqueuegetgroupqueues) | ✓ | · | · | · |
-| [IsSystemEnabled](#c_socialqueueissystemenabled) | ✓ | · | · | · |
-| [IsSystemSupported](#c_socialqueueissystemsupported) | ✓ | · | · | · |
-| [RequestToJoin](#c_socialqueuerequesttojoin) | ✓ | · | · | · |
-| [SignalToastDisplayed](#c_socialqueuesignaltoastdisplayed) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllGroups](#c_socialqueuegetallgroups) | ✓ | ✓ | · | · | · |
+| [GetConfig](#c_socialqueuegetconfig) | ✓ | ✓ | · | · | · |
+| [GetGroupForPlayer](#c_socialqueuegetgroupforplayer) | ✓ | ✓ | · | · | · |
+| [GetGroupInfo](#c_socialqueuegetgroupinfo) | ✓ | ✓ | · | · | · |
+| [GetGroupMembers](#c_socialqueuegetgroupmembers) | ✓ | ✓ | · | · | · |
+| [GetGroupQueues](#c_socialqueuegetgroupqueues) | ✓ | ✓ | · | · | · |
+| [IsSystemEnabled](#c_socialqueueissystemenabled) | ✓ | ✓ | · | · | · |
+| [IsSystemSupported](#c_socialqueueissystemsupported) | ✓ | ✓ | · | · | · |
+| [RequestToJoin](#c_socialqueuerequesttojoin) | ✓ | ✓ | · | · | · |
+| [SignalToastDisplayed](#c_socialqueuesignaltoastdisplayed) | ✓ | ✓ | · | · | · |
 
 ### C_SocialQueue.GetAllGroups
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 groupGUIDs = C_SocialQueue.GetAllGroups(allowNonJoinable, allowNonQueuedGroups)
@@ -43,7 +43,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SocialQueue.GetConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 config = C_SocialQueue.GetConfig()
@@ -57,7 +57,7 @@ Flags: `MayReturnNothing`
 
 ### C_SocialQueue.GetGroupForPlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 groupGUID, isSoloQueueParty = C_SocialQueue.GetGroupForPlayer(playerGUID)
@@ -76,7 +76,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SocialQueue.GetGroupInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canJoin, numQueues, needTank, needHealer, needDamage, isSoloQueueParty, questSessionActive, leaderGUID = C_SocialQueue.GetGroupInfo(groupGUID)
@@ -101,7 +101,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SocialQueue.GetGroupMembers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 groupMembers = C_SocialQueue.GetGroupMembers(groupGUID)
@@ -119,7 +119,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SocialQueue.GetGroupQueues
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 queues = C_SocialQueue.GetGroupQueues(groupGUID)
@@ -137,7 +137,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SocialQueue.IsSystemEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSystemEnabled = C_SocialQueue.IsSystemEnabled()
@@ -149,7 +149,7 @@ isSystemEnabled = C_SocialQueue.IsSystemEnabled()
 
 ### C_SocialQueue.IsSystemSupported
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSystemSupported = C_SocialQueue.IsSystemSupported()
@@ -161,7 +161,7 @@ isSystemSupported = C_SocialQueue.IsSystemSupported()
 
 ### C_SocialQueue.RequestToJoin
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 requestSuccessful = C_SocialQueue.RequestToJoin(groupGUID, applyAsTank, applyAsHealer, applyAsDamage)
@@ -182,7 +182,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SocialQueue.SignalToastDisplayed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SocialQueue.SignalToastDisplayed(groupGUID, priority)
@@ -197,15 +197,15 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SOCIAL_QUEUE_CONFIG_UPDATED](#social_queue_config_updated) | ✓ | ✓ | ✓ | ✓ |
-| [SOCIAL_QUEUE_UPDATE](#social_queue_update) | ✓ | ✓ | ✓ | ✓ |
-| [SOCIAL_UI_SOCIAL_QUEUE_SYSTEM_STATUS_UPDATED](#social_ui_social_queue_system_status_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SOCIAL_QUEUE_CONFIG_UPDATED](#social_queue_config_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCIAL_QUEUE_UPDATE](#social_queue_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCIAL_UI_SOCIAL_QUEUE_SYSTEM_STATUS_UPDATED](#social_ui_social_queue_system_status_updated) | ✓ | ✓ | · | · | · |
 
 ### SOCIAL_QUEUE_CONFIG_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -213,7 +213,7 @@ Flags: `SynchronousEvent`
 
 ### SOCIAL_QUEUE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -224,7 +224,7 @@ Flags: `SynchronousEvent`
 
 ### SOCIAL_UI_SOCIAL_QUEUE_SYSTEM_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -234,7 +234,7 @@ Flags: `SynchronousEvent`
 
 ### SocialQueueConfig
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -264,7 +264,7 @@ Flags: `SynchronousEvent`
 
 ### SocialQueueGroupInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -279,7 +279,7 @@ Flags: `SynchronousEvent`
 
 ### SocialQueueGroupQueueInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -293,7 +293,7 @@ Flags: `SynchronousEvent`
 
 ### SocialQueuePlayerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

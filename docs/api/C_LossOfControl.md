@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** LossOfControl
 - **Source file(s):** `LossOfControlDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveLossOfControlData](#c_lossofcontrolgetactivelossofcontroldata) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveLossOfControlDataByUnit](#c_lossofcontrolgetactivelossofcontroldatabyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveLossOfControlDataCount](#c_lossofcontrolgetactivelossofcontroldatacount) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveLossOfControlDataCountByUnit](#c_lossofcontrolgetactivelossofcontroldatacountbyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveLossOfControlDuration](#c_lossofcontrolgetactivelossofcontrolduration) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveLossOfControlData](#c_lossofcontrolgetactivelossofcontroldata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveLossOfControlDataByUnit](#c_lossofcontrolgetactivelossofcontroldatabyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveLossOfControlDataCount](#c_lossofcontrolgetactivelossofcontroldatacount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveLossOfControlDataCountByUnit](#c_lossofcontrolgetactivelossofcontroldatacountbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveLossOfControlDuration](#c_lossofcontrolgetactivelossofcontrolduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_LossOfControl.GetActiveLossOfControlData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 event = C_LossOfControl.GetActiveLossOfControlData(index)
@@ -33,11 +33,11 @@ event = C_LossOfControl.GetActiveLossOfControlData(index)
 |---|---|---|
 | `event` | [`LossOfControlData?`](#lossofcontroldata) |  |
 
-Flags: `SecretArguments=AllowedWhenUntainted`
+Flags: `SecretWhenLossOfControlRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LossOfControl.GetActiveLossOfControlDataByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 event = C_LossOfControl.GetActiveLossOfControlDataByUnit(unitToken, index)
@@ -52,11 +52,11 @@ event = C_LossOfControl.GetActiveLossOfControlDataByUnit(unitToken, index)
 |---|---|---|
 | `event` | [`LossOfControlData?`](#lossofcontroldata) |  |
 
-Flags: `SecretWhenLossOfControlInfoRestricted`, `SecretArguments=AllowedWhenUntainted`
+Flags: `SecretWhenLossOfControlRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LossOfControl.GetActiveLossOfControlDataCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = C_LossOfControl.GetActiveLossOfControlDataCount()
@@ -68,7 +68,7 @@ count = C_LossOfControl.GetActiveLossOfControlDataCount()
 
 ### C_LossOfControl.GetActiveLossOfControlDataCountByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = C_LossOfControl.GetActiveLossOfControlDataCountByUnit(unitToken)
@@ -86,7 +86,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LossOfControl.GetActiveLossOfControlDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_LossOfControl.GetActiveLossOfControlDuration(unitToken, index)
@@ -105,18 +105,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LOSS_OF_CONTROL_ADDED](#loss_of_control_added) | ✓ | ✓ | ✓ | ✓ |
-| [LOSS_OF_CONTROL_COMMENTATOR_ADDED](#loss_of_control_commentator_added) | ✓ | ✓ | ✓ | ✓ |
-| [LOSS_OF_CONTROL_COMMENTATOR_UPDATE](#loss_of_control_commentator_update) | ✓ | ✓ | ✓ | ✓ |
-| [LOSS_OF_CONTROL_UPDATE](#loss_of_control_update) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_CONTROL_GAINED](#player_control_gained) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_CONTROL_LOST](#player_control_lost) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LOSS_OF_CONTROL_ADDED](#loss_of_control_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOSS_OF_CONTROL_COMMENTATOR_ADDED](#loss_of_control_commentator_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOSS_OF_CONTROL_COMMENTATOR_UPDATE](#loss_of_control_commentator_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOSS_OF_CONTROL_UPDATE](#loss_of_control_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_CONTROL_GAINED](#player_control_gained) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_CONTROL_LOST](#player_control_lost) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### LOSS_OF_CONTROL_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -127,7 +127,7 @@ Flags: `SynchronousEvent`
 
 ### LOSS_OF_CONTROL_COMMENTATOR_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -138,7 +138,7 @@ Flags: `SynchronousEvent`
 
 ### LOSS_OF_CONTROL_COMMENTATOR_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -148,7 +148,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### LOSS_OF_CONTROL_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -158,7 +158,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### PLAYER_CONTROL_GAINED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -166,7 +166,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_CONTROL_LOST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -176,9 +176,9 @@ Flags: `SynchronousEvent`
 
 ### LossOfControlData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

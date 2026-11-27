@@ -2,280 +2,293 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `QueryCastSequence` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/CastSequenceManager.lua:204` (Retail) |
-| `QuestChoice_LoadUI` | · | · | · | ✓ | `Blizzard_UIParent/Mists/UIParent.lua:222` (MoP) |
-| `QuestDetailAcceptButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:568` (Retail) |
-| `QuestDetailDeclineButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:580` (Retail) |
-| `QuestDetailsFrame_OnHide` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:388` (MoP) |
-| `QuestDetailsFrame_OnShow` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:384` (MoP) |
-| `QuestFrame_GetMaterial` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:601` (Retail) |
-| `QuestFrame_HideQuestPortrait` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:534` (Retail) |
-| `QuestFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:21` (Retail) |
-| `QuestFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:415` (Retail) |
-| `QuestFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:8` (Retail) |
-| `QuestFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:406` (Retail) |
-| `QuestFrame_SetAsLastShown` | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:506` (Era) |
-| `QuestFrame_SetMaterial` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:585` (Retail) |
-| `QuestFrame_SetPortrait` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:110` (Retail) |
-| `QuestFrame_SetTextColor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:619` (Retail) |
-| `QuestFrame_SetTitleTextColor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:611` (Retail) |
-| `QuestFrame_ShowQuestPortrait` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:479` (Retail) |
-| `QuestFrame_UpdatePortraitText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:457` (Retail) |
-| `QuestFrameDetailPanel_OnHide` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:793` (Era) |
-| `QuestFrameDetailPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:542` (Retail) |
-| `QuestFrameDetailPanel_OnUpdate` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:798` (Era) |
-| `QuestFrameGreetingPanel_OnLoad` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:301` (Retail) |
-| `QuestFrameGreetingPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:305` (Retail) |
-| `QuestFrameItems_Update` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:479` (Era) |
-| `QuestFrameProgressItems_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:216` (Retail) |
-| `QuestFrameProgressPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:195` (Retail) |
-| `QuestFrameRewardPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:120` (Retail) |
-| `QuestGoodbyeButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:168` (Retail) |
-| `QuestHonorFrame_Update` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:465` (Era) |
-| `QuestInfo_AdjustSpacerHeight` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:400` (Retail) |
-| `QuestInfo_AdjustTitleWidth` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:143` (Retail) |
-| `QuestInfo_Display` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:23` (Retail) |
-| `QuestInfo_FadeInAlphaDependentText` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:904` (Era) |
-| `QuestInfo_GetNumRewardRows` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1057` (Retail) |
-| `QuestInfo_GetRewardButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:441` (Retail) |
-| `QuestInfo_HideAlphaDependentText` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:895` (Era) |
-| `QuestInfo_OnHyperlinkEnter` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1062` (Retail) |
-| `QuestInfo_OnHyperlinkLeave` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1106` (Retail) |
-| `QuestInfo_ShowAlphaDependentText` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:886` (Era) |
-| `QuestInfo_ShowAnchor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:404` (Retail) |
-| `QuestInfo_ShowDescriptionHeader` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:375` (Retail) |
-| `QuestInfo_ShowDescriptionText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:177` (Retail) |
-| `QuestInfo_ShowGroupSize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:357` (Retail) |
-| `QuestInfo_ShowObjectives` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:189` (Retail) |
-| `QuestInfo_ShowObjectivesHeader` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:379` (Retail) |
-| `QuestInfo_ShowObjectivesText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:383` (Retail) |
-| `QuestInfo_ShowRequiredMoney` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:337` (Retail) |
-| `QuestInfo_ShowRewards` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:602` (Retail) |
-| `QuestInfo_ShowRewardText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:408` (Retail) |
-| `QuestInfo_ShowSeal` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:413` (Retail) |
-| `QuestInfo_ShowSpacer` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:395` (Retail) |
-| `QuestInfo_ShowSpecialObjectives` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:269` (Retail) |
-| `QuestInfo_ShowTimer` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:322` (Retail) |
-| `QuestInfo_ShowTitle` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:147` (Retail) |
-| `QuestInfo_ShowType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:159` (Retail) |
-| `QuestInfo_ToggleRewardElement` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:869` (Era) |
-| `QuestInfoItem_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:12` (Retail) |
-| `QuestInfoRewardItemCodeTemplate_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:1003` (Era) |
-| `QuestInfoRewardItemCodeTemplate_OnEnter` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:983` (Era) |
-| `QuestInfoTimerFrame_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:5` (Retail) |
-| `QuestLog_GetFirstSelectableQuest` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:565` (Era) |
-| `QuestLog_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:88` (Era) |
-| `QuestLog_OnHide` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:154` (Era) |
-| `QuestLog_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:73` (Era) |
-| `QuestLog_OnShow` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:140` (Era) |
-| `QuestLog_OnUpdate` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:163` (Era) |
-| `QuestLog_OpenToQuest` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:612` (MoP) |
-| `QuestLog_SetFirstValidSelection` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:580` (Era) |
-| `QuestLog_SetSelection` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:359` (Era) |
-| `QuestLog_Update` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:181` (Era) |
-| `QuestLog_UpdateMapButton` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:173` (MoP) |
-| `QuestLog_UpdatePartyInfoTooltip` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:502` (Era) |
-| `QuestLog_UpdatePortrait` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:531` (MoP) |
-| `QuestLog_UpdateQuestDetails` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:399` (Era) |
-| `QuestLogCollapseAllButton_OnClick` | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:634` (Era) |
-| `QuestLogControlPanel_UpdatePosition` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:672` (MoP) |
-| `QuestLogControlPanel_UpdateState` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:691` (MoP) |
-| `QuestLogDetailFrame_AttachToQuestLog` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:645` (MoP) |
-| `QuestLogDetailFrame_DetachFromQuestLog` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:654` (MoP) |
-| `QuestLogDetailFrame_OnHide` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:639` (MoP) |
-| `QuestLogDetailFrame_OnLoad` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:663` (MoP) |
-| `QuestLogDetailFrame_OnShow` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:633` (MoP) |
-| `QuestLogFrameTrackButton_OnClick` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:756` (MoP) |
-| `QuestLogListScrollFrame_OnLoad` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:733` (MoP) |
-| `QuestLogPopupDetailFrame_IsShowingQuest` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2347` (Retail) |
-| `QuestLogPopupDetailFrame_OnHide` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2342` (Retail) |
-| `QuestLogPopupDetailFrame_Show` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2357` (Retail) |
-| `QuestLogPopupDetailFrame_Update` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2386` (Retail) |
-| `QuestLogQuests_Update` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2009` (Retail) |
-| `QuestLogRewardItem_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:544` (Era) |
-| `QuestLogShowMapPOI_UpdatePosition` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:715` (MoP) |
-| `QuestLogTitleButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:452` (Era) |
-| `QuestLogTitleButton_OnEnter` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:483` (Era) |
-| `QuestLogTitleButton_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:66` (Era) |
-| `QuestLogTitleButton_OnLeave` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:493` (Era) |
-| `QuestLogTitleButton_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:55` (Era) |
-| `QuestLogTitleButton_Resize` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:414` (MoP) |
-| `QuestLogUpdateQuestCount` | · | · | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:603` (TBC) |
-| `QuestMapFrame_AdjustPathButtons` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:903` (Retail) |
-| `QuestMapFrame_CheckQuestCriteria` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1133` (Retail) |
-| `QuestMapFrame_CheckTutorials` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:842` (Retail) |
-| `QuestMapFrame_Close` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:818` (Retail) |
-| `QuestMapFrame_CloseQuestDetails` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1056` (Retail) |
-| `QuestMapFrame_GetDetailQuestID` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1121` (Retail) |
-| `QuestMapFrame_GetFocusedQuestID` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:891` (Retail) |
-| `QuestMapFrame_Hide` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:833` (Retail) |
-| `QuestMapFrame_OnEvent` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:520` (Retail) |
-| `QuestMapFrame_OnHide` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:585` (Retail) |
-| `QuestMapFrame_OnLoad` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:419` (Retail) |
-| `QuestMapFrame_OnShow` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:797` (Retail) |
-| `QuestMapFrame_Open` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:810` (Retail) |
-| `QuestMapFrame_OpenToQuestDetails` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1115` (Retail) |
-| `QuestMapFrame_PingQuestID` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:452` (MoP) |
-| `QuestMapFrame_ResetFilters` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:875` (Retail) |
-| `QuestMapFrame_ReturnFromQuestDetails` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1107` (Retail) |
-| `QuestMapFrame_SetupSettingsDropdown` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:466` (Retail) |
-| `QuestMapFrame_Show` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:825` (Retail) |
-| `QuestMapFrame_ShowQuestDetails` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:992` (Retail) |
-| `QuestMapFrame_ToggleShowDestination` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:897` (Retail) |
-| `QuestMapFrame_UpdateAll` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:857` (Retail) |
-| `QuestMapFrame_UpdateAllQuestCriteria` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1125` (Retail) |
-| `QuestMapFrame_UpdateQuestDetailsButtons` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1078` (Retail) |
-| `QuestMapFrame_UpdateQuestSessionState` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:787` (Retail) |
-| `QuestMapFrame_UpdateSuperTrackedQuest` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1070` (Retail) |
-| `QuestMapLog_GetCampaignTooltip` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2330` (Retail) |
-| `QuestMapLog_GetStoryTooltip` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2334` (Retail) |
-| `QuestMapLogTitleButton_CreateContextMenu` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2263` (Retail) |
-| `QuestMapLogTitleButton_OnClick` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2301` (Retail) |
-| `QuestMapLogTitleButton_OnEnter` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2092` (Retail) |
-| `QuestMapLogTitleButton_OnLeave` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2205` (Retail) |
-| `QuestMapLogTitleButton_OnMouseDown` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2320` (Retail) |
-| `QuestMapLogTitleButton_OnMouseUp` | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2325` (Retail) |
-| `QuestMapQuestOptions_AbandonQuest` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1413` (Retail) |
-| `QuestMapQuestOptions_ShareQuest` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1386` (Retail) |
-| `QuestMapQuestOptions_TrackQuest` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1372` (Retail) |
-| `QuestMoneyFrame_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:460` (Era) |
-| `QuestPOI_CalculateNumericTexCoords` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:80` (MoP) |
-| `QuestPOI_ClearSelection` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:383` (MoP) |
-| `QuestPOI_FindButton` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:351` (MoP) |
-| `QuestPOI_GetButton` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:344` (MoP) |
-| `QuestPOI_GetButtonAlpha` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:211` (MoP) |
-| `QuestPOI_GetCampaignAtlasInfoNormal` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:195` (MoP) |
-| `QuestPOI_GetCampaignAtlasInfoPushed` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:203` (MoP) |
-| `QuestPOI_GetPinScale` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:76` (MoP) |
-| `QuestPOI_GetQuestCompleteAtlas` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:215` (MoP) |
-| `QuestPOI_GetStyleFromQuestData` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:157` (MoP) |
-| `QuestPOI_GetTextureInfoHighlight` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:191` (MoP) |
-| `QuestPOI_GetTextureInfoNormal` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:167` (MoP) |
-| `QuestPOI_GetTextureInfoPushed` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:179` (MoP) |
-| `QuestPOI_HideAllButtons` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:402` (MoP) |
-| `QuestPOI_HideUnusedButtons` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:392` (MoP) |
-| `QuestPOI_Initialize` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:50` (MoP) |
-| `QuestPOI_ResetUsage` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:59` (MoP) |
-| `QuestPOI_SelectButton` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:372` (MoP) |
-| `QuestPOI_SelectButtonByQuestID` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:363` (MoP) |
-| `QuestPOI_SetNumber` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:219` (MoP) |
-| `QuestPOI_SetPinScale` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:68` (MoP) |
-| `QuestPOI_UpdateButtonStyle` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:284` (MoP) |
-| `QuestPOI_UpdateNormalStyle` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:279` (MoP) |
-| `QuestPOI_UpdateNormalStyleTexture` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:242` (MoP) |
-| `QuestPOI_UpdateNumericStyle` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:274` (MoP) |
-| `QuestPOI_UpdateNumericStyleTextures` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:233` (MoP) |
-| `QuestPOIButton_EvaluateManagedHighlight` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:36` (MoP) |
-| `QuestPOIButton_OnClick` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:419` (MoP) |
-| `QuestPOIButton_OnEnter` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:441` (MoP) |
-| `QuestPOIButton_OnLeave` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:456` (MoP) |
-| `QuestPOIButton_OnMouseDown` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:411` (MoP) |
-| `QuestPOIButton_OnMouseUp` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:415` (MoP) |
-| `QuestProgressCompleteButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:163` (Retail) |
-| `QuestRewardCancelButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:139` (Retail) |
-| `QuestRewardCompleteButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:144` (Retail) |
-| `QuestRewardItem_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:173` (Retail) |
-| `QuestSessionManagement_OnEnter` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:779` (Retail) |
-| `QuestSessionManagement_OnLeave` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:783` (Retail) |
-| `QuestSessionManagementExecute_OnClick` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:775` (Retail) |
-| `QuestsFrame_OnLoad` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:494` (MoP) |
-| `QuestSuperTracking_GetSuperTrackedContent` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:106` (Retail) |
-| `QuestSuperTracking_GetSuperTrackedMapPin` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:110` (Retail) |
-| `QuestSuperTracking_GetSuperTrackedQuestID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:102` (Retail) |
-| `QuestSuperTracking_GetSuperTrackedVignette` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:114` (Retail) |
-| `QuestSuperTracking_Initialize` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:134` (Retail) |
-| `QuestSuperTracking_ShouldHighlightDungeons` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:126` (Retail) |
-| `QuestSuperTracking_ShouldHighlightTreasures` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:130` (Retail) |
-| `QuestSuperTracking_ShouldHighlightWorldQuests` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:118` (Retail) |
-| `QuestSuperTracking_ShouldHighlightWorldQuestsElite` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:122` (Retail) |
-| `QuestTitleButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:448` (Retail) |
-| `QuestUtil.AllowAutoSuperTrackQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:419` (Retail) |
-| `QuestUtil.ApplyQuestIconActiveToTexture` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:194` (Retail) |
-| `QuestUtil.ApplyQuestIconActiveToTextureForQuestID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:237` (Retail) |
-| `QuestUtil.ApplyQuestIconOfferToTexture` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:156` (Retail) |
-| `QuestUtil.ApplyQuestIconOfferToTextureForQuestID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:227` (Retail) |
-| `QuestUtil.CanCreateQuestGroup` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:367` (Retail) |
-| `QuestUtil.CanRemoveQuestWatch` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:406` (Retail) |
-| `QuestUtil.CheckAutoSuperTrackQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:431` (Retail) |
-| `QuestUtil.GetAccountQuestText` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:535` (Retail) |
-| `QuestUtil.GetQuestClassificationDetails` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:466` (Retail) |
-| `QuestUtil.GetQuestClassificationInfo` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:460` (Retail) |
-| `QuestUtil.GetQuestClassificationString` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:493` (Retail) |
-| `QuestUtil.GetQuestIconActive` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:160` (Retail) |
-| `QuestUtil.GetQuestIconActiveForQuestID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:231` (Retail) |
-| `QuestUtil.GetQuestIconOffer` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:127` (Retail) |
-| `QuestUtil.GetQuestIconOfferForQuestID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:220` (Retail) |
-| `QuestUtil.GetQuestLegendStrings` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:555` (Retail) |
-| `QuestUtil.GetQuestTypeDetails` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:504` (Retail) |
-| `QuestUtil.GetThreatPOIIcon` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:352` (Retail) |
-| `QuestUtil.GetWorldQuestAtlasInfo` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:109` (Retail) |
-| `QuestUtil.IsQuestActiveButNotComplete` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:241` (Retail) |
-| `QuestUtil.IsQuestTrackableTask` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:415` (Retail) |
-| `QuestUtil.IsShowingQuestDetails` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:339` (Retail) |
-| `QuestUtil.OpenQuestDetails` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:343` (Retail) |
-| `QuestUtil.QuestShowsItemByIndex` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:357` (Retail) |
-| `QuestUtil.SetQuestLegendToFontString` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:580` (Retail) |
-| `QuestUtil.SetQuestLegendToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:595` (Retail) |
-| `QuestUtil.SetupWorldQuestButton` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:296` (Retail) |
-| `QuestUtil.ShareQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:347` (Retail) |
-| `QuestUtil.TrackWorldQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:382` (Retail) |
-| `QuestUtil.UntrackWorldQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:397` (Retail) |
-| `QuestUtils_AddQuestCurrencyRewardsToTooltip` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:898` (Retail) |
-| `QuestUtils_AddQuestRewardsToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:754` (Retail) |
-| `QuestUtils_AddQuestTagLineToTooltip` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:671` (Retail) |
-| `QuestUtils_AddQuestTypeToTooltip` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:661` (Retail) |
-| `QuestUtils_DecorateQuestText` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:720` (Retail) |
-| `QuestUtils_GetBestQualityItemRewardIndex` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1005` (Retail) |
-| `QuestUtils_GetCurrentQuestLineQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:985` (Retail) |
-| `QuestUtils_GetDisabledQuestDecoration` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:709` (Retail) |
-| `QuestUtils_GetNumPartyMembersOnQuest` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1052` (Retail) |
-| `QuestUtils_GetQuestDecorationLink` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:695` (Retail) |
-| `QuestUtils_GetQuestLogRewardInfo` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:997` (Retail) |
-| `QuestUtils_GetQuestName` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:677` (Retail) |
-| `QuestUtils_GetQuestTagAtlas` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:633` (Retail) |
-| `QuestUtils_GetQuestTagTextureCoords` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/QuestUtils.lua:52` (Era) |
-| `QuestUtils_GetQuestTimeColor` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1042` (Retail) |
-| `QuestUtils_GetQuestTypeIconMarkupString` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:654` (Retail) |
-| `QuestUtils_GetQuestTypeTextureMarkupString` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/QuestUtils.lua:70` (Era) |
-| `QuestUtils_GetReplayQuestDecoration` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:699` (Retail) |
-| `QuestUtils_IsQuestBonusObjective` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:650` (Retail) |
-| `QuestUtils_IsQuestDungeonQuest` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:645` (Retail) |
-| `QuestUtils_IsQuestWatched` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1063` (Retail) |
-| `QuestUtils_IsQuestWithinCriticalTimeThreshold` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1038` (Retail) |
-| `QuestUtils_IsQuestWithinLowTimeThreshold` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1034` (Retail) |
-| `QuestUtils_IsQuestWithinTimeThreshold` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1029` (Retail) |
-| `QuestUtils_IsQuestWorldQuest` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:641` (Retail) |
-| `QuestUtils_ShouldDisplayExpirationWarning` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1047` (Retail) |
-| `QuestWatch_OnLogin` | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:666` (Era) |
-| `QuestWatch_Update` | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:678` (Era) |
-| `QueueStatus_InActiveBattlefield` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1606` (Retail) |
-| `QueueStatusDropdown_AcceptQueuedPVPMatch` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1569` (Retail) |
-| `QueueStatusDropdown_AddBattlefieldButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1353` (Retail) |
-| `QueueStatusDropdown_AddLFGButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1432` (Retail) |
-| `QueueStatusDropdown_AddLFGListApplicationButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1548` (Retail) |
-| `QueueStatusDropdown_AddLFGListButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1531` (Retail) |
-| `QueueStatusDropdown_AddPetBattleButtons` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1579` (Retail) |
-| `QueueStatusDropdown_AddPlunderstormButtons` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1561` (Retail) |
-| `QueueStatusDropdown_AddPVPRoleCheckButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1331` (Retail) |
-| `QueueStatusDropdown_AddWorldPvPButtons` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1310` (Retail) |
-| `QueueStatusDropdown_Show` | · | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Classic/QueueStatusFrame.lua:587` (Era) |
-| `QueueStatusEntry_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1299` (Retail) |
-| `QueueStatusEntry_SetFullDisplay` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1189` (Retail) |
-| `QueueStatusEntry_SetMinimalDisplay` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1140` (Retail) |
-| `QueueStatusEntry_SetUpActiveWorldPVP` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1105` (Retail) |
-| `QueueStatusEntry_SetUpBattlefield` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1049` (Retail) |
-| `QueueStatusEntry_SetUpLFG` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:926` (Retail) |
-| `QueueStatusEntry_SetUpLFGListActiveEntry` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1028` (Retail) |
-| `QueueStatusEntry_SetUpLFGListApplication` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1042` (Retail) |
-| `QueueStatusEntry_SetUpPetBattlePvP` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1109` (Retail) |
-| `QueueStatusEntry_SetUpPlunderstorm` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:895` (Retail) |
-| `QueueStatusEntry_SetUpPvPReadyCheck` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1083` (Retail) |
-| `QueueStatusEntry_SetUpPVPRoleCheck` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1078` (Retail) |
-| `QueueStatusEntry_SetUpWorldPvP` | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1088` (Retail) |
-| `QueueStatusFrame_CreateEntriesPool` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:566` (Retail) |
-| `QueueStatusFrame_SortAndAnchorEntries` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:536` (Retail) |
-| `QuickJoinToast_GetPriority` | ✓ | · | · | · | `Blizzard_QuickJoin/QuickJoinToast.lua:527` (Retail) |
-| `QuickJoinToast_GetPriorityFromPlayers` | ✓ | · | · | · | `Blizzard_QuickJoin/QuickJoinToast.lua:630` (Retail) |
-| `QuickJoinToast_GetPriorityFromQueue` | ✓ | · | · | · | `Blizzard_QuickJoin/QuickJoinToast.lua:544` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `QueryCastSequence` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/CastSequenceManager.lua:204` (Forever) |
+| `QuestChoice_LoadUI` | · | · | · | · | ✓ | `Blizzard_UIParent/Mists/UIParent.lua:222` (MoP) |
+| `QuestDetailAcceptButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:638` (Forever) |
+| `QuestDetailDeclineButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:650` (Forever) |
+| `QuestDetailsFrame_OnHide` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:388` (MoP) |
+| `QuestDetailsFrame_OnShow` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:384` (MoP) |
+| `QuestFrame_ActivateRewardsCursor` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:697` (Forever) |
+| `QuestFrame_GeneralProgressAction` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:703` (Forever) |
+| `QuestFrame_GetMaterial` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:671` (Forever) |
+| `QuestFrame_HideQuestPortrait` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:557` (Forever) |
+| `QuestFrame_InitializeGamepad` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:850` (Forever) |
+| `QuestFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:23` (Forever) |
+| `QuestFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:438` (Forever) |
+| `QuestFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:8` (Forever) |
+| `QuestFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:425` (Forever) |
+| `QuestFrame_RegisterForTransitions` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:870` (Forever) |
+| `QuestFrame_SelectFocusedButton` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:716` (Forever) |
+| `QuestFrame_SetAsLastShown` | · | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:506` (Era) |
+| `QuestFrame_SetMaterial` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:655` (Forever) |
+| `QuestFrame_SetPortrait` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:115` (Forever) |
+| `QuestFrame_SetTextColor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:689` (Forever) |
+| `QuestFrame_SetTitleTextColor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:681` (Forever) |
+| `QuestFrame_SetupGamepad` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:767` (Forever) |
+| `QuestFrame_ShowQuestPortrait` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:502` (Forever) |
+| `QuestFrame_UninitializeGamepad` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:860` (Forever) |
+| `QuestFrame_UpdatePortraitText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:480` (Forever) |
+| `QuestFrameDetailPanel_OnHide` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:616` (Forever) |
+| `QuestFrameDetailPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:565` (Forever) |
+| `QuestFrameDetailPanel_OnUpdate` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:621` (Forever) |
+| `QuestFrameGreetingPanel_OnLoad` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:314` (Forever) |
+| `QuestFrameGreetingPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:318` (Forever) |
+| `QuestFrameItems_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:479` (Era) |
+| `QuestFrameProgressItems_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:229` (Forever) |
+| `QuestFrameProgressPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:204` (Forever) |
+| `QuestFrameRewardPanel_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:125` (Forever) |
+| `QuestGoodbyeButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:177` (Forever) |
+| `QuestHonorFrame_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:465` (Era) |
+| `QuestInfo_AdjustSpacerHeight` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:404` (Forever) |
+| `QuestInfo_AdjustTitleWidth` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:147` (Forever) |
+| `QuestInfo_Display` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:27` (Forever) |
+| `QuestInfo_FadeInAlphaDependentText` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1135` (Forever) |
+| `QuestInfo_GetNumRewardRows` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1064` (Forever) |
+| `QuestInfo_GetRewardButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:445` (Forever) |
+| `QuestInfo_HideAlphaDependentText` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1126` (Forever) |
+| `QuestInfo_OnHyperlinkEnter` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1069` (Forever) |
+| `QuestInfo_OnHyperlinkLeave` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1113` (Forever) |
+| `QuestInfo_ShowAlphaDependentText` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:1117` (Forever) |
+| `QuestInfo_ShowAnchor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:408` (Forever) |
+| `QuestInfo_ShowDescriptionHeader` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:379` (Forever) |
+| `QuestInfo_ShowDescriptionText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:181` (Forever) |
+| `QuestInfo_ShowGroupSize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:361` (Forever) |
+| `QuestInfo_ShowObjectives` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:193` (Forever) |
+| `QuestInfo_ShowObjectivesHeader` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:383` (Forever) |
+| `QuestInfo_ShowObjectivesText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:387` (Forever) |
+| `QuestInfo_ShowRequiredMoney` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:341` (Forever) |
+| `QuestInfo_ShowRewards` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:606` (Forever) |
+| `QuestInfo_ShowRewardText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:412` (Forever) |
+| `QuestInfo_ShowSeal` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:417` (Forever) |
+| `QuestInfo_ShowSpacer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:399` (Forever) |
+| `QuestInfo_ShowSpecialObjectives` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:273` (Forever) |
+| `QuestInfo_ShowTimer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:326` (Forever) |
+| `QuestInfo_ShowTitle` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:151` (Forever) |
+| `QuestInfo_ShowType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:163` (Forever) |
+| `QuestInfo_ToggleRewardElement` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:869` (Era) |
+| `QuestInfoItem_IsSelected` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:20` (Forever) |
+| `QuestInfoItem_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:12` (Forever) |
+| `QuestInfoRewardItemCodeTemplate_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:1003` (Era) |
+| `QuestInfoRewardItemCodeTemplate_OnEnter` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/TBC/QuestInfo.lua:983` (Era) |
+| `QuestInfoTimerFrame_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestInfo.lua:5` (Forever) |
+| `QuestLog_GetFirstSelectableQuest` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:565` (Era) |
+| `QuestLog_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:88` (Era) |
+| `QuestLog_OnHide` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:154` (Era) |
+| `QuestLog_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:73` (Era) |
+| `QuestLog_OnShow` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:140` (Era) |
+| `QuestLog_OnUpdate` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:163` (Era) |
+| `QuestLog_OpenToQuest` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:612` (MoP) |
+| `QuestLog_SetFirstValidSelection` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:580` (Era) |
+| `QuestLog_SetSelection` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:359` (Era) |
+| `QuestLog_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:181` (Era) |
+| `QuestLog_UpdateMapButton` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:173` (MoP) |
+| `QuestLog_UpdatePartyInfoTooltip` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:502` (Era) |
+| `QuestLog_UpdatePortrait` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:531` (MoP) |
+| `QuestLog_UpdateQuestDetails` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:399` (Era) |
+| `QuestLogCollapseAllButton_OnClick` | · | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:634` (Era) |
+| `QuestLogControlPanel_UpdatePosition` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:672` (MoP) |
+| `QuestLogControlPanel_UpdateState` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:691` (MoP) |
+| `QuestLogDetailFrame_AttachToQuestLog` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:645` (MoP) |
+| `QuestLogDetailFrame_DetachFromQuestLog` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:654` (MoP) |
+| `QuestLogDetailFrame_OnHide` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:639` (MoP) |
+| `QuestLogDetailFrame_OnLoad` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:663` (MoP) |
+| `QuestLogDetailFrame_OnShow` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:633` (MoP) |
+| `QuestLogFrameTrackButton_OnClick` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:756` (MoP) |
+| `QuestLogListScrollFrame_OnLoad` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:733` (MoP) |
+| `QuestLogPopupDetailFrame_IsShowingQuest` | · | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2347` (Retail) |
+| `QuestLogPopupDetailFrame_OnHide` | · | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2342` (Retail) |
+| `QuestLogPopupDetailFrame_Show` | · | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2357` (Retail) |
+| `QuestLogPopupDetailFrame_Update` | · | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2386` (Retail) |
+| `QuestLogQuests_GetQuestButton` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1797` (Forever) |
+| `QuestLogQuests_ShowQuestCount` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Camelot/QuestMapFrameUtils.lua:6` (Forever) |
+| `QuestLogQuests_Update` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2100` (Forever) |
+| `QuestLogRewardItem_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:544` (Era) |
+| `QuestLogShowMapPOI_UpdatePosition` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:715` (MoP) |
+| `QuestLogTitleButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:452` (Era) |
+| `QuestLogTitleButton_OnEnter` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:483` (Era) |
+| `QuestLogTitleButton_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:66` (Era) |
+| `QuestLogTitleButton_OnLeave` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:493` (Era) |
+| `QuestLogTitleButton_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:55` (Era) |
+| `QuestLogTitleButton_Resize` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:414` (MoP) |
+| `QuestLogUpdateQuestCount` | · | · | · | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:603` (TBC) |
+| `QuestMapFrame_AdjustPathButtons` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:954` (Forever) |
+| `QuestMapFrame_CheckQuestCriteria` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1196` (Forever) |
+| `QuestMapFrame_CheckTutorials` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:893` (Forever) |
+| `QuestMapFrame_Close` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:870` (Forever) |
+| `QuestMapFrame_CloseQuestDetails` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1115` (Forever) |
+| `QuestMapFrame_GetDetailQuestID` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1184` (Forever) |
+| `QuestMapFrame_GetFocusedQuestID` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:942` (Forever) |
+| `QuestMapFrame_Hide` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:884` (Forever) |
+| `QuestMapFrame_OnEvent` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:564` (Forever) |
+| `QuestMapFrame_OnHide` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:629` (Forever) |
+| `QuestMapFrame_OnLoad` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:438` (Forever) |
+| `QuestMapFrame_OnShow` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:844` (Forever) |
+| `QuestMapFrame_Open` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:862` (Forever) |
+| `QuestMapFrame_OpenToQuestDetails` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1178` (Forever) |
+| `QuestMapFrame_PingQuestID` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:452` (MoP) |
+| `QuestMapFrame_ResetFilters` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:926` (Forever) |
+| `QuestMapFrame_ReturnFromQuestDetails` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1170` (Forever) |
+| `QuestMapFrame_SetupSettingsDropdown` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:490` (Forever) |
+| `QuestMapFrame_Show` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:877` (Forever) |
+| `QuestMapFrame_ShowQuestDetails` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1043` (Forever) |
+| `QuestMapFrame_ToggleShowDestination` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:948` (Forever) |
+| `QuestMapFrame_UpdateAll` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:908` (Forever) |
+| `QuestMapFrame_UpdateAllQuestCriteria` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1188` (Forever) |
+| `QuestMapFrame_UpdateQuestDetailsButtons` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1141` (Forever) |
+| `QuestMapFrame_UpdateQuestSessionState` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:834` (Forever) |
+| `QuestMapFrame_UpdateSuperTrackedQuest` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1133` (Forever) |
+| `QuestMapLog_GetCampaignTooltip` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2517` (Forever) |
+| `QuestMapLog_GetStoryTooltip` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2521` (Forever) |
+| `QuestMapLogHeaderButton_CreateContextMenu` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2468` (Forever) |
+| `QuestMapLogTitleButton_CreateContextMenu` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2366` (Forever) |
+| `QuestMapLogTitleButton_OnClick` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2488` (Forever) |
+| `QuestMapLogTitleButton_OnEnter` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2189` (Forever) |
+| `QuestMapLogTitleButton_OnLeave` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2308` (Forever) |
+| `QuestMapLogTitleButton_OnMouseDown` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2507` (Forever) |
+| `QuestMapLogTitleButton_OnMouseUp` | ✓ | ✓ | · | · | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2512` (Forever) |
+| `QuestMapQuestOptions_AbandonQuest` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1476` (Forever) |
+| `QuestMapQuestOptions_ShareQuest` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1449` (Forever) |
+| `QuestMapQuestOptions_TrackQuest` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:1435` (Forever) |
+| `QuestMapWaypoint_CreateContextMenu` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2426` (Forever) |
+| `QuestMoneyFrame_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:460` (Era) |
+| `QuestPOI_CalculateNumericTexCoords` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:80` (MoP) |
+| `QuestPOI_ClearSelection` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:383` (MoP) |
+| `QuestPOI_FindButton` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:351` (MoP) |
+| `QuestPOI_GetButton` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:344` (MoP) |
+| `QuestPOI_GetButtonAlpha` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:211` (MoP) |
+| `QuestPOI_GetCampaignAtlasInfoNormal` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:195` (MoP) |
+| `QuestPOI_GetCampaignAtlasInfoPushed` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:203` (MoP) |
+| `QuestPOI_GetPinScale` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:76` (MoP) |
+| `QuestPOI_GetQuestCompleteAtlas` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:215` (MoP) |
+| `QuestPOI_GetStyleFromQuestData` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:157` (MoP) |
+| `QuestPOI_GetTextureInfoHighlight` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:191` (MoP) |
+| `QuestPOI_GetTextureInfoNormal` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:167` (MoP) |
+| `QuestPOI_GetTextureInfoPushed` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:179` (MoP) |
+| `QuestPOI_HideAllButtons` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:402` (MoP) |
+| `QuestPOI_HideUnusedButtons` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:392` (MoP) |
+| `QuestPOI_Initialize` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:50` (MoP) |
+| `QuestPOI_ResetUsage` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:59` (MoP) |
+| `QuestPOI_SelectButton` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:372` (MoP) |
+| `QuestPOI_SelectButtonByQuestID` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:363` (MoP) |
+| `QuestPOI_SetNumber` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:219` (MoP) |
+| `QuestPOI_SetPinScale` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:68` (MoP) |
+| `QuestPOI_UpdateButtonStyle` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:284` (MoP) |
+| `QuestPOI_UpdateNormalStyle` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:279` (MoP) |
+| `QuestPOI_UpdateNormalStyleTexture` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:242` (MoP) |
+| `QuestPOI_UpdateNumericStyle` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:274` (MoP) |
+| `QuestPOI_UpdateNumericStyleTextures` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:233` (MoP) |
+| `QuestPOIButton_EvaluateManagedHighlight` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:36` (MoP) |
+| `QuestPOIButton_OnClick` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:419` (MoP) |
+| `QuestPOIButton_OnEnter` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:441` (MoP) |
+| `QuestPOIButton_OnLeave` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:456` (MoP) |
+| `QuestPOIButton_OnMouseDown` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:411` (MoP) |
+| `QuestPOIButton_OnMouseUp` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestPOI.lua:415` (MoP) |
+| `QuestProgressCompleteButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:172` (Forever) |
+| `QuestRewardCancelButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:148` (Forever) |
+| `QuestRewardCompleteButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:153` (Forever) |
+| `QuestRewardItem_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:182` (Forever) |
+| `QuestSessionManagement_OnEnter` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:826` (Forever) |
+| `QuestSessionManagement_OnLeave` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:830` (Forever) |
+| `QuestSessionManagementExecute_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:822` (Forever) |
+| `QuestsFrame_OnLoad` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:494` (MoP) |
+| `QuestSuperTracking_GetSuperTrackedContent` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:106` (Forever) |
+| `QuestSuperTracking_GetSuperTrackedMapPin` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:110` (Forever) |
+| `QuestSuperTracking_GetSuperTrackedQuestID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:102` (Forever) |
+| `QuestSuperTracking_GetSuperTrackedVignette` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:114` (Forever) |
+| `QuestSuperTracking_Initialize` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:134` (Forever) |
+| `QuestSuperTracking_ShouldHighlightDungeons` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:126` (Forever) |
+| `QuestSuperTracking_ShouldHighlightTreasures` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:130` (Forever) |
+| `QuestSuperTracking_ShouldHighlightWorldQuests` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:118` (Forever) |
+| `QuestSuperTracking_ShouldHighlightWorldQuestsElite` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/Blizzard_QuestSuperTracking.lua:122` (Forever) |
+| `QuestTitleButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestFrame.lua:471` (Forever) |
+| `QuestUtil.AllowAutoSuperTrackQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:427` (Forever) |
+| `QuestUtil.ApplyQuestIconActiveToTexture` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:202` (Forever) |
+| `QuestUtil.ApplyQuestIconActiveToTextureForQuestID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:245` (Forever) |
+| `QuestUtil.ApplyQuestIconOfferToTexture` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:164` (Forever) |
+| `QuestUtil.ApplyQuestIconOfferToTextureForQuestID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:235` (Forever) |
+| `QuestUtil.CanCreateQuestGroup` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:375` (Forever) |
+| `QuestUtil.CanRemoveQuestWatch` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:414` (Forever) |
+| `QuestUtil.CheckAutoSuperTrackQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:439` (Forever) |
+| `QuestUtil.GetAccountQuestText` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:543` (Forever) |
+| `QuestUtil.GetQuestClassificationDetails` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:474` (Forever) |
+| `QuestUtil.GetQuestClassificationInfo` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:468` (Forever) |
+| `QuestUtil.GetQuestClassificationString` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:501` (Forever) |
+| `QuestUtil.GetQuestIconActive` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:168` (Forever) |
+| `QuestUtil.GetQuestIconActiveForQuestID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:239` (Forever) |
+| `QuestUtil.GetQuestIconOffer` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:135` (Forever) |
+| `QuestUtil.GetQuestIconOfferForQuestID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:228` (Forever) |
+| `QuestUtil.GetQuestLegendStrings` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:563` (Forever) |
+| `QuestUtil.GetQuestTypeDetails` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:512` (Forever) |
+| `QuestUtil.GetThreatPOIIcon` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:360` (Forever) |
+| `QuestUtil.GetWorldQuestAtlasInfo` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:117` (Forever) |
+| `QuestUtil.IsQuestActiveButNotComplete` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:249` (Forever) |
+| `QuestUtil.IsQuestTagIconHidden` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:65` (Forever) |
+| `QuestUtil.IsQuestTrackableTask` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:423` (Forever) |
+| `QuestUtil.IsShowingQuestDetails` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:347` (Forever) |
+| `QuestUtil.OpenQuestDetails` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:351` (Forever) |
+| `QuestUtil.QuestShowsItemByIndex` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:365` (Forever) |
+| `QuestUtil.SetQuestLegendToFontString` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:588` (Forever) |
+| `QuestUtil.SetQuestLegendToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:603` (Forever) |
+| `QuestUtil.SetupWorldQuestButton` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:304` (Forever) |
+| `QuestUtil.ShareQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:355` (Forever) |
+| `QuestUtil.TrackWorldQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:390` (Forever) |
+| `QuestUtil.UntrackWorldQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:405` (Forever) |
+| `QuestUtils_AddQuestCurrencyRewardsToTooltip` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:906` (Forever) |
+| `QuestUtils_AddQuestRewardsToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:762` (Forever) |
+| `QuestUtils_AddQuestTagLineToTooltip` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:679` (Forever) |
+| `QuestUtils_AddQuestTypeToTooltip` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:669` (Forever) |
+| `QuestUtils_DecorateQuestText` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:728` (Forever) |
+| `QuestUtils_GetBestQualityItemRewardIndex` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1013` (Forever) |
+| `QuestUtils_GetCurrentQuestLineQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:993` (Forever) |
+| `QuestUtils_GetDisabledQuestDecoration` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:717` (Forever) |
+| `QuestUtils_GetNumPartyMembersOnQuest` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1060` (Forever) |
+| `QuestUtils_GetQuestDecorationLink` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:703` (Forever) |
+| `QuestUtils_GetQuestLogRewardInfo` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1005` (Forever) |
+| `QuestUtils_GetQuestName` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:685` (Forever) |
+| `QuestUtils_GetQuestTagAtlas` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:641` (Forever) |
+| `QuestUtils_GetQuestTagTextureCoords` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/QuestUtils.lua:52` (Era) |
+| `QuestUtils_GetQuestTimeColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1050` (Forever) |
+| `QuestUtils_GetQuestTypeIconMarkupString` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:662` (Forever) |
+| `QuestUtils_GetQuestTypeTextureMarkupString` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/QuestUtils.lua:70` (Era) |
+| `QuestUtils_GetReplayQuestDecoration` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:707` (Forever) |
+| `QuestUtils_IsQuestBonusObjective` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:658` (Forever) |
+| `QuestUtils_IsQuestDungeonQuest` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:653` (Forever) |
+| `QuestUtils_IsQuestWatched` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1071` (Forever) |
+| `QuestUtils_IsQuestWithinCriticalTimeThreshold` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1046` (Forever) |
+| `QuestUtils_IsQuestWithinLowTimeThreshold` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1042` (Forever) |
+| `QuestUtils_IsQuestWithinTimeThreshold` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1037` (Forever) |
+| `QuestUtils_IsQuestWorldQuest` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:649` (Forever) |
+| `QuestUtils_ShouldDisplayExpirationWarning` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/QuestUtils.lua:1055` (Forever) |
+| `QuestWatch_OnLogin` | · | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:666` (Era) |
+| `QuestWatch_Update` | · | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/TBC/QuestLogFrame.lua:678` (Era) |
+| `QueueStatus_InActiveBattlefield` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1357` (Forever) |
+| `QueueStatusDropdown_AcceptQueuedPVPMatch` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1320` (Forever) |
+| `QueueStatusDropdown_AddBattlefieldButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1104` (Forever) |
+| `QueueStatusDropdown_AddLFGButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1183` (Forever) |
+| `QueueStatusDropdown_AddLFGListApplicationButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1299` (Forever) |
+| `QueueStatusDropdown_AddLFGListButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Camelot/QueueStatusFrameOverrides.lua:37` (Forever) |
+| `QueueStatusDropdown_AddPetBattleButtons` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1330` (Forever) |
+| `QueueStatusDropdown_AddPlunderstormButtons` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1312` (Forever) |
+| `QueueStatusDropdown_AddPVPRoleCheckButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1082` (Forever) |
+| `QueueStatusDropdown_AddWorldPvPButtons` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1061` (Forever) |
+| `QueueStatusDropdown_Show` | · | · | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Classic/QueueStatusFrame.lua:587` (Era) |
+| `QueueStatusEntry_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1050` (Forever) |
+| `QueueStatusEntry_SetFullDisplay` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:940` (Forever) |
+| `QueueStatusEntry_SetMinimalDisplay` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:891` (Forever) |
+| `QueueStatusEntry_SetUpActiveWorldPVP` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:856` (Forever) |
+| `QueueStatusEntry_SetUpBattlefield` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:800` (Forever) |
+| `QueueStatusEntry_SetUpLFG` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:677` (Forever) |
+| `QueueStatusEntry_SetUpLFGListActiveEntry` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:779` (Forever) |
+| `QueueStatusEntry_SetUpLFGListApplication` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:793` (Forever) |
+| `QueueStatusEntry_SetUpPetBattlePvP` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:860` (Forever) |
+| `QueueStatusEntry_SetUpPlunderstorm` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:646` (Forever) |
+| `QueueStatusEntry_SetUpPvPReadyCheck` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:834` (Forever) |
+| `QueueStatusEntry_SetUpPVPRoleCheck` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:829` (Forever) |
+| `QueueStatusEntry_SetUpWorldPvP` | ✓ | ✓ | · | · | · | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:839` (Forever) |
+| `QueueStatusFrame_CreateEntriesPool` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:327` (Forever) |
+| `QueueStatusFrame_SortAndAnchorEntries` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:297` (Forever) |
+| `QuickJoinToast_GetPriority` | ✓ | ✓ | · | · | · | `Blizzard_QuickJoin/QuickJoinToast.lua:544` (Forever) |
+| `QuickJoinToast_GetPriorityFromPlayers` | ✓ | ✓ | · | · | · | `Blizzard_QuickJoin/QuickJoinToast.lua:647` (Forever) |
+| `QuickJoinToast_GetPriorityFromQueue` | ✓ | ✓ | · | · | · | `Blizzard_QuickJoin/QuickJoinToast.lua:561` (Forever) |

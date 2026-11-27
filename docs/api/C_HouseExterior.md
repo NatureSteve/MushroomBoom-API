@@ -5,36 +5,36 @@
 - **Blizzard system name(s):** HouseExteriorUI
 - **Source file(s):** `HouseExteriorUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelActiveExteriorEditing](#c_houseexteriorcancelactiveexteriorediting) | ✓ | ✓ | ✓ | ✓ |
-| [GetCoreFixtureOptionsInfo](#c_houseexteriorgetcorefixtureoptionsinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentHouseExteriorSize](#c_houseexteriorgetcurrenthouseexteriorsize) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentHouseExteriorType](#c_houseexteriorgetcurrenthouseexteriortype) | ✓ | ✓ | ✓ | ✓ |
-| [GetHouseExteriorSizeOptions](#c_houseexteriorgethouseexteriorsizeoptions) | ✓ | ✓ | ✓ | ✓ |
-| [GetHouseExteriorTypeOptions](#c_houseexteriorgethouseexteriortypeoptions) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedFixturePointInfo](#c_houseexteriorgetselectedfixturepointinfo) | ✓ | ✓ | ✓ | ✓ |
-| [HasHoveredFixture](#c_houseexteriorhashoveredfixture) | ✓ | ✓ | ✓ | ✓ |
-| [HasSelectedFixturePoint](#c_houseexteriorhasselectedfixturepoint) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnyDecorAttachedToCoreFixture](#c_houseexteriorisanydecorattachedtocorefixture) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnyDecorAttachedToDoor](#c_houseexteriorisanydecorattachedtodoor) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnyDecorAttachedToHouseExterior](#c_houseexteriorisanydecorattachedtohouseexterior) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnyDecorAttachedToSelectedFixturePoint](#c_houseexteriorisanydecorattachedtoselectedfixturepoint) | ✓ | ✓ | ✓ | ✓ |
-| [IsExteriorDecorHidden](#c_houseexteriorisexteriordecorhidden) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveFixtureFromSelectedPoint](#c_houseexteriorremovefixturefromselectedpoint) | ✓ | ✓ | ✓ | ✓ |
-| [SelectCoreFixtureOption](#c_houseexteriorselectcorefixtureoption) | ✓ | ✓ | ✓ | ✓ |
-| [SelectFixtureOption](#c_houseexteriorselectfixtureoption) | ✓ | ✓ | ✓ | ✓ |
-| [SetExteriorDecorHidden](#c_houseexteriorsetexteriordecorhidden) | ✓ | ✓ | ✓ | ✓ |
-| [SetHouseExteriorSize](#c_houseexteriorsethouseexteriorsize) | ✓ | ✓ | ✓ | ✓ |
-| [SetHouseExteriorType](#c_houseexteriorsethouseexteriortype) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelActiveExteriorEditing](#c_houseexteriorcancelactiveexteriorediting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCoreFixtureOptionsInfo](#c_houseexteriorgetcorefixtureoptionsinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentHouseExteriorSize](#c_houseexteriorgetcurrenthouseexteriorsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentHouseExteriorType](#c_houseexteriorgetcurrenthouseexteriortype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHouseExteriorSizeOptions](#c_houseexteriorgethouseexteriorsizeoptions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHouseExteriorTypeOptions](#c_houseexteriorgethouseexteriortypeoptions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedFixturePointInfo](#c_houseexteriorgetselectedfixturepointinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasHoveredFixture](#c_houseexteriorhashoveredfixture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSelectedFixturePoint](#c_houseexteriorhasselectedfixturepoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnyDecorAttachedToCoreFixture](#c_houseexteriorisanydecorattachedtocorefixture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnyDecorAttachedToDoor](#c_houseexteriorisanydecorattachedtodoor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnyDecorAttachedToHouseExterior](#c_houseexteriorisanydecorattachedtohouseexterior) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnyDecorAttachedToSelectedFixturePoint](#c_houseexteriorisanydecorattachedtoselectedfixturepoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsExteriorDecorHidden](#c_houseexteriorisexteriordecorhidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveFixtureFromSelectedPoint](#c_houseexteriorremovefixturefromselectedpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectCoreFixtureOption](#c_houseexteriorselectcorefixtureoption) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectFixtureOption](#c_houseexteriorselectfixtureoption) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetExteriorDecorHidden](#c_houseexteriorsetexteriordecorhidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHouseExteriorSize](#c_houseexteriorsethouseexteriorsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHouseExteriorType](#c_houseexteriorsethouseexteriortype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HouseExterior.CancelActiveExteriorEditing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.CancelActiveExteriorEditing()
@@ -44,7 +44,7 @@ C_HouseExterior.CancelActiveExteriorEditing()
 
 ### C_HouseExterior.GetCoreFixtureOptionsInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 coreFixtureOptionsInfo = C_HouseExterior.GetCoreFixtureOptionsInfo(coreFixtureType)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.GetCurrentHouseExteriorSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 houseExteriorSize = C_HouseExterior.GetCurrentHouseExteriorSize()
@@ -74,7 +74,7 @@ houseExteriorSize = C_HouseExterior.GetCurrentHouseExteriorSize()
 
 ### C_HouseExterior.GetCurrentHouseExteriorType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 houseExteriorTypeID, houseExteriorTypeName = C_HouseExterior.GetCurrentHouseExteriorType()
@@ -87,7 +87,7 @@ houseExteriorTypeID, houseExteriorTypeName = C_HouseExterior.GetCurrentHouseExte
 
 ### C_HouseExterior.GetHouseExteriorSizeOptions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 options = C_HouseExterior.GetHouseExteriorSizeOptions()
@@ -99,7 +99,7 @@ options = C_HouseExterior.GetHouseExteriorSizeOptions()
 
 ### C_HouseExterior.GetHouseExteriorTypeOptions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 options = C_HouseExterior.GetHouseExteriorTypeOptions()
@@ -111,7 +111,7 @@ options = C_HouseExterior.GetHouseExteriorTypeOptions()
 
 ### C_HouseExterior.GetSelectedFixturePointInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fixturePointInfo = C_HouseExterior.GetSelectedFixturePointInfo()
@@ -123,7 +123,7 @@ fixturePointInfo = C_HouseExterior.GetSelectedFixturePointInfo()
 
 ### C_HouseExterior.HasHoveredFixture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anyHoveredFixture = C_HouseExterior.HasHoveredFixture()
@@ -135,7 +135,7 @@ anyHoveredFixture = C_HouseExterior.HasHoveredFixture()
 
 ### C_HouseExterior.HasSelectedFixturePoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anySelectedFixturePoint = C_HouseExterior.HasSelectedFixturePoint()
@@ -147,7 +147,7 @@ anySelectedFixturePoint = C_HouseExterior.HasSelectedFixturePoint()
 
 ### C_HouseExterior.IsAnyDecorAttachedToCoreFixture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToCoreFixture(coreFixtureType)
@@ -167,7 +167,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.IsAnyDecorAttachedToDoor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToDoor()
@@ -181,7 +181,7 @@ anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToDoor()
 
 ### C_HouseExterior.IsAnyDecorAttachedToHouseExterior
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToHouseExterior()
@@ -195,7 +195,7 @@ anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToHouseExterior()
 
 ### C_HouseExterior.IsAnyDecorAttachedToSelectedFixturePoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToSelectedFixturePoint()
@@ -209,7 +209,7 @@ anyAttachedDecor = C_HouseExterior.IsAnyDecorAttachedToSelectedFixturePoint()
 
 ### C_HouseExterior.IsExteriorDecorHidden
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 decorHidden = C_HouseExterior.IsExteriorDecorHidden()
@@ -221,7 +221,7 @@ decorHidden = C_HouseExterior.IsExteriorDecorHidden()
 
 ### C_HouseExterior.RemoveFixtureFromSelectedPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.RemoveFixtureFromSelectedPoint(attachedDecorAction)
@@ -235,7 +235,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.SelectCoreFixtureOption
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.SelectCoreFixtureOption(fixtureID, attachedDecorAction)
@@ -250,7 +250,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.SelectFixtureOption
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.SelectFixtureOption(fixtureID, attachedDecorAction)
@@ -265,7 +265,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.SetExteriorDecorHidden
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.SetExteriorDecorHidden(decorHidden)
@@ -279,7 +279,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.SetHouseExteriorSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.SetHouseExteriorSize(size, attachedDecorAction)
@@ -294,7 +294,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseExterior.SetHouseExteriorType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseExterior.SetHouseExteriorType(houseExteriorTypeID, attachedDecorAction)
@@ -309,24 +309,24 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED](#house_exterior_decor_hidden_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSE_EXTERIOR_TYPE_UNLOCKED](#house_exterior_type_unlocked) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_CORE_FIXTURE_CHANGED](#housing_core_fixture_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_FIXTURE_HOVER_CHANGED](#housing_fixture_hover_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_FIXTURE_POINT_FRAMES_RELEASED](#housing_fixture_point_frames_released) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_FIXTURE_POINT_FRAME_ADDED](#housing_fixture_point_frame_added) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_FIXTURE_POINT_FRAME_RELEASED](#housing_fixture_point_frame_released) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_FIXTURE_POINT_SELECTION_CHANGED](#housing_fixture_point_selection_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_FIXTURE_UNLOCKED](#housing_fixture_unlocked) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE](#housing_set_exterior_house_size_response) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE](#housing_set_exterior_house_type_response) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_SET_FIXTURE_RESPONSE](#housing_set_fixture_response) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED](#house_exterior_decor_hidden_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSE_EXTERIOR_TYPE_UNLOCKED](#house_exterior_type_unlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_CORE_FIXTURE_CHANGED](#housing_core_fixture_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_FIXTURE_HOVER_CHANGED](#housing_fixture_hover_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_FIXTURE_POINT_FRAMES_RELEASED](#housing_fixture_point_frames_released) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_FIXTURE_POINT_FRAME_ADDED](#housing_fixture_point_frame_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_FIXTURE_POINT_FRAME_RELEASED](#housing_fixture_point_frame_released) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_FIXTURE_POINT_SELECTION_CHANGED](#housing_fixture_point_selection_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_FIXTURE_UNLOCKED](#housing_fixture_unlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE](#housing_set_exterior_house_size_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE](#housing_set_exterior_house_type_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_SET_FIXTURE_RESPONSE](#housing_set_fixture_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSE_EXTERIOR_DECOR_HIDDEN_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -336,7 +336,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSE_EXTERIOR_TYPE_UNLOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -346,7 +346,7 @@ Flags: `UniqueEvent`
 
 ### HOUSING_CORE_FIXTURE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -356,7 +356,7 @@ Flags: `UniqueEvent`
 
 ### HOUSING_FIXTURE_HOVER_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -366,7 +366,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_FIXTURE_POINT_FRAMES_RELEASED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -374,7 +374,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_FIXTURE_POINT_FRAME_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -384,7 +384,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_FIXTURE_POINT_FRAME_RELEASED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -394,7 +394,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_FIXTURE_POINT_SELECTION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -404,7 +404,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_FIXTURE_UNLOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -414,7 +414,7 @@ Flags: `UniqueEvent`
 
 ### HOUSING_SET_EXTERIOR_HOUSE_SIZE_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -424,7 +424,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_SET_EXTERIOR_HOUSE_TYPE_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -434,7 +434,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_SET_FIXTURE_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

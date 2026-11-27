@@ -5,24 +5,25 @@
 - **Blizzard system name(s):** RaidMarkers
 - **Source file(s):** `RaidMarkersDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanBeRaidTarget](#canberaidtarget) | ✓ | ✓ | ✓ | ✓ |
-| [ClearRaidMarker](#clearraidmarker) | ✓ | ✓ | ✓ | ✓ |
-| [GetRaidTargetIndex](#getraidtargetindex) | ✓ | ✓ | ✓ | ✓ |
-| [IsRaidMarkerActive](#israidmarkeractive) | ✓ | ✓ | ✓ | ✓ |
-| [IsRaidMarkerSystemEnabled](#israidmarkersystemenabled) | ✓ | ✓ | ✓ | ✓ |
-| [PlaceRaidMarker](#placeraidmarker) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveRaidTargets](#removeraidtargets) | ✓ | ✓ | ✓ | ✓ |
-| [SetRaidTarget](#setraidtarget) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanBeRaidTarget](#canberaidtarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearRaidMarker](#clearraidmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNextAvailableRaidTargetMarkerIndex](#getnextavailableraidtargetmarkerindex) | ✓ | · | · | · | · |
+| [GetRaidTargetIndex](#getraidtargetindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRaidMarkerActive](#israidmarkeractive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRaidMarkerSystemEnabled](#israidmarkersystemenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlaceRaidMarker](#placeraidmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveRaidTargets](#removeraidtargets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRaidTarget](#setraidtarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanBeRaidTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CanBeRaidTarget(target)
@@ -40,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ClearRaidMarker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ClearRaidMarker(raidMarkerIndex)
@@ -52,9 +53,30 @@ ClearRaidMarker(raidMarkerIndex)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+### GetNextAvailableRaidTargetMarkerIndex
+
+**Versions:** Forever `[F----]`
+
+```lua
+nextAvailableRaidTargetMarkerIndex = GetNextAvailableRaidTargetMarkerIndex(startIndex, reverseSearch, wrapSearch, treatDeadNonFriendlyAsAvailable)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `startIndex` | `luaIndex` |  |
+| `reverseSearch` | `bool` | default `False` |
+| `wrapSearch` | `bool` | default `False` |
+| `treatDeadNonFriendlyAsAvailable` | `bool` | default `False` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `nextAvailableRaidTargetMarkerIndex` | `luaIndex` |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
 ### GetRaidTargetIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetRaidTargetIndex(target)
@@ -72,7 +94,7 @@ Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
 ### IsRaidMarkerActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsRaidMarkerActive(index)
@@ -90,7 +112,7 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### IsRaidMarkerSystemEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = IsRaidMarkerSystemEnabled()
@@ -102,7 +124,7 @@ enabled = IsRaidMarkerSystemEnabled()
 
 ### PlaceRaidMarker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 PlaceRaidMarker(index, token?)
@@ -117,7 +139,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### RemoveRaidTargets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RemoveRaidTargets()
@@ -129,7 +151,7 @@ Flags: `HasRestrictions`
 
 ### SetRaidTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetRaidTarget(target, userIndex)

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** AccountConstants
 - **Source file(s):** `AccountConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.AccountData`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -42,7 +42,7 @@ Lua: `Enum.AccountData`
 
 Lua: `Enum.AccountDataUpdateStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -55,7 +55,7 @@ Lua: `Enum.AccountDataUpdateStatus`
 
 Lua: `Enum.AccountExportResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -78,7 +78,7 @@ Lua: `Enum.AccountExportResult`
 
 Lua: `Enum.AccountGetListRequestType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -89,7 +89,7 @@ Lua: `Enum.AccountGetListRequestType`
 
 Lua: `Enum.AccountSequenceCacheType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -101,7 +101,7 @@ Lua: `Enum.AccountSequenceCacheType`
 
 Lua: `Enum.AccountTransType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -177,7 +177,37 @@ Lua: `Enum.AccountTransType`
 
 Lua: `Enum.BnetAccountFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `BattlePetTrainer` | 1 |
+| `RafVeteranNotified` | 2 |
+| `TwitterLinked` | 4 |
+| `TwitterHasTempSecret` | 8 |
+| `Employee` | 16 |
+| `EmployeeFlagIsManual` | 32 |
+| `AccountQuestBitFixUp` | 64 |
+| `AchievementsToBi` | 128 |
+| `InvalidTransmogsFixUp` | 256 |
+| `InvalidTransmogsFixUp2` | 512 |
+| `GdprErased` | 1024 |
+| `DarkRealmLightCopy` | 2048 |
+| `QuestLogFlagsFixUp` | 4096 |
+| `WasSecured` | 8192 |
+| `LockedForExport` | 16384 |
+| `CanBuyAhGameTimeTokens` | 32768 |
+| `PetAchievementFixUp` | 65536 |
+| `IsLegacy` | 131072 |
+| `CataLegendaryMountChecked` | 262144 |
+| `CataLegendaryMountObtained` | 524288 |
+| `MopQuestLogFlagsFixUp` | 1048576 |
+| `Unused` | 2097152 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -208,7 +238,7 @@ Lua: `Enum.BnetAccountFlag`
 
 Lua: `Enum.ChallengeModeHistoryFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -219,7 +249,7 @@ Lua: `Enum.ChallengeModeHistoryFlags`
 
 Lua: `Enum.ChallengeModeHistoryResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -230,7 +260,7 @@ Lua: `Enum.ChallengeModeHistoryResult`
 
 Lua: `Enum.ChallengeModeHistoryStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -241,7 +271,7 @@ Lua: `Enum.ChallengeModeHistoryStatus`
 
 Lua: `Enum.DisableAccountProfilesFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -257,7 +287,7 @@ Lua: `Enum.DisableAccountProfilesFlags`
 
 Lua: `Enum.ItemCollectionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -275,3 +305,16 @@ Lua: `Enum.ItemCollectionType`
 | `RoomMaterial` | 11 |
 | `TransmogOutfit` | 12 |
 | `HouseType` | 13 |
+
+### SdToggleUsageLocation
+
+Lua: `Enum.SdToggleUsageLocation`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `BeforeLogin` | 0 |
+| `CharacterCreation` | 1 |
+| `BarberShop` | 2 |
+| `OptionsMenu` | 3 |

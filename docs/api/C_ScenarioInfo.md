@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** ScenarioInfo
 - **Source file(s):** `ScenarioInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCriteriaInfo](#c_scenarioinfogetcriteriainfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCriteriaInfoByStep](#c_scenarioinfogetcriteriainfobystep) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayInfo](#c_scenarioinfogetdisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetJailersTowerTypeString](#c_scenarioinfogetjailerstowertypestring) | ✓ | ✓ | ✓ | ✓ |
-| [GetScenarioIconInfo](#c_scenarioinfogetscenarioiconinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetScenarioInfo](#c_scenarioinfogetscenarioinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetScenarioStepInfo](#c_scenarioinfogetscenariostepinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTieredEntranceActiveSpells](#c_scenarioinfogettieredentranceactivespells) | ✓ | ✓ | ✓ | ✓ |
-| [GetUnitCriteriaProgressValues](#c_scenarioinfogetunitcriteriaprogressvalues) | ✓ | ✓ | ✓ | ✓ |
-| [IsTieredEntranceScenario](#c_scenarioinfoistieredentrancescenario) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCriteriaInfo](#c_scenarioinfogetcriteriainfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCriteriaInfoByStep](#c_scenarioinfogetcriteriainfobystep) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayInfo](#c_scenarioinfogetdisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJailersTowerTypeString](#c_scenarioinfogetjailerstowertypestring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScenarioIconInfo](#c_scenarioinfogetscenarioiconinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScenarioInfo](#c_scenarioinfogetscenarioinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScenarioStepInfo](#c_scenarioinfogetscenariostepinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTieredEntranceActiveSpells](#c_scenarioinfogettieredentranceactivespells) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUnitCriteriaProgressValues](#c_scenarioinfogetunitcriteriaprogressvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTieredEntranceScenario](#c_scenarioinfoistieredentrancescenario) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ScenarioInfo.GetCriteriaInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scenarioCriteriaInfo = C_ScenarioInfo.GetCriteriaInfo(criteriaIndex)
@@ -42,7 +42,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ScenarioInfo.GetCriteriaInfoByStep
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scenarioCriteriaInfo = C_ScenarioInfo.GetCriteriaInfoByStep(stepID, criteriaIndex)
@@ -61,7 +61,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ScenarioInfo.GetDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_ScenarioInfo.GetDisplayInfo()
@@ -75,7 +75,7 @@ Flags: `MayReturnNothing`
 
 ### C_ScenarioInfo.GetJailersTowerTypeString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 typeString = C_ScenarioInfo.GetJailersTowerTypeString(runType)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ScenarioInfo.GetScenarioIconInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scenarioInfos = C_ScenarioInfo.GetScenarioIconInfo(uiMapID)
@@ -111,7 +111,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ScenarioInfo.GetScenarioInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scenarioInfo = C_ScenarioInfo.GetScenarioInfo()
@@ -125,7 +125,7 @@ Flags: `MayReturnNothing`
 
 ### C_ScenarioInfo.GetScenarioStepInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scenarioStepInfo = C_ScenarioInfo.GetScenarioStepInfo(scenarioStepID?)
@@ -143,7 +143,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ScenarioInfo.GetTieredEntranceActiveSpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellIDs = C_ScenarioInfo.GetTieredEntranceActiveSpells()
@@ -157,7 +157,7 @@ spellIDs = C_ScenarioInfo.GetTieredEntranceActiveSpells()
 
 ### C_ScenarioInfo.GetUnitCriteriaProgressValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 actualValue, percentValue, percentValueString = C_ScenarioInfo.GetUnitCriteriaProgressValues(unit)
@@ -177,7 +177,7 @@ Flags: `MayReturnNothing`, `SecretWhenUnitIdentityRestricted`, `SecretArguments=
 
 ### C_ScenarioInfo.IsTieredEntranceScenario
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTieredEntrance = C_ScenarioInfo.IsTieredEntranceScenario()
@@ -189,21 +189,21 @@ isTieredEntrance = C_ScenarioInfo.IsTieredEntranceScenario()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [JAILERS_TOWER_LEVEL_UPDATE](#jailers_tower_level_update) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_BONUS_OBJECTIVE_COMPLETE](#scenario_bonus_objective_complete) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_BONUS_VISIBILITY_UPDATE](#scenario_bonus_visibility_update) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_COMPLETED](#scenario_completed) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_CRITERIA_SHOW_STATE_UPDATE](#scenario_criteria_show_state_update) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_CRITERIA_UPDATE](#scenario_criteria_update) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_POI_UPDATE](#scenario_poi_update) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_SPELL_UPDATE](#scenario_spell_update) | ✓ | ✓ | ✓ | ✓ |
-| [SCENARIO_UPDATE](#scenario_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [JAILERS_TOWER_LEVEL_UPDATE](#jailers_tower_level_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_BONUS_OBJECTIVE_COMPLETE](#scenario_bonus_objective_complete) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_BONUS_VISIBILITY_UPDATE](#scenario_bonus_visibility_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_COMPLETED](#scenario_completed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_CRITERIA_SHOW_STATE_UPDATE](#scenario_criteria_show_state_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_CRITERIA_UPDATE](#scenario_criteria_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_POI_UPDATE](#scenario_poi_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_SPELL_UPDATE](#scenario_spell_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCENARIO_UPDATE](#scenario_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### JAILERS_TOWER_LEVEL_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -214,7 +214,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_BONUS_OBJECTIVE_COMPLETE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -224,7 +224,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_BONUS_VISIBILITY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -232,7 +232,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_COMPLETED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -244,7 +244,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_CRITERIA_SHOW_STATE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -254,7 +254,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_CRITERIA_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -264,7 +264,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_POI_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -272,7 +272,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_SPELL_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -280,7 +280,7 @@ Flags: `SynchronousEvent`
 
 ### SCENARIO_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -294,7 +294,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.JailersTowerType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -316,7 +316,7 @@ Lua: `Enum.JailersTowerType`
 
 ### ScenarioCriteriaInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -337,9 +337,9 @@ Lua: `Enum.JailersTowerType`
 
 ### ScenarioDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -354,7 +354,7 @@ Lua: `Enum.JailersTowerType`
 
 ### ScenarioIconInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -365,7 +365,7 @@ Lua: `Enum.JailersTowerType`
 
 ### ScenarioInformation
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -383,7 +383,7 @@ Lua: `Enum.JailersTowerType`
 
 ### ScenarioStepInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -402,7 +402,7 @@ Lua: `Enum.JailersTowerType`
 
 ### ScenarioStepSpellInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

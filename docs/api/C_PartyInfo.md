@@ -2,72 +2,74 @@
 
 - **Present in:** all flavors
 - **Namespace:** `C_PartyInfo` (functions are called as `C_PartyInfo.Name(...)`)
-- **Blizzard system name(s):** PartyInfo
-- **Source file(s):** `PartyInfoDocumentation.lua`
+- **Blizzard system name(s):** PartyInfo, PartyInfoSystemStatus
+- **Source file(s):** `PartyInfoDocumentation.lua`, `PartyInfoSystemStatusDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AllowedToDoPartyConversion](#c_partyinfoallowedtodopartyconversion) | ✓ | · | · | · |
-| [CanFormCrossFactionParties](#c_partyinfocanformcrossfactionparties) | ✓ | · | · | · |
-| [CanInvite](#c_partyinfocaninvite) | ✓ | · | · | · |
-| [CanStartInstanceAbandonVote](#c_partyinfocanstartinstanceabandonvote) | ✓ | · | · | · |
-| [ChallengeModeRestrictionsActive](#c_partyinfochallengemoderestrictionsactive) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmConvertToRaid](#c_partyinfoconfirmconverttoraid) | ✓ | · | · | · |
-| [ConfirmInviteTravelPass](#c_partyinfoconfirminvitetravelpass) | ✓ | · | · | · |
-| [ConfirmInviteUnit](#c_partyinfoconfirminviteunit) | ✓ | · | · | · |
-| [ConfirmLeaveParty](#c_partyinfoconfirmleaveparty) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmReadyCheck](#c_partyinfoconfirmreadycheck) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmRequestInviteFromUnit](#c_partyinfoconfirmrequestinvitefromunit) | ✓ | · | · | · |
-| [ConvertToParty](#c_partyinfoconverttoparty) | ✓ | · | · | · |
-| [ConvertToRaid](#c_partyinfoconverttoraid) | ✓ | · | · | · |
-| [DelveTeleportOut](#c_partyinfodelveteleportout) | ✓ | · | · | · |
-| [DemoteAssistant](#c_partyinfodemoteassistant) | ✓ | ✓ | ✓ | ✓ |
-| [DoCountdown](#c_partyinfodocountdown) | ✓ | ✓ | ✓ | ✓ |
-| [DoReadyCheck](#c_partyinfodoreadycheck) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveCategories](#c_partyinfogetactivecategories) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableLootMethods](#c_partyinfogetavailablelootmethods) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceAbandonShutdownTime](#c_partyinfogetinstanceabandonshutdowntime) | ✓ | · | · | · |
-| [GetInstanceAbandonVoteCooldownTime](#c_partyinfogetinstanceabandonvotecooldowntime) | ✓ | · | · | · |
-| [GetInstanceAbandonVoteRequirements](#c_partyinfogetinstanceabandonvoterequirements) | ✓ | · | · | · |
-| [GetInstanceAbandonVoteResponse](#c_partyinfogetinstanceabandonvoteresponse) | ✓ | · | · | · |
-| [GetInstanceAbandonVoteTime](#c_partyinfogetinstanceabandonvotetime) | ✓ | · | · | · |
-| [GetInviteConfirmationInvalidQueues](#c_partyinfogetinviteconfirmationinvalidqueues) | ✓ | ✓ | ✓ | ✓ |
-| [GetInviteReferralInfo](#c_partyinfogetinvitereferralinfo) | ✓ | · | · | · |
-| [GetLootMethod](#c_partyinfogetlootmethod) | ✓ | ✓ | ✓ | ✓ |
-| [GetLootMethodStyle](#c_partyinfogetlootmethodstyle) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinItemLevel](#c_partyinfogetminitemlevel) | ✓ | · | · | · |
-| [GetMinLevel](#c_partyinfogetminlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumInstanceAbandonGroupVoteResponses](#c_partyinfogetnuminstanceabandongroupvoteresponses) | ✓ | · | · | · |
-| [GetRestrictPings](#c_partyinfogetrestrictpings) | ✓ | · | · | · |
-| [InviteUnit](#c_partyinfoinviteunit) | ✓ | ✓ | ✓ | ✓ |
-| [IsChallengeModeActive](#c_partyinfoischallengemodeactive) | ✓ | · | · | · |
-| [IsChallengeModeKeystoneOwner](#c_partyinfoischallengemodekeystoneowner) | ✓ | · | · | · |
-| [IsCrossFactionParty](#c_partyinfoiscrossfactionparty) | ✓ | ✓ | ✓ | ✓ |
-| [IsDelveComplete](#c_partyinfoisdelvecomplete) | ✓ | · | · | · |
-| [IsDelveInProgress](#c_partyinfoisdelveinprogress) | ✓ | · | · | · |
-| [IsGUIDInGroup](#c_partyinfoisguidingroup) | ✓ | ✓ | ✓ | ✓ |
-| [IsLootMethodAvailable](#c_partyinfoislootmethodavailable) | ✓ | ✓ | ✓ | ✓ |
-| [IsPartyFull](#c_partyinfoispartyfull) | ✓ | ✓ | ✓ | ✓ |
-| [IsPartyInJailersTower](#c_partyinfoispartyinjailerstower) | ✓ | · | · | · |
-| [IsPartyWalkIn](#c_partyinfoispartywalkin) | ✓ | ✓ | ✓ | ✓ |
-| [LeaveParty](#c_partyinfoleaveparty) | ✓ | · | · | · |
-| [PromoteToAssistant](#c_partyinfopromotetoassistant) | ✓ | ✓ | ✓ | ✓ |
-| [PromoteToLeader](#c_partyinfopromotetoleader) | ✓ | ✓ | ✓ | ✓ |
-| [RequestInviteFromUnit](#c_partyinforequestinvitefromunit) | ✓ | · | · | · |
-| [SetEveryoneIsAssistant](#c_partyinfoseteveryoneisassistant) | ✓ | ✓ | ✓ | ✓ |
-| [SetInstanceAbandonVoteResponse](#c_partyinfosetinstanceabandonvoteresponse) | ✓ | · | · | · |
-| [SetLootMethod](#c_partyinfosetlootmethod) | ✓ | ✓ | ✓ | ✓ |
-| [SetRestrictPings](#c_partyinfosetrestrictpings) | ✓ | · | · | · |
-| [StartInstanceAbandonVote](#c_partyinfostartinstanceabandonvote) | ✓ | · | · | · |
-| [UninviteUnit](#c_partyinfouninviteunit) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AllowedToDoPartyConversion](#c_partyinfoallowedtodopartyconversion) | ✓ | ✓ | · | · | · |
+| [CanFormCrossFactionParties](#c_partyinfocanformcrossfactionparties) | ✓ | ✓ | · | · | · |
+| [CanInvite](#c_partyinfocaninvite) | ✓ | ✓ | · | · | · |
+| [CanStartInstanceAbandonVote](#c_partyinfocanstartinstanceabandonvote) | ✓ | ✓ | · | · | · |
+| [ChallengeModeRestrictionsActive](#c_partyinfochallengemoderestrictionsactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmConvertToRaid](#c_partyinfoconfirmconverttoraid) | ✓ | ✓ | · | · | · |
+| [ConfirmInviteTravelPass](#c_partyinfoconfirminvitetravelpass) | ✓ | ✓ | · | · | · |
+| [ConfirmInviteUnit](#c_partyinfoconfirminviteunit) | ✓ | ✓ | · | · | · |
+| [ConfirmLeaveParty](#c_partyinfoconfirmleaveparty) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmReadyCheck](#c_partyinfoconfirmreadycheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmRequestInviteFromUnit](#c_partyinfoconfirmrequestinvitefromunit) | ✓ | ✓ | · | · | · |
+| [ConvertToParty](#c_partyinfoconverttoparty) | ✓ | ✓ | · | · | · |
+| [ConvertToRaid](#c_partyinfoconverttoraid) | ✓ | ✓ | · | · | · |
+| [DelveTeleportOut](#c_partyinfodelveteleportout) | ✓ | ✓ | · | · | · |
+| [DemoteAssistant](#c_partyinfodemoteassistant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoCountdown](#c_partyinfodocountdown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoReadyCheck](#c_partyinfodoreadycheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveCategories](#c_partyinfogetactivecategories) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableLootMethods](#c_partyinfogetavailablelootmethods) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceAbandonShutdownTime](#c_partyinfogetinstanceabandonshutdowntime) | ✓ | ✓ | · | · | · |
+| [GetInstanceAbandonVoteCooldownTime](#c_partyinfogetinstanceabandonvotecooldowntime) | ✓ | ✓ | · | · | · |
+| [GetInstanceAbandonVoteRequirements](#c_partyinfogetinstanceabandonvoterequirements) | ✓ | ✓ | · | · | · |
+| [GetInstanceAbandonVoteResponse](#c_partyinfogetinstanceabandonvoteresponse) | ✓ | ✓ | · | · | · |
+| [GetInstanceAbandonVoteTime](#c_partyinfogetinstanceabandonvotetime) | ✓ | ✓ | · | · | · |
+| [GetInviteConfirmationInvalidQueues](#c_partyinfogetinviteconfirmationinvalidqueues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInviteReferralInfo](#c_partyinfogetinvitereferralinfo) | ✓ | ✓ | · | · | · |
+| [GetLootMethod](#c_partyinfogetlootmethod) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLootMethodStyle](#c_partyinfogetlootmethodstyle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinItemLevel](#c_partyinfogetminitemlevel) | ✓ | ✓ | · | · | · |
+| [GetMinLevel](#c_partyinfogetminlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumInstanceAbandonGroupVoteResponses](#c_partyinfogetnuminstanceabandongroupvoteresponses) | ✓ | ✓ | · | · | · |
+| [GetRestrictPings](#c_partyinfogetrestrictpings) | ✓ | ✓ | · | · | · |
+| [InviteUnit](#c_partyinfoinviteunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsChallengeModeActive](#c_partyinfoischallengemodeactive) | ✓ | ✓ | · | · | · |
+| [IsChallengeModeKeystoneOwner](#c_partyinfoischallengemodekeystoneowner) | ✓ | ✓ | · | · | · |
+| [IsCrossFactionParty](#c_partyinfoiscrossfactionparty) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDelveComplete](#c_partyinfoisdelvecomplete) | ✓ | ✓ | · | · | · |
+| [IsDelveInProgress](#c_partyinfoisdelveinprogress) | ✓ | ✓ | · | · | · |
+| [IsGUIDInGroup](#c_partyinfoisguidingroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLootMethodAvailable](#c_partyinfoislootmethodavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPartyFull](#c_partyinfoispartyfull) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPartyInJailersTower](#c_partyinfoispartyinjailerstower) | ✓ | ✓ | · | · | · |
+| [IsPartyWalkIn](#c_partyinfoispartywalkin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRaidListEnabled](#c_partyinfoisraidlistenabled) | ✓ | · | · | · | · |
+| [IsRaidListSupported](#c_partyinfoisraidlistsupported) | ✓ | · | · | · | · |
+| [LeaveParty](#c_partyinfoleaveparty) | ✓ | ✓ | · | · | · |
+| [PromoteToAssistant](#c_partyinfopromotetoassistant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PromoteToLeader](#c_partyinfopromotetoleader) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestInviteFromUnit](#c_partyinforequestinvitefromunit) | ✓ | ✓ | · | · | · |
+| [SetEveryoneIsAssistant](#c_partyinfoseteveryoneisassistant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetInstanceAbandonVoteResponse](#c_partyinfosetinstanceabandonvoteresponse) | ✓ | ✓ | · | · | · |
+| [SetLootMethod](#c_partyinfosetlootmethod) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRestrictPings](#c_partyinfosetrestrictpings) | ✓ | ✓ | · | · | · |
+| [StartInstanceAbandonVote](#c_partyinfostartinstanceabandonvote) | ✓ | ✓ | · | · | · |
+| [UninviteUnit](#c_partyinfouninviteunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_PartyInfo.AllowedToDoPartyConversion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allowed = C_PartyInfo.AllowedToDoPartyConversion(toRaid)
@@ -85,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.CanFormCrossFactionParties
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canFormCrossFactionParties = C_PartyInfo.CanFormCrossFactionParties()
@@ -97,7 +99,7 @@ canFormCrossFactionParties = C_PartyInfo.CanFormCrossFactionParties()
 
 ### C_PartyInfo.CanInvite
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allowedToInvite = C_PartyInfo.CanInvite()
@@ -109,7 +111,7 @@ allowedToInvite = C_PartyInfo.CanInvite()
 
 ### C_PartyInfo.CanStartInstanceAbandonVote
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canStart = C_PartyInfo.CanStartInstanceAbandonVote()
@@ -123,7 +125,7 @@ canStart = C_PartyInfo.CanStartInstanceAbandonVote()
 
 ### C_PartyInfo.ChallengeModeRestrictionsActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 restrictionsActive = C_PartyInfo.ChallengeModeRestrictionsActive()
@@ -135,7 +137,7 @@ restrictionsActive = C_PartyInfo.ChallengeModeRestrictionsActive()
 
 ### C_PartyInfo.ConfirmConvertToRaid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.ConfirmConvertToRaid()
@@ -147,7 +149,7 @@ Flags: `HasRestrictions`
 
 ### C_PartyInfo.ConfirmInviteTravelPass
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.ConfirmInviteTravelPass(targetName, targetGUID)
@@ -162,7 +164,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.ConfirmInviteUnit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.ConfirmInviteUnit(targetName)
@@ -178,7 +180,7 @@ Flags: `RequiresValidInviteTarget`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.ConfirmLeaveParty
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.ConfirmLeaveParty(category?)
@@ -194,7 +196,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.ConfirmReadyCheck
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.ConfirmReadyCheck(isReady)
@@ -208,7 +210,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.ConfirmRequestInviteFromUnit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.ConfirmRequestInviteFromUnit(targetName, tank?, healer?, dps?)
@@ -227,7 +229,7 @@ Flags: `RequiresValidInviteTarget`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.ConvertToParty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.ConvertToParty()
@@ -237,7 +239,7 @@ Flags: `HasRestrictions`
 
 ### C_PartyInfo.ConvertToRaid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.ConvertToRaid()
@@ -249,7 +251,7 @@ Flags: `HasRestrictions`
 
 ### C_PartyInfo.DelveTeleportOut
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.DelveTeleportOut()
@@ -257,7 +259,7 @@ C_PartyInfo.DelveTeleportOut()
 
 ### C_PartyInfo.DemoteAssistant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.DemoteAssistant(name, exactNameMatch?)
@@ -272,7 +274,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.DoCountdown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_PartyInfo.DoCountdown(seconds)
@@ -290,7 +292,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.DoReadyCheck
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.DoReadyCheck()
@@ -300,7 +302,7 @@ Flags: `HasRestrictions`
 
 ### C_PartyInfo.GetActiveCategories
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categories = C_PartyInfo.GetActiveCategories()
@@ -314,7 +316,7 @@ Flags: `MayReturnNothing`
 
 ### C_PartyInfo.GetAvailableLootMethods
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 methods = C_PartyInfo.GetAvailableLootMethods()
@@ -326,7 +328,7 @@ methods = C_PartyInfo.GetAvailableLootMethods()
 
 ### C_PartyInfo.GetInstanceAbandonShutdownTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 durationSeconds, timeLeftSeconds = C_PartyInfo.GetInstanceAbandonShutdownTime()
@@ -341,7 +343,7 @@ durationSeconds, timeLeftSeconds = C_PartyInfo.GetInstanceAbandonShutdownTime()
 
 ### C_PartyInfo.GetInstanceAbandonVoteCooldownTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 durationSeconds, timeLeftSeconds = C_PartyInfo.GetInstanceAbandonVoteCooldownTime()
@@ -358,7 +360,7 @@ Flags: `MayReturnNothing`
 
 ### C_PartyInfo.GetInstanceAbandonVoteRequirements
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 votesRequired, keystoneOwnerVoteWeight = C_PartyInfo.GetInstanceAbandonVoteRequirements()
@@ -373,7 +375,7 @@ votesRequired, keystoneOwnerVoteWeight = C_PartyInfo.GetInstanceAbandonVoteRequi
 
 ### C_PartyInfo.GetInstanceAbandonVoteResponse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 response = C_PartyInfo.GetInstanceAbandonVoteResponse()
@@ -387,7 +389,7 @@ response = C_PartyInfo.GetInstanceAbandonVoteResponse()
 
 ### C_PartyInfo.GetInstanceAbandonVoteTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 durationSeconds, timeLeftSeconds = C_PartyInfo.GetInstanceAbandonVoteTime()
@@ -402,7 +404,7 @@ durationSeconds, timeLeftSeconds = C_PartyInfo.GetInstanceAbandonVoteTime()
 
 ### C_PartyInfo.GetInviteConfirmationInvalidQueues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 invalidQueues = C_PartyInfo.GetInviteConfirmationInvalidQueues(inviteGUID)
@@ -420,7 +422,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.GetInviteReferralInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 outReferredByGuid, outReferredByName, outRelationType, outIsQuickJoin, outClubId = C_PartyInfo.GetInviteReferralInfo(inviteGUID)
@@ -442,7 +444,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.GetLootMethod
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 method, masterLootPartyID, masterLooterRaidID = C_PartyInfo.GetLootMethod()
@@ -456,7 +458,7 @@ method, masterLootPartyID, masterLooterRaidID = C_PartyInfo.GetLootMethod()
 
 ### C_PartyInfo.GetLootMethodStyle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 methodStyle = C_PartyInfo.GetLootMethodStyle()
@@ -468,7 +470,7 @@ methodStyle = C_PartyInfo.GetLootMethodStyle()
 
 ### C_PartyInfo.GetMinItemLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 minItemLevel, playerNameWithLowestItemLevel = C_PartyInfo.GetMinItemLevel(avgItemLevelCategory)
@@ -487,7 +489,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.GetMinLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minLevel = C_PartyInfo.GetMinLevel(category?)
@@ -505,7 +507,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.GetNumInstanceAbandonGroupVoteResponses
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 count = C_PartyInfo.GetNumInstanceAbandonGroupVoteResponses()
@@ -519,7 +521,7 @@ count = C_PartyInfo.GetNumInstanceAbandonGroupVoteResponses()
 
 ### C_PartyInfo.GetRestrictPings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 restrictTo = C_PartyInfo.GetRestrictPings()
@@ -531,7 +533,7 @@ restrictTo = C_PartyInfo.GetRestrictPings()
 
 ### C_PartyInfo.InviteUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.InviteUnit(targetName)
@@ -547,7 +549,7 @@ Flags: `RequiresValidInviteTarget`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.IsChallengeModeActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 active = C_PartyInfo.IsChallengeModeActive()
@@ -559,7 +561,7 @@ active = C_PartyInfo.IsChallengeModeActive()
 
 ### C_PartyInfo.IsChallengeModeKeystoneOwner
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isKeystoneOwner = C_PartyInfo.IsChallengeModeKeystoneOwner()
@@ -571,7 +573,7 @@ isKeystoneOwner = C_PartyInfo.IsChallengeModeKeystoneOwner()
 
 ### C_PartyInfo.IsCrossFactionParty
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCrossFactionParty = C_PartyInfo.IsCrossFactionParty(category?)
@@ -589,7 +591,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.IsDelveComplete
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDelveComplete = C_PartyInfo.IsDelveComplete()
@@ -601,7 +603,7 @@ isDelveComplete = C_PartyInfo.IsDelveComplete()
 
 ### C_PartyInfo.IsDelveInProgress
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDelveComplete = C_PartyInfo.IsDelveInProgress()
@@ -613,7 +615,7 @@ isDelveComplete = C_PartyInfo.IsDelveInProgress()
 
 ### C_PartyInfo.IsGUIDInGroup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInGroup = C_PartyInfo.IsGUIDInGroup(guid, category?)
@@ -632,7 +634,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.IsLootMethodAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 available = C_PartyInfo.IsLootMethodAvailable(method)
@@ -650,7 +652,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.IsPartyFull
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFull = C_PartyInfo.IsPartyFull(category?)
@@ -668,7 +670,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.IsPartyInJailersTower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPartyInJailersTower = C_PartyInfo.IsPartyInJailersTower()
@@ -680,7 +682,7 @@ isPartyInJailersTower = C_PartyInfo.IsPartyInJailersTower()
 
 ### C_PartyInfo.IsPartyWalkIn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPartyWalkIn = C_PartyInfo.IsPartyWalkIn()
@@ -690,9 +692,33 @@ isPartyWalkIn = C_PartyInfo.IsPartyWalkIn()
 |---|---|---|
 | `isPartyWalkIn` | `bool` |  |
 
+### C_PartyInfo.IsRaidListEnabled
+
+**Versions:** Forever `[F----]`
+
+```lua
+isRaidListEnabled = C_PartyInfo.IsRaidListEnabled()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isRaidListEnabled` | `bool` |  |
+
+### C_PartyInfo.IsRaidListSupported
+
+**Versions:** Forever `[F----]`
+
+```lua
+isRaidListSupported = C_PartyInfo.IsRaidListSupported()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isRaidListSupported` | `bool` |  |
+
 ### C_PartyInfo.LeaveParty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.LeaveParty(category?)
@@ -708,7 +734,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.PromoteToAssistant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.PromoteToAssistant(name, exactNameMatch?)
@@ -723,7 +749,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.PromoteToLeader
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.PromoteToLeader(name, exactNameMatch?)
@@ -738,7 +764,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.RequestInviteFromUnit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.RequestInviteFromUnit(targetName, tank?, healer?, dps?)
@@ -757,7 +783,7 @@ Flags: `RequiresValidInviteTarget`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.SetEveryoneIsAssistant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 updated = C_PartyInfo.SetEveryoneIsAssistant(isAssistant)
@@ -775,7 +801,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.SetInstanceAbandonVoteResponse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.SetInstanceAbandonVoteResponse(response)
@@ -791,7 +817,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.SetLootMethod
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_PartyInfo.SetLootMethod(method, lootMaster?)
@@ -810,7 +836,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.SetRestrictPings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.SetRestrictPings(restrictTo)
@@ -824,7 +850,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyInfo.StartInstanceAbandonVote
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyInfo.StartInstanceAbandonVote()
@@ -836,7 +862,7 @@ Flags: `HasRestrictions`
 
 ### C_PartyInfo.UninviteUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PartyInfo.UninviteUnit(name, reason?, exactNameMatch?)
@@ -852,44 +878,45 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BNET_REQUEST_INVITE_CONFIRMATION](#bnet_request_invite_confirmation) | ✓ | ✓ | ✓ | ✓ |
-| [CONVERT_TO_RAID_CONFIRMATION](#convert_to_raid_confirmation) | ✓ | · | · | · |
-| [ENTERED_DIFFERENT_INSTANCE_FROM_PARTY](#entered_different_instance_from_party) | ✓ | ✓ | ✓ | ✓ |
-| [GROUP_FORMED](#group_formed) | ✓ | ✓ | ✓ | ✓ |
-| [GROUP_INVITE_CONFIRMATION](#group_invite_confirmation) | ✓ | ✓ | ✓ | ✓ |
-| [GROUP_JOINED](#group_joined) | ✓ | ✓ | ✓ | ✓ |
-| [GROUP_LEFT](#group_left) | ✓ | ✓ | ✓ | ✓ |
-| [GROUP_ROSTER_UPDATE](#group_roster_update) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ABANDON_VOTE_FINISHED](#instance_abandon_vote_finished) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ABANDON_VOTE_STARTED](#instance_abandon_vote_started) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ABANDON_VOTE_UPDATED](#instance_abandon_vote_updated) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_BOOT_START](#instance_boot_start) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_BOOT_STOP](#instance_boot_stop) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_GROUP_SIZE_CHANGED](#instance_group_size_changed) | ✓ | ✓ | ✓ | ✓ |
-| [INVITE_TO_PARTY_CONFIRMATION](#invite_to_party_confirmation) | ✓ | · | · | · |
-| [INVITE_TRAVEL_PASS_CONFIRMATION](#invite_travel_pass_confirmation) | ✓ | · | · | · |
-| [LEAVE_PARTY_CONFIRMATION](#leave_party_confirmation) | ✓ | · | · | · |
-| [PARTY_INVITE_CANCEL](#party_invite_cancel) | ✓ | ✓ | ✓ | ✓ |
-| [PARTY_INVITE_REQUEST](#party_invite_request) | ✓ | ✓ | ✓ | ✓ |
-| [PARTY_LEADER_CHANGED](#party_leader_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PARTY_LFG_RESTRICTED](#party_lfg_restricted) | ✓ | · | · | · |
-| [PARTY_LOOT_METHOD_CHANGED](#party_loot_method_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PARTY_MEMBER_DISABLE](#party_member_disable) | ✓ | ✓ | ✓ | ✓ |
-| [PARTY_MEMBER_ENABLE](#party_member_enable) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_DIFFICULTY_CHANGED](#player_difficulty_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_ROLES_ASSIGNED](#player_roles_assigned) | ✓ | ✓ | ✓ | ✓ |
-| [RAID_ROSTER_UPDATE](#raid_roster_update) | ✓ | ✓ | ✓ | ✓ |
-| [READY_CHECK](#ready_check) | ✓ | ✓ | ✓ | ✓ |
-| [READY_CHECK_CONFIRM](#ready_check_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [READY_CHECK_FINISHED](#ready_check_finished) | ✓ | ✓ | ✓ | ✓ |
-| [REQUEST_INVITE_CONFIRMATION](#request_invite_confirmation) | ✓ | · | · | · |
-| [VOTE_KICK_REASON_NEEDED](#vote_kick_reason_needed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BNET_REQUEST_INVITE_CONFIRMATION](#bnet_request_invite_confirmation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONVERT_TO_RAID_CONFIRMATION](#convert_to_raid_confirmation) | ✓ | ✓ | · | · | · |
+| [ENTERED_DIFFERENT_INSTANCE_FROM_PARTY](#entered_different_instance_from_party) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GROUP_FORMED](#group_formed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GROUP_INVITE_CONFIRMATION](#group_invite_confirmation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GROUP_JOINED](#group_joined) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GROUP_LEFT](#group_left) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GROUP_ROSTER_UPDATE](#group_roster_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ABANDON_VOTE_FINISHED](#instance_abandon_vote_finished) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ABANDON_VOTE_STARTED](#instance_abandon_vote_started) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ABANDON_VOTE_UPDATED](#instance_abandon_vote_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_BOOT_START](#instance_boot_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_BOOT_STOP](#instance_boot_stop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_GROUP_SIZE_CHANGED](#instance_group_size_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INVITE_TO_PARTY_CONFIRMATION](#invite_to_party_confirmation) | ✓ | ✓ | · | · | · |
+| [INVITE_TRAVEL_PASS_CONFIRMATION](#invite_travel_pass_confirmation) | ✓ | ✓ | · | · | · |
+| [LEAVE_PARTY_CONFIRMATION](#leave_party_confirmation) | ✓ | ✓ | · | · | · |
+| [PARTY_INVITE_CANCEL](#party_invite_cancel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PARTY_INVITE_REQUEST](#party_invite_request) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PARTY_LEADER_CHANGED](#party_leader_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PARTY_LFG_RESTRICTED](#party_lfg_restricted) | ✓ | ✓ | · | · | · |
+| [PARTY_LOOT_METHOD_CHANGED](#party_loot_method_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PARTY_MEMBER_DISABLE](#party_member_disable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PARTY_MEMBER_ENABLE](#party_member_enable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_DIFFICULTY_CHANGED](#player_difficulty_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_ROLES_ASSIGNED](#player_roles_assigned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAID_ROSTER_UPDATE](#raid_roster_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [READY_CHECK](#ready_check) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [READY_CHECK_CONFIRM](#ready_check_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [READY_CHECK_FINISHED](#ready_check_finished) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [REQUEST_INVITE_CONFIRMATION](#request_invite_confirmation) | ✓ | ✓ | · | · | · |
+| [SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED](#social_ui_raid_list_system_status_updated) | ✓ | · | · | · | · |
+| [VOTE_KICK_REASON_NEEDED](#vote_kick_reason_needed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BNET_REQUEST_INVITE_CONFIRMATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -903,7 +930,7 @@ Flags: `SynchronousEvent`
 
 ### CONVERT_TO_RAID_CONFIRMATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -911,7 +938,7 @@ Flags: `SynchronousEvent`
 
 ### ENTERED_DIFFERENT_INSTANCE_FROM_PARTY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -919,7 +946,7 @@ Flags: `SynchronousEvent`
 
 ### GROUP_FORMED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -930,7 +957,7 @@ Flags: `SynchronousEvent`
 
 ### GROUP_INVITE_CONFIRMATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -938,7 +965,7 @@ Flags: `SynchronousEvent`
 
 ### GROUP_JOINED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -949,7 +976,7 @@ Flags: `SynchronousEvent`
 
 ### GROUP_LEFT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -960,7 +987,7 @@ Flags: `SynchronousEvent`
 
 ### GROUP_ROSTER_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -968,7 +995,7 @@ Flags: `UniqueEvent`
 
 ### INSTANCE_ABANDON_VOTE_FINISHED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -978,7 +1005,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_ABANDON_VOTE_STARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -986,7 +1013,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_ABANDON_VOTE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -994,7 +1021,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_BOOT_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1002,7 +1029,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_BOOT_STOP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1010,7 +1037,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_GROUP_SIZE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1018,7 +1045,7 @@ Flags: `SynchronousEvent`
 
 ### INVITE_TO_PARTY_CONFIRMATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1030,7 +1057,7 @@ Flags: `SynchronousEvent`
 
 ### INVITE_TRAVEL_PASS_CONFIRMATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1043,7 +1070,7 @@ Flags: `SynchronousEvent`
 
 ### LEAVE_PARTY_CONFIRMATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1053,7 +1080,7 @@ Flags: `SynchronousEvent`
 
 ### PARTY_INVITE_CANCEL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1061,7 +1088,23 @@ Flags: `SynchronousEvent`
 
 ### PARTY_INVITE_REQUEST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `isTank` | `bool` |  |
+| `isHealer` | `bool` |  |
+| `isDamage` | `bool` |  |
+| `isNativeRealm` | `bool` |  |
+| `isCrossShard` | `bool` |  |
+| `allowMultipleRoles` | `bool` |  |
+| `inviterGUID` | `WOWGUID` |  |
+| `questSessionActive` | `bool` |  |
+
+Flags: `SynchronousEvent`
 
 **Payload in Retail:**
 
@@ -1094,7 +1137,7 @@ Flags: `SynchronousEvent`
 
 ### PARTY_LEADER_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1102,7 +1145,7 @@ Flags: `UniqueEvent`
 
 ### PARTY_LFG_RESTRICTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1110,7 +1153,7 @@ Flags: `SynchronousEvent`
 
 ### PARTY_LOOT_METHOD_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1118,7 +1161,7 @@ Flags: `UniqueEvent`
 
 ### PARTY_MEMBER_DISABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1128,7 +1171,7 @@ Flags: `SynchronousEvent`
 
 ### PARTY_MEMBER_ENABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1138,7 +1181,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_DIFFICULTY_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1146,7 +1189,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_ROLES_ASSIGNED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1154,7 +1197,7 @@ Flags: `UniqueEvent`
 
 ### RAID_ROSTER_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1162,7 +1205,7 @@ Flags: `SynchronousEvent`
 
 ### READY_CHECK
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1173,7 +1216,7 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### READY_CHECK_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1184,7 +1227,7 @@ Flags: `SynchronousEvent`
 
 ### READY_CHECK_FINISHED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1194,7 +1237,7 @@ Flags: `SynchronousEvent`
 
 ### REQUEST_INVITE_CONFIRMATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1207,9 +1250,17 @@ Flags: `SynchronousEvent`
 
 Flags: `SynchronousEvent`
 
+### SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED
+
+**Versions:** Forever `[F----]`
+
+No payload.
+
+Flags: `SynchronousEvent`
+
 ### VOTE_KICK_REASON_NEEDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1224,7 +1275,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.LeavePartyConfirmReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1235,6 +1286,6 @@ Lua: `Enum.LeavePartyConfirmReason`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresValidInviteTarget` | Precondition | ReturnNothing | ✓ | · | · | · |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresValidInviteTarget` | Precondition | ReturnNothing | ✓ | ✓ | · | · | · |

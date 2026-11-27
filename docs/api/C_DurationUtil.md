@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** DurationUtil
 - **Source file(s):** `DurationUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateDuration](#c_durationutilcreateduration) | ✓ | ✓ | ✓ | ✓ |
-| [CreateDurationTextBinding](#c_durationutilcreatedurationtextbinding) | ✓ | ✓ | ✓ | ✓ |
-| [CreateManualClock](#c_durationutilcreatemanualclock) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateDuration](#c_durationutilcreateduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateDurationTextBinding](#c_durationutilcreatedurationtextbinding) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateManualClock](#c_durationutilcreatemanualclock) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_DurationUtil.CreateDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_DurationUtil.CreateDuration()
@@ -31,7 +31,7 @@ duration = C_DurationUtil.CreateDuration()
 
 ### C_DurationUtil.CreateDurationTextBinding
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 binding = C_DurationUtil.CreateDurationTextBinding()
@@ -45,7 +45,7 @@ binding = C_DurationUtil.CreateDurationTextBinding()
 
 ### C_DurationUtil.CreateManualClock
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clock = C_DurationUtil.CreateManualClock()

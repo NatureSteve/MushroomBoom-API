@@ -5,15 +5,23 @@
 - **Blizzard system name(s):** PetBattleConstants
 - **Source file(s):** `PetBattleConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
+
+### PetBattleConsts
+
+*Constants* · **Versions:** Forever `[F----]`
+
+| Name | Type | Value |
+|---|---|---|
+| `SUMMON_RANDOM_FAVORITE_BATTLEPET_SPELL_ID` | `number` | `243819` |
 
 ### PetBattleQueueStatus
 
 Lua: `Enum.PetBattleQueueStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -44,7 +52,7 @@ Lua: `Enum.PetBattleQueueStatus`
 
 Lua: `Enum.PetbattleSlot`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -56,7 +64,7 @@ Lua: `Enum.PetbattleSlot`
 
 Lua: `Enum.PetbattleState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

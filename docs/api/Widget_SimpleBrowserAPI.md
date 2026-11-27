@@ -5,28 +5,28 @@
 - **Blizzard system name(s):** SimpleBrowserAPI
 - **Source file(s):** `SimpleBrowserAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearFocus](#objclearfocus) | ✓ | ✓ | ✓ | ✓ |
-| [CopyExternalLink](#objcopyexternallink) | ✓ | ✓ | ✓ | ✓ |
-| [DeleteCookies](#objdeletecookies) | ✓ | ✓ | ✓ | ✓ |
-| [NavigateBack](#objnavigateback) | ✓ | ✓ | ✓ | ✓ |
-| [NavigateForward](#objnavigateforward) | ✓ | ✓ | ✓ | ✓ |
-| [NavigateHome](#objnavigatehome) | ✓ | ✓ | ✓ | ✓ |
-| [NavigateReload](#objnavigatereload) | ✓ | ✓ | ✓ | ✓ |
-| [NavigateStop](#objnavigatestop) | ✓ | ✓ | ✓ | ✓ |
-| [OpenExternalLink](#objopenexternallink) | ✓ | ✓ | ✓ | ✓ |
-| [OpenTicket](#objopenticket) | ✓ | ✓ | ✓ | ✓ |
-| [SetFocus](#objsetfocus) | ✓ | ✓ | ✓ | ✓ |
-| [SetZoom](#objsetzoom) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearFocus](#objclearfocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CopyExternalLink](#objcopyexternallink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeleteCookies](#objdeletecookies) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NavigateBack](#objnavigateback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NavigateForward](#objnavigateforward) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NavigateHome](#objnavigatehome) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NavigateReload](#objnavigatereload) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NavigateStop](#objnavigatestop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenExternalLink](#objopenexternallink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenTicket](#objopenticket) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFocus](#objsetfocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetZoom](#objsetzoom) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearFocus()
@@ -34,7 +34,7 @@ obj:ClearFocus()
 
 ### CopyExternalLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:CopyExternalLink()
@@ -42,7 +42,7 @@ obj:CopyExternalLink()
 
 ### DeleteCookies
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DeleteCookies()
@@ -50,7 +50,7 @@ obj:DeleteCookies()
 
 ### NavigateBack
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:NavigateBack()
@@ -58,7 +58,7 @@ obj:NavigateBack()
 
 ### NavigateForward
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:NavigateForward()
@@ -66,7 +66,7 @@ obj:NavigateForward()
 
 ### NavigateHome
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:NavigateHome(urlType)
@@ -80,7 +80,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### NavigateReload
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:NavigateReload()
@@ -88,7 +88,7 @@ obj:NavigateReload()
 
 ### NavigateStop
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:NavigateStop()
@@ -96,7 +96,7 @@ obj:NavigateStop()
 
 ### OpenExternalLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:OpenExternalLink()
@@ -104,7 +104,7 @@ obj:OpenExternalLink()
 
 ### OpenTicket
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:OpenTicket(index)
@@ -118,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFocus()
@@ -126,7 +126,7 @@ obj:SetFocus()
 
 ### SetZoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetZoom(zoom)

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** PartyConstants
 - **Source file(s):** `PartyConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.AvgItemLevelCategories`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -26,7 +26,7 @@ Lua: `Enum.AvgItemLevelCategories`
 
 ### PartyCountdownConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -36,7 +36,7 @@ Lua: `Enum.AvgItemLevelCategories`
 
 Lua: `Enum.PartyRequestJoinRelation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -50,7 +50,7 @@ Lua: `Enum.PartyRequestJoinRelation`
 
 Lua: `Enum.RestrictPingsTo`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

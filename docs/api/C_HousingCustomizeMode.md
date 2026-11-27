@@ -5,48 +5,48 @@
 - **Blizzard system name(s):** HousingCustomizeModeUI
 - **Source file(s):** `HousingCustomizeModeUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ApplyDyeToSelectedDecor](#c_housingcustomizemodeapplydyetoselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [ApplyPetToSelectedDecor](#c_housingcustomizemodeapplypettoselecteddecor) | ✓ | · | · | · |
-| [ApplyThemeToRoom](#c_housingcustomizemodeapplythemetoroom) | ✓ | ✓ | ✓ | ✓ |
-| [ApplyThemeToSelectedRoomComponent](#c_housingcustomizemodeapplythemetoselectedroomcomponent) | ✓ | ✓ | ✓ | ✓ |
-| [ApplyWallpaperToAllWalls](#c_housingcustomizemodeapplywallpapertoallwalls) | ✓ | ✓ | ✓ | ✓ |
-| [ApplyWallpaperToSelectedRoomComponent](#c_housingcustomizemodeapplywallpapertoselectedroomcomponent) | ✓ | ✓ | ✓ | ✓ |
-| [CancelActiveEditing](#c_housingcustomizemodecancelactiveediting) | ✓ | ✓ | ✓ | ✓ |
-| [ClearDyesForSelectedDecor](#c_housingcustomizemodecleardyesforselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [ClearTargetRoomComponent](#c_housingcustomizemodecleartargetroomcomponent) | ✓ | ✓ | ✓ | ✓ |
-| [CommitDyesForSelectedDecor](#c_housingcustomizemodecommitdyesforselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetHoveredDecorInfo](#c_housingcustomizemodegethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetHoveredRoomComponentInfo](#c_housingcustomizemodegethoveredroomcomponentinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumDyesToRemoveOnSelectedDecor](#c_housingcustomizemodegetnumdyestoremoveonselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumDyesToSpendOnSelectedDecor](#c_housingcustomizemodegetnumdyestospendonselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetPreviewDyesOnSelectedDecor](#c_housingcustomizemodegetpreviewdyesonselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecentlyUsedDyes](#c_housingcustomizemodegetrecentlyuseddyes) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecentlyUsedThemeSets](#c_housingcustomizemodegetrecentlyusedthemesets) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecentlyUsedWallpapers](#c_housingcustomizemodegetrecentlyusedwallpapers) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedDecorInfo](#c_housingcustomizemodegetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedDecorPetInfo](#c_housingcustomizemodegetselecteddecorpetinfo) | ✓ | · | · | · |
-| [GetSelectedRoomComponentInfo](#c_housingcustomizemodegetselectedroomcomponentinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetThemeSetInfo](#c_housingcustomizemodegetthemesetinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetWallpapersForRoomComponentType](#c_housingcustomizemodegetwallpapersforroomcomponenttype) | ✓ | ✓ | ✓ | ✓ |
-| [IsDecorSelected](#c_housingcustomizemodeisdecorselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorDoorHovered](#c_housingcustomizemodeishouseexteriordoorhovered) | ✓ | ✓ | ✓ | ✓ |
-| [IsHoveringDecor](#c_housingcustomizemodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ |
-| [IsHoveringRoomComponent](#c_housingcustomizemodeishoveringroomcomponent) | ✓ | ✓ | ✓ | ✓ |
-| [IsRoomComponentSelected](#c_housingcustomizemodeisroomcomponentselected) | ✓ | ✓ | ✓ | ✓ |
-| [RoomComponentSupportsVariant](#c_housingcustomizemoderoomcomponentsupportsvariant) | ✓ | ✓ | ✓ | ✓ |
-| [RoomConnectionSupportsDoorType](#c_housingcustomizemoderoomconnectionsupportsdoortype) | ✓ | ✓ | ✓ | ✓ |
-| [SetRoomComponentCeilingType](#c_housingcustomizemodesetroomcomponentceilingtype) | ✓ | ✓ | ✓ | ✓ |
-| [SetRoomComponentDoorType](#c_housingcustomizemodesetroomcomponentdoortype) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ApplyDyeToSelectedDecor](#c_housingcustomizemodeapplydyetoselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ApplyPetToSelectedDecor](#c_housingcustomizemodeapplypettoselecteddecor) | ✓ | ✓ | · | · | · |
+| [ApplyThemeToRoom](#c_housingcustomizemodeapplythemetoroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ApplyThemeToSelectedRoomComponent](#c_housingcustomizemodeapplythemetoselectedroomcomponent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ApplyWallpaperToAllWalls](#c_housingcustomizemodeapplywallpapertoallwalls) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ApplyWallpaperToSelectedRoomComponent](#c_housingcustomizemodeapplywallpapertoselectedroomcomponent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelActiveEditing](#c_housingcustomizemodecancelactiveediting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearDyesForSelectedDecor](#c_housingcustomizemodecleardyesforselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearTargetRoomComponent](#c_housingcustomizemodecleartargetroomcomponent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CommitDyesForSelectedDecor](#c_housingcustomizemodecommitdyesforselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHoveredDecorInfo](#c_housingcustomizemodegethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHoveredRoomComponentInfo](#c_housingcustomizemodegethoveredroomcomponentinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumDyesToRemoveOnSelectedDecor](#c_housingcustomizemodegetnumdyestoremoveonselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumDyesToSpendOnSelectedDecor](#c_housingcustomizemodegetnumdyestospendonselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPreviewDyesOnSelectedDecor](#c_housingcustomizemodegetpreviewdyesonselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecentlyUsedDyes](#c_housingcustomizemodegetrecentlyuseddyes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecentlyUsedThemeSets](#c_housingcustomizemodegetrecentlyusedthemesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecentlyUsedWallpapers](#c_housingcustomizemodegetrecentlyusedwallpapers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedDecorInfo](#c_housingcustomizemodegetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedDecorPetInfo](#c_housingcustomizemodegetselecteddecorpetinfo) | ✓ | ✓ | · | · | · |
+| [GetSelectedRoomComponentInfo](#c_housingcustomizemodegetselectedroomcomponentinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetThemeSetInfo](#c_housingcustomizemodegetthemesetinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWallpapersForRoomComponentType](#c_housingcustomizemodegetwallpapersforroomcomponenttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDecorSelected](#c_housingcustomizemodeisdecorselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorDoorHovered](#c_housingcustomizemodeishouseexteriordoorhovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHoveringDecor](#c_housingcustomizemodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHoveringRoomComponent](#c_housingcustomizemodeishoveringroomcomponent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRoomComponentSelected](#c_housingcustomizemodeisroomcomponentselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RoomComponentSupportsVariant](#c_housingcustomizemoderoomcomponentsupportsvariant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RoomConnectionSupportsDoorType](#c_housingcustomizemoderoomconnectionsupportsdoortype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRoomComponentCeilingType](#c_housingcustomizemodesetroomcomponentceilingtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRoomComponentDoorType](#c_housingcustomizemodesetroomcomponentdoortype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingCustomizeMode.ApplyDyeToSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ApplyDyeToSelectedDecor(dyeSlotID, dyeColorID?)
@@ -63,7 +63,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.ApplyPetToSelectedDecor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingCustomizeMode.ApplyPetToSelectedDecor(petID?, petBehavior)
@@ -80,7 +80,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.ApplyThemeToRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ApplyThemeToRoom(themeSetID)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.ApplyThemeToSelectedRoomComponent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ApplyThemeToSelectedRoomComponent(themeSetID)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.ApplyWallpaperToAllWalls
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ApplyWallpaperToAllWalls(roomComponentTextureRecID)
@@ -128,7 +128,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.ApplyWallpaperToSelectedRoomComponent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ApplyWallpaperToSelectedRoomComponent(roomComponentTextureRecID)
@@ -144,7 +144,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.CancelActiveEditing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.CancelActiveEditing()
@@ -154,7 +154,7 @@ C_HousingCustomizeMode.CancelActiveEditing()
 
 ### C_HousingCustomizeMode.ClearDyesForSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ClearDyesForSelectedDecor()
@@ -164,7 +164,7 @@ C_HousingCustomizeMode.ClearDyesForSelectedDecor()
 
 ### C_HousingCustomizeMode.ClearTargetRoomComponent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.ClearTargetRoomComponent()
@@ -174,7 +174,7 @@ C_HousingCustomizeMode.ClearTargetRoomComponent()
 
 ### C_HousingCustomizeMode.CommitDyesForSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasChanges = C_HousingCustomizeMode.CommitDyesForSelectedDecor()
@@ -188,7 +188,7 @@ hasChanges = C_HousingCustomizeMode.CommitDyesForSelectedDecor()
 
 ### C_HousingCustomizeMode.GetHoveredDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCustomizeMode.GetHoveredDecorInfo()
@@ -202,7 +202,7 @@ info = C_HousingCustomizeMode.GetHoveredDecorInfo()
 
 ### C_HousingCustomizeMode.GetHoveredRoomComponentInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCustomizeMode.GetHoveredRoomComponentInfo()
@@ -216,7 +216,7 @@ info = C_HousingCustomizeMode.GetHoveredRoomComponentInfo()
 
 ### C_HousingCustomizeMode.GetNumDyesToRemoveOnSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numDyesToRemove = C_HousingCustomizeMode.GetNumDyesToRemoveOnSelectedDecor()
@@ -230,7 +230,7 @@ numDyesToRemove = C_HousingCustomizeMode.GetNumDyesToRemoveOnSelectedDecor()
 
 ### C_HousingCustomizeMode.GetNumDyesToSpendOnSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numDyesToSpend = C_HousingCustomizeMode.GetNumDyesToSpendOnSelectedDecor()
@@ -244,7 +244,7 @@ numDyesToSpend = C_HousingCustomizeMode.GetNumDyesToSpendOnSelectedDecor()
 
 ### C_HousingCustomizeMode.GetPreviewDyesOnSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 previewDyes = C_HousingCustomizeMode.GetPreviewDyesOnSelectedDecor()
@@ -258,7 +258,7 @@ previewDyes = C_HousingCustomizeMode.GetPreviewDyesOnSelectedDecor()
 
 ### C_HousingCustomizeMode.GetRecentlyUsedDyes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recentDyes = C_HousingCustomizeMode.GetRecentlyUsedDyes()
@@ -272,7 +272,7 @@ recentDyes = C_HousingCustomizeMode.GetRecentlyUsedDyes()
 
 ### C_HousingCustomizeMode.GetRecentlyUsedThemeSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recentThemeSets = C_HousingCustomizeMode.GetRecentlyUsedThemeSets()
@@ -286,7 +286,7 @@ recentThemeSets = C_HousingCustomizeMode.GetRecentlyUsedThemeSets()
 
 ### C_HousingCustomizeMode.GetRecentlyUsedWallpapers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recentWallpapers = C_HousingCustomizeMode.GetRecentlyUsedWallpapers()
@@ -300,7 +300,7 @@ recentWallpapers = C_HousingCustomizeMode.GetRecentlyUsedWallpapers()
 
 ### C_HousingCustomizeMode.GetSelectedDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCustomizeMode.GetSelectedDecorInfo()
@@ -314,7 +314,7 @@ info = C_HousingCustomizeMode.GetSelectedDecorInfo()
 
 ### C_HousingCustomizeMode.GetSelectedDecorPetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 petID, petBehavior = C_HousingCustomizeMode.GetSelectedDecorPetInfo()
@@ -329,7 +329,7 @@ petID, petBehavior = C_HousingCustomizeMode.GetSelectedDecorPetInfo()
 
 ### C_HousingCustomizeMode.GetSelectedRoomComponentInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCustomizeMode.GetSelectedRoomComponentInfo()
@@ -343,7 +343,7 @@ info = C_HousingCustomizeMode.GetSelectedRoomComponentInfo()
 
 ### C_HousingCustomizeMode.GetThemeSetInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = C_HousingCustomizeMode.GetThemeSetInfo(themeSetID)
@@ -363,7 +363,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.GetWallpapersForRoomComponentType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 availableWallpapers = C_HousingCustomizeMode.GetWallpapersForRoomComponentType(type)
@@ -383,7 +383,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.IsDecorSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedDecor = C_HousingCustomizeMode.IsDecorSelected()
@@ -397,7 +397,7 @@ hasSelectedDecor = C_HousingCustomizeMode.IsDecorSelected()
 
 ### C_HousingCustomizeMode.IsHouseExteriorDoorHovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorDoorHovered = C_HousingCustomizeMode.IsHouseExteriorDoorHovered()
@@ -411,7 +411,7 @@ isHouseExteriorDoorHovered = C_HousingCustomizeMode.IsHouseExteriorDoorHovered()
 
 ### C_HousingCustomizeMode.IsHoveringDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHoveringDecor = C_HousingCustomizeMode.IsHoveringDecor()
@@ -425,7 +425,7 @@ isHoveringDecor = C_HousingCustomizeMode.IsHoveringDecor()
 
 ### C_HousingCustomizeMode.IsHoveringRoomComponent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHovering = C_HousingCustomizeMode.IsHoveringRoomComponent()
@@ -439,7 +439,7 @@ isHovering = C_HousingCustomizeMode.IsHoveringRoomComponent()
 
 ### C_HousingCustomizeMode.IsRoomComponentSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedComponent = C_HousingCustomizeMode.IsRoomComponentSelected()
@@ -453,7 +453,7 @@ hasSelectedComponent = C_HousingCustomizeMode.IsRoomComponentSelected()
 
 ### C_HousingCustomizeMode.RoomComponentSupportsVariant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 variantSupported = C_HousingCustomizeMode.RoomComponentSupportsVariant(componentID, variant)
@@ -474,7 +474,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.RoomConnectionSupportsDoorType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 doorTypeSupported = C_HousingCustomizeMode.RoomConnectionSupportsDoorType(roomGUID, componentID, newDoortype)
@@ -496,7 +496,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.SetRoomComponentCeilingType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.SetRoomComponentCeilingType(roomGUID, componentID, ceilingType)
@@ -514,7 +514,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCustomizeMode.SetRoomComponentDoorType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCustomizeMode.SetRoomComponentDoorType(roomGUID, componentID, newDoortype)
@@ -532,18 +532,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED](#housing_customize_mode_hovered_target_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED](#housing_customize_mode_selected_target_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_CUSTOMIZATION_CHANGED](#housing_decor_customization_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_DYE_FAILURE](#housing_decor_dye_failure) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED](#housing_room_component_customization_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED](#housing_room_component_customization_change_failed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED](#housing_customize_mode_hovered_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED](#housing_customize_mode_selected_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_CUSTOMIZATION_CHANGED](#housing_decor_customization_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_DYE_FAILURE](#housing_decor_dye_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED](#housing_room_component_customization_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED](#housing_room_component_customization_change_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSING_CUSTOMIZE_MODE_HOVERED_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -554,7 +554,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_CUSTOMIZE_MODE_SELECTED_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -565,7 +565,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_CUSTOMIZATION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -575,7 +575,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_DYE_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -586,7 +586,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -597,7 +597,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_ROOM_COMPONENT_CUSTOMIZATION_CHANGE_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -613,7 +613,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.HousingCustomizeModeTargetType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -624,7 +624,7 @@ Lua: `Enum.HousingCustomizeModeTargetType`
 
 ### HousingRoomComponentInstanceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -641,7 +641,7 @@ Lua: `Enum.HousingCustomizeModeTargetType`
 
 ### PreviewDyeSlotInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -650,7 +650,7 @@ Lua: `Enum.HousingCustomizeModeTargetType`
 
 ### RoomComponentWallpaper
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

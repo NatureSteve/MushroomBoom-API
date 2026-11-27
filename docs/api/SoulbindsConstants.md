@@ -1,11 +1,11 @@
 # SoulbindsConstants
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** SoulbindsConstants
 - **Source file(s):** `SoulbindsConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.AddSoulbindConduitReason`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -26,7 +26,7 @@ Lua: `Enum.AddSoulbindConduitReason`
 
 Lua: `Enum.SoulbindConduitFlags`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -36,7 +36,7 @@ Lua: `Enum.SoulbindConduitFlags`
 
 Lua: `Enum.SoulbindConduitInstallResult`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -52,7 +52,7 @@ Lua: `Enum.SoulbindConduitInstallResult`
 
 Lua: `Enum.SoulbindConduitTransactionType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -63,7 +63,7 @@ Lua: `Enum.SoulbindConduitTransactionType`
 
 Lua: `Enum.SoulbindConduitType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -76,7 +76,7 @@ Lua: `Enum.SoulbindConduitType`
 
 Lua: `Enum.SoulbindNodeState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** NamePlateManager
 - **Source file(s):** `NamePlateManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetNamePlateHitTestInsets](#c_nameplatemanagergetnameplatehittestinsets) | ✓ | ✓ | ✓ | ✓ |
-| [IsNamePlateUnitBehindCamera](#c_nameplatemanagerisnameplateunitbehindcamera) | ✓ | ✓ | ✓ | ✓ |
-| [SetNamePlateHitTestInsets](#c_nameplatemanagersetnameplatehittestinsets) | ✓ | ✓ | ✓ | ✓ |
-| [SetNamePlateSimplified](#c_nameplatemanagersetnameplatesimplified) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetNamePlateHitTestInsets](#c_nameplatemanagergetnameplatehittestinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNamePlateUnitBehindCamera](#c_nameplatemanagerisnameplateunitbehindcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNamePlateHitTestInsets](#c_nameplatemanagersetnameplatehittestinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNamePlateSimplified](#c_nameplatemanagersetnameplatesimplified) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_NamePlateManager.GetNamePlateHitTestInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = C_NamePlateManager.GetNamePlateHitTestInsets(type)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_NamePlateManager.IsNamePlateUnitBehindCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBehindCamera = C_NamePlateManager.IsNamePlateUnitBehindCamera(unitToken)
@@ -61,7 +61,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_NamePlateManager.SetNamePlateHitTestInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_NamePlateManager.SetNamePlateHitTestInsets(type, left, right, top, bottom)
@@ -81,7 +81,7 @@ Flags: `HasRestrictions`, `SecretArguments=NotAllowed`
 
 ### C_NamePlateManager.SetNamePlateSimplified
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_NamePlateManager.SetNamePlateSimplified(unitToken, isSimplified)
@@ -98,19 +98,19 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FORBIDDEN_NAME_PLATE_CREATED](#forbidden_name_plate_created) | ✓ | ✓ | ✓ | ✓ |
-| [FORBIDDEN_NAME_PLATE_UNIT_ADDED](#forbidden_name_plate_unit_added) | ✓ | ✓ | ✓ | ✓ |
-| [FORBIDDEN_NAME_PLATE_UNIT_REMOVED](#forbidden_name_plate_unit_removed) | ✓ | ✓ | ✓ | ✓ |
-| [NAME_PLATE_CREATED](#name_plate_created) | ✓ | ✓ | ✓ | ✓ |
-| [NAME_PLATE_UNIT_ADDED](#name_plate_unit_added) | ✓ | ✓ | ✓ | ✓ |
-| [NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED](#name_plate_unit_behind_camera_changed) | ✓ | ✓ | ✓ | ✓ |
-| [NAME_PLATE_UNIT_REMOVED](#name_plate_unit_removed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FORBIDDEN_NAME_PLATE_CREATED](#forbidden_name_plate_created) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FORBIDDEN_NAME_PLATE_UNIT_ADDED](#forbidden_name_plate_unit_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FORBIDDEN_NAME_PLATE_UNIT_REMOVED](#forbidden_name_plate_unit_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NAME_PLATE_CREATED](#name_plate_created) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NAME_PLATE_UNIT_ADDED](#name_plate_unit_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED](#name_plate_unit_behind_camera_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NAME_PLATE_UNIT_REMOVED](#name_plate_unit_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### FORBIDDEN_NAME_PLATE_CREATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -120,7 +120,7 @@ Flags: `SynchronousEvent`
 
 ### FORBIDDEN_NAME_PLATE_UNIT_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -130,7 +130,7 @@ Flags: `SynchronousEvent`
 
 ### FORBIDDEN_NAME_PLATE_UNIT_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -140,7 +140,7 @@ Flags: `SynchronousEvent`
 
 ### NAME_PLATE_CREATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -150,7 +150,7 @@ Flags: `SynchronousEvent`
 
 ### NAME_PLATE_UNIT_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -160,7 +160,7 @@ Flags: `SynchronousEvent`
 
 ### NAME_PLATE_UNIT_BEHIND_CAMERA_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -171,7 +171,7 @@ Flags: `SynchronousEvent`
 
 ### NAME_PLATE_UNIT_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** SimpleAnimTranslationAPI
 - **Source file(s):** `SimpleAnimTranslationAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetOffset](#objgetoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetOffset](#objsetoffset) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetOffset](#objgetoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOffset](#objsetoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetOffset()
@@ -29,7 +29,7 @@ offsetX, offsetY = obj:GetOffset()
 
 ### SetOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOffset(offsetX, offsetY)

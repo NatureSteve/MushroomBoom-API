@@ -1,28 +1,28 @@
 # TimedSignalMapAPI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Kind:** script object / widget API (methods called as `object:Name(...)`)
 - **Blizzard system name(s):** TimedSignalMapAPI
 - **Source file(s):** `TimedSignalMapAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelAllSignals](#objcancelallsignals) | ✓ | · | · | · |
-| [CancelSignal](#objcancelsignal) | ✓ | · | · | · |
-| [GetNextSignal](#objgetnextsignal) | ✓ | · | · | · |
-| [GetSignalCount](#objgetsignalcount) | ✓ | · | · | · |
-| [GetSignalTime](#objgetsignaltime) | ✓ | · | · | · |
-| [HasSignal](#objhassignal) | ✓ | · | · | · |
-| [SignalAfter](#objsignalafter) | ✓ | · | · | · |
-| [SignalAt](#objsignalat) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelAllSignals](#objcancelallsignals) | ✓ | ✓ | · | · | · |
+| [CancelSignal](#objcancelsignal) | ✓ | ✓ | · | · | · |
+| [GetNextSignal](#objgetnextsignal) | ✓ | ✓ | · | · | · |
+| [GetSignalCount](#objgetsignalcount) | ✓ | ✓ | · | · | · |
+| [GetSignalTime](#objgetsignaltime) | ✓ | ✓ | · | · | · |
+| [HasSignal](#objhassignal) | ✓ | ✓ | · | · | · |
+| [SignalAfter](#objsignalafter) | ✓ | ✓ | · | · | · |
+| [SignalAt](#objsignalat) | ✓ | ✓ | · | · | · |
 
 ### CancelAllSignals
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:CancelAllSignals()
@@ -34,7 +34,7 @@ Flags: `RequiresTimedSignalMapAccess`
 
 ### CancelSignal
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:CancelSignal(key)
@@ -50,7 +50,7 @@ Flags: `RequiresTimedSignalMapAccess`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetNextSignal
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 key, time = obj:GetNextSignal()
@@ -67,7 +67,7 @@ Flags: `RequiresTimedSignalMapAccess`
 
 ### GetSignalCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 count = obj:GetSignalCount()
@@ -83,7 +83,7 @@ Flags: `RequiresTimedSignalMapAccess`
 
 ### GetSignalTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = obj:GetSignalTime(key)
@@ -103,7 +103,7 @@ Flags: `RequiresTimedSignalMapAccess`, `ConstSecretAccessor`, `SecretArguments=A
 
 ### HasSignal
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSignal = obj:HasSignal(key)
@@ -123,7 +123,7 @@ Flags: `RequiresTimedSignalMapAccess`, `ConstSecretAccessor`, `SecretArguments=A
 
 ### SignalAfter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SignalAfter(key, secondsFromNow)
@@ -140,7 +140,7 @@ Flags: `RequiresTimedSignalMapAccess`, `SecretArguments=AllowedWhenUntainted`
 
 ### SignalAt
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SignalAt(key, time)

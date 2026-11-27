@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** TransmogShared
 - **Source file(s):** `TransmogSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.TransmogCollectionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -52,9 +52,9 @@ Lua: `Enum.TransmogCollectionType`
 
 Lua: `Enum.TransmogIllusionFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -75,7 +75,7 @@ Lua: `Enum.TransmogIllusionFlags`
 
 Lua: `Enum.TransmogModification`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -86,7 +86,7 @@ Lua: `Enum.TransmogModification`
 
 Lua: `Enum.TransmogSearchType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -98,7 +98,7 @@ Lua: `Enum.TransmogSearchType`
 
 Lua: `Enum.TransmogSource`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -118,7 +118,7 @@ Lua: `Enum.TransmogSource`
 
 Lua: `Enum.TransmogType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -129,7 +129,7 @@ Lua: `Enum.TransmogType`
 
 Lua: `Enum.TransmogUseErrorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

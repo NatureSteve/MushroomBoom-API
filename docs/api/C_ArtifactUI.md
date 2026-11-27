@@ -1,82 +1,82 @@
 # C_ArtifactUI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ArtifactUI` (functions are called as `C_ArtifactUI.Name(...)`)
 - **Blizzard system name(s):** ArtifactUI
 - **Source file(s):** `ArtifactUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddPower](#c_artifactuiaddpower) | ✓ | · | · | · |
-| [ApplyCursorRelicToSlot](#c_artifactuiapplycursorrelictoslot) | ✓ | · | · | · |
-| [CanApplyArtifactRelic](#c_artifactuicanapplyartifactrelic) | ✓ | · | · | · |
-| [CanApplyCursorRelicToSlot](#c_artifactuicanapplycursorrelictoslot) | ✓ | · | · | · |
-| [CanApplyRelicItemIDToEquippedArtifactSlot](#c_artifactuicanapplyrelicitemidtoequippedartifactslot) | ✓ | · | · | · |
-| [CanApplyRelicItemIDToSlot](#c_artifactuicanapplyrelicitemidtoslot) | ✓ | · | · | · |
-| [CheckRespecNPC](#c_artifactuicheckrespecnpc) | ✓ | · | · | · |
-| [Clear](#c_artifactuiclear) | ✓ | · | · | · |
-| [ClearForgeCamera](#c_artifactuiclearforgecamera) | ✓ | · | · | · |
-| [ConfirmRespec](#c_artifactuiconfirmrespec) | ✓ | · | · | · |
-| [DoesEquippedArtifactHaveAnyRelicsSlotted](#c_artifactuidoesequippedartifacthaveanyrelicsslotted) | ✓ | · | · | · |
-| [GetAppearanceInfo](#c_artifactuigetappearanceinfo) | ✓ | · | · | · |
-| [GetAppearanceInfoByID](#c_artifactuigetappearanceinfobyid) | ✓ | · | · | · |
-| [GetAppearanceSetInfo](#c_artifactuigetappearancesetinfo) | ✓ | · | · | · |
-| [GetArtifactArtInfo](#c_artifactuigetartifactartinfo) | ✓ | · | · | · |
-| [GetArtifactInfo](#c_artifactuigetartifactinfo) | ✓ | · | · | · |
-| [GetArtifactItemID](#c_artifactuigetartifactitemid) | ✓ | · | · | · |
-| [GetArtifactTier](#c_artifactuigetartifacttier) | ✓ | · | · | · |
-| [GetArtifactXPRewardTargetInfo](#c_artifactuigetartifactxprewardtargetinfo) | ✓ | · | · | · |
-| [GetCostForPointAtRank](#c_artifactuigetcostforpointatrank) | ✓ | · | · | · |
-| [GetEquippedArtifactArtInfo](#c_artifactuigetequippedartifactartinfo) | ✓ | · | · | · |
-| [GetEquippedArtifactInfo](#c_artifactuigetequippedartifactinfo) | ✓ | · | · | · |
-| [GetEquippedArtifactItemID](#c_artifactuigetequippedartifactitemid) | ✓ | · | · | · |
-| [GetEquippedArtifactNumRelicSlots](#c_artifactuigetequippedartifactnumrelicslots) | ✓ | · | · | · |
-| [GetEquippedArtifactRelicInfo](#c_artifactuigetequippedartifactrelicinfo) | ✓ | · | · | · |
-| [GetEquippedRelicLockedReason](#c_artifactuigetequippedreliclockedreason) | ✓ | · | · | · |
-| [GetForgeRotation](#c_artifactuigetforgerotation) | ✓ | · | · | · |
-| [GetItemLevelIncreaseProvidedByRelic](#c_artifactuigetitemlevelincreaseprovidedbyrelic) | ✓ | · | · | · |
-| [GetMetaPowerInfo](#c_artifactuigetmetapowerinfo) | ✓ | · | · | · |
-| [GetNumAppearanceSets](#c_artifactuigetnumappearancesets) | ✓ | · | · | · |
-| [GetNumObtainedArtifacts](#c_artifactuigetnumobtainedartifacts) | ✓ | · | · | · |
-| [GetNumRelicSlots](#c_artifactuigetnumrelicslots) | ✓ | · | · | · |
-| [GetPointsRemaining](#c_artifactuigetpointsremaining) | ✓ | · | · | · |
-| [GetPowerHyperlink](#c_artifactuigetpowerhyperlink) | ✓ | · | · | · |
-| [GetPowerInfo](#c_artifactuigetpowerinfo) | ✓ | · | · | · |
-| [GetPowerLinks](#c_artifactuigetpowerlinks) | ✓ | · | · | · |
-| [GetPowers](#c_artifactuigetpowers) | ✓ | · | · | · |
-| [GetPowersAffectedByRelic](#c_artifactuigetpowersaffectedbyrelic) | ✓ | · | · | · |
-| [GetPowersAffectedByRelicItemLink](#c_artifactuigetpowersaffectedbyrelicitemlink) | ✓ | · | · | · |
-| [GetPreviewAppearance](#c_artifactuigetpreviewappearance) | ✓ | · | · | · |
-| [GetRelicInfo](#c_artifactuigetrelicinfo) | ✓ | · | · | · |
-| [GetRelicInfoByItemID](#c_artifactuigetrelicinfobyitemid) | ✓ | · | · | · |
-| [GetRelicLockedReason](#c_artifactuigetreliclockedreason) | ✓ | · | · | · |
-| [GetRelicSlotType](#c_artifactuigetrelicslottype) | ✓ | · | · | · |
-| [GetRespecArtifactArtInfo](#c_artifactuigetrespecartifactartinfo) | ✓ | · | · | · |
-| [GetRespecArtifactInfo](#c_artifactuigetrespecartifactinfo) | ✓ | · | · | · |
-| [GetRespecCost](#c_artifactuigetrespeccost) | ✓ | · | · | · |
-| [GetTotalPowerCost](#c_artifactuigettotalpowercost) | ✓ | · | · | · |
-| [GetTotalPurchasedRanks](#c_artifactuigettotalpurchasedranks) | ✓ | · | · | · |
-| [IsArtifactDisabled](#c_artifactuiisartifactdisabled) | ✓ | · | · | · |
-| [IsArtifactItem](#c_artifactuiisartifactitem) | ✓ | · | · | · |
-| [IsAtForge](#c_artifactuiisatforge) | ✓ | · | · | · |
-| [IsEquippedArtifactDisabled](#c_artifactuiisequippedartifactdisabled) | ✓ | · | · | · |
-| [IsEquippedArtifactMaxed](#c_artifactuiisequippedartifactmaxed) | ✓ | · | · | · |
-| [IsMaxedByRulesOrEffect](#c_artifactuiismaxedbyrulesoreffect) | ✓ | · | · | · |
-| [IsPowerKnown](#c_artifactuiispowerknown) | ✓ | · | · | · |
-| [IsViewedArtifactEquipped](#c_artifactuiisviewedartifactequipped) | ✓ | · | · | · |
-| [SetAppearance](#c_artifactuisetappearance) | ✓ | · | · | · |
-| [SetForgeCamera](#c_artifactuisetforgecamera) | ✓ | · | · | · |
-| [SetForgeRotation](#c_artifactuisetforgerotation) | ✓ | · | · | · |
-| [SetPreviewAppearance](#c_artifactuisetpreviewappearance) | ✓ | · | · | · |
-| [ShouldSuppressForgeRotation](#c_artifactuishouldsuppressforgerotation) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddPower](#c_artifactuiaddpower) | ✓ | ✓ | · | · | · |
+| [ApplyCursorRelicToSlot](#c_artifactuiapplycursorrelictoslot) | ✓ | ✓ | · | · | · |
+| [CanApplyArtifactRelic](#c_artifactuicanapplyartifactrelic) | ✓ | ✓ | · | · | · |
+| [CanApplyCursorRelicToSlot](#c_artifactuicanapplycursorrelictoslot) | ✓ | ✓ | · | · | · |
+| [CanApplyRelicItemIDToEquippedArtifactSlot](#c_artifactuicanapplyrelicitemidtoequippedartifactslot) | ✓ | ✓ | · | · | · |
+| [CanApplyRelicItemIDToSlot](#c_artifactuicanapplyrelicitemidtoslot) | ✓ | ✓ | · | · | · |
+| [CheckRespecNPC](#c_artifactuicheckrespecnpc) | ✓ | ✓ | · | · | · |
+| [Clear](#c_artifactuiclear) | ✓ | ✓ | · | · | · |
+| [ClearForgeCamera](#c_artifactuiclearforgecamera) | ✓ | ✓ | · | · | · |
+| [ConfirmRespec](#c_artifactuiconfirmrespec) | ✓ | ✓ | · | · | · |
+| [DoesEquippedArtifactHaveAnyRelicsSlotted](#c_artifactuidoesequippedartifacthaveanyrelicsslotted) | ✓ | ✓ | · | · | · |
+| [GetAppearanceInfo](#c_artifactuigetappearanceinfo) | ✓ | ✓ | · | · | · |
+| [GetAppearanceInfoByID](#c_artifactuigetappearanceinfobyid) | ✓ | ✓ | · | · | · |
+| [GetAppearanceSetInfo](#c_artifactuigetappearancesetinfo) | ✓ | ✓ | · | · | · |
+| [GetArtifactArtInfo](#c_artifactuigetartifactartinfo) | ✓ | ✓ | · | · | · |
+| [GetArtifactInfo](#c_artifactuigetartifactinfo) | ✓ | ✓ | · | · | · |
+| [GetArtifactItemID](#c_artifactuigetartifactitemid) | ✓ | ✓ | · | · | · |
+| [GetArtifactTier](#c_artifactuigetartifacttier) | ✓ | ✓ | · | · | · |
+| [GetArtifactXPRewardTargetInfo](#c_artifactuigetartifactxprewardtargetinfo) | ✓ | ✓ | · | · | · |
+| [GetCostForPointAtRank](#c_artifactuigetcostforpointatrank) | ✓ | ✓ | · | · | · |
+| [GetEquippedArtifactArtInfo](#c_artifactuigetequippedartifactartinfo) | ✓ | ✓ | · | · | · |
+| [GetEquippedArtifactInfo](#c_artifactuigetequippedartifactinfo) | ✓ | ✓ | · | · | · |
+| [GetEquippedArtifactItemID](#c_artifactuigetequippedartifactitemid) | ✓ | ✓ | · | · | · |
+| [GetEquippedArtifactNumRelicSlots](#c_artifactuigetequippedartifactnumrelicslots) | ✓ | ✓ | · | · | · |
+| [GetEquippedArtifactRelicInfo](#c_artifactuigetequippedartifactrelicinfo) | ✓ | ✓ | · | · | · |
+| [GetEquippedRelicLockedReason](#c_artifactuigetequippedreliclockedreason) | ✓ | ✓ | · | · | · |
+| [GetForgeRotation](#c_artifactuigetforgerotation) | ✓ | ✓ | · | · | · |
+| [GetItemLevelIncreaseProvidedByRelic](#c_artifactuigetitemlevelincreaseprovidedbyrelic) | ✓ | ✓ | · | · | · |
+| [GetMetaPowerInfo](#c_artifactuigetmetapowerinfo) | ✓ | ✓ | · | · | · |
+| [GetNumAppearanceSets](#c_artifactuigetnumappearancesets) | ✓ | ✓ | · | · | · |
+| [GetNumObtainedArtifacts](#c_artifactuigetnumobtainedartifacts) | ✓ | ✓ | · | · | · |
+| [GetNumRelicSlots](#c_artifactuigetnumrelicslots) | ✓ | ✓ | · | · | · |
+| [GetPointsRemaining](#c_artifactuigetpointsremaining) | ✓ | ✓ | · | · | · |
+| [GetPowerHyperlink](#c_artifactuigetpowerhyperlink) | ✓ | ✓ | · | · | · |
+| [GetPowerInfo](#c_artifactuigetpowerinfo) | ✓ | ✓ | · | · | · |
+| [GetPowerLinks](#c_artifactuigetpowerlinks) | ✓ | ✓ | · | · | · |
+| [GetPowers](#c_artifactuigetpowers) | ✓ | ✓ | · | · | · |
+| [GetPowersAffectedByRelic](#c_artifactuigetpowersaffectedbyrelic) | ✓ | ✓ | · | · | · |
+| [GetPowersAffectedByRelicItemLink](#c_artifactuigetpowersaffectedbyrelicitemlink) | ✓ | ✓ | · | · | · |
+| [GetPreviewAppearance](#c_artifactuigetpreviewappearance) | ✓ | ✓ | · | · | · |
+| [GetRelicInfo](#c_artifactuigetrelicinfo) | ✓ | ✓ | · | · | · |
+| [GetRelicInfoByItemID](#c_artifactuigetrelicinfobyitemid) | ✓ | ✓ | · | · | · |
+| [GetRelicLockedReason](#c_artifactuigetreliclockedreason) | ✓ | ✓ | · | · | · |
+| [GetRelicSlotType](#c_artifactuigetrelicslottype) | ✓ | ✓ | · | · | · |
+| [GetRespecArtifactArtInfo](#c_artifactuigetrespecartifactartinfo) | ✓ | ✓ | · | · | · |
+| [GetRespecArtifactInfo](#c_artifactuigetrespecartifactinfo) | ✓ | ✓ | · | · | · |
+| [GetRespecCost](#c_artifactuigetrespeccost) | ✓ | ✓ | · | · | · |
+| [GetTotalPowerCost](#c_artifactuigettotalpowercost) | ✓ | ✓ | · | · | · |
+| [GetTotalPurchasedRanks](#c_artifactuigettotalpurchasedranks) | ✓ | ✓ | · | · | · |
+| [IsArtifactDisabled](#c_artifactuiisartifactdisabled) | ✓ | ✓ | · | · | · |
+| [IsArtifactItem](#c_artifactuiisartifactitem) | ✓ | ✓ | · | · | · |
+| [IsAtForge](#c_artifactuiisatforge) | ✓ | ✓ | · | · | · |
+| [IsEquippedArtifactDisabled](#c_artifactuiisequippedartifactdisabled) | ✓ | ✓ | · | · | · |
+| [IsEquippedArtifactMaxed](#c_artifactuiisequippedartifactmaxed) | ✓ | ✓ | · | · | · |
+| [IsMaxedByRulesOrEffect](#c_artifactuiismaxedbyrulesoreffect) | ✓ | ✓ | · | · | · |
+| [IsPowerKnown](#c_artifactuiispowerknown) | ✓ | ✓ | · | · | · |
+| [IsViewedArtifactEquipped](#c_artifactuiisviewedartifactequipped) | ✓ | ✓ | · | · | · |
+| [SetAppearance](#c_artifactuisetappearance) | ✓ | ✓ | · | · | · |
+| [SetForgeCamera](#c_artifactuisetforgecamera) | ✓ | ✓ | · | · | · |
+| [SetForgeRotation](#c_artifactuisetforgerotation) | ✓ | ✓ | · | · | · |
+| [SetPreviewAppearance](#c_artifactuisetpreviewappearance) | ✓ | ✓ | · | · | · |
+| [ShouldSuppressForgeRotation](#c_artifactuishouldsuppressforgerotation) | ✓ | ✓ | · | · | · |
 
 ### C_ArtifactUI.AddPower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ArtifactUI.AddPower(powerID)
@@ -94,7 +94,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.ApplyCursorRelicToSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.ApplyCursorRelicToSlot(relicSlotIndex)
@@ -108,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.CanApplyArtifactRelic
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canApply = C_ArtifactUI.CanApplyArtifactRelic(relicItemID, onlyUnlocked)
@@ -127,7 +127,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.CanApplyCursorRelicToSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canApply = C_ArtifactUI.CanApplyCursorRelicToSlot(relicSlotIndex)
@@ -145,7 +145,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.CanApplyRelicItemIDToEquippedArtifactSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canApply = C_ArtifactUI.CanApplyRelicItemIDToEquippedArtifactSlot(relicItemID, relicSlotIndex)
@@ -164,7 +164,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.CanApplyRelicItemIDToSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canApply = C_ArtifactUI.CanApplyRelicItemIDToSlot(relicItemID, relicSlotIndex)
@@ -183,7 +183,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.CheckRespecNPC
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canRespec = C_ArtifactUI.CheckRespecNPC()
@@ -195,7 +195,7 @@ canRespec = C_ArtifactUI.CheckRespecNPC()
 
 ### C_ArtifactUI.Clear
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.Clear()
@@ -203,7 +203,7 @@ C_ArtifactUI.Clear()
 
 ### C_ArtifactUI.ClearForgeCamera
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.ClearForgeCamera()
@@ -211,7 +211,7 @@ C_ArtifactUI.ClearForgeCamera()
 
 ### C_ArtifactUI.ConfirmRespec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.ConfirmRespec()
@@ -219,7 +219,7 @@ C_ArtifactUI.ConfirmRespec()
 
 ### C_ArtifactUI.DoesEquippedArtifactHaveAnyRelicsSlotted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAnyRelicsSlotted = C_ArtifactUI.DoesEquippedArtifactHaveAnyRelicsSlotted()
@@ -231,7 +231,7 @@ hasAnyRelicsSlotted = C_ArtifactUI.DoesEquippedArtifactHaveAnyRelicsSlotted()
 
 ### C_ArtifactUI.GetAppearanceInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactAppearanceID, appearanceName, displayIndex, unlocked, failureDescription, uiCameraID, altHandCameraID, swatchColorR, swatchColorG, swatchColorB, modelOpacity, modelSaturation, obtainable = C_ArtifactUI.GetAppearanceInfo(appearanceSetIndex, appearanceIndex)
@@ -262,7 +262,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetAppearanceInfoByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactAppearanceSetID, artifactAppearanceID, appearanceName, displayIndex, unlocked, failureDescription, uiCameraID, altHandCameraID, swatchColorR, swatchColorG, swatchColorB, modelOpacity, modelSaturation, obtainable = C_ArtifactUI.GetAppearanceInfoByID(artifactAppearanceID)
@@ -293,7 +293,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetAppearanceSetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactAppearanceSetID, appearanceSetName, appearanceSetDescription, numAppearances = C_ArtifactUI.GetAppearanceSetInfo(appearanceSetIndex)
@@ -314,7 +314,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetArtifactArtInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactArtInfo = C_ArtifactUI.GetArtifactArtInfo()
@@ -328,7 +328,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetArtifactInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier = C_ArtifactUI.GetArtifactInfo()
@@ -354,7 +354,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetArtifactItemID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID = C_ArtifactUI.GetArtifactItemID()
@@ -368,7 +368,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetArtifactTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tier = C_ArtifactUI.GetArtifactTier()
@@ -380,7 +380,7 @@ tier = C_ArtifactUI.GetArtifactTier()
 
 ### C_ArtifactUI.GetArtifactXPRewardTargetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, icon = C_ArtifactUI.GetArtifactXPRewardTargetInfo(artifactCategoryID)
@@ -399,7 +399,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetCostForPointAtRank
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cost = C_ArtifactUI.GetCostForPointAtRank(rank, tier)
@@ -418,7 +418,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetEquippedArtifactArtInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactArtInfo = C_ArtifactUI.GetEquippedArtifactArtInfo()
@@ -432,7 +432,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetEquippedArtifactInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier = C_ArtifactUI.GetEquippedArtifactInfo()
@@ -458,7 +458,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetEquippedArtifactItemID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID = C_ArtifactUI.GetEquippedArtifactItemID()
@@ -472,7 +472,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetEquippedArtifactNumRelicSlots
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numRelicSlots = C_ArtifactUI.GetEquippedArtifactNumRelicSlots(onlyUnlocked)
@@ -490,7 +490,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetEquippedArtifactRelicInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, icon, slotTypeName, link = C_ArtifactUI.GetEquippedArtifactRelicInfo(relicSlotIndex)
@@ -511,7 +511,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetEquippedRelicLockedReason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 lockedReason = C_ArtifactUI.GetEquippedRelicLockedReason(relicSlotIndex)
@@ -529,7 +529,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetForgeRotation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 forgeRotationX, forgeRotationY, forgeRotationZ = C_ArtifactUI.GetForgeRotation()
@@ -543,7 +543,7 @@ forgeRotationX, forgeRotationY, forgeRotationZ = C_ArtifactUI.GetForgeRotation()
 
 ### C_ArtifactUI.GetItemLevelIncreaseProvidedByRelic
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemIevelIncrease = C_ArtifactUI.GetItemLevelIncreaseProvidedByRelic(itemLinkOrID)
@@ -561,7 +561,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetMetaPowerInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID, powerCost, currentRank = C_ArtifactUI.GetMetaPowerInfo()
@@ -575,7 +575,7 @@ spellID, powerCost, currentRank = C_ArtifactUI.GetMetaPowerInfo()
 
 ### C_ArtifactUI.GetNumAppearanceSets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numAppearanceSets = C_ArtifactUI.GetNumAppearanceSets()
@@ -587,7 +587,7 @@ numAppearanceSets = C_ArtifactUI.GetNumAppearanceSets()
 
 ### C_ArtifactUI.GetNumObtainedArtifacts
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numObtainedArtifacts = C_ArtifactUI.GetNumObtainedArtifacts()
@@ -599,7 +599,7 @@ numObtainedArtifacts = C_ArtifactUI.GetNumObtainedArtifacts()
 
 ### C_ArtifactUI.GetNumRelicSlots
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numRelicSlots = C_ArtifactUI.GetNumRelicSlots(onlyUnlocked)
@@ -617,7 +617,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetPointsRemaining
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pointsRemaining = C_ArtifactUI.GetPointsRemaining()
@@ -629,7 +629,7 @@ pointsRemaining = C_ArtifactUI.GetPointsRemaining()
 
 ### C_ArtifactUI.GetPowerHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 link = C_ArtifactUI.GetPowerHyperlink(powerID)
@@ -647,7 +647,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetPowerInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 powerInfo = C_ArtifactUI.GetPowerInfo(powerID)
@@ -665,7 +665,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetPowerLinks
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 linkingPowerID = C_ArtifactUI.GetPowerLinks(powerID)
@@ -683,7 +683,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetPowers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 powerID = C_ArtifactUI.GetPowers()
@@ -697,7 +697,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetPowersAffectedByRelic
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 powerIDs = C_ArtifactUI.GetPowersAffectedByRelic(relicSlotIndex)
@@ -715,7 +715,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetPowersAffectedByRelicItemLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 powerIDs = C_ArtifactUI.GetPowersAffectedByRelicItemLink(relicItemInfo)
@@ -733,7 +733,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetPreviewAppearance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactAppearanceID = C_ArtifactUI.GetPreviewAppearance()
@@ -745,7 +745,7 @@ artifactAppearanceID = C_ArtifactUI.GetPreviewAppearance()
 
 ### C_ArtifactUI.GetRelicInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, icon, slotTypeName, link = C_ArtifactUI.GetRelicInfo(relicSlotIndex)
@@ -766,7 +766,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetRelicInfoByItemID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, icon, slotTypeName, link = C_ArtifactUI.GetRelicInfoByItemID(itemID)
@@ -787,7 +787,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetRelicLockedReason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 lockedReason = C_ArtifactUI.GetRelicLockedReason(relicSlotIndex)
@@ -805,7 +805,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetRelicSlotType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slotTypeName = C_ArtifactUI.GetRelicSlotType(relicSlotIndex)
@@ -823,7 +823,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetRespecArtifactArtInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactArtInfo = C_ArtifactUI.GetRespecArtifactArtInfo()
@@ -837,7 +837,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetRespecArtifactInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID, altItemID, name, icon, xp, pointsSpent, quality, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop, tier = C_ArtifactUI.GetRespecArtifactInfo()
@@ -863,7 +863,7 @@ Flags: `MayReturnNothing`
 
 ### C_ArtifactUI.GetRespecCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cost = C_ArtifactUI.GetRespecCost()
@@ -875,7 +875,7 @@ cost = C_ArtifactUI.GetRespecCost()
 
 ### C_ArtifactUI.GetTotalPowerCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalArtifactPowerCost = C_ArtifactUI.GetTotalPowerCost(startingTrait, numTraits, artifactTier)
@@ -895,7 +895,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.GetTotalPurchasedRanks
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalPurchasedRanks = C_ArtifactUI.GetTotalPurchasedRanks()
@@ -907,7 +907,7 @@ totalPurchasedRanks = C_ArtifactUI.GetTotalPurchasedRanks()
 
 ### C_ArtifactUI.IsArtifactDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactDisabled = C_ArtifactUI.IsArtifactDisabled()
@@ -919,7 +919,7 @@ artifactDisabled = C_ArtifactUI.IsArtifactDisabled()
 
 ### C_ArtifactUI.IsArtifactItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isArtifact = C_ArtifactUI.IsArtifactItem(itemLocation)
@@ -937,7 +937,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.IsAtForge
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAtForge = C_ArtifactUI.IsAtForge()
@@ -949,7 +949,7 @@ isAtForge = C_ArtifactUI.IsAtForge()
 
 ### C_ArtifactUI.IsEquippedArtifactDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactDisabled = C_ArtifactUI.IsEquippedArtifactDisabled()
@@ -961,7 +961,7 @@ artifactDisabled = C_ArtifactUI.IsEquippedArtifactDisabled()
 
 ### C_ArtifactUI.IsEquippedArtifactMaxed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactMaxed = C_ArtifactUI.IsEquippedArtifactMaxed()
@@ -973,7 +973,7 @@ artifactMaxed = C_ArtifactUI.IsEquippedArtifactMaxed()
 
 ### C_ArtifactUI.IsMaxedByRulesOrEffect
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEffectivelyMaxed = C_ArtifactUI.IsMaxedByRulesOrEffect()
@@ -985,7 +985,7 @@ isEffectivelyMaxed = C_ArtifactUI.IsMaxedByRulesOrEffect()
 
 ### C_ArtifactUI.IsPowerKnown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 known = C_ArtifactUI.IsPowerKnown(powerID)
@@ -1003,7 +1003,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.IsViewedArtifactEquipped
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isViewedArtifactEquipped = C_ArtifactUI.IsViewedArtifactEquipped()
@@ -1015,7 +1015,7 @@ isViewedArtifactEquipped = C_ArtifactUI.IsViewedArtifactEquipped()
 
 ### C_ArtifactUI.SetAppearance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.SetAppearance(artifactAppearanceID)
@@ -1029,7 +1029,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.SetForgeCamera
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.SetForgeCamera()
@@ -1037,7 +1037,7 @@ C_ArtifactUI.SetForgeCamera()
 
 ### C_ArtifactUI.SetForgeRotation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.SetForgeRotation(forgeRotationX, forgeRotationY, forgeRotationZ)
@@ -1053,7 +1053,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.SetPreviewAppearance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ArtifactUI.SetPreviewAppearance(artifactAppearanceID)
@@ -1069,7 +1069,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ArtifactUI.ShouldSuppressForgeRotation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 shouldSuppressForgeRotation = C_ArtifactUI.ShouldSuppressForgeRotation()
@@ -1081,22 +1081,22 @@ shouldSuppressForgeRotation = C_ArtifactUI.ShouldSuppressForgeRotation()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ARTIFACT_CLOSE](#artifact_close) | ✓ | · | · | · |
-| [ARTIFACT_ENDGAME_REFUND](#artifact_endgame_refund) | ✓ | · | · | · |
-| [ARTIFACT_RELIC_FORGE_CLOSE](#artifact_relic_forge_close) | ✓ | · | · | · |
-| [ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED](#artifact_relic_forge_preview_relic_changed) | ✓ | · | · | · |
-| [ARTIFACT_RELIC_FORGE_UPDATE](#artifact_relic_forge_update) | ✓ | · | · | · |
-| [ARTIFACT_RELIC_INFO_RECEIVED](#artifact_relic_info_received) | ✓ | · | · | · |
-| [ARTIFACT_RESPEC_PROMPT](#artifact_respec_prompt) | ✓ | · | · | · |
-| [ARTIFACT_TIER_CHANGED](#artifact_tier_changed) | ✓ | · | · | · |
-| [ARTIFACT_UPDATE](#artifact_update) | ✓ | · | · | · |
-| [ARTIFACT_XP_UPDATE](#artifact_xp_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ARTIFACT_CLOSE](#artifact_close) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_ENDGAME_REFUND](#artifact_endgame_refund) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_RELIC_FORGE_CLOSE](#artifact_relic_forge_close) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED](#artifact_relic_forge_preview_relic_changed) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_RELIC_FORGE_UPDATE](#artifact_relic_forge_update) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_RELIC_INFO_RECEIVED](#artifact_relic_info_received) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_RESPEC_PROMPT](#artifact_respec_prompt) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_TIER_CHANGED](#artifact_tier_changed) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_UPDATE](#artifact_update) | ✓ | ✓ | · | · | · |
+| [ARTIFACT_XP_UPDATE](#artifact_xp_update) | ✓ | ✓ | · | · | · |
 
 ### ARTIFACT_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1104,7 +1104,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_ENDGAME_REFUND
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1117,7 +1117,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_RELIC_FORGE_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1125,7 +1125,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_RELIC_FORGE_PREVIEW_RELIC_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1133,7 +1133,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_RELIC_FORGE_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1141,7 +1141,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_RELIC_INFO_RECEIVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1149,7 +1149,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_RESPEC_PROMPT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1157,7 +1157,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_TIER_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1169,7 +1169,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1179,7 +1179,7 @@ Flags: `SynchronousEvent`
 
 ### ARTIFACT_XP_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1189,7 +1189,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactAppearanceInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1207,7 +1207,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactAppearanceSetInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1218,7 +1218,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactArtInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1232,7 +1232,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1252,7 +1252,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactMetaPowerInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1262,7 +1262,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactPowerInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1283,7 +1283,7 @@ Flags: `SynchronousEvent`
 
 ### ArtifactRelicInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

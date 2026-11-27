@@ -1,23 +1,23 @@
 # C_Covenants
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Covenants` (functions are called as `C_Covenants.Name(...)`)
 - **Blizzard system name(s):** Covenant
 - **Source file(s):** `CovenantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveCovenantID](#c_covenantsgetactivecovenantid) | ✓ | · | · | · |
-| [GetCovenantData](#c_covenantsgetcovenantdata) | ✓ | · | · | · |
-| [GetCovenantIDs](#c_covenantsgetcovenantids) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveCovenantID](#c_covenantsgetactivecovenantid) | ✓ | ✓ | · | · | · |
+| [GetCovenantData](#c_covenantsgetcovenantdata) | ✓ | ✓ | · | · | · |
+| [GetCovenantIDs](#c_covenantsgetcovenantids) | ✓ | ✓ | · | · | · |
 
 ### C_Covenants.GetActiveCovenantID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 covenantID = C_Covenants.GetActiveCovenantID()
@@ -29,7 +29,7 @@ covenantID = C_Covenants.GetActiveCovenantID()
 
 ### C_Covenants.GetCovenantData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 data = C_Covenants.GetCovenantData(covenantID)
@@ -47,7 +47,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Covenants.GetCovenantIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 covenantID = C_Covenants.GetCovenantIDs()
@@ -59,13 +59,13 @@ covenantID = C_Covenants.GetCovenantIDs()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COVENANT_CHOSEN](#covenant_chosen) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COVENANT_CHOSEN](#covenant_chosen) | ✓ | ✓ | · | · | · |
 
 ### COVENANT_CHOSEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -77,7 +77,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

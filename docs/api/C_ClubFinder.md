@@ -5,71 +5,71 @@
 - **Blizzard system name(s):** ClubFinderInfo
 - **Source file(s):** `ClubFinderDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ApplicantAcceptClubInvite](#c_clubfinderapplicantacceptclubinvite) | ✓ | ✓ | ✓ | ✓ |
-| [ApplicantDeclineClubInvite](#c_clubfinderapplicantdeclineclubinvite) | ✓ | ✓ | ✓ | ✓ |
-| [CancelMembershipRequest](#c_clubfindercancelmembershiprequest) | ✓ | ✓ | ✓ | ✓ |
-| [CheckAllPlayerApplicantSettings](#c_clubfindercheckallplayerapplicantsettings) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAllFinderCache](#c_clubfinderclearallfindercache) | ✓ | ✓ | ✓ | ✓ |
-| [ClearClubApplicantsCache](#c_clubfinderclearclubapplicantscache) | ✓ | ✓ | ✓ | ✓ |
-| [ClearClubFinderPostingsCache](#c_clubfinderclearclubfinderpostingscache) | ✓ | ✓ | ✓ | ✓ |
-| [DoesPlayerBelongToClubFromClubGUID](#c_clubfinderdoesplayerbelongtoclubfromclubguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubFinderDisableReason](#c_clubfindergetclubfinderdisablereason) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubRecruitmentSettings](#c_clubfindergetclubrecruitmentsettings) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubTypeFromFinderGUID](#c_clubfindergetclubtypefromfinderguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetFocusIndexFromFlag](#c_clubfindergetfocusindexfromflag) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerApplicantLocaleFlags](#c_clubfindergetplayerapplicantlocaleflags) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerApplicantSettings](#c_clubfindergetplayerapplicantsettings) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerClubApplicationStatus](#c_clubfindergetplayerclubapplicationstatus) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerSettingsFocusFlagsSelectedCount](#c_clubfindergetplayersettingsfocusflagsselectedcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetPostingIDFromClubFinderGUID](#c_clubfindergetpostingidfromclubfinderguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecruitingClubInfoFromClubID](#c_clubfindergetrecruitingclubinfofromclubid) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecruitingClubInfoFromFinderGUID](#c_clubfindergetrecruitingclubinfofromfinderguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetStatusOfPostingFromClubId](#c_clubfindergetstatusofpostingfromclubid) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalMatchingCommunityListSize](#c_clubfindergettotalmatchingcommunitylistsize) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalMatchingGuildListSize](#c_clubfindergettotalmatchingguildlistsize) | ✓ | ✓ | ✓ | ✓ |
-| [HasAlreadyAppliedToLinkedPosting](#c_clubfinderhasalreadyappliedtolinkedposting) | ✓ | ✓ | ✓ | ✓ |
-| [HasPostingBeenDelisted](#c_clubfinderhaspostingbeendelisted) | ✓ | ✓ | ✓ | ✓ |
-| [IsCommunityFinderEnabled](#c_clubfinderiscommunityfinderenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_clubfinderisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsListingEnabledFromFlags](#c_clubfinderislistingenabledfromflags) | ✓ | ✓ | ✓ | ✓ |
-| [IsPostingBanned](#c_clubfinderispostingbanned) | ✓ | ✓ | ✓ | ✓ |
-| [IsValidSearchString](#c_clubfinderisvalidsearchstring) | ✓ | ✓ | ✓ | ✓ |
-| [LookupClubPostingFromClubFinderGUID](#c_clubfinderlookupclubpostingfromclubfinderguid) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerGetClubInvitationList](#c_clubfinderplayergetclubinvitationlist) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerRequestPendingClubsList](#c_clubfinderplayerrequestpendingclubslist) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerReturnPendingCommunitiesList](#c_clubfinderplayerreturnpendingcommunitieslist) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerReturnPendingGuildsList](#c_clubfinderplayerreturnpendingguildslist) | ✓ | ✓ | ✓ | ✓ |
-| [PostClub](#c_clubfinderpostclub) | ✓ | ✓ | ✓ | ✓ |
-| [RequestApplicantList](#c_clubfinderrequestapplicantlist) | ✓ | ✓ | ✓ | ✓ |
-| [RequestClubsList](#c_clubfinderrequestclubslist) | ✓ | ✓ | ✓ | ✓ |
-| [RequestMembershipToClub](#c_clubfinderrequestmembershiptoclub) | ✓ | ✓ | ✓ | ✓ |
-| [RequestNextCommunityPage](#c_clubfinderrequestnextcommunitypage) | ✓ | ✓ | ✓ | ✓ |
-| [RequestNextGuildPage](#c_clubfinderrequestnextguildpage) | ✓ | ✓ | ✓ | ✓ |
-| [RequestPostingInformationFromClubId](#c_clubfinderrequestpostinginformationfromclubid) | ✓ | ✓ | ✓ | ✓ |
-| [RequestSubscribedClubPostingIDs](#c_clubfinderrequestsubscribedclubpostingids) | ✓ | ✓ | ✓ | ✓ |
-| [ResetClubPostingMapCache](#c_clubfinderresetclubpostingmapcache) | ✓ | ✓ | ✓ | ✓ |
-| [RespondToApplicant](#c_clubfinderrespondtoapplicant) | ✓ | ✓ | ✓ | ✓ |
-| [ReturnClubApplicantList](#c_clubfinderreturnclubapplicantlist) | ✓ | ✓ | ✓ | ✓ |
-| [ReturnMatchingCommunityList](#c_clubfinderreturnmatchingcommunitylist) | ✓ | ✓ | ✓ | ✓ |
-| [ReturnMatchingGuildList](#c_clubfinderreturnmatchingguildlist) | ✓ | ✓ | ✓ | ✓ |
-| [ReturnPendingClubApplicantList](#c_clubfinderreturnpendingclubapplicantlist) | ✓ | ✓ | ✓ | ✓ |
-| [SendChatWhisper](#c_clubfindersendchatwhisper) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllRecruitmentSettings](#c_clubfindersetallrecruitmentsettings) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlayerApplicantLocaleFlags](#c_clubfindersetplayerapplicantlocaleflags) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlayerApplicantSettings](#c_clubfindersetplayerapplicantsettings) | ✓ | ✓ | ✓ | ✓ |
-| [SetRecruitmentLocale](#c_clubfindersetrecruitmentlocale) | ✓ | ✓ | ✓ | ✓ |
-| [SetRecruitmentSettings](#c_clubfindersetrecruitmentsettings) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldShowClubFinder](#c_clubfindershouldshowclubfinder) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ApplicantAcceptClubInvite](#c_clubfinderapplicantacceptclubinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ApplicantDeclineClubInvite](#c_clubfinderapplicantdeclineclubinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelMembershipRequest](#c_clubfindercancelmembershiprequest) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CheckAllPlayerApplicantSettings](#c_clubfindercheckallplayerapplicantsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAllFinderCache](#c_clubfinderclearallfindercache) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearClubApplicantsCache](#c_clubfinderclearclubapplicantscache) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearClubFinderPostingsCache](#c_clubfinderclearclubfinderpostingscache) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesPlayerBelongToClubFromClubGUID](#c_clubfinderdoesplayerbelongtoclubfromclubguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubFinderDisableReason](#c_clubfindergetclubfinderdisablereason) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubRecruitmentSettings](#c_clubfindergetclubrecruitmentsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubTypeFromFinderGUID](#c_clubfindergetclubtypefromfinderguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFocusIndexFromFlag](#c_clubfindergetfocusindexfromflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerApplicantLocaleFlags](#c_clubfindergetplayerapplicantlocaleflags) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerApplicantSettings](#c_clubfindergetplayerapplicantsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerClubApplicationStatus](#c_clubfindergetplayerclubapplicationstatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerSettingsFocusFlagsSelectedCount](#c_clubfindergetplayersettingsfocusflagsselectedcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPostingIDFromClubFinderGUID](#c_clubfindergetpostingidfromclubfinderguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecruitingClubInfoFromClubID](#c_clubfindergetrecruitingclubinfofromclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecruitingClubInfoFromFinderGUID](#c_clubfindergetrecruitingclubinfofromfinderguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStatusOfPostingFromClubId](#c_clubfindergetstatusofpostingfromclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalMatchingCommunityListSize](#c_clubfindergettotalmatchingcommunitylistsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalMatchingGuildListSize](#c_clubfindergettotalmatchingguildlistsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAlreadyAppliedToLinkedPosting](#c_clubfinderhasalreadyappliedtolinkedposting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPostingBeenDelisted](#c_clubfinderhaspostingbeendelisted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCommunityFinderEnabled](#c_clubfinderiscommunityfinderenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_clubfinderisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsListingEnabledFromFlags](#c_clubfinderislistingenabledfromflags) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPostingBanned](#c_clubfinderispostingbanned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValidSearchString](#c_clubfinderisvalidsearchstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LookupClubPostingFromClubFinderGUID](#c_clubfinderlookupclubpostingfromclubfinderguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerGetClubInvitationList](#c_clubfinderplayergetclubinvitationlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerRequestPendingClubsList](#c_clubfinderplayerrequestpendingclubslist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerReturnPendingCommunitiesList](#c_clubfinderplayerreturnpendingcommunitieslist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerReturnPendingGuildsList](#c_clubfinderplayerreturnpendingguildslist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PostClub](#c_clubfinderpostclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestApplicantList](#c_clubfinderrequestapplicantlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestClubsList](#c_clubfinderrequestclubslist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestMembershipToClub](#c_clubfinderrequestmembershiptoclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestNextCommunityPage](#c_clubfinderrequestnextcommunitypage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestNextGuildPage](#c_clubfinderrequestnextguildpage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestPostingInformationFromClubId](#c_clubfinderrequestpostinginformationfromclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestSubscribedClubPostingIDs](#c_clubfinderrequestsubscribedclubpostingids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetClubPostingMapCache](#c_clubfinderresetclubpostingmapcache) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RespondToApplicant](#c_clubfinderrespondtoapplicant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReturnClubApplicantList](#c_clubfinderreturnclubapplicantlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReturnMatchingCommunityList](#c_clubfinderreturnmatchingcommunitylist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReturnMatchingGuildList](#c_clubfinderreturnmatchingguildlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReturnPendingClubApplicantList](#c_clubfinderreturnpendingclubapplicantlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendChatWhisper](#c_clubfindersendchatwhisper) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllRecruitmentSettings](#c_clubfindersetallrecruitmentsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlayerApplicantLocaleFlags](#c_clubfindersetplayerapplicantlocaleflags) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlayerApplicantSettings](#c_clubfindersetplayerapplicantsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRecruitmentLocale](#c_clubfindersetrecruitmentlocale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRecruitmentSettings](#c_clubfindersetrecruitmentsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldShowClubFinder](#c_clubfindershouldshowclubfinder) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ClubFinder.ApplicantAcceptClubInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.ApplicantAcceptClubInvite(clubFinderGUID)
@@ -83,7 +83,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.ApplicantDeclineClubInvite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.ApplicantDeclineClubInvite(clubFinderGUID)
@@ -97,7 +97,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.CancelMembershipRequest
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.CancelMembershipRequest(clubFinderGUID)
@@ -111,7 +111,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.CheckAllPlayerApplicantSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.CheckAllPlayerApplicantSettings()
@@ -119,7 +119,7 @@ C_ClubFinder.CheckAllPlayerApplicantSettings()
 
 ### C_ClubFinder.ClearAllFinderCache
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.ClearAllFinderCache()
@@ -127,7 +127,7 @@ C_ClubFinder.ClearAllFinderCache()
 
 ### C_ClubFinder.ClearClubApplicantsCache
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.ClearClubApplicantsCache()
@@ -135,7 +135,7 @@ C_ClubFinder.ClearClubApplicantsCache()
 
 ### C_ClubFinder.ClearClubFinderPostingsCache
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.ClearClubFinderPostingsCache()
@@ -143,7 +143,7 @@ C_ClubFinder.ClearClubFinderPostingsCache()
 
 ### C_ClubFinder.DoesPlayerBelongToClubFromClubGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 belongsToClub = C_ClubFinder.DoesPlayerBelongToClubFromClubGUID(clubFinderGUID)
@@ -161,7 +161,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetClubFinderDisableReason
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 disableReason = C_ClubFinder.GetClubFinderDisableReason()
@@ -173,7 +173,7 @@ disableReason = C_ClubFinder.GetClubFinderDisableReason()
 
 ### C_ClubFinder.GetClubRecruitmentSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 settings = C_ClubFinder.GetClubRecruitmentSettings()
@@ -185,7 +185,7 @@ settings = C_ClubFinder.GetClubRecruitmentSettings()
 
 ### C_ClubFinder.GetClubTypeFromFinderGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubType = C_ClubFinder.GetClubTypeFromFinderGUID(clubFinderGUID)
@@ -203,7 +203,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetFocusIndexFromFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 index = C_ClubFinder.GetFocusIndexFromFlag(flags)
@@ -221,7 +221,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetPlayerApplicantLocaleFlags
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 localeFlags = C_ClubFinder.GetPlayerApplicantLocaleFlags()
@@ -233,7 +233,7 @@ localeFlags = C_ClubFinder.GetPlayerApplicantLocaleFlags()
 
 ### C_ClubFinder.GetPlayerApplicantSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 settings = C_ClubFinder.GetPlayerApplicantSettings()
@@ -245,7 +245,7 @@ settings = C_ClubFinder.GetPlayerApplicantSettings()
 
 ### C_ClubFinder.GetPlayerClubApplicationStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubStatus = C_ClubFinder.GetPlayerClubApplicationStatus(clubFinderGUID)
@@ -263,7 +263,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetPlayerSettingsFocusFlagsSelectedCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 focusCount = C_ClubFinder.GetPlayerSettingsFocusFlagsSelectedCount()
@@ -275,7 +275,7 @@ focusCount = C_ClubFinder.GetPlayerSettingsFocusFlagsSelectedCount()
 
 ### C_ClubFinder.GetPostingIDFromClubFinderGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 postingID = C_ClubFinder.GetPostingIDFromClubFinderGUID(clubFinderGUID)
@@ -293,7 +293,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetRecruitingClubInfoFromClubID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubInfo = C_ClubFinder.GetRecruitingClubInfoFromClubID(clubId)
@@ -311,7 +311,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetRecruitingClubInfoFromFinderGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubInfo = C_ClubFinder.GetRecruitingClubInfoFromFinderGUID(clubFinderGUID)
@@ -329,7 +329,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetStatusOfPostingFromClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 postingFlags = C_ClubFinder.GetStatusOfPostingFromClubId(postingID)
@@ -347,7 +347,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.GetTotalMatchingCommunityListSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalSize = C_ClubFinder.GetTotalMatchingCommunityListSize()
@@ -359,7 +359,7 @@ totalSize = C_ClubFinder.GetTotalMatchingCommunityListSize()
 
 ### C_ClubFinder.GetTotalMatchingGuildListSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalSize = C_ClubFinder.GetTotalMatchingGuildListSize()
@@ -371,7 +371,7 @@ totalSize = C_ClubFinder.GetTotalMatchingGuildListSize()
 
 ### C_ClubFinder.HasAlreadyAppliedToLinkedPosting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAlreadyApplied = C_ClubFinder.HasAlreadyAppliedToLinkedPosting(clubFinderGUID)
@@ -389,7 +389,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.HasPostingBeenDelisted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 postingDelisted = C_ClubFinder.HasPostingBeenDelisted(postingID)
@@ -407,7 +407,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.IsCommunityFinderEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_ClubFinder.IsCommunityFinderEnabled()
@@ -419,7 +419,7 @@ isEnabled = C_ClubFinder.IsCommunityFinderEnabled()
 
 ### C_ClubFinder.IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_ClubFinder.IsEnabled()
@@ -431,7 +431,7 @@ isEnabled = C_ClubFinder.IsEnabled()
 
 ### C_ClubFinder.IsListingEnabledFromFlags
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isListed = C_ClubFinder.IsListingEnabledFromFlags(flags)
@@ -449,7 +449,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.IsPostingBanned
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 postingBanned = C_ClubFinder.IsPostingBanned(postingID)
@@ -467,7 +467,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.IsValidSearchString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isApproved = C_ClubFinder.IsValidSearchString(name)
@@ -485,7 +485,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.LookupClubPostingFromClubFinderGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.LookupClubPostingFromClubFinderGUID(clubFinderGUID, isLinkedPosting)
@@ -500,7 +500,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.PlayerGetClubInvitationList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inviteList = C_ClubFinder.PlayerGetClubInvitationList()
@@ -514,7 +514,7 @@ Flags: `MayReturnNothing`
 
 ### C_ClubFinder.PlayerRequestPendingClubsList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.PlayerRequestPendingClubsList(type)
@@ -528,7 +528,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.PlayerReturnPendingCommunitiesList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_ClubFinder.PlayerReturnPendingCommunitiesList()
@@ -540,7 +540,7 @@ info = C_ClubFinder.PlayerReturnPendingCommunitiesList()
 
 ### C_ClubFinder.PlayerReturnPendingGuildsList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_ClubFinder.PlayerReturnPendingGuildsList()
@@ -552,7 +552,7 @@ info = C_ClubFinder.PlayerReturnPendingGuildsList()
 
 ### C_ClubFinder.PostClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 succesful = C_ClubFinder.PostClub(clubId, itemLevelRequirement, name, description, avatarId, specs, type, crossFaction)
@@ -577,7 +577,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestApplicantList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RequestApplicantList(type)
@@ -591,7 +591,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestClubsList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RequestClubsList(guildListRequested, searchString, specIDs)
@@ -607,7 +607,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestMembershipToClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RequestMembershipToClub(clubFinderGUID, comment, specIDs)
@@ -623,7 +623,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestNextCommunityPage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RequestNextCommunityPage(startingIndex, pageSize)
@@ -638,7 +638,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestNextGuildPage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RequestNextGuildPage(startingIndex, pageSize)
@@ -653,7 +653,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestPostingInformationFromClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_ClubFinder.RequestPostingInformationFromClubId(clubId)
@@ -671,7 +671,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.RequestSubscribedClubPostingIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RequestSubscribedClubPostingIDs()
@@ -679,7 +679,7 @@ C_ClubFinder.RequestSubscribedClubPostingIDs()
 
 ### C_ClubFinder.ResetClubPostingMapCache
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.ResetClubPostingMapCache()
@@ -687,7 +687,7 @@ C_ClubFinder.ResetClubPostingMapCache()
 
 ### C_ClubFinder.RespondToApplicant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.RespondToApplicant(clubFinderGUID, playerGUID, shouldAccept, requestType, playerName, forceAccept, reported?)
@@ -707,7 +707,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.ReturnClubApplicantList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_ClubFinder.ReturnClubApplicantList(clubId)
@@ -725,7 +725,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.ReturnMatchingCommunityList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recruitingClubs = C_ClubFinder.ReturnMatchingCommunityList()
@@ -737,7 +737,7 @@ recruitingClubs = C_ClubFinder.ReturnMatchingCommunityList()
 
 ### C_ClubFinder.ReturnMatchingGuildList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recruitingClubs = C_ClubFinder.ReturnMatchingGuildList()
@@ -749,7 +749,7 @@ recruitingClubs = C_ClubFinder.ReturnMatchingGuildList()
 
 ### C_ClubFinder.ReturnPendingClubApplicantList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_ClubFinder.ReturnPendingClubApplicantList(clubId)
@@ -767,7 +767,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.SendChatWhisper
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.SendChatWhisper(clubFinderGUID, playerGUID, applicantType, name)
@@ -784,7 +784,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.SetAllRecruitmentSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.SetAllRecruitmentSettings(value)
@@ -798,7 +798,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.SetPlayerApplicantLocaleFlags
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.SetPlayerApplicantLocaleFlags(localeFlags)
@@ -812,7 +812,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.SetPlayerApplicantSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.SetPlayerApplicantSettings(index, checked)
@@ -827,7 +827,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.SetRecruitmentLocale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.SetRecruitmentLocale(locale)
@@ -841,7 +841,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.SetRecruitmentSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ClubFinder.SetRecruitmentSettings(index, checked)
@@ -856,7 +856,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClubFinder.ShouldShowClubFinder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldShow = C_ClubFinder.ShouldShowClubFinder()
@@ -868,27 +868,27 @@ shouldShow = C_ClubFinder.ShouldShowClubFinder()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CLUB_FINDER_APPLICANT_INVITE_RECIEVED](#club_finder_applicant_invite_recieved) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_APPLICATIONS_UPDATED](#club_finder_applications_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_CAN_WHISPER_APPLICANT](#club_finder_can_whisper_applicant) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_CLUB_LIST_RETURNED](#club_finder_club_list_returned) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_CLUB_REPORTED](#club_finder_club_reported) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_COMMUNITY_OFFLINE_JOIN](#club_finder_community_offline_join) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_ENABLED_OR_DISABLED](#club_finder_enabled_or_disabled) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_GUILD_REALM_NAME_UPDATED](#club_finder_guild_realm_name_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_LINKED_CLUB_RETURNED](#club_finder_linked_club_returned) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_MEMBERSHIP_LIST_CHANGED](#club_finder_membership_list_changed) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED](#club_finder_player_pending_list_recieved) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_POST_UPDATED](#club_finder_post_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_RECRUITMENT_POST_RETURNED](#club_finder_recruitment_post_returned) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_RECRUITS_UPDATED](#club_finder_recruits_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_FINDER_RECRUIT_LIST_CHANGED](#club_finder_recruit_list_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CLUB_FINDER_APPLICANT_INVITE_RECIEVED](#club_finder_applicant_invite_recieved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_APPLICATIONS_UPDATED](#club_finder_applications_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_CAN_WHISPER_APPLICANT](#club_finder_can_whisper_applicant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_CLUB_LIST_RETURNED](#club_finder_club_list_returned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_CLUB_REPORTED](#club_finder_club_reported) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_COMMUNITY_OFFLINE_JOIN](#club_finder_community_offline_join) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_ENABLED_OR_DISABLED](#club_finder_enabled_or_disabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_GUILD_REALM_NAME_UPDATED](#club_finder_guild_realm_name_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_LINKED_CLUB_RETURNED](#club_finder_linked_club_returned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_MEMBERSHIP_LIST_CHANGED](#club_finder_membership_list_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED](#club_finder_player_pending_list_recieved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_POST_UPDATED](#club_finder_post_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_RECRUITMENT_POST_RETURNED](#club_finder_recruitment_post_returned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_RECRUITS_UPDATED](#club_finder_recruits_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_FINDER_RECRUIT_LIST_CHANGED](#club_finder_recruit_list_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CLUB_FINDER_APPLICANT_INVITE_RECIEVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -898,7 +898,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_APPLICATIONS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -909,7 +909,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_CAN_WHISPER_APPLICANT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -919,7 +919,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_CLUB_LIST_RETURNED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -930,7 +930,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_CLUB_REPORTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -942,7 +942,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_COMMUNITY_OFFLINE_JOIN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -953,7 +953,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_ENABLED_OR_DISABLED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -962,7 +962,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_GUILD_REALM_NAME_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -974,7 +974,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_LINKED_CLUB_RETURNED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -985,7 +985,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_MEMBERSHIP_LIST_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -993,7 +993,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_PLAYER_PENDING_LIST_RECIEVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1003,7 +1003,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_POST_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1013,7 +1013,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_RECRUITMENT_POST_RETURNED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1024,7 +1024,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_RECRUITS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1035,7 +1035,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_FINDER_RECRUIT_LIST_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1045,7 +1045,7 @@ Flags: `SynchronousEvent`
 
 ### ClubFinderApplicantInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1067,7 +1067,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ClubFinderApplicationUpdateType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1080,7 +1080,7 @@ Lua: `Enum.ClubFinderApplicationUpdateType`
 
 Lua: `Enum.ClubFinderClubPostingStatusFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1098,7 +1098,7 @@ Lua: `Enum.ClubFinderClubPostingStatusFlags`
 
 Lua: `Enum.ClubFinderDisableReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1110,7 +1110,7 @@ Lua: `Enum.ClubFinderDisableReason`
 
 Lua: `Enum.ClubFinderPostingReportType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1124,7 +1124,7 @@ Lua: `Enum.ClubFinderPostingReportType`
 
 Lua: `Enum.ClubFinderRequestType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1137,7 +1137,7 @@ Lua: `Enum.ClubFinderRequestType`
 
 Lua: `Enum.ClubFinderSettingFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1170,7 +1170,7 @@ Lua: `Enum.ClubFinderSettingFlags`
 
 ### ClubSettingsInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1197,7 +1197,7 @@ Lua: `Enum.ClubFinderSettingFlags`
 
 Lua: `Enum.PlayerClubRequestStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1212,7 +1212,7 @@ Lua: `Enum.PlayerClubRequestStatus`
 
 ### RecruitingClubInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

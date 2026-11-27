@@ -5,27 +5,27 @@
 - **Blizzard system name(s):** EventSchedulerUI
 - **Source file(s):** `EventSchedulerUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanShowEvents](#c_eventschedulercanshowevents) | ✓ | · | · | · |
-| [ClearReminder](#c_eventschedulerclearreminder) | ✓ | · | · | · |
-| [GetActiveContinentName](#c_eventschedulergetactivecontinentname) | ✓ | · | · | · |
-| [GetEventUiMapID](#c_eventschedulergeteventuimapid) | ✓ | · | · | · |
-| [GetEventZoneName](#c_eventschedulergeteventzonename) | ✓ | · | · | · |
-| [GetOngoingEvents](#c_eventschedulergetongoingevents) | ✓ | · | · | · |
-| [GetScheduledEvents](#c_eventschedulergetscheduledevents) | ✓ | · | · | · |
-| [HasData](#c_eventschedulerhasdata) | ✓ | · | · | · |
-| [HasSavedReminders](#c_eventschedulerhassavedreminders) | ✓ | · | · | · |
-| [RequestEvents](#c_eventschedulerrequestevents) | ✓ | · | · | · |
-| [SetReminder](#c_eventschedulersetreminder) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanShowEvents](#c_eventschedulercanshowevents) | ✓ | ✓ | · | · | · |
+| [ClearReminder](#c_eventschedulerclearreminder) | ✓ | ✓ | · | · | · |
+| [GetActiveContinentName](#c_eventschedulergetactivecontinentname) | ✓ | ✓ | · | · | · |
+| [GetEventUiMapID](#c_eventschedulergeteventuimapid) | ✓ | ✓ | · | · | · |
+| [GetEventZoneName](#c_eventschedulergeteventzonename) | ✓ | ✓ | · | · | · |
+| [GetOngoingEvents](#c_eventschedulergetongoingevents) | ✓ | ✓ | · | · | · |
+| [GetScheduledEvents](#c_eventschedulergetscheduledevents) | ✓ | ✓ | · | · | · |
+| [HasData](#c_eventschedulerhasdata) | ✓ | ✓ | · | · | · |
+| [HasSavedReminders](#c_eventschedulerhassavedreminders) | ✓ | ✓ | · | · | · |
+| [RequestEvents](#c_eventschedulerrequestevents) | ✓ | ✓ | · | · | · |
+| [SetReminder](#c_eventschedulersetreminder) | ✓ | ✓ | · | · | · |
 
 ### C_EventScheduler.CanShowEvents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canShow = C_EventScheduler.CanShowEvents()
@@ -39,7 +39,7 @@ canShow = C_EventScheduler.CanShowEvents()
 
 ### C_EventScheduler.ClearReminder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EventScheduler.ClearReminder(eventKey)
@@ -55,7 +55,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EventScheduler.GetActiveContinentName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_EventScheduler.GetActiveContinentName()
@@ -71,7 +71,7 @@ Flags: `MayReturnNothing`
 
 ### C_EventScheduler.GetEventUiMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiMapID = C_EventScheduler.GetEventUiMapID(areaPoiID)
@@ -91,7 +91,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EventScheduler.GetEventZoneName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_EventScheduler.GetEventZoneName(areaPoiID)
@@ -111,7 +111,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EventScheduler.GetOngoingEvents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 events = C_EventScheduler.GetOngoingEvents()
@@ -127,7 +127,7 @@ Flags: `MayReturnNothing`
 
 ### C_EventScheduler.GetScheduledEvents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 events = C_EventScheduler.GetScheduledEvents()
@@ -143,7 +143,7 @@ Flags: `MayReturnNothing`
 
 ### C_EventScheduler.HasData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasData = C_EventScheduler.HasData()
@@ -157,7 +157,7 @@ hasData = C_EventScheduler.HasData()
 
 ### C_EventScheduler.HasSavedReminders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSavedReminders = C_EventScheduler.HasSavedReminders()
@@ -171,7 +171,7 @@ hasSavedReminders = C_EventScheduler.HasSavedReminders()
 
 ### C_EventScheduler.RequestEvents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EventScheduler.RequestEvents()
@@ -181,7 +181,7 @@ C_EventScheduler.RequestEvents()
 
 ### C_EventScheduler.SetReminder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EventScheduler.SetReminder(eventKey)
@@ -197,13 +197,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EVENT_SCHEDULER_UPDATE](#event_scheduler_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EVENT_SCHEDULER_UPDATE](#event_scheduler_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### EVENT_SCHEDULER_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -213,7 +213,7 @@ Flags: `SynchronousEvent`
 
 ### EventDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -224,7 +224,7 @@ Flags: `SynchronousEvent`
 
 ### OngoingEventInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -234,7 +234,7 @@ Flags: `SynchronousEvent`
 
 ### ScheduledEventInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

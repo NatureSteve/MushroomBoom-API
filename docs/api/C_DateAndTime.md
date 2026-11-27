@@ -5,26 +5,27 @@
 - **Blizzard system name(s):** DateAndTime
 - **Source file(s):** `DateAndTimeDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AdjustTimeByDays](#c_dateandtimeadjusttimebydays) | ✓ | ✓ | ✓ | ✓ |
-| [AdjustTimeByMinutes](#c_dateandtimeadjusttimebyminutes) | ✓ | ✓ | ✓ | ✓ |
-| [AdjustTimeByMonths](#c_dateandtimeadjusttimebymonths) | ✓ | · | · | · |
-| [CompareCalendarTime](#c_dateandtimecomparecalendartime) | ✓ | ✓ | ✓ | ✓ |
-| [GetCalendarTimeFromEpoch](#c_dateandtimegetcalendartimefromepoch) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentCalendarTime](#c_dateandtimegetcurrentcalendartime) | ✓ | ✓ | ✓ | ✓ |
-| [GetSecondsUntilDailyReset](#c_dateandtimegetsecondsuntildailyreset) | ✓ | ✓ | ✓ | ✓ |
-| [GetSecondsUntilWeeklyReset](#c_dateandtimegetsecondsuntilweeklyreset) | ✓ | ✓ | ✓ | ✓ |
-| [GetServerTimeLocal](#c_dateandtimegetservertimelocal) | ✓ | ✓ | ✓ | ✓ |
-| [GetWeeklyResetStartTime](#c_dateandtimegetweeklyresetstarttime) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AdjustTimeByDays](#c_dateandtimeadjusttimebydays) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AdjustTimeByMinutes](#c_dateandtimeadjusttimebyminutes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AdjustTimeByMonths](#c_dateandtimeadjusttimebymonths) | ✓ | ✓ | · | · | · |
+| [CompareCalendarTime](#c_dateandtimecomparecalendartime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCalendarTimeFromEpoch](#c_dateandtimegetcalendartimefromepoch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentCalendarTime](#c_dateandtimegetcurrentcalendartime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSecondsUntilDailyReset](#c_dateandtimegetsecondsuntildailyreset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSecondsUntilWeeklyReset](#c_dateandtimegetsecondsuntilweeklyreset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetServerTimeLocal](#c_dateandtimegetservertimelocal) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWeeklyResetStartTime](#c_dateandtimegetweeklyresetstarttime) | ✓ | ✓ | · | · | · |
+| [IsDayTime](#c_dateandtimeisdaytime) | ✓ | · | · | · | · |
 
 ### C_DateAndTime.AdjustTimeByDays
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 newDate = C_DateAndTime.AdjustTimeByDays(date, days)
@@ -43,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DateAndTime.AdjustTimeByMinutes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 newDate = C_DateAndTime.AdjustTimeByMinutes(date, minutes)
@@ -62,7 +63,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DateAndTime.AdjustTimeByMonths
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 newDate = C_DateAndTime.AdjustTimeByMonths(date, months)
@@ -81,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DateAndTime.CompareCalendarTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 comparison = C_DateAndTime.CompareCalendarTime(lhsCalendarTime, rhsCalendarTime)
@@ -100,7 +101,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DateAndTime.GetCalendarTimeFromEpoch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 date = C_DateAndTime.GetCalendarTimeFromEpoch(epoch)
@@ -118,7 +119,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DateAndTime.GetCurrentCalendarTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 date = C_DateAndTime.GetCurrentCalendarTime()
@@ -130,7 +131,7 @@ date = C_DateAndTime.GetCurrentCalendarTime()
 
 ### C_DateAndTime.GetSecondsUntilDailyReset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 seconds = C_DateAndTime.GetSecondsUntilDailyReset()
@@ -142,7 +143,7 @@ seconds = C_DateAndTime.GetSecondsUntilDailyReset()
 
 ### C_DateAndTime.GetSecondsUntilWeeklyReset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 seconds = C_DateAndTime.GetSecondsUntilWeeklyReset()
@@ -154,7 +155,7 @@ seconds = C_DateAndTime.GetSecondsUntilWeeklyReset()
 
 ### C_DateAndTime.GetServerTimeLocal
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 serverTimeLocal = C_DateAndTime.GetServerTimeLocal()
@@ -166,7 +167,7 @@ serverTimeLocal = C_DateAndTime.GetServerTimeLocal()
 
 ### C_DateAndTime.GetWeeklyResetStartTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 seconds = C_DateAndTime.GetWeeklyResetStartTime()
@@ -176,15 +177,44 @@ seconds = C_DateAndTime.GetWeeklyResetStartTime()
 |---|---|---|
 | `seconds` | `time_t` |  |
 
+### C_DateAndTime.IsDayTime
+
+**Versions:** Forever `[F----]`
+
+```lua
+isDayTime = C_DateAndTime.IsDayTime()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isDayTime` | `bool` |  |
+
+## Events
+
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DIEL_CYCLE_CHANGED](#diel_cycle_changed) | ✓ | · | · | · | · |
+
+### DIEL_CYCLE_CHANGED
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `isDayTime` | `bool` |  |
+
+> Signaled when the game time transitions between day and night.
+Flags: `SynchronousEvent`
+
 ## Types (enums, structures, constants)
 
 ### TimeEventFlag
 
 Lua: `Enum.TimeEventFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|

@@ -23,6 +23,7 @@ import lualit  # noqa: E402
 # Order matters: it is the column order everywhere.
 FLAVORS = [
     # key, git branch, short label, long label
+    ("forever", "forever", "Forever", "WoW Forever (modern Mainline client, Classic-level content; project WOW_PROJECT_CAMELOT)"),
     ("retail", "live", "Retail", "Retail (The War Within / Midnight line)"),
     ("era", "classic_era", "Era", "Classic Era (Vanilla 1.15.x, incl. Hardcore/SoD realms)"),
     ("tbc", "classic_anniversary", "TBC", "Anniversary realms (TBC Classic 2.5.x client)"),
@@ -188,7 +189,8 @@ def find_usages(src, names):
         return {}
     pat = re.compile(r"(?:^|[^\w.:])(" + "|".join(sorted(map(re.escape, names), key=len, reverse=True)) + r")\(")
     best = {}
-    for key, branch, _, _ in [FLAVORS[1], FLAVORS[2], FLAVORS[3], FLAVORS[0]]:  # Classic first
+    order = [f for f in FLAVORS if f[0] != "retail"] + [f for f in FLAVORS if f[0] == "retail"]
+    for key, branch, _, _ in order:  # Forever and Classic code first, Retail last
         root = f"{src}/ui_{branch}/Interface/AddOns/"
         for f in sorted(glob(root + "**/*.lua", recursive=True)):
             if "APIDocumentation" in f:
@@ -374,7 +376,7 @@ def doc_lines(obj):
 
 
 def pick_primary(by):
-    for k in ("era", "tbc", "mop", "retail"):  # Classic first: that is what this repo is for
+    for k in ("forever", "era", "tbc", "mop", "retail"):  # Forever is the primary target, then Classic
         if k in by:
             return k
 
@@ -639,8 +641,11 @@ def render_aliases(aliases, out_dir, lookup):
          "These globals are not C functions: Blizzard defines them in Lua inside the `Blizzard_Deprecated*` "
          "addons so that old addon code keeps working (for example `CombatLogGetCurrentEventInfo` is an alias of "
          "`C_CombatLog.GetCurrentEventInfo` in the Classic clients). They can disappear in any patch, so new code "
-         "should call the target directly. In Retail some of these files only load when the "
-         "`loadDeprecationFallbacks` CVar is on (*unverified for every file*).", "",
+         "should call the target directly. Many of these files start with "
+         "`if not GetCVarBool(\"loadDeprecationFallbacks\") then return end`, so the alias only exists while that "
+         "CVar is on. ◦ means the file defines the alias but its target function is missing from that client "
+         "(for example `CombatLogGetCurrentEventInfo` in Forever and Retail, where the combat log reader moved to "
+         "the secure environment), so the alias is `nil` there.", "",
          "| Global | " + " | ".join(SHORT[k] for k in FKEYS) + " | Points to | Defined in |",
          "|---|" + "---|" * len(FKEYS) + "---|---|"]
     for n in sorted(names, key=str.lower):
@@ -648,8 +653,9 @@ def render_aliases(aliases, out_dir, lookup):
         first = d[next(k for k in FKEYS if k in d)]
         tgt = first[0]
         tgt_cell = f"`{tgt}`" if not tgt.startswith("(") else tgt
-        L.append(f"| `{n}` | {vmark(d)} | {tgt_cell} | `{first[1]}` |")
-        lookup.append(("alias", n, vcode(d), "docs/globals/deprecated-aliases.md"))
+        rt = tgt if "." in tgt else None  # an alias of a C_ function is only usable where that function exists
+        L.append(f"| `{n}` | {vmark(d, rt)} | {tgt_cell} | `{first[1]}` |")
+        lookup.append(("alias", n, vcode(d, rt), "docs/globals/deprecated-aliases.md"))
     with open(f"{out_dir}/deprecated-aliases.md", "w") as fh:
         fh.write("\n".join(L) + "\n")
     return len(names)
@@ -678,7 +684,7 @@ def render_events(ketho, merged, wiki_events, out_dir, lookup):
              "Blizzard's docs where documented (linked), else from the wiki-derived annotations "
              "(Retail-centric, marked *wiki*).", "",
              "Note: `COMBAT_LOG_EVENT_UNFILTERED` has no payload; call `CombatLogGetCurrentEventInfo()` "
-             "in the handler. See [../guides/classic-addon-cookbook.md](../guides/classic-addon-cookbook.md).", "",
+             "in the handler. See [../guides/addon-cookbook.md](../guides/addon-cookbook.md).", "",
              "| Letter | Count |", "|---|---|"]
     for letter, evs in sorted(by_letter.items()):
         index.append(f"| [{letter}]({letter}.md) | {len(evs)} |")

@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** Os
 - **Source file(s):** `OsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CopyToClipboard](#copytoclipboard) | ✓ | ✓ | ✓ | ✓ |
-| [GetTimePreciseSec](#gettimeprecisesec) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CopyToClipboard](#copytoclipboard) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTimePreciseSec](#gettimeprecisesec) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CopyToClipboard
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 length = CopyToClipboard(text, removeMarkup)
@@ -35,7 +35,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetTimePreciseSec
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 time = GetTimePreciseSec()

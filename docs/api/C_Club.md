@@ -5,100 +5,100 @@
 - **Blizzard system name(s):** Club
 - **Source file(s):** `ClubDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AcceptInvitation](#c_clubacceptinvitation) | ✓ | ✓ | ✓ | ✓ |
-| [AddClubStreamChatChannel](#c_clubaddclubstreamchatchannel) | ✓ | ✓ | ✓ | ✓ |
-| [AdvanceStreamViewMarker](#c_clubadvancestreamviewmarker) | ✓ | ✓ | ✓ | ✓ |
-| [AreMembersReady](#c_clubaremembersready) | ✓ | ✓ | ✓ | ✓ |
-| [AssignMemberRole](#c_clubassignmemberrole) | ✓ | ✓ | ✓ | ✓ |
-| [CanResolvePlayerLocationFromClubMessageData](#c_clubcanresolveplayerlocationfromclubmessagedata) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAutoAdvanceStreamViewMarker](#c_clubclearautoadvancestreamviewmarker) | ✓ | ✓ | ✓ | ✓ |
-| [ClearClubPresenceSubscription](#c_clubclearclubpresencesubscription) | ✓ | ✓ | ✓ | ✓ |
-| [CompareBattleNetDisplayName](#c_clubcomparebattlenetdisplayname) | ✓ | ✓ | ✓ | ✓ |
-| [CreateClub](#c_clubcreateclub) | ✓ | ✓ | ✓ | ✓ |
-| [CreateStream](#c_clubcreatestream) | ✓ | ✓ | ✓ | ✓ |
-| [CreateTicket](#c_clubcreateticket) | ✓ | ✓ | ✓ | ✓ |
-| [DeclineInvitation](#c_clubdeclineinvitation) | ✓ | ✓ | ✓ | ✓ |
-| [DestroyClub](#c_clubdestroyclub) | ✓ | ✓ | ✓ | ✓ |
-| [DestroyMessage](#c_clubdestroymessage) | ✓ | ✓ | ✓ | ✓ |
-| [DestroyStream](#c_clubdestroystream) | ✓ | ✓ | ✓ | ✓ |
-| [DestroyTicket](#c_clubdestroyticket) | ✓ | ✓ | ✓ | ✓ |
-| [DoesAnyCommunityHaveUnreadMessages](#c_clubdoesanycommunityhaveunreadmessages) | ✓ | ✓ | ✓ | ✓ |
-| [DoesCommunityHaveMembersOfTheOppositeFaction](#c_clubdoescommunityhavemembersoftheoppositefaction) | ✓ | ✓ | ✓ | ✓ |
-| [EditClub](#c_clubeditclub) | ✓ | ✓ | ✓ | ✓ |
-| [EditMessage](#c_clubeditmessage) | ✓ | ✓ | ✓ | ✓ |
-| [EditStream](#c_clubeditstream) | ✓ | ✓ | ✓ | ✓ |
-| [Flush](#c_clubflush) | ✓ | ✓ | ✓ | ✓ |
-| [FocusCommunityStreams](#c_clubfocuscommunitystreams) | ✓ | ✓ | ✓ | ✓ |
-| [FocusMembers](#c_clubfocusmembers) | ✓ | ✓ | ✓ | ✓ |
-| [FocusStream](#c_clubfocusstream) | ✓ | ✓ | ✓ | ✓ |
-| [GetAssignableRoles](#c_clubgetassignableroles) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvatarIdList](#c_clubgetavataridlist) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubCapacity](#c_clubgetclubcapacity) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubInfo](#c_clubgetclubinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubLimits](#c_clubgetclublimits) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubMembers](#c_clubgetclubmembers) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubPrivileges](#c_clubgetclubprivileges) | ✓ | ✓ | ✓ | ✓ |
-| [GetClubStreamNotificationSettings](#c_clubgetclubstreamnotificationsettings) | ✓ | ✓ | ✓ | ✓ |
-| [GetCommunityNameResultText](#c_clubgetcommunitynameresulttext) | ✓ | ✓ | ✓ | ✓ |
-| [GetGuildClubId](#c_clubgetguildclubid) | ✓ | ✓ | ✓ | ✓ |
-| [GetInfoFromLastCommunityChatLine](#c_clubgetinfofromlastcommunitychatline) | ✓ | ✓ | ✓ | ✓ |
-| [GetInvitationCandidates](#c_clubgetinvitationcandidates) | ✓ | ✓ | ✓ | ✓ |
-| [GetInvitationInfo](#c_clubgetinvitationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetInvitationsForClub](#c_clubgetinvitationsforclub) | ✓ | ✓ | ✓ | ✓ |
-| [GetInvitationsForSelf](#c_clubgetinvitationsforself) | ✓ | ✓ | ✓ | ✓ |
-| [GetLastTicketResponse](#c_clubgetlastticketresponse) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberInfo](#c_clubgetmemberinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberInfoForSelf](#c_clubgetmemberinfoforself) | ✓ | ✓ | ✓ | ✓ |
-| [GetMessageInfo](#c_clubgetmessageinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMessageRanges](#c_clubgetmessageranges) | ✓ | ✓ | ✓ | ✓ |
-| [GetMessagesBefore](#c_clubgetmessagesbefore) | ✓ | ✓ | ✓ | ✓ |
-| [GetMessagesInRange](#c_clubgetmessagesinrange) | ✓ | ✓ | ✓ | ✓ |
-| [GetStreamInfo](#c_clubgetstreaminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetStreamViewMarker](#c_clubgetstreamviewmarker) | ✓ | ✓ | ✓ | ✓ |
-| [GetStreams](#c_clubgetstreams) | ✓ | ✓ | ✓ | ✓ |
-| [GetSubscribedClubs](#c_clubgetsubscribedclubs) | ✓ | ✓ | ✓ | ✓ |
-| [GetTickets](#c_clubgettickets) | ✓ | ✓ | ✓ | ✓ |
-| [IsAccountMuted](#c_clubisaccountmuted) | ✓ | ✓ | ✓ | ✓ |
-| [IsBeginningOfStream](#c_clubisbeginningofstream) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_clubisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsRestricted](#c_clubisrestricted) | ✓ | ✓ | ✓ | ✓ |
-| [IsSubscribedToStream](#c_clubissubscribedtostream) | ✓ | ✓ | ✓ | ✓ |
-| [KickMember](#c_clubkickmember) | ✓ | ✓ | ✓ | ✓ |
-| [LeaveClub](#c_clubleaveclub) | ✓ | ✓ | ✓ | ✓ |
-| [RedeemTicket](#c_clubredeemticket) | ✓ | ✓ | ✓ | ✓ |
-| [RequestInvitationsForClub](#c_clubrequestinvitationsforclub) | ✓ | ✓ | ✓ | ✓ |
-| [RequestMoreMessagesBefore](#c_clubrequestmoremessagesbefore) | ✓ | ✓ | ✓ | ✓ |
-| [RequestTicket](#c_clubrequestticket) | ✓ | ✓ | ✓ | ✓ |
-| [RequestTickets](#c_clubrequesttickets) | ✓ | ✓ | ✓ | ✓ |
-| [RevokeInvitation](#c_clubrevokeinvitation) | ✓ | ✓ | ✓ | ✓ |
-| [SendBattleTagFriendRequest](#c_clubsendbattletagfriendrequest) | ✓ | ✓ | ✓ | ✓ |
-| [SendCharacterInvitation](#c_clubsendcharacterinvitation) | ✓ | ✓ | ✓ | ✓ |
-| [SendInvitation](#c_clubsendinvitation) | ✓ | ✓ | ✓ | ✓ |
-| [SendMessage](#c_clubsendmessage) | ✓ | ✓ | ✓ | ✓ |
-| [SendTitleFriendRequest](#c_clubsendtitlefriendrequest) | ✓ | · | · | · |
-| [SetAutoAdvanceStreamViewMarker](#c_clubsetautoadvancestreamviewmarker) | ✓ | ✓ | ✓ | ✓ |
-| [SetAvatarTexture](#c_clubsetavatartexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetClubMemberNote](#c_clubsetclubmembernote) | ✓ | ✓ | ✓ | ✓ |
-| [SetClubPresenceSubscription](#c_clubsetclubpresencesubscription) | ✓ | ✓ | ✓ | ✓ |
-| [SetClubStreamNotificationSettings](#c_clubsetclubstreamnotificationsettings) | ✓ | ✓ | ✓ | ✓ |
-| [SetCommunityID](#c_clubsetcommunityid) | ✓ | ✓ | ✓ | ✓ |
-| [SetFavorite](#c_clubsetfavorite) | ✓ | ✓ | ✓ | ✓ |
-| [SetSocialQueueingEnabled](#c_clubsetsocialqueueingenabled) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldAllowClubType](#c_clubshouldallowclubtype) | ✓ | ✓ | ✓ | ✓ |
-| [UnfocusAllStreams](#c_clubunfocusallstreams) | ✓ | ✓ | ✓ | ✓ |
-| [UnfocusMembers](#c_clubunfocusmembers) | ✓ | ✓ | ✓ | ✓ |
-| [UnfocusStream](#c_clubunfocusstream) | ✓ | ✓ | ✓ | ✓ |
-| [ValidateText](#c_clubvalidatetext) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AcceptInvitation](#c_clubacceptinvitation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddClubStreamChatChannel](#c_clubaddclubstreamchatchannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AdvanceStreamViewMarker](#c_clubadvancestreamviewmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AreMembersReady](#c_clubaremembersready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AssignMemberRole](#c_clubassignmemberrole) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanResolvePlayerLocationFromClubMessageData](#c_clubcanresolveplayerlocationfromclubmessagedata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAutoAdvanceStreamViewMarker](#c_clubclearautoadvancestreamviewmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearClubPresenceSubscription](#c_clubclearclubpresencesubscription) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CompareBattleNetDisplayName](#c_clubcomparebattlenetdisplayname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateClub](#c_clubcreateclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateStream](#c_clubcreatestream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateTicket](#c_clubcreateticket) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeclineInvitation](#c_clubdeclineinvitation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DestroyClub](#c_clubdestroyclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DestroyMessage](#c_clubdestroymessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DestroyStream](#c_clubdestroystream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DestroyTicket](#c_clubdestroyticket) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesAnyCommunityHaveUnreadMessages](#c_clubdoesanycommunityhaveunreadmessages) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesCommunityHaveMembersOfTheOppositeFaction](#c_clubdoescommunityhavemembersoftheoppositefaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EditClub](#c_clubeditclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EditMessage](#c_clubeditmessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EditStream](#c_clubeditstream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Flush](#c_clubflush) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FocusCommunityStreams](#c_clubfocuscommunitystreams) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FocusMembers](#c_clubfocusmembers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FocusStream](#c_clubfocusstream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAssignableRoles](#c_clubgetassignableroles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvatarIdList](#c_clubgetavataridlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubCapacity](#c_clubgetclubcapacity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubInfo](#c_clubgetclubinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubLimits](#c_clubgetclublimits) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubMembers](#c_clubgetclubmembers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubPrivileges](#c_clubgetclubprivileges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClubStreamNotificationSettings](#c_clubgetclubstreamnotificationsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCommunityNameResultText](#c_clubgetcommunitynameresulttext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGuildClubId](#c_clubgetguildclubid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInfoFromLastCommunityChatLine](#c_clubgetinfofromlastcommunitychatline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInvitationCandidates](#c_clubgetinvitationcandidates) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInvitationInfo](#c_clubgetinvitationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInvitationsForClub](#c_clubgetinvitationsforclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInvitationsForSelf](#c_clubgetinvitationsforself) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLastTicketResponse](#c_clubgetlastticketresponse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberInfo](#c_clubgetmemberinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberInfoForSelf](#c_clubgetmemberinfoforself) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMessageInfo](#c_clubgetmessageinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMessageRanges](#c_clubgetmessageranges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMessagesBefore](#c_clubgetmessagesbefore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMessagesInRange](#c_clubgetmessagesinrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStreamInfo](#c_clubgetstreaminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStreamViewMarker](#c_clubgetstreamviewmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStreams](#c_clubgetstreams) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSubscribedClubs](#c_clubgetsubscribedclubs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTickets](#c_clubgettickets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAccountMuted](#c_clubisaccountmuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBeginningOfStream](#c_clubisbeginningofstream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_clubisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRestricted](#c_clubisrestricted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSubscribedToStream](#c_clubissubscribedtostream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [KickMember](#c_clubkickmember) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LeaveClub](#c_clubleaveclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RedeemTicket](#c_clubredeemticket) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestInvitationsForClub](#c_clubrequestinvitationsforclub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestMoreMessagesBefore](#c_clubrequestmoremessagesbefore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestTicket](#c_clubrequestticket) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestTickets](#c_clubrequesttickets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RevokeInvitation](#c_clubrevokeinvitation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendBattleTagFriendRequest](#c_clubsendbattletagfriendrequest) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendCharacterInvitation](#c_clubsendcharacterinvitation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendInvitation](#c_clubsendinvitation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendMessage](#c_clubsendmessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendTitleFriendRequest](#c_clubsendtitlefriendrequest) | ✓ | ✓ | · | · | · |
+| [SetAutoAdvanceStreamViewMarker](#c_clubsetautoadvancestreamviewmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAvatarTexture](#c_clubsetavatartexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClubMemberNote](#c_clubsetclubmembernote) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClubPresenceSubscription](#c_clubsetclubpresencesubscription) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClubStreamNotificationSettings](#c_clubsetclubstreamnotificationsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCommunityID](#c_clubsetcommunityid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFavorite](#c_clubsetfavorite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSocialQueueingEnabled](#c_clubsetsocialqueueingenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldAllowClubType](#c_clubshouldallowclubtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnfocusAllStreams](#c_clubunfocusallstreams) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnfocusMembers](#c_clubunfocusmembers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnfocusStream](#c_clubunfocusstream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ValidateText](#c_clubvalidatetext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Club.AcceptInvitation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.AcceptInvitation(clubId)
@@ -112,7 +112,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.AddClubStreamChatChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.AddClubStreamChatChannel(clubId, streamId)
@@ -127,7 +127,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.AdvanceStreamViewMarker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.AdvanceStreamViewMarker(clubId, streamId)
@@ -142,7 +142,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.AreMembersReady
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 membersReady = C_Club.AreMembersReady(clubId)
@@ -160,7 +160,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.AssignMemberRole
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.AssignMemberRole(clubId, memberId, roleId)
@@ -176,7 +176,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.CanResolvePlayerLocationFromClubMessageData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canResolve = C_Club.CanResolvePlayerLocationFromClubMessageData(clubId, streamId, epoch, position)
@@ -197,7 +197,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.ClearAutoAdvanceStreamViewMarker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.ClearAutoAdvanceStreamViewMarker()
@@ -207,7 +207,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.ClearClubPresenceSubscription
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.ClearClubPresenceSubscription()
@@ -217,7 +217,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.CompareBattleNetDisplayName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 comparison = C_Club.CompareBattleNetDisplayName(clubId, lhsMemberId, rhsMemberId)
@@ -237,7 +237,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.CreateClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.CreateClub(name, shortName?, description, clubType, avatarId, isCrossFaction?)
@@ -256,7 +256,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.CreateStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.CreateStream(clubId, name, subject, leadersAndModeratorsOnly)
@@ -275,7 +275,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.CreateTicket
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.CreateTicket(clubId, allowedRedeemCount?, duration?, defaultStreamId?, isCrossFaction?)
@@ -295,7 +295,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.DeclineInvitation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.DeclineInvitation(clubId)
@@ -309,7 +309,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.DestroyClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.DestroyClub(clubId)
@@ -325,7 +325,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.DestroyMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.DestroyMessage(clubId, streamId, messageId)
@@ -341,7 +341,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.DestroyStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.DestroyStream(clubId, streamId)
@@ -358,7 +358,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.DestroyTicket
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.DestroyTicket(clubId, ticketId)
@@ -375,7 +375,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.DoesAnyCommunityHaveUnreadMessages
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasUnreadMessages = C_Club.DoesAnyCommunityHaveUnreadMessages()
@@ -389,7 +389,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.DoesCommunityHaveMembersOfTheOppositeFaction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasMembersOfOppositeFaction = C_Club.DoesCommunityHaveMembersOfTheOppositeFaction(clubId)
@@ -407,7 +407,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.EditClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.EditClub(clubId, name?, shortName?, description?, avatarId?, broadcast?, crossFaction?)
@@ -429,7 +429,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.EditMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.EditMessage(clubId, streamId, messageId, message)
@@ -446,7 +446,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.EditStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.EditStream(clubId, streamId, name?, subject?, leadersAndModeratorsOnly?)
@@ -466,7 +466,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.Flush
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.Flush()
@@ -476,7 +476,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.FocusCommunityStreams
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.FocusCommunityStreams()
@@ -486,7 +486,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.FocusMembers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.FocusMembers(clubId)
@@ -500,7 +500,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.FocusStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 focused = C_Club.FocusStream(clubId, streamId)
@@ -519,7 +519,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetAssignableRoles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 assignableRoles = C_Club.GetAssignableRoles(clubId, memberId)
@@ -538,7 +538,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetAvatarIdList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 avatarIds = C_Club.GetAvatarIdList(clubType)
@@ -558,7 +558,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetClubCapacity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 capacity = C_Club.GetClubCapacity()
@@ -572,7 +572,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.GetClubInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Club.GetClubInfo(clubId)
@@ -590,7 +590,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetClubLimits
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubLimits = C_Club.GetClubLimits(clubType)
@@ -608,7 +608,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetClubMembers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 members = C_Club.GetClubMembers(clubId, streamId?)
@@ -627,7 +627,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetClubPrivileges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 privilegeInfo = C_Club.GetClubPrivileges(clubId)
@@ -647,7 +647,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetClubStreamNotificationSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 settings = C_Club.GetClubStreamNotificationSettings(clubId)
@@ -665,7 +665,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetCommunityNameResultText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 errorCode = C_Club.GetCommunityNameResultText(result)
@@ -683,7 +683,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetGuildClubId
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 guildClubId = C_Club.GetGuildClubId()
@@ -697,7 +697,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.GetInfoFromLastCommunityChatLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 messageInfo, clubId, streamId, clubType = C_Club.GetInfoFromLastCommunityChatLine()
@@ -714,7 +714,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `RequiresClubsInitia
 
 ### C_Club.GetInvitationCandidates
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 candidates = C_Club.GetInvitationCandidates(filter?, maxResults?, cursorPosition?, allowFullMatch?, clubId)
@@ -738,7 +738,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetInvitationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 invitation = C_Club.GetInvitationInfo(clubId)
@@ -758,7 +758,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetInvitationsForClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 invitations = C_Club.GetInvitationsForClub(clubId)
@@ -778,7 +778,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetInvitationsForSelf
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 invitations = C_Club.GetInvitationsForSelf()
@@ -794,7 +794,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.GetLastTicketResponse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 error, info, showError = C_Club.GetLastTicketResponse(ticket)
@@ -814,7 +814,7 @@ Flags: `MayReturnNothing`, `HasRestrictions`, `RequiresClubsInitialized`, `Secre
 
 ### C_Club.GetMemberInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Club.GetMemberInfo(clubId, memberId)
@@ -833,7 +833,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetMemberInfoForSelf
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Club.GetMemberInfoForSelf(clubId)
@@ -853,7 +853,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetMessageInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 message = C_Club.GetMessageInfo(clubId, streamId, messageId)
@@ -875,7 +875,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetMessageRanges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ranges = C_Club.GetMessageRanges(clubId, streamId)
@@ -896,7 +896,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetMessagesBefore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 messages = C_Club.GetMessagesBefore(clubId, streamId, newest, count)
@@ -919,7 +919,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetMessagesInRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 messages = C_Club.GetMessagesInRange(clubId, streamId, oldest, newest)
@@ -942,7 +942,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetStreamInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 streamInfo = C_Club.GetStreamInfo(clubId, streamId)
@@ -961,7 +961,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetStreamViewMarker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lastReadTime = C_Club.GetStreamViewMarker(clubId, streamId)
@@ -980,7 +980,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.GetStreams
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 streams = C_Club.GetStreams(clubId)
@@ -998,7 +998,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.GetSubscribedClubs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubs = C_Club.GetSubscribedClubs()
@@ -1012,7 +1012,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`
 
 ### C_Club.GetTickets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tickets = C_Club.GetTickets(clubId)
@@ -1032,7 +1032,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.IsAccountMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 accountMuted = C_Club.IsAccountMuted(clubId)
@@ -1050,7 +1050,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.IsBeginningOfStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBeginningOfStream = C_Club.IsBeginningOfStream(clubId, streamId, messageId)
@@ -1072,7 +1072,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubsEnabled = C_Club.IsEnabled()
@@ -1086,7 +1086,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.IsRestricted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 restrictionReason = C_Club.IsRestricted()
@@ -1100,7 +1100,7 @@ Flags: `RequiresClubsInitialized`
 
 ### C_Club.IsSubscribedToStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 subscribed = C_Club.IsSubscribedToStream(clubId, streamId)
@@ -1119,7 +1119,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.KickMember
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.KickMember(clubId, memberId)
@@ -1136,7 +1136,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.LeaveClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.LeaveClub(clubId)
@@ -1150,7 +1150,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.RedeemTicket
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.RedeemTicket(ticketId)
@@ -1164,7 +1164,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.RequestInvitationsForClub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.RequestInvitationsForClub(clubId)
@@ -1180,7 +1180,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.RequestMoreMessagesBefore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 alreadyHasMessages = C_Club.RequestMoreMessagesBefore(clubId, streamId, messageId?, count?)
@@ -1203,7 +1203,7 @@ Flags: `SecretInChatMessagingLockdown`, `RequiresClubsInitialized`, `SecretArgum
 
 ### C_Club.RequestTicket
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.RequestTicket(ticketId)
@@ -1217,7 +1217,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.RequestTickets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.RequestTickets(clubId)
@@ -1233,7 +1233,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.RevokeInvitation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.RevokeInvitation(clubId, memberId)
@@ -1250,7 +1250,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SendBattleTagFriendRequest
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SendBattleTagFriendRequest(guildClubId, memberId)
@@ -1265,7 +1265,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.SendCharacterInvitation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SendCharacterInvitation(clubId, character)
@@ -1280,7 +1280,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SendInvitation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SendInvitation(clubId, memberId)
@@ -1297,7 +1297,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SendMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SendMessage(clubId, streamId, message)
@@ -1313,7 +1313,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SendTitleFriendRequest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Club.SendTitleFriendRequest(guildClubId, memberId)
@@ -1328,7 +1328,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SetAutoAdvanceStreamViewMarker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetAutoAdvanceStreamViewMarker(clubId, streamId)
@@ -1345,7 +1345,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.SetAvatarTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetAvatarTexture(texture, avatarId, clubType)
@@ -1361,7 +1361,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SetClubMemberNote
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetClubMemberNote(clubId, memberId, note)
@@ -1379,7 +1379,7 @@ Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWh
 
 ### C_Club.SetClubPresenceSubscription
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetClubPresenceSubscription(clubId)
@@ -1395,7 +1395,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.SetClubStreamNotificationSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetClubStreamNotificationSettings(clubId, settings)
@@ -1410,7 +1410,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.SetCommunityID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetCommunityID(communityID)
@@ -1424,7 +1424,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.SetFavorite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetFavorite(clubId, isFavorite)
@@ -1439,7 +1439,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.SetSocialQueueingEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.SetSocialQueueingEnabled(clubId, enabled)
@@ -1454,7 +1454,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.ShouldAllowClubType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clubTypeIsAllowed = C_Club.ShouldAllowClubType(clubType)
@@ -1472,7 +1472,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.UnfocusAllStreams
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.UnfocusAllStreams(unsubscribe)
@@ -1486,7 +1486,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.UnfocusMembers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.UnfocusMembers(clubId)
@@ -1500,7 +1500,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.UnfocusStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Club.UnfocusStream(clubId, streamId)
@@ -1515,7 +1515,7 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Club.ValidateText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Club.ValidateText(clubType, text, clubFieldType)
@@ -1535,42 +1535,42 @@ Flags: `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AVATAR_LIST_UPDATED](#avatar_list_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_ADDED](#club_added) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_ERROR](#club_error) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_INVITATIONS_RECEIVED_FOR_CLUB](#club_invitations_received_for_club) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_INVITATION_ADDED_FOR_SELF](#club_invitation_added_for_self) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_INVITATION_REMOVED_FOR_SELF](#club_invitation_removed_for_self) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MEMBERS_UPDATED](#club_members_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MEMBER_ADDED](#club_member_added) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MEMBER_PRESENCE_UPDATED](#club_member_presence_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MEMBER_REMOVED](#club_member_removed) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MEMBER_ROLE_UPDATED](#club_member_role_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MEMBER_UPDATED](#club_member_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MESSAGE_ADDED](#club_message_added) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MESSAGE_HISTORY_RECEIVED](#club_message_history_received) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_MESSAGE_UPDATED](#club_message_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_REMOVED](#club_removed) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_REMOVED_MESSAGE](#club_removed_message) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_SELF_MEMBER_ROLE_UPDATED](#club_self_member_role_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_STREAMS_LOADED](#club_streams_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_STREAM_ADDED](#club_stream_added) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_STREAM_REMOVED](#club_stream_removed) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_STREAM_SUBSCRIBED](#club_stream_subscribed) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_STREAM_UNSUBSCRIBED](#club_stream_unsubscribed) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_STREAM_UPDATED](#club_stream_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_TICKETS_RECEIVED](#club_tickets_received) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_TICKET_CREATED](#club_ticket_created) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_TICKET_RECEIVED](#club_ticket_received) | ✓ | ✓ | ✓ | ✓ |
-| [CLUB_UPDATED](#club_updated) | ✓ | ✓ | ✓ | ✓ |
-| [INITIAL_CLUBS_LOADED](#initial_clubs_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [STREAM_VIEW_MARKER_UPDATED](#stream_view_marker_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AVATAR_LIST_UPDATED](#avatar_list_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_ADDED](#club_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_ERROR](#club_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_INVITATIONS_RECEIVED_FOR_CLUB](#club_invitations_received_for_club) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_INVITATION_ADDED_FOR_SELF](#club_invitation_added_for_self) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_INVITATION_REMOVED_FOR_SELF](#club_invitation_removed_for_self) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MEMBERS_UPDATED](#club_members_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MEMBER_ADDED](#club_member_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MEMBER_PRESENCE_UPDATED](#club_member_presence_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MEMBER_REMOVED](#club_member_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MEMBER_ROLE_UPDATED](#club_member_role_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MEMBER_UPDATED](#club_member_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MESSAGE_ADDED](#club_message_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MESSAGE_HISTORY_RECEIVED](#club_message_history_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_MESSAGE_UPDATED](#club_message_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_REMOVED](#club_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_REMOVED_MESSAGE](#club_removed_message) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_SELF_MEMBER_ROLE_UPDATED](#club_self_member_role_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_STREAMS_LOADED](#club_streams_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_STREAM_ADDED](#club_stream_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_STREAM_REMOVED](#club_stream_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_STREAM_SUBSCRIBED](#club_stream_subscribed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_STREAM_UNSUBSCRIBED](#club_stream_unsubscribed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_STREAM_UPDATED](#club_stream_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_TICKETS_RECEIVED](#club_tickets_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_TICKET_CREATED](#club_ticket_created) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_TICKET_RECEIVED](#club_ticket_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLUB_UPDATED](#club_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INITIAL_CLUBS_LOADED](#initial_clubs_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [STREAM_VIEW_MARKER_UPDATED](#stream_view_marker_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AVATAR_LIST_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1580,7 +1580,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1590,7 +1590,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1602,7 +1602,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_INVITATIONS_RECEIVED_FOR_CLUB
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1612,7 +1612,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_INVITATION_ADDED_FOR_SELF
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1622,7 +1622,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_INVITATION_REMOVED_FOR_SELF
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1632,7 +1632,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MEMBERS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1642,7 +1642,7 @@ Flags: `UniqueEvent`
 
 ### CLUB_MEMBER_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1653,7 +1653,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MEMBER_PRESENCE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1665,7 +1665,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MEMBER_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1676,7 +1676,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MEMBER_ROLE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1688,7 +1688,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MEMBER_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1699,7 +1699,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MESSAGE_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1711,7 +1711,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MESSAGE_HISTORY_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1724,7 +1724,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_MESSAGE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1736,7 +1736,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1746,7 +1746,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_REMOVED_MESSAGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1757,7 +1757,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_SELF_MEMBER_ROLE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1768,7 +1768,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_STREAMS_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1778,7 +1778,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_STREAM_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1789,7 +1789,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### CLUB_STREAM_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1800,7 +1800,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### CLUB_STREAM_SUBSCRIBED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1811,7 +1811,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_STREAM_UNSUBSCRIBED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1822,7 +1822,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_STREAM_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1833,7 +1833,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### CLUB_TICKETS_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1843,7 +1843,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_TICKET_CREATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1854,7 +1854,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_TICKET_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1864,7 +1864,7 @@ Flags: `SynchronousEvent`
 
 ### CLUB_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1874,7 +1874,7 @@ Flags: `SynchronousEvent`
 
 ### INITIAL_CLUBS_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1882,7 +1882,7 @@ Flags: `SynchronousEvent`
 
 ### STREAM_VIEW_MARKER_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1898,7 +1898,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 Lua: `Enum.ClubActionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1934,7 +1934,7 @@ Lua: `Enum.ClubActionType`
 
 Lua: `Enum.ClubErrorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1985,7 +1985,7 @@ Lua: `Enum.ClubErrorType`
 
 Lua: `Enum.ClubFieldType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1999,9 +1999,9 @@ Lua: `Enum.ClubFieldType`
 
 ### ClubInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2037,7 +2037,7 @@ Lua: `Enum.ClubFieldType`
 
 ### ClubInvitationCandidateInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2050,7 +2050,7 @@ Lua: `Enum.ClubFieldType`
 
 Lua: `Enum.ClubInvitationCandidateStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2060,7 +2060,7 @@ Lua: `Enum.ClubInvitationCandidateStatus`
 
 ### ClubInvitationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2070,7 +2070,7 @@ Lua: `Enum.ClubInvitationCandidateStatus`
 
 ### ClubLimits
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2078,9 +2078,9 @@ Lua: `Enum.ClubInvitationCandidateStatus`
 
 ### ClubMemberInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2157,7 +2157,7 @@ Lua: `Enum.ClubInvitationCandidateStatus`
 
 Lua: `Enum.ClubMemberPresence`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2170,7 +2170,7 @@ Lua: `Enum.ClubMemberPresence`
 
 ### ClubMessageIdentifier
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2179,7 +2179,7 @@ Lua: `Enum.ClubMemberPresence`
 
 ### ClubMessageInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2192,7 +2192,7 @@ Lua: `Enum.ClubMemberPresence`
 
 ### ClubMessageRange
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2201,7 +2201,7 @@ Lua: `Enum.ClubMemberPresence`
 
 ### ClubPrivilegeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2252,7 +2252,7 @@ Lua: `Enum.ClubMemberPresence`
 
 Lua: `Enum.ClubRemovedReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2265,7 +2265,7 @@ Lua: `Enum.ClubRemovedReason`
 
 Lua: `Enum.ClubRestrictionReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2274,7 +2274,7 @@ Lua: `Enum.ClubRestrictionReason`
 
 ### ClubRoleInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2285,7 +2285,7 @@ Lua: `Enum.ClubRestrictionReason`
 
 ### ClubSelfInvitationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2296,9 +2296,9 @@ Lua: `Enum.ClubRestrictionReason`
 
 ### ClubStreamInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2324,7 +2324,7 @@ Lua: `Enum.ClubRestrictionReason`
 
 Lua: `Enum.ClubStreamNotificationFilter`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2334,7 +2334,7 @@ Lua: `Enum.ClubStreamNotificationFilter`
 
 ### ClubStreamNotificationSetting
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2345,9 +2345,9 @@ Lua: `Enum.ClubStreamNotificationFilter`
 
 Lua: `Enum.ClubStreamType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -2368,7 +2368,7 @@ Lua: `Enum.ClubStreamType`
 
 ### ClubTicketInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2384,7 +2384,7 @@ Lua: `Enum.ClubStreamType`
 
 Lua: `Enum.ClubType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2397,6 +2397,6 @@ Lua: `Enum.ClubType`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresClubsInitialized` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresClubsInitialized` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |

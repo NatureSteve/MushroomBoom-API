@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** SimpleLineAPI
 - **Source file(s):** `SimpleLineAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearAllPoints](#objclearallpoints) | ✓ | ✓ | ✓ | ✓ |
-| [GetEndPoint](#objgetendpoint) | ✓ | ✓ | ✓ | ✓ |
-| [GetHitRectThickness](#objgethitrectthickness) | ✓ | ✓ | ✓ | ✓ |
-| [GetStartPoint](#objgetstartpoint) | ✓ | ✓ | ✓ | ✓ |
-| [GetThickness](#objgetthickness) | ✓ | ✓ | ✓ | ✓ |
-| [SetEndPoint](#objsetendpoint) | ✓ | ✓ | ✓ | ✓ |
-| [SetHitRectThickness](#objsethitrectthickness) | ✓ | ✓ | ✓ | ✓ |
-| [SetStartPoint](#objsetstartpoint) | ✓ | ✓ | ✓ | ✓ |
-| [SetThickness](#objsetthickness) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearAllPoints](#objclearallpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEndPoint](#objgetendpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHitRectThickness](#objgethitrectthickness) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStartPoint](#objgetstartpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetThickness](#objgetthickness) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEndPoint](#objsetendpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHitRectThickness](#objsethitrectthickness) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStartPoint](#objsetstartpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetThickness](#objsetthickness) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearAllPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearAllPoints()
@@ -33,7 +33,7 @@ Flags: `IsProtectedFunction`
 
 ### GetEndPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 relativePoint, relativeTo, offsetX, offsetY = obj:GetEndPoint()
@@ -48,7 +48,7 @@ relativePoint, relativeTo, offsetX, offsetY = obj:GetEndPoint()
 
 ### GetHitRectThickness
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 thickness = obj:GetHitRectThickness()
@@ -60,7 +60,7 @@ thickness = obj:GetHitRectThickness()
 
 ### GetStartPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 relativePoint, relativeTo, offsetX, offsetY = obj:GetStartPoint()
@@ -75,7 +75,7 @@ relativePoint, relativeTo, offsetX, offsetY = obj:GetStartPoint()
 
 ### GetThickness
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 thickness = obj:GetThickness()
@@ -87,7 +87,7 @@ thickness = obj:GetThickness()
 
 ### SetEndPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEndPoint(relativePoint, relativeTo, offsetX, offsetY)
@@ -104,7 +104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHitRectThickness
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHitRectThickness(thickness)
@@ -118,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStartPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStartPoint(relativePoint, relativeTo, offsetX, offsetY)
@@ -135,7 +135,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetThickness
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetThickness(thickness)

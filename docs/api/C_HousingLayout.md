@@ -5,59 +5,59 @@
 - **Blizzard system name(s):** HousingLayoutUI
 - **Source file(s):** `HousingLayoutUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AnyRoomsOnFloor](#c_housinglayoutanyroomsonfloor) | ✓ | ✓ | ✓ | ✓ |
-| [CanSetViewedFloor](#c_housinglayoutcansetviewedfloor) | ✓ | ✓ | ✓ | · |
-| [CancelActiveLayoutEditing](#c_housinglayoutcancelactivelayoutediting) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmStairChoice](#c_housinglayoutconfirmstairchoice) | ✓ | ✓ | ✓ | ✓ |
-| [DeselectFloorplan](#c_housinglayoutdeselectfloorplan) | ✓ | ✓ | ✓ | ✓ |
-| [DeselectRoomOrDoor](#c_housinglayoutdeselectroomordoor) | ✓ | ✓ | ✓ | ✓ |
-| [GetBaseRoomFloor](#c_housinglayoutgetbaseroomfloor) | ✓ | · | · | · |
-| [GetHighestOccupiedFloorIndex](#c_housinglayoutgethighestoccupiedfloorindex) | ✓ | · | · | · |
-| [GetLowestOccupiedFloorIndex](#c_housinglayoutgetlowestoccupiedfloorindex) | ✓ | · | · | · |
-| [GetNumActiveRooms](#c_housinglayoutgetnumactiverooms) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumFloors](#c_housinglayoutgetnumfloors) | · | ✓ | ✓ | ✓ |
-| [GetRoomPlacementBudget](#c_housinglayoutgetroomplacementbudget) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoomPlayerIsIn](#c_housinglayoutgetroomplayerisin) | ✓ | · | · | · |
-| [GetSelectedBlueprintFloorplan](#c_housinglayoutgetselectedblueprintfloorplan) | ✓ | · | · | · |
-| [GetSelectedDoor](#c_housinglayoutgetselecteddoor) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedFloorplan](#c_housinglayoutgetselectedfloorplan) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedRoom](#c_housinglayoutgetselectedroom) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedStairwellRoomCount](#c_housinglayoutgetselectedstairwellroomcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpentPlacementBudget](#c_housinglayoutgetspentplacementbudget) | ✓ | ✓ | ✓ | ✓ |
-| [GetViewedFloor](#c_housinglayoutgetviewedfloor) | ✓ | ✓ | ✓ | ✓ |
-| [HasAnySelections](#c_housinglayouthasanyselections) | ✓ | ✓ | ✓ | ✓ |
-| [HasRoomPlacementBudget](#c_housinglayouthasroomplacementbudget) | ✓ | ✓ | ✓ | ✓ |
-| [HasSelectedBlueprintFloorplan](#c_housinglayouthasselectedblueprintfloorplan) | ✓ | · | · | · |
-| [HasSelectedDoor](#c_housinglayouthasselecteddoor) | ✓ | ✓ | ✓ | ✓ |
-| [HasSelectedFloorplan](#c_housinglayouthasselectedfloorplan) | ✓ | ✓ | ✓ | ✓ |
-| [HasSelectedRoom](#c_housinglayouthasselectedroom) | ✓ | ✓ | ✓ | ✓ |
-| [HasStairs](#c_housinglayouthasstairs) | ✓ | ✓ | ✓ | ✓ |
-| [HasValidConnection](#c_housinglayouthasvalidconnection) | ✓ | ✓ | ✓ | ✓ |
-| [IsBaseRoom](#c_housinglayoutisbaseroom) | ✓ | ✓ | ✓ | ✓ |
-| [IsDraggingRoom](#c_housinglayoutisdraggingroom) | ✓ | ✓ | ✓ | ✓ |
-| [IsDraggingStairwell](#c_housinglayoutisdraggingstairwell) | · | · | · | ✓ |
-| [MoveDraggedRoom](#c_housinglayoutmovedraggedroom) | ✓ | ✓ | ✓ | ✓ |
-| [MoveLayoutCamera](#c_housinglayoutmovelayoutcamera) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveRoom](#c_housinglayoutremoveroom) | ✓ | ✓ | ✓ | ✓ |
-| [RoomHasStairs](#c_housinglayoutroomhasstairs) | ✓ | · | · | · |
-| [RotateFocusedRoom](#c_housinglayoutrotatefocusedroom) | ✓ | ✓ | ✓ | ✓ |
-| [RotateRoom](#c_housinglayoutrotateroom) | ✓ | ✓ | ✓ | ✓ |
-| [SelectFloorplan](#c_housinglayoutselectfloorplan) | ✓ | ✓ | ✓ | ✓ |
-| [SetViewedFloor](#c_housinglayoutsetviewedfloor) | ✓ | ✓ | ✓ | ✓ |
-| [StartDrag](#c_housinglayoutstartdrag) | ✓ | ✓ | ✓ | ✓ |
-| [StopDrag](#c_housinglayoutstopdrag) | ✓ | ✓ | ✓ | ✓ |
-| [StopDraggingRoom](#c_housinglayoutstopdraggingroom) | ✓ | ✓ | ✓ | ✓ |
-| [ZoomLayoutCamera](#c_housinglayoutzoomlayoutcamera) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AnyRoomsOnFloor](#c_housinglayoutanyroomsonfloor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanSetViewedFloor](#c_housinglayoutcansetviewedfloor) | ✓ | ✓ | ✓ | ✓ | · |
+| [CancelActiveLayoutEditing](#c_housinglayoutcancelactivelayoutediting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmStairChoice](#c_housinglayoutconfirmstairchoice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeselectFloorplan](#c_housinglayoutdeselectfloorplan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeselectRoomOrDoor](#c_housinglayoutdeselectroomordoor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBaseRoomFloor](#c_housinglayoutgetbaseroomfloor) | ✓ | ✓ | · | · | · |
+| [GetHighestOccupiedFloorIndex](#c_housinglayoutgethighestoccupiedfloorindex) | ✓ | ✓ | · | · | · |
+| [GetLowestOccupiedFloorIndex](#c_housinglayoutgetlowestoccupiedfloorindex) | ✓ | ✓ | · | · | · |
+| [GetNumActiveRooms](#c_housinglayoutgetnumactiverooms) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumFloors](#c_housinglayoutgetnumfloors) | · | · | ✓ | ✓ | ✓ |
+| [GetRoomPlacementBudget](#c_housinglayoutgetroomplacementbudget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoomPlayerIsIn](#c_housinglayoutgetroomplayerisin) | ✓ | ✓ | · | · | · |
+| [GetSelectedBlueprintFloorplan](#c_housinglayoutgetselectedblueprintfloorplan) | ✓ | ✓ | · | · | · |
+| [GetSelectedDoor](#c_housinglayoutgetselecteddoor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedFloorplan](#c_housinglayoutgetselectedfloorplan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedRoom](#c_housinglayoutgetselectedroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedStairwellRoomCount](#c_housinglayoutgetselectedstairwellroomcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpentPlacementBudget](#c_housinglayoutgetspentplacementbudget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetViewedFloor](#c_housinglayoutgetviewedfloor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAnySelections](#c_housinglayouthasanyselections) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasRoomPlacementBudget](#c_housinglayouthasroomplacementbudget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSelectedBlueprintFloorplan](#c_housinglayouthasselectedblueprintfloorplan) | ✓ | ✓ | · | · | · |
+| [HasSelectedDoor](#c_housinglayouthasselecteddoor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSelectedFloorplan](#c_housinglayouthasselectedfloorplan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSelectedRoom](#c_housinglayouthasselectedroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasStairs](#c_housinglayouthasstairs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasValidConnection](#c_housinglayouthasvalidconnection) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBaseRoom](#c_housinglayoutisbaseroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDraggingRoom](#c_housinglayoutisdraggingroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDraggingStairwell](#c_housinglayoutisdraggingstairwell) | · | · | · | · | ✓ |
+| [MoveDraggedRoom](#c_housinglayoutmovedraggedroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MoveLayoutCamera](#c_housinglayoutmovelayoutcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveRoom](#c_housinglayoutremoveroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RoomHasStairs](#c_housinglayoutroomhasstairs) | ✓ | ✓ | · | · | · |
+| [RotateFocusedRoom](#c_housinglayoutrotatefocusedroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RotateRoom](#c_housinglayoutrotateroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectFloorplan](#c_housinglayoutselectfloorplan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetViewedFloor](#c_housinglayoutsetviewedfloor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartDrag](#c_housinglayoutstartdrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopDrag](#c_housinglayoutstopdrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopDraggingRoom](#c_housinglayoutstopdraggingroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZoomLayoutCamera](#c_housinglayoutzoomlayoutcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingLayout.AnyRoomsOnFloor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anyRooms = C_HousingLayout.AnyRoomsOnFloor(floor)
@@ -75,7 +75,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.CanSetViewedFloor
 
-**Versions:** Retail, Era, TBC `[RET-]`
+**Versions:** Forever, Retail, Era, TBC `[FRET-]`
 
 ```lua
 canSet = C_HousingLayout.CanSetViewedFloor(floor)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.CancelActiveLayoutEditing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.CancelActiveLayoutEditing()
@@ -101,7 +101,7 @@ C_HousingLayout.CancelActiveLayoutEditing()
 
 ### C_HousingLayout.ConfirmStairChoice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.ConfirmStairChoice(choice?)
@@ -115,7 +115,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.DeselectFloorplan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.DeselectFloorplan()
@@ -123,7 +123,7 @@ C_HousingLayout.DeselectFloorplan()
 
 ### C_HousingLayout.DeselectRoomOrDoor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.DeselectRoomOrDoor()
@@ -131,7 +131,7 @@ C_HousingLayout.DeselectRoomOrDoor()
 
 ### C_HousingLayout.GetBaseRoomFloor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 floor = C_HousingLayout.GetBaseRoomFloor()
@@ -143,7 +143,7 @@ floor = C_HousingLayout.GetBaseRoomFloor()
 
 ### C_HousingLayout.GetHighestOccupiedFloorIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 highestFloorIndex = C_HousingLayout.GetHighestOccupiedFloorIndex()
@@ -155,7 +155,7 @@ highestFloorIndex = C_HousingLayout.GetHighestOccupiedFloorIndex()
 
 ### C_HousingLayout.GetLowestOccupiedFloorIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 lowestFloorIndex = C_HousingLayout.GetLowestOccupiedFloorIndex()
@@ -167,7 +167,7 @@ lowestFloorIndex = C_HousingLayout.GetLowestOccupiedFloorIndex()
 
 ### C_HousingLayout.GetNumActiveRooms
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numRooms = C_HousingLayout.GetNumActiveRooms()
@@ -179,7 +179,7 @@ numRooms = C_HousingLayout.GetNumActiveRooms()
 
 ### C_HousingLayout.GetNumFloors
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 numFloors = C_HousingLayout.GetNumFloors()
@@ -191,9 +191,9 @@ numFloors = C_HousingLayout.GetNumFloors()
 
 ### C_HousingLayout.GetRoomPlacementBudget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 placementBudget = C_HousingLayout.GetRoomPlacementBudget()
@@ -219,7 +219,7 @@ placementBudget = C_HousingLayout.GetRoomPlacementBudget()
 
 ### C_HousingLayout.GetRoomPlayerIsIn
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 roomGUID = C_HousingLayout.GetRoomPlayerIsIn()
@@ -235,7 +235,7 @@ Flags: `MayReturnNothing`
 
 ### C_HousingLayout.GetSelectedBlueprintFloorplan
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 roomID, shareCode = C_HousingLayout.GetSelectedBlueprintFloorplan()
@@ -250,7 +250,7 @@ Flags: `MayReturnNothing`
 
 ### C_HousingLayout.GetSelectedDoor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 selectedDoorComponentID, roomGUID = C_HousingLayout.GetSelectedDoor()
@@ -267,7 +267,7 @@ Flags: `MayReturnNothing`
 
 ### C_HousingLayout.GetSelectedFloorplan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 roomID = C_HousingLayout.GetSelectedFloorplan()
@@ -279,7 +279,7 @@ roomID = C_HousingLayout.GetSelectedFloorplan()
 
 ### C_HousingLayout.GetSelectedRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 roomGUID = C_HousingLayout.GetSelectedRoom()
@@ -295,7 +295,7 @@ Flags: `MayReturnNothing`
 
 ### C_HousingLayout.GetSelectedStairwellRoomCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stairwellRoomCount = C_HousingLayout.GetSelectedStairwellRoomCount()
@@ -307,9 +307,9 @@ stairwellRoomCount = C_HousingLayout.GetSelectedStairwellRoomCount()
 
 ### C_HousingLayout.GetSpentPlacementBudget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 spentPlacementBudget = C_HousingLayout.GetSpentPlacementBudget()
@@ -335,7 +335,7 @@ spentPlacementBudget = C_HousingLayout.GetSpentPlacementBudget()
 
 ### C_HousingLayout.GetViewedFloor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 floor = C_HousingLayout.GetViewedFloor()
@@ -347,7 +347,7 @@ floor = C_HousingLayout.GetViewedFloor()
 
 ### C_HousingLayout.HasAnySelections
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAnySelections = C_HousingLayout.HasAnySelections()
@@ -361,7 +361,7 @@ hasAnySelections = C_HousingLayout.HasAnySelections()
 
 ### C_HousingLayout.HasRoomPlacementBudget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasBudget = C_HousingLayout.HasRoomPlacementBudget()
@@ -375,7 +375,7 @@ hasBudget = C_HousingLayout.HasRoomPlacementBudget()
 
 ### C_HousingLayout.HasSelectedBlueprintFloorplan
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSelectedBlueprintFloorplan = C_HousingLayout.HasSelectedBlueprintFloorplan()
@@ -387,7 +387,7 @@ hasSelectedBlueprintFloorplan = C_HousingLayout.HasSelectedBlueprintFloorplan()
 
 ### C_HousingLayout.HasSelectedDoor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedDoor = C_HousingLayout.HasSelectedDoor()
@@ -401,7 +401,7 @@ hasSelectedDoor = C_HousingLayout.HasSelectedDoor()
 
 ### C_HousingLayout.HasSelectedFloorplan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedFloorplan = C_HousingLayout.HasSelectedFloorplan()
@@ -413,7 +413,7 @@ hasSelectedFloorplan = C_HousingLayout.HasSelectedFloorplan()
 
 ### C_HousingLayout.HasSelectedRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedRoom = C_HousingLayout.HasSelectedRoom()
@@ -427,7 +427,7 @@ hasSelectedRoom = C_HousingLayout.HasSelectedRoom()
 
 ### C_HousingLayout.HasStairs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasStairs = C_HousingLayout.HasStairs(roomRecordID)
@@ -445,7 +445,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.HasValidConnection
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canPlace = C_HousingLayout.HasValidConnection(roomGUID, componentID, roomId)
@@ -465,7 +465,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.IsBaseRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBaseRoom = C_HousingLayout.IsBaseRoom(roomGUID)
@@ -483,7 +483,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.IsDraggingRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDragging, isAccessibleDrag = C_HousingLayout.IsDraggingRoom()
@@ -496,7 +496,7 @@ isDragging, isAccessibleDrag = C_HousingLayout.IsDraggingRoom()
 
 ### C_HousingLayout.IsDraggingStairwell
 
-**Versions:** MoP `[---M]`
+**Versions:** MoP `[----M]`
 
 ```lua
 isDraggingStairwell = C_HousingLayout.IsDraggingStairwell()
@@ -508,7 +508,7 @@ isDraggingStairwell = C_HousingLayout.IsDraggingStairwell()
 
 ### C_HousingLayout.MoveDraggedRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.MoveDraggedRoom(sourceDoorIndex, destRoom, destDoorIndex)
@@ -526,7 +526,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.MoveLayoutCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.MoveLayoutCamera(direction, isPressed)
@@ -541,7 +541,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.RemoveRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.RemoveRoom(roomGUID)
@@ -557,7 +557,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.RoomHasStairs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasStairs = C_HousingLayout.RoomHasStairs(roomGUID)
@@ -577,7 +577,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.RotateFocusedRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.RotateFocusedRoom(isLeft)
@@ -593,7 +593,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.RotateRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.RotateRoom(roomGUID, isLeft)
@@ -610,7 +610,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.SelectFloorplan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.SelectFloorplan(roomID)
@@ -624,7 +624,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.SetViewedFloor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.SetViewedFloor(floor)
@@ -638,7 +638,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingLayout.StartDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.StartDrag()
@@ -646,7 +646,7 @@ C_HousingLayout.StartDrag()
 
 ### C_HousingLayout.StopDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.StopDrag()
@@ -654,7 +654,7 @@ C_HousingLayout.StopDrag()
 
 ### C_HousingLayout.StopDraggingRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingLayout.StopDraggingRoom()
@@ -662,7 +662,7 @@ C_HousingLayout.StopDraggingRoom()
 
 ### C_HousingLayout.ZoomLayoutCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 zoomChanged = C_HousingLayout.ZoomLayoutCamera(zoomIn)
@@ -680,31 +680,31 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_LAYOUT_DOOR_SELECTED](#housing_layout_door_selected) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_DOOR_SELECTION_CHANGED](#housing_layout_door_selection_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_DRAG_TARGET_CHANGED](#housing_layout_drag_target_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED](#housing_layout_floorplan_selection_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_NUM_FLOORS_CHANGED](#housing_layout_num_floors_changed) | · | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED](#housing_layout_occupied_floor_range_changed) | ✓ | · | · | · |
-| [HOUSING_LAYOUT_PIN_FRAMES_RELEASED](#housing_layout_pin_frames_released) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_PIN_FRAME_ADDED](#housing_layout_pin_frame_added) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_PIN_FRAME_RELEASED](#housing_layout_pin_frame_released) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED](#housing_layout_room_component_theme_set_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_MOVED](#housing_layout_room_moved) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_MOVE_INVALID](#housing_layout_room_move_invalid) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_RECEIVED](#housing_layout_room_received) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_REMOVED](#housing_layout_room_removed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_RETURNED](#housing_layout_room_returned) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_SELECTION_CHANGED](#housing_layout_room_selection_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_ROOM_SNAPPED](#housing_layout_room_snapped) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED](#housing_layout_viewed_floor_changed) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_STAIR_DIRECTION_CONFIRMATION](#show_stair_direction_confirmation) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_LAYOUT_DOOR_SELECTED](#housing_layout_door_selected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_DOOR_SELECTION_CHANGED](#housing_layout_door_selection_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_DRAG_TARGET_CHANGED](#housing_layout_drag_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED](#housing_layout_floorplan_selection_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_NUM_FLOORS_CHANGED](#housing_layout_num_floors_changed) | · | · | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED](#housing_layout_occupied_floor_range_changed) | ✓ | ✓ | · | · | · |
+| [HOUSING_LAYOUT_PIN_FRAMES_RELEASED](#housing_layout_pin_frames_released) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_PIN_FRAME_ADDED](#housing_layout_pin_frame_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_PIN_FRAME_RELEASED](#housing_layout_pin_frame_released) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED](#housing_layout_room_component_theme_set_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_MOVED](#housing_layout_room_moved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_MOVE_INVALID](#housing_layout_room_move_invalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_RECEIVED](#housing_layout_room_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_REMOVED](#housing_layout_room_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_RETURNED](#housing_layout_room_returned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_SELECTION_CHANGED](#housing_layout_room_selection_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_ROOM_SNAPPED](#housing_layout_room_snapped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED](#housing_layout_viewed_floor_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_STAIR_DIRECTION_CONFIRMATION](#show_stair_direction_confirmation) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSING_LAYOUT_DOOR_SELECTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -716,7 +716,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_DOOR_SELECTION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -727,7 +727,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_DRAG_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -738,9 +738,9 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_FLOORPLAN_SELECTION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -763,7 +763,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_NUM_FLOORS_CHANGED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -774,7 +774,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_OCCUPIED_FLOOR_RANGE_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -785,7 +785,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_PIN_FRAMES_RELEASED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -793,7 +793,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_PIN_FRAME_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -803,7 +803,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_PIN_FRAME_RELEASED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -813,7 +813,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_COMPONENT_THEME_SET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -826,7 +826,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_MOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -835,7 +835,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_MOVE_INVALID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -843,9 +843,9 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -867,7 +867,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -876,7 +876,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_RETURNED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -885,7 +885,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_SELECTION_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -896,7 +896,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_ROOM_SNAPPED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -905,7 +905,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_LAYOUT_VIEWED_FLOOR_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -915,7 +915,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_STAIR_DIRECTION_CONFIRMATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

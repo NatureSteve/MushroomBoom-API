@@ -5,95 +5,95 @@
 - **Blizzard system name(s):** SimpleEditBoxAPI
 - **Source file(s):** `SimpleEditBoxAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddHistoryLine](#objaddhistoryline) | ✓ | ✓ | ✓ | ✓ |
-| [ClearFocus](#objclearfocus) | ✓ | ✓ | ✓ | ✓ |
-| [ClearHighlightText](#objclearhighlighttext) | ✓ | ✓ | ✓ | ✓ |
-| [ClearHistory](#objclearhistory) | ✓ | ✓ | ✓ | ✓ |
-| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ |
-| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ |
-| [GetAltArrowKeyMode](#objgetaltarrowkeymode) | ✓ | ✓ | ✓ | ✓ |
-| [GetBlinkSpeed](#objgetblinkspeed) | ✓ | ✓ | ✓ | ✓ |
-| [GetCursorPosition](#objgetcursorposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayText](#objgetdisplaytext) | ✓ | ✓ | ✓ | ✓ |
-| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetHighlightColor](#objgethighlightcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetHistoryLines](#objgethistorylines) | ✓ | ✓ | ✓ | ✓ |
-| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [GetInputLanguage](#objgetinputlanguage) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxBytes](#objgetmaxbytes) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxLetters](#objgetmaxletters) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumLetters](#objgetnumletters) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumLines](#objgetnumlines) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumber](#objgetnumber) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [GetText](#objgettext) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextInsets](#objgettextinsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetUTF8CursorPosition](#objgetutf8cursorposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetVisibleTextByteLimit](#objgetvisibletextbytelimit) | ✓ | ✓ | ✓ | ✓ |
-| [HasFocus](#objhasfocus) | ✓ | ✓ | ✓ | ✓ |
-| [HasText](#objhastext) | ✓ | ✓ | ✓ | ✓ |
-| [HighlightText](#objhighlighttext) | ✓ | ✓ | ✓ | ✓ |
-| [Insert](#objinsert) | ✓ | ✓ | ✓ | ✓ |
-| [IsAlphabeticOnly](#objisalphabeticonly) | ✓ | ✓ | ✓ | ✓ |
-| [IsAutoFocus](#objisautofocus) | ✓ | ✓ | ✓ | ✓ |
-| [IsCountInvisibleLetters](#objiscountinvisibleletters) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsInIMECompositionMode](#objisinimecompositionmode) | ✓ | ✓ | ✓ | ✓ |
-| [IsMultiLine](#objismultiline) | ✓ | ✓ | ✓ | ✓ |
-| [IsNumeric](#objisnumeric) | ✓ | ✓ | ✓ | ✓ |
-| [IsNumericFullRange](#objisnumericfullrange) | ✓ | ✓ | ✓ | ✓ |
-| [IsPassword](#objispassword) | ✓ | ✓ | ✓ | ✓ |
-| [IsSecureText](#objissecuretext) | ✓ | ✓ | ✓ | ✓ |
-| [ResetInputMode](#objresetinputmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlphabeticOnly](#objsetalphabeticonly) | ✓ | ✓ | ✓ | ✓ |
-| [SetAltArrowKeyMode](#objsetaltarrowkeymode) | ✓ | ✓ | ✓ | ✓ |
-| [SetAutoFocus](#objsetautofocus) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlinkSpeed](#objsetblinkspeed) | ✓ | ✓ | ✓ | ✓ |
-| [SetCountInvisibleLetters](#objsetcountinvisibleletters) | ✓ | ✓ | ✓ | ✓ |
-| [SetCursorPosition](#objsetcursorposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetFocus](#objsetfocus) | ✓ | ✓ | ✓ | ✓ |
-| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetHighlightColor](#objsethighlightcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetHistoryLines](#objsethistorylines) | ✓ | ✓ | ✓ | ✓ |
-| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaxBytes](#objsetmaxbytes) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaxLetters](#objsetmaxletters) | ✓ | ✓ | ✓ | ✓ |
-| [SetMultiLine](#objsetmultiline) | ✓ | ✓ | ✓ | ✓ |
-| [SetNumber](#objsetnumber) | ✓ | ✓ | ✓ | ✓ |
-| [SetNumeric](#objsetnumeric) | ✓ | ✓ | ✓ | ✓ |
-| [SetNumericFullRange](#objsetnumericfullrange) | ✓ | ✓ | ✓ | ✓ |
-| [SetPassword](#objsetpassword) | ✓ | ✓ | ✓ | ✓ |
-| [SetSecureText](#objsetsecuretext) | ✓ | ✓ | ✓ | ✓ |
-| [SetSecurityDisablePaste](#objsetsecuritydisablepaste) | ✓ | ✓ | ✓ | ✓ |
-| [SetSecurityDisableSetText](#objsetsecuritydisablesettext) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextInsets](#objsettextinsets) | ✓ | ✓ | ✓ | ✓ |
-| [SetVisibleTextByteLimit](#objsetvisibletextbytelimit) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleInputLanguage](#objtoggleinputlanguage) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddHistoryLine](#objaddhistoryline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearFocus](#objclearfocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearHighlightText](#objclearhighlighttext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearHistory](#objclearhistory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAltArrowKeyMode](#objgetaltarrowkeymode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBlinkSpeed](#objgetblinkspeed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCursorPosition](#objgetcursorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayText](#objgetdisplaytext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHighlightColor](#objgethighlightcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHistoryLines](#objgethistorylines) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInputLanguage](#objgetinputlanguage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxBytes](#objgetmaxbytes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxLetters](#objgetmaxletters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumLetters](#objgetnumletters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumLines](#objgetnumlines) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumber](#objgetnumber) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetText](#objgettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextInsets](#objgettextinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUTF8CursorPosition](#objgetutf8cursorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVisibleTextByteLimit](#objgetvisibletextbytelimit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasFocus](#objhasfocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasText](#objhastext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HighlightText](#objhighlighttext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Insert](#objinsert) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAlphabeticOnly](#objisalphabeticonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAutoFocus](#objisautofocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCountInvisibleLetters](#objiscountinvisibleletters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInIMECompositionMode](#objisinimecompositionmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMultiLine](#objismultiline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNumeric](#objisnumeric) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNumericFullRange](#objisnumericfullrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPassword](#objispassword) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSecureText](#objissecuretext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetInputMode](#objresetinputmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlphabeticOnly](#objsetalphabeticonly) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAltArrowKeyMode](#objsetaltarrowkeymode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAutoFocus](#objsetautofocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlinkSpeed](#objsetblinkspeed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCountInvisibleLetters](#objsetcountinvisibleletters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCursorPosition](#objsetcursorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFocus](#objsetfocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHighlightColor](#objsethighlightcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHistoryLines](#objsethistorylines) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaxBytes](#objsetmaxbytes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaxLetters](#objsetmaxletters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMultiLine](#objsetmultiline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNumber](#objsetnumber) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNumeric](#objsetnumeric) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNumericFullRange](#objsetnumericfullrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPassword](#objsetpassword) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSecureText](#objsetsecuretext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSecurityDisablePaste](#objsetsecuritydisablepaste) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSecurityDisableSetText](#objsetsecuritydisablesettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextInsets](#objsettextinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVisibleTextByteLimit](#objsetvisibletextbytelimit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleInputLanguage](#objtoggleinputlanguage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddHistoryLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddHistoryLine(text)
@@ -107,7 +107,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ClearFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearFocus()
@@ -117,7 +117,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### ClearHighlightText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearHighlightText()
@@ -125,7 +125,7 @@ obj:ClearHighlightText()
 
 ### ClearHistory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearHistory()
@@ -133,7 +133,7 @@ obj:ClearHistory()
 
 ### Disable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Disable()
@@ -141,7 +141,7 @@ obj:Disable()
 
 ### Enable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Enable()
@@ -149,7 +149,7 @@ obj:Enable()
 
 ### GetAltArrowKeyMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 altMode = obj:GetAltArrowKeyMode()
@@ -161,7 +161,7 @@ altMode = obj:GetAltArrowKeyMode()
 
 ### GetBlinkSpeed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cursorBlinkSpeedSec = obj:GetBlinkSpeed()
@@ -173,7 +173,7 @@ cursorBlinkSpeedSec = obj:GetBlinkSpeed()
 
 ### GetCursorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cursorPosition = obj:GetCursorPosition()
@@ -187,7 +187,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Cursor', 'Enum.SecretAspect.T
 
 ### GetDisplayText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displayText = obj:GetDisplayText()
@@ -201,7 +201,7 @@ Flags: `MayReturnNothing`, `SecretReturnsForAspect=['Enum.SecretAspect.Text']`
 
 ### GetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, fontHeight, flags = obj:GetFont()
@@ -215,7 +215,7 @@ name, fontHeight, flags = obj:GetFont()
 
 ### GetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetFontObject()
@@ -227,7 +227,7 @@ font = obj:GetFontObject()
 
 ### GetHighlightColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetHighlightColor()
@@ -242,7 +242,7 @@ colorR, colorG, colorB, colorA = obj:GetHighlightColor()
 
 ### GetHistoryLines
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numHistoryLines = obj:GetHistoryLines()
@@ -254,7 +254,7 @@ numHistoryLines = obj:GetHistoryLines()
 
 ### GetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIndented = obj:GetIndentedWordWrap()
@@ -266,7 +266,7 @@ isIndented = obj:GetIndentedWordWrap()
 
 ### GetInputLanguage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 language = obj:GetInputLanguage()
@@ -278,7 +278,7 @@ language = obj:GetInputLanguage()
 
 ### GetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyH = obj:GetJustifyH()
@@ -290,7 +290,7 @@ justifyH = obj:GetJustifyH()
 
 ### GetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyV = obj:GetJustifyV()
@@ -302,7 +302,7 @@ justifyV = obj:GetJustifyV()
 
 ### GetMaxBytes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxBytes = obj:GetMaxBytes()
@@ -314,7 +314,7 @@ maxBytes = obj:GetMaxBytes()
 
 ### GetMaxLetters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLetters = obj:GetMaxLetters()
@@ -326,7 +326,7 @@ maxLetters = obj:GetMaxLetters()
 
 ### GetNumLetters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numLetters = obj:GetNumLetters()
@@ -340,7 +340,7 @@ Flags: `MayReturnNothing`
 
 ### GetNumLines
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lines = obj:GetNumLines()
@@ -352,7 +352,7 @@ lines = obj:GetNumLines()
 
 ### GetNumber
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 number = obj:GetNumber()
@@ -366,7 +366,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Text']`
 
 ### GetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetShadowColor()
@@ -381,7 +381,7 @@ colorR, colorG, colorB, colorA = obj:GetShadowColor()
 
 ### GetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetShadowOffset()
@@ -394,7 +394,7 @@ offsetX, offsetY = obj:GetShadowOffset()
 
 ### GetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontHeight = obj:GetSpacing()
@@ -406,7 +406,7 @@ fontHeight = obj:GetSpacing()
 
 ### GetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = obj:GetText()
@@ -420,7 +420,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Text']`
 
 ### GetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetTextColor()
@@ -435,7 +435,7 @@ colorR, colorG, colorB, colorA = obj:GetTextColor()
 
 ### GetTextInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = obj:GetTextInsets()
@@ -450,7 +450,7 @@ left, right, top, bottom = obj:GetTextInsets()
 
 ### GetUTF8CursorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cursorPosition = obj:GetUTF8CursorPosition()
@@ -464,7 +464,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Cursor', 'Enum.SecretAspect.T
 
 ### GetVisibleTextByteLimit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxVisibleBytes = obj:GetVisibleTextByteLimit()
@@ -476,7 +476,7 @@ maxVisibleBytes = obj:GetVisibleTextByteLimit()
 
 ### HasFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasFocus = obj:HasFocus()
@@ -490,7 +490,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### HasText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasText = obj:HasText()
@@ -502,7 +502,7 @@ hasText = obj:HasText()
 
 ### HighlightText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:HighlightText(start, stop)
@@ -517,7 +517,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Insert
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Insert(text)
@@ -531,7 +531,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### IsAlphabeticOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsAlphabeticOnly()
@@ -543,7 +543,7 @@ enabled = obj:IsAlphabeticOnly()
 
 ### IsAutoFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 autoFocus = obj:IsAutoFocus()
@@ -555,7 +555,7 @@ autoFocus = obj:IsAutoFocus()
 
 ### IsCountInvisibleLetters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 countInvisibleLetters = obj:IsCountInvisibleLetters()
@@ -567,7 +567,7 @@ countInvisibleLetters = obj:IsCountInvisibleLetters()
 
 ### IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = obj:IsEnabled()
@@ -579,7 +579,7 @@ isEnabled = obj:IsEnabled()
 
 ### IsInIMECompositionMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInIMECompositionMode = obj:IsInIMECompositionMode()
@@ -591,7 +591,7 @@ isInIMECompositionMode = obj:IsInIMECompositionMode()
 
 ### IsMultiLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 multiline = obj:IsMultiLine()
@@ -603,7 +603,7 @@ multiline = obj:IsMultiLine()
 
 ### IsNumeric
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isNumeric = obj:IsNumeric()
@@ -615,7 +615,7 @@ isNumeric = obj:IsNumeric()
 
 ### IsNumericFullRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isNumeric = obj:IsNumericFullRange()
@@ -627,7 +627,7 @@ isNumeric = obj:IsNumericFullRange()
 
 ### IsPassword
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPassword = obj:IsPassword()
@@ -639,7 +639,7 @@ isPassword = obj:IsPassword()
 
 ### IsSecureText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSecure = obj:IsSecureText()
@@ -653,7 +653,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.SecureText']`
 
 ### ResetInputMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetInputMode()
@@ -661,7 +661,7 @@ obj:ResetInputMode()
 
 ### SetAlphabeticOnly
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlphabeticOnly(enabled)
@@ -675,7 +675,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAltArrowKeyMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAltArrowKeyMode(altMode)
@@ -689,7 +689,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAutoFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAutoFocus(autoFocus)
@@ -703,7 +703,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBlinkSpeed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBlinkSpeed(cursorBlinkSpeedSec)
@@ -717,7 +717,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCountInvisibleLetters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCountInvisibleLetters(countInvisibleLetters)
@@ -731,7 +731,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCursorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCursorPosition(cursorPosition)
@@ -745,7 +745,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Cursor']`, `SecretArguments
 
 ### SetEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEnabled(enabled)
@@ -759,7 +759,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFocus()
@@ -769,7 +769,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### SetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetFont(fontFile, height, flags)
@@ -789,7 +789,7 @@ Flags: `RequiresValidFontAsset`, `RequiresValidFontHeight`, `SecretArguments=All
 
 ### SetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontObject(font)
@@ -803,7 +803,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHighlightColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHighlightColor(colorR, colorG, colorB, a?)
@@ -820,7 +820,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHistoryLines
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHistoryLines(numHistoryLines)
@@ -834,7 +834,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIndentedWordWrap(isIndented)
@@ -848,7 +848,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyH(justifyH)
@@ -862,7 +862,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyV(justifyV)
@@ -876,7 +876,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaxBytes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaxBytes(maxBytes)
@@ -890,7 +890,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaxLetters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaxLetters(maxLetters)
@@ -904,7 +904,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMultiLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMultiLine(multiline)
@@ -918,7 +918,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNumber
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNumber(number)
@@ -932,7 +932,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetNumeric
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNumeric(isNumeric)
@@ -946,7 +946,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNumericFullRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNumericFullRange(isNumeric)
@@ -960,7 +960,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPassword
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPassword(isPassword)
@@ -974,7 +974,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSecureText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSecureText(isSecure)
@@ -988,7 +988,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.SecureText']`, `SecretArgum
 
 ### SetSecurityDisablePaste
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSecurityDisablePaste()
@@ -996,7 +996,7 @@ obj:SetSecurityDisablePaste()
 
 ### SetSecurityDisableSetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSecurityDisableSetText()
@@ -1004,7 +1004,7 @@ obj:SetSecurityDisableSetText()
 
 ### SetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowColor(colorR, colorG, colorB, a?)
@@ -1021,7 +1021,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowOffset(offsetX, offsetY)
@@ -1036,7 +1036,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpacing(fontHeight)
@@ -1050,7 +1050,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetText(text)
@@ -1064,7 +1064,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextColor(colorR, colorG, colorB, a?)
@@ -1081,7 +1081,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextInsets(left, right, top, bottom)
@@ -1098,7 +1098,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetVisibleTextByteLimit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetVisibleTextByteLimit(maxVisibleBytes)
@@ -1112,7 +1112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ToggleInputLanguage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ToggleInputLanguage()

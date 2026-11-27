@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** SettingsUtil
 - **Source file(s):** `SettingsUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [NotifySettingsLoaded](#c_settingsutilnotifysettingsloaded) | ✓ | ✓ | ✓ | ✓ |
-| [OpenSettingsPanel](#c_settingsutilopensettingspanel) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [NotifySettingsLoaded](#c_settingsutilnotifysettingsloaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenSettingsPanel](#c_settingsutilopensettingspanel) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_SettingsUtil.NotifySettingsLoaded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_SettingsUtil.NotifySettingsLoaded()
@@ -24,7 +24,7 @@ C_SettingsUtil.NotifySettingsLoaded()
 
 ### C_SettingsUtil.OpenSettingsPanel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_SettingsUtil.OpenSettingsPanel(openToCategoryID?, scrollToElementName?)
@@ -39,14 +39,14 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SETTINGS_LOADED](#settings_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [SETTINGS_PANEL_OPEN](#settings_panel_open) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SETTINGS_LOADED](#settings_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SETTINGS_PANEL_OPEN](#settings_panel_open) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SETTINGS_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -54,7 +54,7 @@ Flags: `SynchronousEvent`
 
 ### SETTINGS_PANEL_OPEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

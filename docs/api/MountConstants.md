@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** MountConstants
 - **Source file(s):** `MountConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### MountDynamicFlightConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -22,7 +22,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.MountType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -36,7 +36,7 @@ Lua: `Enum.MountType`
 
 Lua: `Enum.MountTypeFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

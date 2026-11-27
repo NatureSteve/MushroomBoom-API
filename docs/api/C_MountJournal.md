@@ -5,64 +5,66 @@
 - **Blizzard system name(s):** MountJournal
 - **Source file(s):** `MountJournalDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ApplyMountEquipment](#c_mountjournalapplymountequipment) | ✓ | · | · | · |
-| [AreMountEquipmentEffectsSuppressed](#c_mountjournalaremountequipmenteffectssuppressed) | ✓ | · | · | · |
-| [ClearFanfare](#c_mountjournalclearfanfare) | ✓ | ✓ | ✓ | ✓ |
-| [ClearRecentFanfares](#c_mountjournalclearrecentfanfares) | ✓ | ✓ | ✓ | ✓ |
-| [Dismiss](#c_mountjournaldismiss) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllCreatureDisplayIDsForMountID](#c_mountjournalgetallcreaturedisplayidsformountid) | ✓ | ✓ | ✓ | ✓ |
-| [GetAppliedMountEquipmentID](#c_mountjournalgetappliedmountequipmentid) | ✓ | · | · | · |
-| [GetCollectedDragonridingMounts](#c_mountjournalgetcollecteddragonridingmounts) | ✓ | ✓ | ✓ | ✓ |
-| [GetCollectedFilterSetting](#c_mountjournalgetcollectedfiltersetting) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayedMountAllCreatureDisplayInfo](#c_mountjournalgetdisplayedmountallcreaturedisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayedMountID](#c_mountjournalgetdisplayedmountid) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayedMountInfo](#c_mountjournalgetdisplayedmountinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayedMountInfoExtra](#c_mountjournalgetdisplayedmountinfoextra) | ✓ | ✓ | ✓ | ✓ |
-| [GetDynamicFlightModeSpellID](#c_mountjournalgetdynamicflightmodespellid) | ✓ | ✓ | ✓ | ✓ |
-| [GetIsFavorite](#c_mountjournalgetisfavorite) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountAllCreatureDisplayInfoByID](#c_mountjournalgetmountallcreaturedisplayinfobyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountEquipmentUnlockLevel](#c_mountjournalgetmountequipmentunlocklevel) | ✓ | · | · | · |
-| [GetMountFromItem](#c_mountjournalgetmountfromitem) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountFromSpell](#c_mountjournalgetmountfromspell) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountIDs](#c_mountjournalgetmountids) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountInfoByID](#c_mountjournalgetmountinfobyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountInfoExtraByID](#c_mountjournalgetmountinfoextrabyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountLink](#c_mountjournalgetmountlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetMountUsabilityByID](#c_mountjournalgetmountusabilitybyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumDisplayedMounts](#c_mountjournalgetnumdisplayedmounts) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumMounts](#c_mountjournalgetnummounts) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumMountsNeedingFanfare](#c_mountjournalgetnummountsneedingfanfare) | ✓ | ✓ | ✓ | ✓ |
-| [IsDragonridingUnlocked](#c_mountjournalisdragonridingunlocked) | ✓ | ✓ | ✓ | ✓ |
-| [IsItemMountEquipment](#c_mountjournalisitemmountequipment) | ✓ | · | · | · |
-| [IsMountEquipmentApplied](#c_mountjournalismountequipmentapplied) | ✓ | · | · | · |
-| [IsSourceChecked](#c_mountjournalissourcechecked) | ✓ | ✓ | ✓ | ✓ |
-| [IsTypeChecked](#c_mountjournalistypechecked) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingDefaultFilters](#c_mountjournalisusingdefaultfilters) | ✓ | ✓ | ✓ | ✓ |
-| [IsValidSourceFilter](#c_mountjournalisvalidsourcefilter) | ✓ | ✓ | ✓ | ✓ |
-| [IsValidTypeFilter](#c_mountjournalisvalidtypefilter) | ✓ | ✓ | ✓ | ✓ |
-| [NeedsFanfare](#c_mountjournalneedsfanfare) | ✓ | ✓ | ✓ | ✓ |
-| [Pickup](#c_mountjournalpickup) | ✓ | ✓ | ✓ | ✓ |
-| [PickupDynamicFlightMode](#c_mountjournalpickupdynamicflightmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllSourceFilters](#c_mountjournalsetallsourcefilters) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllTypeFilters](#c_mountjournalsetalltypefilters) | ✓ | ✓ | ✓ | ✓ |
-| [SetCollectedFilterSetting](#c_mountjournalsetcollectedfiltersetting) | ✓ | ✓ | ✓ | ✓ |
-| [SetDefaultFilters](#c_mountjournalsetdefaultfilters) | ✓ | ✓ | ✓ | ✓ |
-| [SetIsFavorite](#c_mountjournalsetisfavorite) | ✓ | ✓ | ✓ | ✓ |
-| [SetSearch](#c_mountjournalsetsearch) | ✓ | ✓ | ✓ | ✓ |
-| [SetSourceFilter](#c_mountjournalsetsourcefilter) | ✓ | ✓ | ✓ | ✓ |
-| [SetTypeFilter](#c_mountjournalsettypefilter) | ✓ | ✓ | ✓ | ✓ |
-| [SummonByID](#c_mountjournalsummonbyid) | ✓ | ✓ | ✓ | ✓ |
-| [SwapDynamicFlightMode](#c_mountjournalswapdynamicflightmode) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ApplyMountEquipment](#c_mountjournalapplymountequipment) | ✓ | ✓ | · | · | · |
+| [AreMountEquipmentEffectsSuppressed](#c_mountjournalaremountequipmenteffectssuppressed) | ✓ | ✓ | · | · | · |
+| [ClearFanfare](#c_mountjournalclearfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearRecentFanfares](#c_mountjournalclearrecentfanfares) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Dismiss](#c_mountjournaldismiss) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllCreatureDisplayIDsForMountID](#c_mountjournalgetallcreaturedisplayidsformountid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAppliedMountEquipmentID](#c_mountjournalgetappliedmountequipmentid) | ✓ | ✓ | · | · | · |
+| [GetCollectedDragonridingMounts](#c_mountjournalgetcollecteddragonridingmounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCollectedFilterSetting](#c_mountjournalgetcollectedfiltersetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayedMountAllCreatureDisplayInfo](#c_mountjournalgetdisplayedmountallcreaturedisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayedMountID](#c_mountjournalgetdisplayedmountid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayedMountInfo](#c_mountjournalgetdisplayedmountinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayedMountInfoExtra](#c_mountjournalgetdisplayedmountinfoextra) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDynamicFlightModeSpellID](#c_mountjournalgetdynamicflightmodespellid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIsFavorite](#c_mountjournalgetisfavorite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountAllCreatureDisplayInfoByID](#c_mountjournalgetmountallcreaturedisplayinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountEquipmentUnlockLevel](#c_mountjournalgetmountequipmentunlocklevel) | ✓ | ✓ | · | · | · |
+| [GetMountFromItem](#c_mountjournalgetmountfromitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountFromSpell](#c_mountjournalgetmountfromspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountIDs](#c_mountjournalgetmountids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountInfoByID](#c_mountjournalgetmountinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountInfoExtraByID](#c_mountjournalgetmountinfoextrabyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountLink](#c_mountjournalgetmountlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMountUsabilityByID](#c_mountjournalgetmountusabilitybyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumDisplayedMounts](#c_mountjournalgetnumdisplayedmounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumMounts](#c_mountjournalgetnummounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumMountsNeedingFanfare](#c_mountjournalgetnummountsneedingfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasDisplayableMount](#c_mountjournalhasdisplayablemount) | ✓ | · | · | · | · |
+| [IsDragonridingUnlocked](#c_mountjournalisdragonridingunlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsItemMountEquipment](#c_mountjournalisitemmountequipment) | ✓ | ✓ | · | · | · |
+| [IsMountEquipmentApplied](#c_mountjournalismountequipmentapplied) | ✓ | ✓ | · | · | · |
+| [IsSourceChecked](#c_mountjournalissourcechecked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTypeChecked](#c_mountjournalistypechecked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingDefaultFilters](#c_mountjournalisusingdefaultfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValidSourceFilter](#c_mountjournalisvalidsourcefilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValidTypeFilter](#c_mountjournalisvalidtypefilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MountEquipmentAvailable](#c_mountjournalmountequipmentavailable) | ✓ | · | · | · | · |
+| [NeedsFanfare](#c_mountjournalneedsfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Pickup](#c_mountjournalpickup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupDynamicFlightMode](#c_mountjournalpickupdynamicflightmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllSourceFilters](#c_mountjournalsetallsourcefilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllTypeFilters](#c_mountjournalsetalltypefilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCollectedFilterSetting](#c_mountjournalsetcollectedfiltersetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDefaultFilters](#c_mountjournalsetdefaultfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIsFavorite](#c_mountjournalsetisfavorite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSearch](#c_mountjournalsetsearch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSourceFilter](#c_mountjournalsetsourcefilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTypeFilter](#c_mountjournalsettypefilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SummonByID](#c_mountjournalsummonbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SwapDynamicFlightMode](#c_mountjournalswapdynamicflightmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_MountJournal.ApplyMountEquipment
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canContinue = C_MountJournal.ApplyMountEquipment(itemLocation)
@@ -80,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.AreMountEquipmentEffectsSuppressed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areEffectsSuppressed = C_MountJournal.AreMountEquipmentEffectsSuppressed()
@@ -92,7 +94,7 @@ areEffectsSuppressed = C_MountJournal.AreMountEquipmentEffectsSuppressed()
 
 ### C_MountJournal.ClearFanfare
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.ClearFanfare(mountID)
@@ -106,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.ClearRecentFanfares
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.ClearRecentFanfares()
@@ -114,7 +116,7 @@ C_MountJournal.ClearRecentFanfares()
 
 ### C_MountJournal.Dismiss
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.Dismiss()
@@ -122,7 +124,7 @@ C_MountJournal.Dismiss()
 
 ### C_MountJournal.GetAllCreatureDisplayIDsForMountID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureDisplayIDs = C_MountJournal.GetAllCreatureDisplayIDsForMountID(mountID)
@@ -140,7 +142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetAppliedMountEquipmentID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID = C_MountJournal.GetAppliedMountEquipmentID()
@@ -152,7 +154,7 @@ itemID = C_MountJournal.GetAppliedMountEquipmentID()
 
 ### C_MountJournal.GetCollectedDragonridingMounts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mountIDs = C_MountJournal.GetCollectedDragonridingMounts()
@@ -164,7 +166,7 @@ mountIDs = C_MountJournal.GetCollectedDragonridingMounts()
 
 ### C_MountJournal.GetCollectedFilterSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isChecked = C_MountJournal.GetCollectedFilterSetting(filterIndex)
@@ -182,7 +184,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetDisplayedMountAllCreatureDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 allDisplayInfo = C_MountJournal.GetDisplayedMountAllCreatureDisplayInfo(mountIndex)
@@ -200,7 +202,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetDisplayedMountID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mountID = C_MountJournal.GetDisplayedMountID(displayIndex)
@@ -218,7 +220,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetDisplayedMountInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, spellID, icon, isActive, isUsable, sourceType, isFavorite, isFactionSpecific, faction, shouldHideOnChar, isCollected, mountID, isSteadyFlight = C_MountJournal.GetDisplayedMountInfo(displayIndex)
@@ -248,7 +250,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetDisplayedMountInfoExtra
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureDisplayInfoID, description, source, isSelfMount, mountTypeID, uiModelSceneID, animID, spellVisualKitID, disablePlayerMountPreview = C_MountJournal.GetDisplayedMountInfoExtra(mountIndex)
@@ -274,7 +276,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetDynamicFlightModeSpellID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID = C_MountJournal.GetDynamicFlightModeSpellID()
@@ -286,7 +288,7 @@ spellID = C_MountJournal.GetDynamicFlightModeSpellID()
 
 ### C_MountJournal.GetIsFavorite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFavorite, canSetFavorite = C_MountJournal.GetIsFavorite(mountIndex)
@@ -305,7 +307,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetMountAllCreatureDisplayInfoByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 allDisplayInfo = C_MountJournal.GetMountAllCreatureDisplayInfoByID(mountID)
@@ -323,7 +325,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetMountEquipmentUnlockLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 level = C_MountJournal.GetMountEquipmentUnlockLevel()
@@ -335,7 +337,7 @@ level = C_MountJournal.GetMountEquipmentUnlockLevel()
 
 ### C_MountJournal.GetMountFromItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mountID = C_MountJournal.GetMountFromItem(itemID)
@@ -353,7 +355,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetMountFromSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mountID = C_MountJournal.GetMountFromSpell(spellID)
@@ -371,7 +373,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_MountJournal.GetMountIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mountIDs = C_MountJournal.GetMountIDs()
@@ -383,7 +385,7 @@ mountIDs = C_MountJournal.GetMountIDs()
 
 ### C_MountJournal.GetMountInfoByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, spellID, icon, isActive, isUsable, sourceType, isFavorite, isFactionSpecific, faction, shouldHideOnChar, isCollected, mountID, isSteadyFlight = C_MountJournal.GetMountInfoByID(mountID)
@@ -413,7 +415,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetMountInfoExtraByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureDisplayInfoID, description, source, isSelfMount, mountTypeID, uiModelSceneID, animID, spellVisualKitID, disablePlayerMountPreview = C_MountJournal.GetMountInfoExtraByID(mountID)
@@ -439,7 +441,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetMountLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mountCreatureDisplayInfoLink = C_MountJournal.GetMountLink(spellID)
@@ -457,7 +459,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetMountUsabilityByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsable, useError = C_MountJournal.GetMountUsabilityByID(mountID, checkIndoors)
@@ -477,7 +479,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.GetNumDisplayedMounts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numMounts = C_MountJournal.GetNumDisplayedMounts()
@@ -489,7 +491,7 @@ numMounts = C_MountJournal.GetNumDisplayedMounts()
 
 ### C_MountJournal.GetNumMounts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numMounts = C_MountJournal.GetNumMounts()
@@ -501,7 +503,7 @@ numMounts = C_MountJournal.GetNumMounts()
 
 ### C_MountJournal.GetNumMountsNeedingFanfare
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numMountsNeedingFanfare = C_MountJournal.GetNumMountsNeedingFanfare()
@@ -511,9 +513,21 @@ numMountsNeedingFanfare = C_MountJournal.GetNumMountsNeedingFanfare()
 |---|---|---|
 | `numMountsNeedingFanfare` | `number` |  |
 
+### C_MountJournal.HasDisplayableMount
+
+**Versions:** Forever `[F----]`
+
+```lua
+hasMount = C_MountJournal.HasDisplayableMount()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasMount` | `bool` |  |
+
 ### C_MountJournal.IsDragonridingUnlocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnlocked = C_MountJournal.IsDragonridingUnlocked()
@@ -527,7 +541,7 @@ isUnlocked = C_MountJournal.IsDragonridingUnlocked()
 
 ### C_MountJournal.IsItemMountEquipment
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMountEquipment = C_MountJournal.IsItemMountEquipment(itemLocation)
@@ -547,7 +561,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.IsMountEquipmentApplied
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isApplied = C_MountJournal.IsMountEquipmentApplied()
@@ -559,7 +573,7 @@ isApplied = C_MountJournal.IsMountEquipmentApplied()
 
 ### C_MountJournal.IsSourceChecked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isChecked = C_MountJournal.IsSourceChecked(filterIndex)
@@ -577,7 +591,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.IsTypeChecked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isChecked = C_MountJournal.IsTypeChecked(filterIndex)
@@ -595,7 +609,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.IsUsingDefaultFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsingDefaultFilters = C_MountJournal.IsUsingDefaultFilters()
@@ -607,7 +621,7 @@ isUsingDefaultFilters = C_MountJournal.IsUsingDefaultFilters()
 
 ### C_MountJournal.IsValidSourceFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = C_MountJournal.IsValidSourceFilter(filterIndex)
@@ -625,7 +639,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.IsValidTypeFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = C_MountJournal.IsValidTypeFilter(filterIndex)
@@ -641,9 +655,21 @@ isValid = C_MountJournal.IsValidTypeFilter(filterIndex)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_MountJournal.MountEquipmentAvailable
+
+**Versions:** Forever `[F----]`
+
+```lua
+isMountEquipmentAvailable = C_MountJournal.MountEquipmentAvailable()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isMountEquipmentAvailable` | `bool` |  |
+
 ### C_MountJournal.NeedsFanfare
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 needsFanfare = C_MountJournal.NeedsFanfare(mountID)
@@ -661,7 +687,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.Pickup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.Pickup(displayIndex)
@@ -675,7 +701,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.PickupDynamicFlightMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.PickupDynamicFlightMode()
@@ -683,7 +709,7 @@ C_MountJournal.PickupDynamicFlightMode()
 
 ### C_MountJournal.SetAllSourceFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetAllSourceFilters(isChecked)
@@ -697,7 +723,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SetAllTypeFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetAllTypeFilters(isChecked)
@@ -711,7 +737,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SetCollectedFilterSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetCollectedFilterSetting(filterIndex, isChecked)
@@ -726,7 +752,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SetDefaultFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetDefaultFilters()
@@ -734,7 +760,7 @@ C_MountJournal.SetDefaultFilters()
 
 ### C_MountJournal.SetIsFavorite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetIsFavorite(mountIndex, isFavorite)
@@ -749,7 +775,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SetSearch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetSearch(searchValue)
@@ -763,7 +789,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SetSourceFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetSourceFilter(filterIndex, isChecked)
@@ -778,7 +804,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SetTypeFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SetTypeFilter(filterIndex, isChecked)
@@ -793,7 +819,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SummonByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SummonByID(mountID)
@@ -807,7 +833,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.SwapDynamicFlightMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MountJournal.SwapDynamicFlightMode()
@@ -815,16 +841,16 @@ C_MountJournal.SwapDynamicFlightMode()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MOUNT_EQUIPMENT_APPLY_RESULT](#mount_equipment_apply_result) | ✓ | · | · | · |
-| [MOUNT_JOURNAL_SEARCH_UPDATED](#mount_journal_search_updated) | ✓ | ✓ | ✓ | ✓ |
-| [MOUNT_JOURNAL_USABILITY_CHANGED](#mount_journal_usability_changed) | ✓ | ✓ | ✓ | ✓ |
-| [NEW_MOUNT_ADDED](#new_mount_added) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MOUNT_EQUIPMENT_APPLY_RESULT](#mount_equipment_apply_result) | ✓ | ✓ | · | · | · |
+| [MOUNT_JOURNAL_SEARCH_UPDATED](#mount_journal_search_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MOUNT_JOURNAL_USABILITY_CHANGED](#mount_journal_usability_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEW_MOUNT_ADDED](#new_mount_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### MOUNT_EQUIPMENT_APPLY_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -834,7 +860,7 @@ Flags: `SynchronousEvent`
 
 ### MOUNT_JOURNAL_SEARCH_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -842,7 +868,7 @@ Flags: `SynchronousEvent`
 
 ### MOUNT_JOURNAL_USABILITY_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -850,7 +876,7 @@ Flags: `SynchronousEvent`
 
 ### NEW_MOUNT_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -862,7 +888,7 @@ Flags: `SynchronousEvent`
 
 ### MountCreatureDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -871,7 +897,7 @@ Flags: `SynchronousEvent`
 
 ### MountInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -891,9 +917,9 @@ Flags: `SynchronousEvent`
 
 ### MountInfoExtra
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

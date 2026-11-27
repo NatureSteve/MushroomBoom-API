@@ -5,54 +5,54 @@
 - **Blizzard system name(s):** ChallengeModeInfo
 - **Source file(s):** `ChallengeModeInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanUseKeystoneInCurrentMap](#c_challengemodecanusekeystoneincurrentmap) | ✓ | · | · | · |
-| [ClearKeystone](#c_challengemodeclearkeystone) | ✓ | · | · | · |
-| [CloseKeystoneFrame](#c_challengemodeclosekeystoneframe) | ✓ | · | · | · |
-| [GetActiveChallengeMapID](#c_challengemodegetactivechallengemapid) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveKeystoneInfo](#c_challengemodegetactivekeystoneinfo) | ✓ | · | · | · |
-| [GetAffixInfo](#c_challengemodegetaffixinfo) | ✓ | · | · | · |
-| [GetChallengeBestTime](#c_challengemodegetchallengebesttime) | · | ✓ | ✓ | ✓ |
-| [GetChallengeCompletionInfo](#c_challengemodegetchallengecompletioninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetChallengeGuildBestTimeInfo](#c_challengemodegetchallengeguildbesttimeinfo) | · | ✓ | ✓ | ✓ |
-| [GetChallengeMapRewardInfo](#c_challengemodegetchallengemaprewardinfo) | · | ✓ | ✓ | ✓ |
-| [GetChallengeModeMapTimes](#c_challengemodegetchallengemodemaptimes) | · | ✓ | ✓ | ✓ |
-| [GetChallengeRealmBestTimeInfo](#c_challengemodegetchallengerealmbesttimeinfo) | · | ✓ | ✓ | ✓ |
-| [GetDeathCount](#c_challengemodegetdeathcount) | ✓ | · | · | · |
-| [GetDungeonScoreRarityColor](#c_challengemodegetdungeonscoreraritycolor) | ✓ | · | · | · |
-| [GetGuildLeaders](#c_challengemodegetguildleaders) | ✓ | ✓ | ✓ | ✓ |
-| [GetKeystoneLevelRarityColor](#c_challengemodegetkeystonelevelraritycolor) | ✓ | · | · | · |
-| [GetLeaverPenaltyWarningTimeLeft](#c_challengemodegetleaverpenaltywarningtimeleft) | ✓ | · | · | · |
-| [GetMapScoreInfo](#c_challengemodegetmapscoreinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapTable](#c_challengemodegetmaptable) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapUIInfo](#c_challengemodegetmapuiinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumChallengeMapRewards](#c_challengemodegetnumchallengemaprewards) | · | ✓ | ✓ | ✓ |
-| [GetNumMedals](#c_challengemodegetnummedals) | · | ✓ | ✓ | ✓ |
-| [GetOverallDungeonScore](#c_challengemodegetoveralldungeonscore) | ✓ | · | · | · |
-| [GetPowerLevelDamageHealthMod](#c_challengemodegetpowerleveldamagehealthmod) | ✓ | · | · | · |
-| [GetSlottedKeystoneInfo](#c_challengemodegetslottedkeystoneinfo) | ✓ | · | · | · |
-| [GetSpecificDungeonOverallScoreRarityColor](#c_challengemodegetspecificdungeonoverallscoreraritycolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecificDungeonScoreRarityColor](#c_challengemodegetspecificdungeonscoreraritycolor) | ✓ | · | · | · |
-| [GetStartTime](#c_challengemodegetstarttime) | ✓ | · | · | · |
-| [HasSlottedKeystone](#c_challengemodehasslottedkeystone) | ✓ | · | · | · |
-| [IsChallengeModeActive](#c_challengemodeischallengemodeactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsChallengeModeEnabled](#c_challengemodeischallengemodeenabled) | · | ✓ | ✓ | ✓ |
-| [IsChallengeModeResettable](#c_challengemodeischallengemoderesettable) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveKeystone](#c_challengemoderemovekeystone) | ✓ | · | · | · |
-| [RequestChallengeModeLeaderboard](#c_challengemoderequestchallengemodeleaderboard) | · | ✓ | ✓ | ✓ |
-| [RequestLeaders](#c_challengemoderequestleaders) | ✓ | ✓ | ✓ | ✓ |
-| [Reset](#c_challengemodereset) | ✓ | ✓ | ✓ | ✓ |
-| [SlotKeystone](#c_challengemodeslotkeystone) | ✓ | · | · | · |
-| [StartChallengeMode](#c_challengemodestartchallengemode) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanUseKeystoneInCurrentMap](#c_challengemodecanusekeystoneincurrentmap) | ✓ | ✓ | · | · | · |
+| [ClearKeystone](#c_challengemodeclearkeystone) | ✓ | ✓ | · | · | · |
+| [CloseKeystoneFrame](#c_challengemodeclosekeystoneframe) | ✓ | ✓ | · | · | · |
+| [GetActiveChallengeMapID](#c_challengemodegetactivechallengemapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveKeystoneInfo](#c_challengemodegetactivekeystoneinfo) | ✓ | ✓ | · | · | · |
+| [GetAffixInfo](#c_challengemodegetaffixinfo) | ✓ | ✓ | · | · | · |
+| [GetChallengeBestTime](#c_challengemodegetchallengebesttime) | · | · | ✓ | ✓ | ✓ |
+| [GetChallengeCompletionInfo](#c_challengemodegetchallengecompletioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetChallengeGuildBestTimeInfo](#c_challengemodegetchallengeguildbesttimeinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetChallengeMapRewardInfo](#c_challengemodegetchallengemaprewardinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetChallengeModeMapTimes](#c_challengemodegetchallengemodemaptimes) | · | · | ✓ | ✓ | ✓ |
+| [GetChallengeRealmBestTimeInfo](#c_challengemodegetchallengerealmbesttimeinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetDeathCount](#c_challengemodegetdeathcount) | ✓ | ✓ | · | · | · |
+| [GetDungeonScoreRarityColor](#c_challengemodegetdungeonscoreraritycolor) | ✓ | ✓ | · | · | · |
+| [GetGuildLeaders](#c_challengemodegetguildleaders) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetKeystoneLevelRarityColor](#c_challengemodegetkeystonelevelraritycolor) | ✓ | ✓ | · | · | · |
+| [GetLeaverPenaltyWarningTimeLeft](#c_challengemodegetleaverpenaltywarningtimeleft) | ✓ | ✓ | · | · | · |
+| [GetMapScoreInfo](#c_challengemodegetmapscoreinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapTable](#c_challengemodegetmaptable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapUIInfo](#c_challengemodegetmapuiinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumChallengeMapRewards](#c_challengemodegetnumchallengemaprewards) | · | · | ✓ | ✓ | ✓ |
+| [GetNumMedals](#c_challengemodegetnummedals) | · | · | ✓ | ✓ | ✓ |
+| [GetOverallDungeonScore](#c_challengemodegetoveralldungeonscore) | ✓ | ✓ | · | · | · |
+| [GetPowerLevelDamageHealthMod](#c_challengemodegetpowerleveldamagehealthmod) | ✓ | ✓ | · | · | · |
+| [GetSlottedKeystoneInfo](#c_challengemodegetslottedkeystoneinfo) | ✓ | ✓ | · | · | · |
+| [GetSpecificDungeonOverallScoreRarityColor](#c_challengemodegetspecificdungeonoverallscoreraritycolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecificDungeonScoreRarityColor](#c_challengemodegetspecificdungeonscoreraritycolor) | ✓ | ✓ | · | · | · |
+| [GetStartTime](#c_challengemodegetstarttime) | ✓ | ✓ | · | · | · |
+| [HasSlottedKeystone](#c_challengemodehasslottedkeystone) | ✓ | ✓ | · | · | · |
+| [IsChallengeModeActive](#c_challengemodeischallengemodeactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsChallengeModeEnabled](#c_challengemodeischallengemodeenabled) | · | · | ✓ | ✓ | ✓ |
+| [IsChallengeModeResettable](#c_challengemodeischallengemoderesettable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveKeystone](#c_challengemoderemovekeystone) | ✓ | ✓ | · | · | · |
+| [RequestChallengeModeLeaderboard](#c_challengemoderequestchallengemodeleaderboard) | · | · | ✓ | ✓ | ✓ |
+| [RequestLeaders](#c_challengemoderequestleaders) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Reset](#c_challengemodereset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SlotKeystone](#c_challengemodeslotkeystone) | ✓ | ✓ | · | · | · |
+| [StartChallengeMode](#c_challengemodestartchallengemode) | ✓ | ✓ | · | · | · |
 
 ### C_ChallengeMode.CanUseKeystoneInCurrentMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUse = C_ChallengeMode.CanUseKeystoneInCurrentMap(itemLocation)
@@ -70,7 +70,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.ClearKeystone
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ChallengeMode.ClearKeystone()
@@ -78,7 +78,7 @@ C_ChallengeMode.ClearKeystone()
 
 ### C_ChallengeMode.CloseKeystoneFrame
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ChallengeMode.CloseKeystoneFrame()
@@ -86,7 +86,7 @@ C_ChallengeMode.CloseKeystoneFrame()
 
 ### C_ChallengeMode.GetActiveChallengeMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapChallengeModeID = C_ChallengeMode.GetActiveChallengeMapID()
@@ -98,7 +98,7 @@ mapChallengeModeID = C_ChallengeMode.GetActiveChallengeMapID()
 
 ### C_ChallengeMode.GetActiveKeystoneInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activeKeystoneLevel, activeAffixIDs, wasActiveKeystoneCharged = C_ChallengeMode.GetActiveKeystoneInfo()
@@ -112,7 +112,7 @@ activeKeystoneLevel, activeAffixIDs, wasActiveKeystoneCharged = C_ChallengeMode.
 
 ### C_ChallengeMode.GetAffixInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, description, filedataid = C_ChallengeMode.GetAffixInfo(affixID)
@@ -132,7 +132,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetChallengeBestTime
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 guildBestTime, realmBestTime = C_ChallengeMode.GetChallengeBestTime(mapID)
@@ -151,7 +151,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetChallengeCompletionInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_ChallengeMode.GetChallengeCompletionInfo()
@@ -163,7 +163,7 @@ info = C_ChallengeMode.GetChallengeCompletionInfo()
 
 ### C_ChallengeMode.GetChallengeGuildBestTimeInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 guildBestTime = C_ChallengeMode.GetChallengeGuildBestTimeInfo(mapID)
@@ -181,7 +181,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetChallengeMapRewardInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 itemID, name, iconID, quantity, isCurrency = C_ChallengeMode.GetChallengeMapRewardInfo(mapID, medal, index)
@@ -203,7 +203,7 @@ itemID, name, iconID, quantity, isCurrency = C_ChallengeMode.GetChallengeMapRewa
 
 ### C_ChallengeMode.GetChallengeModeMapTimes
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 mapTimes = C_ChallengeMode.GetChallengeModeMapTimes(mapID)
@@ -219,7 +219,7 @@ mapTimes = C_ChallengeMode.GetChallengeModeMapTimes(mapID)
 
 ### C_ChallengeMode.GetChallengeRealmBestTimeInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 guildBestTime = C_ChallengeMode.GetChallengeRealmBestTimeInfo(mapID)
@@ -237,7 +237,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetDeathCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numDeaths, timeLost = C_ChallengeMode.GetDeathCount()
@@ -252,7 +252,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetDungeonScoreRarityColor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 scoreColor = C_ChallengeMode.GetDungeonScoreRarityColor(dungeonScore)
@@ -272,7 +272,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetGuildLeaders
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 topAttempt = C_ChallengeMode.GetGuildLeaders()
@@ -286,7 +286,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetKeystoneLevelRarityColor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 levelScore = C_ChallengeMode.GetKeystoneLevelRarityColor(level)
@@ -306,7 +306,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetLeaverPenaltyWarningTimeLeft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 timeLeftSeconds = C_ChallengeMode.GetLeaverPenaltyWarningTimeLeft()
@@ -320,7 +320,7 @@ timeLeftSeconds = C_ChallengeMode.GetLeaverPenaltyWarningTimeLeft()
 
 ### C_ChallengeMode.GetMapScoreInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displayScores = C_ChallengeMode.GetMapScoreInfo()
@@ -334,7 +334,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetMapTable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapChallengeModeIDs = C_ChallengeMode.GetMapTable()
@@ -346,7 +346,7 @@ mapChallengeModeIDs = C_ChallengeMode.GetMapTable()
 
 ### C_ChallengeMode.GetMapUIInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, id, timeLimit, texture, backgroundTexture, mapID = C_ChallengeMode.GetMapUIInfo(mapChallengeModeID)
@@ -369,7 +369,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetNumChallengeMapRewards
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 numRewards = C_ChallengeMode.GetNumChallengeMapRewards(mapID, medal)
@@ -386,7 +386,7 @@ numRewards = C_ChallengeMode.GetNumChallengeMapRewards(mapID, medal)
 
 ### C_ChallengeMode.GetNumMedals
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 numMedals = C_ChallengeMode.GetNumMedals(mapID)
@@ -402,7 +402,7 @@ numMedals = C_ChallengeMode.GetNumMedals(mapID)
 
 ### C_ChallengeMode.GetOverallDungeonScore
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 overallDungeonScore = C_ChallengeMode.GetOverallDungeonScore()
@@ -416,7 +416,7 @@ overallDungeonScore = C_ChallengeMode.GetOverallDungeonScore()
 
 ### C_ChallengeMode.GetPowerLevelDamageHealthMod
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 damageMod, healthMod = C_ChallengeMode.GetPowerLevelDamageHealthMod(powerLevel)
@@ -435,7 +435,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetSlottedKeystoneInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 mapChallengeModeID, affixIDs, keystoneLevel = C_ChallengeMode.GetSlottedKeystoneInfo()
@@ -451,7 +451,7 @@ Flags: `MayReturnNothing`
 
 ### C_ChallengeMode.GetSpecificDungeonOverallScoreRarityColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specificDungeonOverallScoreColor = C_ChallengeMode.GetSpecificDungeonOverallScoreRarityColor(specificDungeonOverallScore)
@@ -471,7 +471,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetSpecificDungeonScoreRarityColor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specificDungeonScoreColor = C_ChallengeMode.GetSpecificDungeonScoreRarityColor(specificDungeonScore)
@@ -491,7 +491,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.GetStartTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startTime = C_ChallengeMode.GetStartTime()
@@ -503,7 +503,7 @@ startTime = C_ChallengeMode.GetStartTime()
 
 ### C_ChallengeMode.HasSlottedKeystone
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSlottedKeystone = C_ChallengeMode.HasSlottedKeystone()
@@ -515,7 +515,7 @@ hasSlottedKeystone = C_ChallengeMode.HasSlottedKeystone()
 
 ### C_ChallengeMode.IsChallengeModeActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 challengeModeActive = C_ChallengeMode.IsChallengeModeActive()
@@ -527,7 +527,7 @@ challengeModeActive = C_ChallengeMode.IsChallengeModeActive()
 
 ### C_ChallengeMode.IsChallengeModeEnabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 isEnabled = C_ChallengeMode.IsChallengeModeEnabled()
@@ -539,7 +539,7 @@ isEnabled = C_ChallengeMode.IsChallengeModeEnabled()
 
 ### C_ChallengeMode.IsChallengeModeResettable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canReset = C_ChallengeMode.IsChallengeModeResettable()
@@ -551,7 +551,7 @@ canReset = C_ChallengeMode.IsChallengeModeResettable()
 
 ### C_ChallengeMode.RemoveKeystone
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 removalSuccessful = C_ChallengeMode.RemoveKeystone()
@@ -563,7 +563,7 @@ removalSuccessful = C_ChallengeMode.RemoveKeystone()
 
 ### C_ChallengeMode.RequestChallengeModeLeaderboard
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_ChallengeMode.RequestChallengeModeLeaderboard(mapID, challengeModeID, page)
@@ -579,7 +579,7 @@ C_ChallengeMode.RequestChallengeModeLeaderboard(mapID, challengeModeID, page)
 
 ### C_ChallengeMode.RequestLeaders
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ChallengeMode.RequestLeaders(mapChallengeModeID)
@@ -593,7 +593,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChallengeMode.Reset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ChallengeMode.Reset()
@@ -601,7 +601,7 @@ C_ChallengeMode.Reset()
 
 ### C_ChallengeMode.SlotKeystone
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ChallengeMode.SlotKeystone()
@@ -609,7 +609,7 @@ C_ChallengeMode.SlotKeystone()
 
 ### C_ChallengeMode.StartChallengeMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ChallengeMode.StartChallengeMode()
@@ -621,26 +621,26 @@ success = C_ChallengeMode.StartChallengeMode()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CHALLENGE_MODE_COMPLETED](#challenge_mode_completed) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_COMPLETED_REWARDS](#challenge_mode_completed_rewards) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_DEATH_COUNT_UPDATED](#challenge_mode_death_count_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN](#challenge_mode_keystone_receptable_open) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_KEYSTONE_SLOTTED](#challenge_mode_keystone_slotted) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_LEADERBOARD_RESULT](#challenge_mode_leaderboard_result) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_LEADERS_UPDATE](#challenge_mode_leaders_update) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_LEAVER_TIMER_ENDED](#challenge_mode_leaver_timer_ended) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_LEAVER_TIMER_STARTED](#challenge_mode_leaver_timer_started) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_MAPS_UPDATE](#challenge_mode_maps_update) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_MEMBER_INFO_UPDATED](#challenge_mode_member_info_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_NEW_RECORD](#challenge_mode_new_record) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_RESET](#challenge_mode_reset) | ✓ | ✓ | ✓ | ✓ |
-| [CHALLENGE_MODE_START](#challenge_mode_start) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CHALLENGE_MODE_COMPLETED](#challenge_mode_completed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_COMPLETED_REWARDS](#challenge_mode_completed_rewards) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_DEATH_COUNT_UPDATED](#challenge_mode_death_count_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN](#challenge_mode_keystone_receptable_open) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_KEYSTONE_SLOTTED](#challenge_mode_keystone_slotted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_LEADERBOARD_RESULT](#challenge_mode_leaderboard_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_LEADERS_UPDATE](#challenge_mode_leaders_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_LEAVER_TIMER_ENDED](#challenge_mode_leaver_timer_ended) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_LEAVER_TIMER_STARTED](#challenge_mode_leaver_timer_started) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_MAPS_UPDATE](#challenge_mode_maps_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_MEMBER_INFO_UPDATED](#challenge_mode_member_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_NEW_RECORD](#challenge_mode_new_record) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_RESET](#challenge_mode_reset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHALLENGE_MODE_START](#challenge_mode_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CHALLENGE_MODE_COMPLETED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -648,7 +648,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_COMPLETED_REWARDS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -662,7 +662,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_DEATH_COUNT_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -670,7 +670,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_KEYSTONE_RECEPTABLE_OPEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -678,7 +678,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_KEYSTONE_SLOTTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -688,7 +688,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_LEADERBOARD_RESULT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -701,7 +701,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_LEADERS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -709,7 +709,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_LEAVER_TIMER_ENDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -717,7 +717,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_LEAVER_TIMER_STARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -725,7 +725,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_MAPS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -733,7 +733,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_MEMBER_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -741,7 +741,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_NEW_RECORD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -753,7 +753,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_RESET
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -763,7 +763,7 @@ Flags: `SynchronousEvent`
 
 ### CHALLENGE_MODE_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -775,7 +775,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeCompletionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -794,7 +794,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeModeBestTime
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -804,7 +804,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeModeBestTimeMember
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -815,7 +815,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeModeCompletionMemberInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -824,7 +824,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeModeGuildAttemptMember
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -833,7 +833,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeModeGuildTopAttempt
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -846,7 +846,7 @@ Flags: `SynchronousEvent`
 
 ### ChallengeModeReward
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

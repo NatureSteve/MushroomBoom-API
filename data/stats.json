@@ -1,18 +1,19 @@
 {
-  "systems": 632,
-  "documented_functions": 6581,
-  "documented_events": 1834,
-  "documented_types": 1715,
-  "all_events": 1834,
-  "deprecated_aliases": 204,
-  "framexml_functions": 5957,
+  "systems": 651,
+  "documented_functions": 6761,
+  "documented_events": 1866,
+  "documented_types": 1795,
+  "all_events": 1866,
+  "deprecated_aliases": 205,
+  "framexml_functions": 6300,
   "globals": {
-    "blizzard": 4991,
-    "usage": 324,
+    "blizzard": 5159,
+    "usage": 323,
     "wiki": 1863,
-    "none": 82
+    "none": 92
   },
   "builds": {
+    "forever": "1.60.1 (71139) 2026-11-25 19:16:23 +0000",
     "retail": "12.1.5 (70961)",
     "era": "1.15.9 (70576)",
     "tbc": "2.5.6 (70577)",

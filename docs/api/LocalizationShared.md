@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** LocalizationShared
 - **Source file(s):** `LocalizationSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.AbbreviationDataError`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -22,9 +22,21 @@ Lua: `Enum.AbbreviationDataError`
 | `InvalidFractionDivisor` | 4 |
 | `NotMultipleOfTen` | 8 |
 
+### NamePartType
+
+Lua: `Enum.NamePartType`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Firstname` | 0 |
+| `Surname` | 1 |
+| `Combined` | 2 |
+
 ### NumberAbbreviationBreakpoint
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -38,7 +50,7 @@ Lua: `Enum.AbbreviationDataError`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresRestrictedAbbreviationBreakpoints` | Precondition | Error | ✓ | ✓ | ✓ | ✓ |
-| `RequiresValidAbbreviationBreakpoints` | Precondition | Error | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresRestrictedAbbreviationBreakpoints` | Precondition | Error | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `RequiresValidAbbreviationBreakpoints` | Precondition | Error | ✓ | ✓ | ✓ | ✓ | ✓ |

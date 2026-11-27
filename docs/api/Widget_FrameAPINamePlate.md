@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** FrameAPINamePlate
 - **Source file(s):** `FrameAPINamePlateDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanChangeHitTestPoints](#objcanchangehittestpoints) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAllHitTestPoints](#objclearallhittestpoints) | ✓ | ✓ | ✓ | ✓ |
-| [GetHitTestPoints](#objgethittestpoints) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllHitTestPoints](#objsetallhittestpoints) | ✓ | ✓ | ✓ | ✓ |
-| [SetHitTestPoints](#objsethittestpoints) | ✓ | ✓ | ✓ | ✓ |
-| [SetStackingBoundsFrame](#objsetstackingboundsframe) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanChangeHitTestPoints](#objcanchangehittestpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAllHitTestPoints](#objclearallhittestpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHitTestPoints](#objgethittestpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllHitTestPoints](#objsetallhittestpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHitTestPoints](#objsethittestpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStackingBoundsFrame](#objsetstackingboundsframe) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanChangeHitTestPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canChangeHitTestPoints = obj:CanChangeHitTestPoints()
@@ -34,7 +34,7 @@ canChangeHitTestPoints = obj:CanChangeHitTestPoints()
 
 ### ClearAllHitTestPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearAllHitTestPoints()
@@ -46,7 +46,7 @@ Flags: `RequiresCanChangeHitTestPoints`
 
 ### GetHitTestPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anchors = obj:GetHitTestPoints()
@@ -60,7 +60,7 @@ anchors = obj:GetHitTestPoints()
 
 ### SetAllHitTestPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAllHitTestPoints(relativeTo)
@@ -76,7 +76,7 @@ Flags: `RequiresCanChangeHitTestPoints`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetHitTestPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHitTestPoints(anchors)
@@ -92,7 +92,7 @@ Flags: `RequiresCanChangeHitTestPoints`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetStackingBoundsFrame
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStackingBoundsFrame(frame)
@@ -108,6 +108,6 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresCanChangeHitTestPoints` | Precondition | Error | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresCanChangeHitTestPoints` | Precondition | Error | ✓ | ✓ | ✓ | ✓ | ✓ |

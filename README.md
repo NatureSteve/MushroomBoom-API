@@ -6,30 +6,38 @@ documentation export plus dumps of what each client really contains.
 
 ## Versions covered
 
+**WoW Forever is the primary target.** Every table lists it first.
+
 | Code | Flavor | Client build | Source branch |
 |---|---|---|---|
+| F | **WoW Forever** (modern Mainline client with Classic-level content) | 1.60.1 (71139), interface 16001 | `forever` |
 | R | Retail | 12.1.5 (70961) | `live` |
 | E | Classic Era (Vanilla 1.15, incl. Hardcore/SoD realms) | 1.15.9 (70576) | `classic_era` |
 | T | Anniversary realms (TBC Classic client) | 2.5.6 (70577) | `classic_anniversary` |
 | M | Progression Classic (MoP Classic) | 5.5.4 (71089) | `classic` |
 
-Availability is shown everywhere as four columns (Retail, Era, TBC, MoP) or a four-letter code such as `[-ETM]`:
+Availability is shown everywhere as five columns (Forever, Retail, Era, TBC, MoP) or a five-letter code such as
+`[F-ETM]`:
 a letter means the item is in that client, `-` means it is not, and a lowercase letter means Blizzard's export
 lists it for that flavor but the client's function dump does not contain it (treat it as unavailable). For
 example, `C_AuctionHouse` is in the Era export but not in the Era client, which still uses `QueryAuctionItems`.
+
+Forever behaves like Retail for addon code (modern `C_AuctionHouse`, no `C_CombatLog.GetCurrentEventInfo`,
+"secret value" flags), not like Classic Era. The [cookbook](docs/guides/addon-cookbook.md) starts with what
+that means in practice.
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
-| [docs/api/INDEX.md](docs/api/INDEX.md) | One file per Blizzard API system (`C_Container.md`, `C_AuctionHouse.md`, `Unit.md` ...): functions with signatures, argument/return types, flags, events with payloads, enums, structures, constants. 632 files. |
+| [docs/api/INDEX.md](docs/api/INDEX.md) | One file per Blizzard API system (`C_Container.md`, `C_AuctionHouse.md`, `Unit.md` ...): functions with signatures, argument/return types, flags, events with payloads, enums, structures, constants. 651 files. |
 | [docs/globals/INDEX.md](docs/globals/INDEX.md) | Every global C function in each client (A–Z pages), with a signature from Blizzard's docs, the wiki, or a real call from Blizzard's UI code when undocumented. Also the Lua standard library list. |
 | [docs/globals/deprecated-aliases.md](docs/globals/deprecated-aliases.md) | Old names Blizzard keeps alive in Lua, such as `CombatLogGetCurrentEventInfo` and `GetItemInfo` in Classic. |
 | [docs/events/INDEX.md](docs/events/INDEX.md) | All events A–Z, with payloads and availability. |
 | [docs/widgets/INDEX.md](docs/widgets/INDEX.md) | Widget API: methods per frame/texture/font string/animation type. |
 | [docs/framexml/INDEX.md](docs/framexml/INDEX.md) | Functions defined in Lua by Blizzard's UI (`SetCVar`, utilities), with the source file and line. |
 | [docs/battlenet/game-data-apis.md](docs/battlenet/game-data-apis.md) | Battle.net Game Data and Profile **web** APIs (HTTP, not in-game), Retail and Classic namespaces. |
-| [docs/guides/classic-addon-cookbook.md](docs/guides/classic-addon-cookbook.md) | Hand-written notes: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
+| [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
 | [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
 | [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
 | [tools/](tools/) | The generator. |
@@ -41,7 +49,8 @@ example, `C_AuctionHouse` is in the Era export but not in the Era client, which 
 2. Open that file and read the entry. Signatures in `docs/api` are Blizzard's. Signatures marked *wiki* or
    *inferred from Blizzard UI* in `docs/globals` are secondary; check the linked wiki page when the details matter.
 3. Anything marked **unverified** is a guess. Test in game or check the wiki before relying on it.
-4. For a Classic addon, check the E/T/M letters, not just whether the function exists in Retail.
+4. For a Forever addon, check the F letter (the first one). For a Classic addon, check E/T/M. Don't assume
+   that something in Classic Era also exists in Forever.
 
 ## Regenerating
 

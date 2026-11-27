@@ -1,26 +1,26 @@
 # string
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `string` (functions are called as `string.Name(...)`)
 - **Blizzard system name(s):** LuaStringExtensions
 - **Source file(s):** `LuaStringExtensionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [contains](#stringcontains) | ✓ | · | · | · |
-| [endswith](#stringendswith) | ✓ | · | · | · |
-| [ltrim](#stringltrim) | ✓ | · | · | · |
-| [rtrim](#stringrtrim) | ✓ | · | · | · |
-| [startswith](#stringstartswith) | ✓ | · | · | · |
-| [trim](#stringtrim) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [contains](#stringcontains) | ✓ | ✓ | · | · | · |
+| [endswith](#stringendswith) | ✓ | ✓ | · | · | · |
+| [ltrim](#stringltrim) | ✓ | ✓ | · | · | · |
+| [rtrim](#stringrtrim) | ✓ | ✓ | · | · | · |
+| [startswith](#stringstartswith) | ✓ | ✓ | · | · | · |
+| [trim](#stringtrim) | ✓ | ✓ | · | · | · |
 
 ### string.contains
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 contains = string.contains(str, substring)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### string.endswith
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 endsWith = string.endswith(str, suffix)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### string.ltrim
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trimmed = string.ltrim(str, characters)
@@ -83,7 +83,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### string.rtrim
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trimmed = string.rtrim(str, characters)
@@ -104,7 +104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### string.startswith
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startsWith = string.startswith(str, prefix)
@@ -125,7 +125,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### string.trim
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trimmed = string.trim(str, characters)

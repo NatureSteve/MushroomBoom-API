@@ -5,30 +5,30 @@
 - **Blizzard system name(s):** FrameAPIBlob
 - **Source file(s):** `FrameAPIBlobDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DrawAll](#objdrawall) | ✓ | ✓ | ✓ | ✓ |
-| [DrawBlob](#objdrawblob) | ✓ | ✓ | ✓ | ✓ |
-| [DrawNone](#objdrawnone) | ✓ | ✓ | ✓ | ✓ |
-| [EnableMerging](#objenablemerging) | ✓ | ✓ | ✓ | ✓ |
-| [EnableSmoothing](#objenablesmoothing) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapID](#objgetmapid) | ✓ | ✓ | ✓ | ✓ |
-| [SetBorderAlpha](#objsetborderalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetBorderScalar](#objsetborderscalar) | ✓ | ✓ | ✓ | ✓ |
-| [SetBorderTexture](#objsetbordertexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetFillAlpha](#objsetfillalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetFillTexture](#objsetfilltexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetMapID](#objsetmapid) | ✓ | ✓ | ✓ | ✓ |
-| [SetMergeThreshold](#objsetmergethreshold) | ✓ | ✓ | ✓ | ✓ |
-| [SetNumSplinePoints](#objsetnumsplinepoints) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DrawAll](#objdrawall) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DrawBlob](#objdrawblob) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DrawNone](#objdrawnone) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableMerging](#objenablemerging) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableSmoothing](#objenablesmoothing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapID](#objgetmapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBorderAlpha](#objsetborderalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBorderScalar](#objsetborderscalar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBorderTexture](#objsetbordertexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFillAlpha](#objsetfillalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFillTexture](#objsetfilltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMapID](#objsetmapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMergeThreshold](#objsetmergethreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNumSplinePoints](#objsetnumsplinepoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### DrawAll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DrawAll()
@@ -36,7 +36,7 @@ obj:DrawAll()
 
 ### DrawBlob
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DrawBlob(questID, draw)
@@ -51,7 +51,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### DrawNone
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DrawNone()
@@ -59,7 +59,7 @@ obj:DrawNone()
 
 ### EnableMerging
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableMerging(enable)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### EnableSmoothing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableSmoothing(enable)
@@ -87,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID = obj:GetMapID()
@@ -99,7 +99,7 @@ uiMapID = obj:GetMapID()
 
 ### SetBorderAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBorderAlpha(alpha)
@@ -113,7 +113,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBorderScalar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBorderScalar(scalar)
@@ -127,7 +127,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBorderTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBorderTexture(asset)
@@ -141,7 +141,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFillAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFillAlpha(alpha)
@@ -155,7 +155,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFillTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFillTexture(asset)
@@ -169,7 +169,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMapID(uiMapID)
@@ -183,7 +183,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMergeThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMergeThreshold(threshold)
@@ -197,7 +197,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNumSplinePoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNumSplinePoints(numSplinePoints)

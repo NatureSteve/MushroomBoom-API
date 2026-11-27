@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** CombatLog
 - **Source file(s):** `CombatLogDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddEventFilter](#c_combatlogaddeventfilter) | · | ✓ | ✓ | ✓ |
-| [ApplyFilterSettings](#c_combatlogapplyfiltersettings) | ✓ | · | · | · |
-| [AreFilteredEventsEnabled](#c_combatlogarefilteredeventsenabled) | ✓ | ✓ | ✓ | ✓ |
-| [ClearEntries](#c_combatlogclearentries) | ✓ | ✓ | ✓ | ✓ |
-| [ClearEventFilters](#c_combatlogcleareventfilters) | · | ✓ | ✓ | ✓ |
-| [DoesObjectMatchFilter](#c_combatlogdoesobjectmatchfilter) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentEntryInfo](#c_combatloggetcurrententryinfo) | · | ✓ | ✓ | ✓ |
-| [GetCurrentEventInfo](#c_combatloggetcurrenteventinfo) | · | ✓ | ✓ | ✓ |
-| [GetEntryCount](#c_combatloggetentrycount) | · | ✓ | ✓ | ✓ |
-| [GetEntryRetentionTime](#c_combatloggetentryretentiontime) | ✓ | ✓ | ✓ | ✓ |
-| [GetMessageLimit](#c_combatloggetmessagelimit) | ✓ | ✓ | ✓ | ✓ |
-| [IsCombatLogRestricted](#c_combatlogiscombatlogrestricted) | ✓ | ✓ | ✓ | ✓ |
-| [RefilterEntries](#c_combatlogrefilterentries) | ✓ | · | · | · |
-| [SeekToNewestEntry](#c_combatlogseektonewestentry) | · | ✓ | ✓ | ✓ |
-| [SeekToPreviousEntry](#c_combatlogseektopreviousentry) | · | ✓ | ✓ | ✓ |
-| [SetEntryRetentionTime](#c_combatlogsetentryretentiontime) | ✓ | ✓ | ✓ | ✓ |
-| [SetFilteredEventsEnabled](#c_combatlogsetfilteredeventsenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetMessageLimit](#c_combatlogsetmessagelimit) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldShowCurrentEntry](#c_combatlogshouldshowcurrententry) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddEventFilter](#c_combatlogaddeventfilter) | · | · | ✓ | ✓ | ✓ |
+| [ApplyFilterSettings](#c_combatlogapplyfiltersettings) | ✓ | ✓ | · | · | · |
+| [AreFilteredEventsEnabled](#c_combatlogarefilteredeventsenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearEntries](#c_combatlogclearentries) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearEventFilters](#c_combatlogcleareventfilters) | · | · | ✓ | ✓ | ✓ |
+| [DoesObjectMatchFilter](#c_combatlogdoesobjectmatchfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentEntryInfo](#c_combatloggetcurrententryinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetCurrentEventInfo](#c_combatloggetcurrenteventinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetEntryCount](#c_combatloggetentrycount) | · | · | ✓ | ✓ | ✓ |
+| [GetEntryRetentionTime](#c_combatloggetentryretentiontime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMessageLimit](#c_combatloggetmessagelimit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCombatLogRestricted](#c_combatlogiscombatlogrestricted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefilterEntries](#c_combatlogrefilterentries) | ✓ | ✓ | · | · | · |
+| [SeekToNewestEntry](#c_combatlogseektonewestentry) | · | · | ✓ | ✓ | ✓ |
+| [SeekToPreviousEntry](#c_combatlogseektopreviousentry) | · | · | ✓ | ✓ | ✓ |
+| [SetEntryRetentionTime](#c_combatlogsetentryretentiontime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFilteredEventsEnabled](#c_combatlogsetfilteredeventsenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMessageLimit](#c_combatlogsetmessagelimit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldShowCurrentEntry](#c_combatlogshouldshowcurrententry) | · | · | ✓ | ✓ | ✓ |
 
 ### C_CombatLog.AddEventFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_CombatLog.AddEventFilter()
@@ -43,7 +43,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.ApplyFilterSettings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CombatLog.ApplyFilterSettings(filterSettings)
@@ -57,7 +57,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatLog.AreFilteredEventsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_CombatLog.AreFilteredEventsEnabled()
@@ -69,7 +69,7 @@ enabled = C_CombatLog.AreFilteredEventsEnabled()
 
 ### C_CombatLog.ClearEntries
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CombatLog.ClearEntries()
@@ -77,7 +77,7 @@ C_CombatLog.ClearEntries()
 
 ### C_CombatLog.ClearEventFilters
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_CombatLog.ClearEventFilters()
@@ -87,7 +87,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.DoesObjectMatchFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 matches = C_CombatLog.DoesObjectMatchFilter(mask, flags)
@@ -106,7 +106,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatLog.GetCurrentEntryInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_CombatLog.GetCurrentEntryInfo()
@@ -116,7 +116,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.GetCurrentEventInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_CombatLog.GetCurrentEventInfo()
@@ -126,7 +126,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.GetEntryCount
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 count = C_CombatLog.GetEntryCount(ignoreFilter)
@@ -144,7 +144,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.GetEntryRetentionTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 retentionTime = C_CombatLog.GetEntryRetentionTime()
@@ -156,7 +156,7 @@ retentionTime = C_CombatLog.GetEntryRetentionTime()
 
 ### C_CombatLog.GetMessageLimit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 messageLimit = C_CombatLog.GetMessageLimit()
@@ -168,7 +168,7 @@ messageLimit = C_CombatLog.GetMessageLimit()
 
 ### C_CombatLog.IsCombatLogRestricted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 restricted = C_CombatLog.IsCombatLogRestricted()
@@ -180,7 +180,7 @@ restricted = C_CombatLog.IsCombatLogRestricted()
 
 ### C_CombatLog.RefilterEntries
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CombatLog.RefilterEntries()
@@ -188,7 +188,7 @@ C_CombatLog.RefilterEntries()
 
 ### C_CombatLog.SeekToNewestEntry
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 isValidEntry = C_CombatLog.SeekToNewestEntry(ignoreFilter)
@@ -206,7 +206,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.SeekToPreviousEntry
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 isValidEntry = C_CombatLog.SeekToPreviousEntry(ignoreFilter)
@@ -224,7 +224,7 @@ Flags: `HasRestrictions`
 
 ### C_CombatLog.SetEntryRetentionTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CombatLog.SetEntryRetentionTime(retentionTime)
@@ -238,7 +238,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatLog.SetFilteredEventsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CombatLog.SetFilteredEventsEnabled(enabled)
@@ -252,7 +252,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatLog.SetMessageLimit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CombatLog.SetMessageLimit(messageLimit)
@@ -266,7 +266,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CombatLog.ShouldShowCurrentEntry
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 shouldShow = C_CombatLog.ShouldShowCurrentEntry()
@@ -280,16 +280,16 @@ Flags: `HasRestrictions`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COMBAT_LOG_ENTRIES_CLEARED](#combat_log_entries_cleared) | ✓ | ✓ | ✓ | ✓ |
-| [COMBAT_LOG_EVENT](#combat_log_event) | ✓ | ✓ | ✓ | ✓ |
-| [COMBAT_LOG_EVENT_UNFILTERED](#combat_log_event_unfiltered) | ✓ | ✓ | ✓ | ✓ |
-| [COMBAT_LOG_MESSAGE_LIMIT_CHANGED](#combat_log_message_limit_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COMBAT_LOG_ENTRIES_CLEARED](#combat_log_entries_cleared) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMBAT_LOG_EVENT](#combat_log_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMBAT_LOG_EVENT_UNFILTERED](#combat_log_event_unfiltered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMBAT_LOG_MESSAGE_LIMIT_CHANGED](#combat_log_message_limit_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### COMBAT_LOG_ENTRIES_CLEARED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -297,7 +297,7 @@ Flags: `SynchronousEvent`
 
 ### COMBAT_LOG_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -305,7 +305,7 @@ Flags: `SynchronousEvent`, `HasRestrictions`, `CallbackEvent`
 
 ### COMBAT_LOG_EVENT_UNFILTERED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -313,7 +313,7 @@ Flags: `SynchronousEvent`, `HasRestrictions`, `CallbackEvent`
 
 ### COMBAT_LOG_MESSAGE_LIMIT_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

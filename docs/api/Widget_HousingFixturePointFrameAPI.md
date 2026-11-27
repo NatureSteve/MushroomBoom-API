@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** HousingFixturePointFrameAPI
 - **Source file(s):** `HousingFixturePointFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HasAttachedFixture](#objhasattachedfixture) | ✓ | ✓ | ✓ | ✓ |
-| [IsSelected](#objisselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsValid](#objisvalid) | ✓ | ✓ | ✓ | ✓ |
-| [Select](#objselect) | ✓ | ✓ | ✓ | ✓ |
-| [SetUpdateCallback](#objsetupdatecallback) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HasAttachedFixture](#objhasattachedfixture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSelected](#objisselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValid](#objisvalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Select](#objselect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUpdateCallback](#objsetupdatecallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HasAttachedFixture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAttachedFixture = obj:HasAttachedFixture()
@@ -31,7 +31,7 @@ hasAttachedFixture = obj:HasAttachedFixture()
 
 ### IsSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSelected = obj:IsSelected()
@@ -43,7 +43,7 @@ isSelected = obj:IsSelected()
 
 ### IsValid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = obj:IsValid()
@@ -55,7 +55,7 @@ isValid = obj:IsValid()
 
 ### Select
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Select()
@@ -63,7 +63,7 @@ obj:Select()
 
 ### SetUpdateCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUpdateCallback(cb)
@@ -79,7 +79,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### FixturePointUpdatedCallback
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function()

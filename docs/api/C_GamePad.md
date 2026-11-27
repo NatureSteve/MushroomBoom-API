@@ -5,39 +5,41 @@
 - **Blizzard system name(s):** GamePad
 - **Source file(s):** `GamePadDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddSDLMapping](#c_gamepadaddsdlmapping) | ✓ | ✓ | ✓ | ✓ |
-| [ApplyConfigs](#c_gamepadapplyconfigs) | ✓ | ✓ | ✓ | ✓ |
-| [AxisIndexToConfigName](#c_gamepadaxisindextoconfigname) | ✓ | ✓ | ✓ | ✓ |
-| [ButtonBindingToIndex](#c_gamepadbuttonbindingtoindex) | ✓ | ✓ | ✓ | ✓ |
-| [ButtonIndexToBinding](#c_gamepadbuttonindextobinding) | ✓ | ✓ | ✓ | ✓ |
-| [ButtonIndexToConfigName](#c_gamepadbuttonindextoconfigname) | ✓ | ✓ | ✓ | ✓ |
-| [ClearLedColor](#c_gamepadclearledcolor) | ✓ | ✓ | ✓ | ✓ |
-| [DeleteConfig](#c_gamepaddeleteconfig) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveDeviceID](#c_gamepadgetactivedeviceid) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllConfigIDs](#c_gamepadgetallconfigids) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllDeviceIDs](#c_gamepadgetalldeviceids) | ✓ | ✓ | ✓ | ✓ |
-| [GetCombinedDeviceID](#c_gamepadgetcombineddeviceid) | ✓ | ✓ | ✓ | ✓ |
-| [GetConfig](#c_gamepadgetconfig) | ✓ | ✓ | ✓ | ✓ |
-| [GetDeviceMappedState](#c_gamepadgetdevicemappedstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetDeviceRawState](#c_gamepadgetdevicerawstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetLedColor](#c_gamepadgetledcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetPowerLevel](#c_gamepadgetpowerlevel) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_gamepadisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetConfig](#c_gamepadsetconfig) | ✓ | ✓ | ✓ | ✓ |
-| [SetLedColor](#c_gamepadsetledcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetVibration](#c_gamepadsetvibration) | ✓ | ✓ | ✓ | ✓ |
-| [StickIndexToConfigName](#c_gamepadstickindextoconfigname) | ✓ | ✓ | ✓ | ✓ |
-| [StopVibration](#c_gamepadstopvibration) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddSDLMapping](#c_gamepadaddsdlmapping) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ApplyConfigs](#c_gamepadapplyconfigs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AxisIndexToConfigName](#c_gamepadaxisindextoconfigname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ButtonBindingToIndex](#c_gamepadbuttonbindingtoindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ButtonIndexToBinding](#c_gamepadbuttonindextobinding) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ButtonIndexToConfigName](#c_gamepadbuttonindextoconfigname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearLedColor](#c_gamepadclearledcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeleteConfig](#c_gamepaddeleteconfig) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveDeviceID](#c_gamepadgetactivedeviceid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllConfigIDs](#c_gamepadgetallconfigids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllDeviceIDs](#c_gamepadgetalldeviceids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllowHoverEventsWithFreeLook](#c_gamepadgetallowhovereventswithfreelook) | ✓ | · | · | · | · |
+| [GetCombinedDeviceID](#c_gamepadgetcombineddeviceid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetConfig](#c_gamepadgetconfig) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDeviceMappedState](#c_gamepadgetdevicemappedstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDeviceRawState](#c_gamepadgetdevicerawstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLedColor](#c_gamepadgetledcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPowerLevel](#c_gamepadgetpowerlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_gamepadisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllowHoverEventsWithFreeLook](#c_gamepadsetallowhovereventswithfreelook) | ✓ | · | · | · | · |
+| [SetConfig](#c_gamepadsetconfig) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLedColor](#c_gamepadsetledcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVibration](#c_gamepadsetvibration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StickIndexToConfigName](#c_gamepadstickindextoconfigname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopVibration](#c_gamepadstopvibration) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_GamePad.AddSDLMapping
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_GamePad.AddSDLMapping(platform, mapping)
@@ -56,7 +58,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.ApplyConfigs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.ApplyConfigs()
@@ -66,7 +68,7 @@ Flags: `HasRestrictions`
 
 ### C_GamePad.AxisIndexToConfigName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 configName = C_GamePad.AxisIndexToConfigName(axisIndex)
@@ -84,7 +86,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.ButtonBindingToIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 buttonIndex = C_GamePad.ButtonBindingToIndex(bindingName)
@@ -102,7 +104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.ButtonIndexToBinding
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bindingName = C_GamePad.ButtonIndexToBinding(buttonIndex)
@@ -120,7 +122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.ButtonIndexToConfigName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 configName = C_GamePad.ButtonIndexToConfigName(buttonIndex)
@@ -138,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.ClearLedColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.ClearLedColor()
@@ -146,7 +148,7 @@ C_GamePad.ClearLedColor()
 
 ### C_GamePad.DeleteConfig
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.DeleteConfig(configID)
@@ -160,7 +162,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.GetActiveDeviceID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 deviceID = C_GamePad.GetActiveDeviceID()
@@ -172,7 +174,7 @@ deviceID = C_GamePad.GetActiveDeviceID()
 
 ### C_GamePad.GetAllConfigIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 configIDs = C_GamePad.GetAllConfigIDs()
@@ -184,7 +186,7 @@ configIDs = C_GamePad.GetAllConfigIDs()
 
 ### C_GamePad.GetAllDeviceIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 deviceIDs = C_GamePad.GetAllDeviceIDs()
@@ -194,9 +196,21 @@ deviceIDs = C_GamePad.GetAllDeviceIDs()
 |---|---|---|
 | `deviceIDs` | `number[]` |  |
 
+### C_GamePad.GetAllowHoverEventsWithFreeLook
+
+**Versions:** Forever `[F----]`
+
+```lua
+enabled = C_GamePad.GetAllowHoverEventsWithFreeLook()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
 ### C_GamePad.GetCombinedDeviceID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 deviceID = C_GamePad.GetCombinedDeviceID()
@@ -208,7 +222,7 @@ deviceID = C_GamePad.GetCombinedDeviceID()
 
 ### C_GamePad.GetConfig
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 config = C_GamePad.GetConfig(configID)
@@ -226,7 +240,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.GetDeviceMappedState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 state = C_GamePad.GetDeviceMappedState(deviceID?)
@@ -244,7 +258,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.GetDeviceRawState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rawState = C_GamePad.GetDeviceRawState(deviceID)
@@ -262,7 +276,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.GetLedColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = C_GamePad.GetLedColor()
@@ -274,7 +288,7 @@ color = C_GamePad.GetLedColor()
 
 ### C_GamePad.GetPowerLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 powerLevel = C_GamePad.GetPowerLevel(deviceID?)
@@ -292,7 +306,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_GamePad.IsEnabled()
@@ -302,9 +316,23 @@ enabled = C_GamePad.IsEnabled()
 |---|---|---|
 | `enabled` | `bool` |  |
 
+### C_GamePad.SetAllowHoverEventsWithFreeLook
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_GamePad.SetAllowHoverEventsWithFreeLook(enable)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `enable` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_GamePad.SetConfig
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.SetConfig(config)
@@ -318,7 +346,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.SetLedColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.SetLedColor(color)
@@ -332,7 +360,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.SetVibration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.SetVibration(vibrationType, intensity)
@@ -347,7 +375,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.StickIndexToConfigName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 configName = C_GamePad.StickIndexToConfigName(stickIndex)
@@ -365,7 +393,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamePad.StopVibration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GamePad.StopVibration()
@@ -373,17 +401,18 @@ C_GamePad.StopVibration()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GAME_PAD_ACTIVE_CHANGED](#game_pad_active_changed) | ✓ | ✓ | ✓ | ✓ |
-| [GAME_PAD_CONFIGS_CHANGED](#game_pad_configs_changed) | ✓ | ✓ | ✓ | ✓ |
-| [GAME_PAD_CONNECTED](#game_pad_connected) | ✓ | ✓ | ✓ | ✓ |
-| [GAME_PAD_DISCONNECTED](#game_pad_disconnected) | ✓ | ✓ | ✓ | ✓ |
-| [GAME_PAD_POWER_CHANGED](#game_pad_power_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GAME_PAD_ACTIVE_CHANGED](#game_pad_active_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED](#game_pad_allow_hover_events_with_free_look_changed) | ✓ | · | · | · | · |
+| [GAME_PAD_CONFIGS_CHANGED](#game_pad_configs_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GAME_PAD_CONNECTED](#game_pad_connected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GAME_PAD_DISCONNECTED](#game_pad_disconnected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GAME_PAD_POWER_CHANGED](#game_pad_power_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GAME_PAD_ACTIVE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -391,9 +420,19 @@ C_GamePad.StopVibration()
 
 Flags: `SynchronousEvent`
 
+### GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
 ### GAME_PAD_CONFIGS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -401,7 +440,7 @@ Flags: `SynchronousEvent`
 
 ### GAME_PAD_CONNECTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -409,7 +448,7 @@ Flags: `SynchronousEvent`
 
 ### GAME_PAD_DISCONNECTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -417,7 +456,7 @@ Flags: `SynchronousEvent`
 
 ### GAME_PAD_POWER_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -429,7 +468,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadAxisConfig
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -444,7 +483,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadConfig
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -459,7 +498,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadConfigID
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -468,7 +507,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadMappedState
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -483,7 +522,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadRawAxisMapping
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -493,7 +532,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadRawButtonMapping
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -505,7 +544,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadRawState
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -519,7 +558,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadStick
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -529,7 +568,7 @@ Flags: `SynchronousEvent`
 
 ### GamePadStickConfig
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

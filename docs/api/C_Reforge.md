@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** Reforge
 - **Source file(s):** `ReforgeDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseReforge](#c_reforgeclosereforge) | · | ✓ | ✓ | ✓ |
-| [GetDestinationReforgeStats](#c_reforgegetdestinationreforgestats) | · | ✓ | ✓ | ✓ |
-| [GetNumReforgeOptions](#c_reforgegetnumreforgeoptions) | · | ✓ | ✓ | ✓ |
-| [GetReforgeItemInfo](#c_reforgegetreforgeiteminfo) | · | ✓ | ✓ | ✓ |
-| [GetReforgeItemStats](#c_reforgegetreforgeitemstats) | · | ✓ | ✓ | ✓ |
-| [GetReforgeOptionInfo](#c_reforgegetreforgeoptioninfo) | · | ✓ | ✓ | ✓ |
-| [GetSourceReforgeStats](#c_reforgegetsourcereforgestats) | · | ✓ | ✓ | ✓ |
-| [ReforgeItem](#c_reforgereforgeitem) | · | ✓ | ✓ | ✓ |
-| [SetReforgeFromCursorItem](#c_reforgesetreforgefromcursoritem) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseReforge](#c_reforgeclosereforge) | · | · | ✓ | ✓ | ✓ |
+| [GetDestinationReforgeStats](#c_reforgegetdestinationreforgestats) | · | · | ✓ | ✓ | ✓ |
+| [GetNumReforgeOptions](#c_reforgegetnumreforgeoptions) | · | · | ✓ | ✓ | ✓ |
+| [GetReforgeItemInfo](#c_reforgegetreforgeiteminfo) | · | · | ✓ | ✓ | ✓ |
+| [GetReforgeItemStats](#c_reforgegetreforgeitemstats) | · | · | ✓ | ✓ | ✓ |
+| [GetReforgeOptionInfo](#c_reforgegetreforgeoptioninfo) | · | · | ✓ | ✓ | ✓ |
+| [GetSourceReforgeStats](#c_reforgegetsourcereforgestats) | · | · | ✓ | ✓ | ✓ |
+| [ReforgeItem](#c_reforgereforgeitem) | · | · | ✓ | ✓ | ✓ |
+| [SetReforgeFromCursorItem](#c_reforgesetreforgefromcursoritem) | · | · | ✓ | ✓ | ✓ |
 
 ### C_Reforge.CloseReforge
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Reforge.CloseReforge()
@@ -31,7 +31,7 @@ C_Reforge.CloseReforge()
 
 ### C_Reforge.GetDestinationReforgeStats
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 dstStatsInfo = C_Reforge.GetDestinationReforgeStats(srcStat, srcStatValue)
@@ -48,7 +48,7 @@ dstStatsInfo = C_Reforge.GetDestinationReforgeStats(srcStat, srcStatValue)
 
 ### C_Reforge.GetNumReforgeOptions
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 numOptions = C_Reforge.GetNumReforgeOptions()
@@ -60,7 +60,7 @@ numOptions = C_Reforge.GetNumReforgeOptions()
 
 ### C_Reforge.GetReforgeItemInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 index, itemID, itemName, itemQualityID, soulbound, reforgeCost = C_Reforge.GetReforgeItemInfo()
@@ -79,7 +79,7 @@ Flags: `MayReturnNothing`
 
 ### C_Reforge.GetReforgeItemStats
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 reforgeStats = C_Reforge.GetReforgeItemStats()
@@ -93,7 +93,7 @@ Flags: `MayReturnNothing`
 
 ### C_Reforge.GetReforgeOptionInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 srcStatName, srcStat, srcStatReduction, dstStatName, dstStat, dstStatAddition = C_Reforge.GetReforgeOptionInfo(index)
@@ -114,7 +114,7 @@ srcStatName, srcStat, srcStatReduction, dstStatName, dstStat, dstStatAddition = 
 
 ### C_Reforge.GetSourceReforgeStats
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 srcStatsInfo = C_Reforge.GetSourceReforgeStats()
@@ -128,7 +128,7 @@ Flags: `MayReturnNothing`
 
 ### C_Reforge.ReforgeItem
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Reforge.ReforgeItem(index)
@@ -140,7 +140,7 @@ C_Reforge.ReforgeItem(index)
 
 ### C_Reforge.SetReforgeFromCursorItem
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Reforge.SetReforgeFromCursorItem()
@@ -150,16 +150,16 @@ Flags: `MayReturnNothing`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FORGE_MASTER_CLOSED](#forge_master_closed) | · | ✓ | ✓ | ✓ |
-| [FORGE_MASTER_ITEM_CHANGED](#forge_master_item_changed) | · | ✓ | ✓ | ✓ |
-| [FORGE_MASTER_OPENED](#forge_master_opened) | · | ✓ | ✓ | ✓ |
-| [FORGE_MASTER_SET_ITEM](#forge_master_set_item) | · | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FORGE_MASTER_CLOSED](#forge_master_closed) | · | · | ✓ | ✓ | ✓ |
+| [FORGE_MASTER_ITEM_CHANGED](#forge_master_item_changed) | · | · | ✓ | ✓ | ✓ |
+| [FORGE_MASTER_OPENED](#forge_master_opened) | · | · | ✓ | ✓ | ✓ |
+| [FORGE_MASTER_SET_ITEM](#forge_master_set_item) | · | · | ✓ | ✓ | ✓ |
 
 ### FORGE_MASTER_CLOSED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -167,7 +167,7 @@ Flags: `SynchronousEvent`
 
 ### FORGE_MASTER_ITEM_CHANGED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -177,7 +177,7 @@ Flags: `SynchronousEvent`
 
 ### FORGE_MASTER_OPENED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -185,7 +185,7 @@ Flags: `SynchronousEvent`
 
 ### FORGE_MASTER_SET_ITEM
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -197,7 +197,7 @@ Flags: `SynchronousEvent`
 
 ### dstReforgeStats
 
-*Structure* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -208,7 +208,7 @@ Flags: `SynchronousEvent`
 
 ### reforgeStatsInfo
 
-*Structure* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -218,7 +218,7 @@ Flags: `SynchronousEvent`
 
 ### srcReforgeStats
 
-*Structure* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|

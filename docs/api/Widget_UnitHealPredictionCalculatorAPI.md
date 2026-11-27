@@ -5,51 +5,51 @@
 - **Blizzard system name(s):** UnitHealPredictionCalculatorAPI
 - **Source file(s):** `UnitHealPredictionCalculatorAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EvaluateCurrentHealthPercent](#objevaluatecurrenthealthpercent) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateMissingHealthPercent](#objevaluatemissinghealthpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentHealth](#objgetcurrenthealth) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentHealthPercent](#objgetcurrenthealthpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetDamageAbsorbClampMode](#objgetdamageabsorbclampmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetDamageAbsorbs](#objgetdamageabsorbs) | ✓ | ✓ | ✓ | ✓ |
-| [GetHealAbsorbClampMode](#objgethealabsorbclampmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetHealAbsorbMode](#objgethealabsorbmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetHealAbsorbs](#objgethealabsorbs) | ✓ | ✓ | ✓ | ✓ |
-| [GetIncomingHealClampMode](#objgetincominghealclampmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetIncomingHealOverflowPercent](#objgetincominghealoverflowpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetIncomingHeals](#objgetincomingheals) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaximumDamageAbsorbs](#objgetmaximumdamageabsorbs) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaximumHealAbsorbs](#objgetmaximumhealabsorbs) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaximumHealth](#objgetmaximumhealth) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaximumHealthMode](#objgetmaximumhealthmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaximumIncomingHeals](#objgetmaximumincomingheals) | ✓ | ✓ | ✓ | ✓ |
-| [GetMissingHealth](#objgetmissinghealth) | ✓ | ✓ | ✓ | ✓ |
-| [GetMissingHealthPercent](#objgetmissinghealthpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetPredictedValues](#objgetpredictedvalues) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalDamageAbsorbs](#objgettotaldamageabsorbs) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalHealAbsorbs](#objgettotalhealabsorbs) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalIncomingHeals](#objgettotalincomingheals) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotalIncomingHealsFromHealer](#objgettotalincominghealsfromhealer) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [Reset](#objreset) | ✓ | ✓ | ✓ | ✓ |
-| [ResetPredictedValues](#objresetpredictedvalues) | ✓ | ✓ | ✓ | ✓ |
-| [SetDamageAbsorbClampMode](#objsetdamageabsorbclampmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetHealAbsorbClampMode](#objsethealabsorbclampmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetHealAbsorbMode](#objsethealabsorbmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetIncomingHealClampMode](#objsetincominghealclampmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetIncomingHealOverflowPercent](#objsetincominghealoverflowpercent) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaximumHealthMode](#objsetmaximumhealthmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetPredictedValues](#objsetpredictedvalues) | ✓ | ✓ | ✓ | ✓ |
-| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EvaluateCurrentHealthPercent](#objevaluatecurrenthealthpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateMissingHealthPercent](#objevaluatemissinghealthpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentHealth](#objgetcurrenthealth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentHealthPercent](#objgetcurrenthealthpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDamageAbsorbClampMode](#objgetdamageabsorbclampmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDamageAbsorbs](#objgetdamageabsorbs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHealAbsorbClampMode](#objgethealabsorbclampmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHealAbsorbMode](#objgethealabsorbmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHealAbsorbs](#objgethealabsorbs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIncomingHealClampMode](#objgetincominghealclampmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIncomingHealOverflowPercent](#objgetincominghealoverflowpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIncomingHeals](#objgetincomingheals) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaximumDamageAbsorbs](#objgetmaximumdamageabsorbs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaximumHealAbsorbs](#objgetmaximumhealabsorbs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaximumHealth](#objgetmaximumhealth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaximumHealthMode](#objgetmaximumhealthmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaximumIncomingHeals](#objgetmaximumincomingheals) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMissingHealth](#objgetmissinghealth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMissingHealthPercent](#objgetmissinghealthpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPredictedValues](#objgetpredictedvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalDamageAbsorbs](#objgettotaldamageabsorbs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalHealAbsorbs](#objgettotalhealabsorbs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalIncomingHeals](#objgettotalincomingheals) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotalIncomingHealsFromHealer](#objgettotalincominghealsfromhealer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Reset](#objreset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetPredictedValues](#objresetpredictedvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDamageAbsorbClampMode](#objsetdamageabsorbclampmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHealAbsorbClampMode](#objsethealabsorbclampmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHealAbsorbMode](#objsethealabsorbmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIncomingHealClampMode](#objsetincominghealclampmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIncomingHealOverflowPercent](#objsetincominghealoverflowpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaximumHealthMode](#objsetmaximumhealthmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPredictedValues](#objsetpredictedvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### EvaluateCurrentHealthPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateCurrentHealthPercent(curve)
@@ -69,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### EvaluateMissingHealthPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:EvaluateMissingHealthPercent(curve)
@@ -89,7 +89,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetCurrentHealth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currentHealth = obj:GetCurrentHealth()
@@ -103,7 +103,7 @@ currentHealth = obj:GetCurrentHealth()
 
 ### GetCurrentHealthPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currentHealthPercent = obj:GetCurrentHealthPercent()
@@ -117,7 +117,7 @@ currentHealthPercent = obj:GetCurrentHealthPercent()
 
 ### GetDamageAbsorbClampMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 damageAbsorbClampMode = obj:GetDamageAbsorbClampMode()
@@ -133,7 +133,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetDamageAbsorbs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount, clamped = obj:GetDamageAbsorbs()
@@ -148,7 +148,7 @@ amount, clamped = obj:GetDamageAbsorbs()
 
 ### GetHealAbsorbClampMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 healAbsorbClampMode = obj:GetHealAbsorbClampMode()
@@ -164,7 +164,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetHealAbsorbMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 healAbsorbMode = obj:GetHealAbsorbMode()
@@ -180,7 +180,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetHealAbsorbs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount, clamped = obj:GetHealAbsorbs()
@@ -195,7 +195,7 @@ amount, clamped = obj:GetHealAbsorbs()
 
 ### GetIncomingHealClampMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 incomingHealClampMode = obj:GetIncomingHealClampMode()
@@ -211,7 +211,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetIncomingHealOverflowPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 incomingHealOverflowPercent = obj:GetIncomingHealOverflowPercent()
@@ -227,7 +227,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetIncomingHeals
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount, amountFromHealer, amountFromOthers, clamped = obj:GetIncomingHeals()
@@ -244,7 +244,7 @@ amount, amountFromHealer, amountFromOthers, clamped = obj:GetIncomingHeals()
 
 ### GetMaximumDamageAbsorbs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maximumDamageAbsorbs = obj:GetMaximumDamageAbsorbs()
@@ -258,7 +258,7 @@ maximumDamageAbsorbs = obj:GetMaximumDamageAbsorbs()
 
 ### GetMaximumHealAbsorbs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maximumHealAbsorbs = obj:GetMaximumHealAbsorbs()
@@ -272,7 +272,7 @@ maximumHealAbsorbs = obj:GetMaximumHealAbsorbs()
 
 ### GetMaximumHealth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maximumHealth = obj:GetMaximumHealth()
@@ -286,7 +286,7 @@ maximumHealth = obj:GetMaximumHealth()
 
 ### GetMaximumHealthMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maximumHealthMode = obj:GetMaximumHealthMode()
@@ -302,7 +302,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetMaximumIncomingHeals
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maximumIncomingHeals = obj:GetMaximumIncomingHeals()
@@ -316,7 +316,7 @@ maximumIncomingHeals = obj:GetMaximumIncomingHeals()
 
 ### GetMissingHealth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 missingHealth = obj:GetMissingHealth()
@@ -330,7 +330,7 @@ missingHealth = obj:GetMissingHealth()
 
 ### GetMissingHealthPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 missingHealthPercent = obj:GetMissingHealthPercent()
@@ -344,7 +344,7 @@ missingHealthPercent = obj:GetMissingHealthPercent()
 
 ### GetPredictedValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 predictedValues = obj:GetPredictedValues()
@@ -358,7 +358,7 @@ predictedValues = obj:GetPredictedValues()
 
 ### GetTotalDamageAbsorbs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalDamageAbsorbs = obj:GetTotalDamageAbsorbs()
@@ -372,7 +372,7 @@ totalDamageAbsorbs = obj:GetTotalDamageAbsorbs()
 
 ### GetTotalHealAbsorbs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalHealAbsorbs = obj:GetTotalHealAbsorbs()
@@ -386,7 +386,7 @@ totalHealAbsorbs = obj:GetTotalHealAbsorbs()
 
 ### GetTotalIncomingHeals
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalIncomingHeals = obj:GetTotalIncomingHeals()
@@ -400,7 +400,7 @@ totalIncomingHeals = obj:GetTotalIncomingHeals()
 
 ### GetTotalIncomingHealsFromHealer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalIncomingHealsFromHealer = obj:GetTotalIncomingHealsFromHealer()
@@ -414,7 +414,7 @@ totalIncomingHealsFromHealer = obj:GetTotalIncomingHealsFromHealer()
 
 ### HasSecretValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretValues = obj:HasSecretValues()
@@ -430,7 +430,7 @@ Flags: `ReturnsNeverSecret`
 
 ### Reset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Reset()
@@ -440,7 +440,7 @@ obj:Reset()
 
 ### ResetPredictedValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetPredictedValues()
@@ -450,7 +450,7 @@ obj:ResetPredictedValues()
 
 ### SetDamageAbsorbClampMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDamageAbsorbClampMode(damageAbsorbClampMode)
@@ -466,7 +466,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetHealAbsorbClampMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHealAbsorbClampMode(healAbsorbClampMode)
@@ -482,7 +482,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetHealAbsorbMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHealAbsorbMode(healAbsorbMode)
@@ -498,7 +498,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetIncomingHealClampMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIncomingHealClampMode(incomingHealClampMode)
@@ -514,7 +514,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetIncomingHealOverflowPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIncomingHealOverflowPercent(incomingHealOverflowPercent)
@@ -530,7 +530,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetMaximumHealthMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaximumHealthMode(maximumHealthMode)
@@ -546,7 +546,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetPredictedValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPredictedValues(predictedValues)
@@ -562,7 +562,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetToDefaults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToDefaults()

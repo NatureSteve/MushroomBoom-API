@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** AreaPoiInfo
 - **Source file(s):** `AreaPoiInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAreaPOIForMap](#c_areapoiinfogetareapoiformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetAreaPOIInfo](#c_areapoiinfogetareapoiinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetAreaPOISecondsLeft](#c_areapoiinfogetareapoisecondsleft) | ✓ | · | · | · |
-| [GetAreaPOITimeLeft](#c_areapoiinfogetareapoitimeleft) | · | ✓ | ✓ | ✓ |
-| [GetDelvesForMap](#c_areapoiinfogetdelvesformap) | ✓ | · | · | · |
-| [GetDragonridingRacesForMap](#c_areapoiinfogetdragonridingracesformap) | ✓ | · | · | · |
-| [GetEventsForMap](#c_areapoiinfogeteventsformap) | ✓ | · | · | · |
-| [GetQuestHubsForMap](#c_areapoiinfogetquesthubsformap) | ✓ | · | · | · |
-| [IsAreaPOITimed](#c_areapoiinfoisareapoitimed) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAreaPOIForMap](#c_areapoiinfogetareapoiformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAreaPOIInfo](#c_areapoiinfogetareapoiinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAreaPOISecondsLeft](#c_areapoiinfogetareapoisecondsleft) | ✓ | ✓ | · | · | · |
+| [GetAreaPOITimeLeft](#c_areapoiinfogetareapoitimeleft) | · | · | ✓ | ✓ | ✓ |
+| [GetDelvesForMap](#c_areapoiinfogetdelvesformap) | ✓ | ✓ | · | · | · |
+| [GetDragonridingRacesForMap](#c_areapoiinfogetdragonridingracesformap) | ✓ | ✓ | · | · | · |
+| [GetEventsForMap](#c_areapoiinfogeteventsformap) | ✓ | ✓ | · | · | · |
+| [GetQuestHubsForMap](#c_areapoiinfogetquesthubsformap) | ✓ | ✓ | · | · | · |
+| [IsAreaPOITimed](#c_areapoiinfoisareapoitimed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AreaPoiInfo.GetAreaPOIForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 areaPoiIDs = C_AreaPoiInfo.GetAreaPOIForMap(uiMapID)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.GetAreaPOIInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 poiInfo = C_AreaPoiInfo.GetAreaPOIInfo(uiMapID?, areaPoiID)
@@ -60,7 +60,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.GetAreaPOISecondsLeft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 secondsLeft = C_AreaPoiInfo.GetAreaPOISecondsLeft(areaPoiID)
@@ -80,7 +80,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.GetAreaPOITimeLeft
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 minutesLeft = C_AreaPoiInfo.GetAreaPOITimeLeft(areaPoiID)
@@ -100,7 +100,7 @@ Flags: `MayReturnNothing`
 
 ### C_AreaPoiInfo.GetDelvesForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areaPoiIDs = C_AreaPoiInfo.GetDelvesForMap(uiMapID)
@@ -120,7 +120,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.GetDragonridingRacesForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areaPoiIDs = C_AreaPoiInfo.GetDragonridingRacesForMap(uiMapID)
@@ -140,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.GetEventsForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areaPoiIDs = C_AreaPoiInfo.GetEventsForMap(uiMapID)
@@ -160,7 +160,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.GetQuestHubsForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areaPoiIDs = C_AreaPoiInfo.GetQuestHubsForMap(uiMapID)
@@ -180,9 +180,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AreaPoiInfo.IsAreaPOITimed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 isTimed, hideTimerInTooltip = C_AreaPoiInfo.IsAreaPOITimed(areaPoiID)
@@ -219,13 +219,13 @@ isTimed = C_AreaPoiInfo.IsAreaPOITimed(areaPoiID)
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AREA_POIS_UPDATED](#area_pois_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AREA_POIS_UPDATED](#area_pois_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AREA_POIS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -235,9 +235,9 @@ Flags: `UniqueEvent`
 
 ### AreaPOIInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

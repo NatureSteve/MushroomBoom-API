@@ -1,60 +1,60 @@
 # C_DelvesUI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_DelvesUI` (functions are called as `C_DelvesUI.Name(...)`)
 - **Blizzard system name(s):** DelvesUI
 - **Source file(s):** `DelvesUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveDelveTier](#c_delvesuigetactivedelvetier) | ✓ | · | · | · |
-| [GetCompanionInfoForActivePlayer](#c_delvesuigetcompanioninfoforactiveplayer) | ✓ | · | · | · |
-| [GetCreatureDisplayInfoForCompanion](#c_delvesuigetcreaturedisplayinfoforcompanion) | ✓ | · | · | · |
-| [GetCurioLink](#c_delvesuigetcuriolink) | ✓ | · | · | · |
-| [GetCurioNodeForCompanion](#c_delvesuigetcurionodeforcompanion) | ✓ | · | · | · |
-| [GetCurioRarityByTraitCondAccountElementID](#c_delvesuigetcurioraritybytraitcondaccountelementid) | ✓ | · | · | · |
-| [GetCurrentDelvesSeasonNumber](#c_delvesuigetcurrentdelvesseasonnumber) | ✓ | · | · | · |
-| [GetDelveEntranceBackgroundWidgetSetID](#c_delvesuigetdelveentrancebackgroundwidgetsetid) | ✓ | · | · | · |
-| [GetDelveEntranceDescriptionString](#c_delvesuigetdelveentrancedescriptionstring) | ✓ | · | · | · |
-| [GetDelveEntranceHeaderString](#c_delvesuigetdelveentranceheaderstring) | ✓ | · | · | · |
-| [GetDelveEntranceMapID](#c_delvesuigetdelveentrancemapid) | ✓ | · | · | · |
-| [GetDelveEntranceTiers](#c_delvesuigetdelveentrancetiers) | ✓ | · | · | · |
-| [GetDelveEntranceTitleString](#c_delvesuigetdelveentrancetitlestring) | ✓ | · | · | · |
-| [GetDelvesAffixSpellsForSeason](#c_delvesuigetdelvesaffixspellsforseason) | ✓ | · | · | · |
-| [GetDelvesFactionForSeason](#c_delvesuigetdelvesfactionforseason) | ✓ | · | · | · |
-| [GetDelvesMinRequiredLevel](#c_delvesuigetdelvesminrequiredlevel) | ✓ | · | · | · |
-| [GetFactionForCompanion](#c_delvesuigetfactionforcompanion) | ✓ | · | · | · |
-| [GetFlavorNodeForCompanion](#c_delvesuigetflavornodeforcompanion) | ✓ | · | · | · |
-| [GetFlavorNodeNameForCompanion](#c_delvesuigetflavornodenameforcompanion) | ✓ | · | · | · |
-| [GetLockedTextForCompanion](#c_delvesuigetlockedtextforcompanion) | ✓ | · | · | · |
-| [GetModelSceneForCompanion](#c_delvesuigetmodelsceneforcompanion) | ✓ | · | · | · |
-| [GetPlayerCompanionPDEID](#c_delvesuigetplayercompanionpdeid) | ✓ | · | · | · |
-| [GetRoleNodeForCompanion](#c_delvesuigetrolenodeforcompanion) | ✓ | · | · | · |
-| [GetRoleSubtreeForCompanion](#c_delvesuigetrolesubtreeforcompanion) | ✓ | · | · | · |
-| [GetTieredEntranceOptionalAffixTraitTreeID](#c_delvesuigettieredentranceoptionalaffixtraittreeid) | ✓ | · | · | · |
-| [GetTieredEntrancePDEID](#c_delvesuigettieredentrancepdeid) | ✓ | · | · | · |
-| [GetTieredEntranceType](#c_delvesuigettieredentrancetype) | ✓ | · | · | · |
-| [GetTraitTreeForCompanion](#c_delvesuigettraittreeforcompanion) | ✓ | · | · | · |
-| [GetUnseenCuriosBySlotType](#c_delvesuigetunseencuriosbyslottype) | ✓ | · | · | · |
-| [GetWorldTierDifficultyForActivePlayer](#c_delvesuigetworldtierdifficultyforactiveplayer) | ✓ | · | · | · |
-| [HasActiveDelve](#c_delvesuihasactivedelve) | ✓ | · | · | · |
-| [HasActiveLFGLair](#c_delvesuihasactivelfglair) | ✓ | · | · | · |
-| [HasActiveLair](#c_delvesuihasactivelair) | ✓ | · | · | · |
-| [IsDelveEntranceTierEnabled](#c_delvesuiisdelveentrancetierenabled) | ✓ | · | · | · |
-| [IsEligibleForActiveDelveRewards](#c_delvesuiiseligibleforactivedelverewards) | ✓ | · | · | · |
-| [IsInLair](#c_delvesuiisinlair) | ✓ | · | · | · |
-| [IsTraitTreeForCompanion](#c_delvesuiistraittreeforcompanion) | ✓ | · | · | · |
-| [RequestPartyEligibilityForDelveTiers](#c_delvesuirequestpartyeligibilityfordelvetiers) | ✓ | · | · | · |
-| [SaveSeenCuriosBySlotType](#c_delvesuisaveseencuriosbyslottype) | ✓ | · | · | · |
-| [SelectDelveEntranceTier](#c_delvesuiselectdelveentrancetier) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveDelveTier](#c_delvesuigetactivedelvetier) | ✓ | ✓ | · | · | · |
+| [GetCompanionInfoForActivePlayer](#c_delvesuigetcompanioninfoforactiveplayer) | ✓ | ✓ | · | · | · |
+| [GetCreatureDisplayInfoForCompanion](#c_delvesuigetcreaturedisplayinfoforcompanion) | ✓ | ✓ | · | · | · |
+| [GetCurioLink](#c_delvesuigetcuriolink) | ✓ | ✓ | · | · | · |
+| [GetCurioNodeForCompanion](#c_delvesuigetcurionodeforcompanion) | ✓ | ✓ | · | · | · |
+| [GetCurioRarityByTraitCondAccountElementID](#c_delvesuigetcurioraritybytraitcondaccountelementid) | ✓ | ✓ | · | · | · |
+| [GetCurrentDelvesSeasonNumber](#c_delvesuigetcurrentdelvesseasonnumber) | ✓ | ✓ | · | · | · |
+| [GetDelveEntranceBackgroundWidgetSetID](#c_delvesuigetdelveentrancebackgroundwidgetsetid) | ✓ | ✓ | · | · | · |
+| [GetDelveEntranceDescriptionString](#c_delvesuigetdelveentrancedescriptionstring) | ✓ | ✓ | · | · | · |
+| [GetDelveEntranceHeaderString](#c_delvesuigetdelveentranceheaderstring) | ✓ | ✓ | · | · | · |
+| [GetDelveEntranceMapID](#c_delvesuigetdelveentrancemapid) | ✓ | ✓ | · | · | · |
+| [GetDelveEntranceTiers](#c_delvesuigetdelveentrancetiers) | ✓ | ✓ | · | · | · |
+| [GetDelveEntranceTitleString](#c_delvesuigetdelveentrancetitlestring) | ✓ | ✓ | · | · | · |
+| [GetDelvesAffixSpellsForSeason](#c_delvesuigetdelvesaffixspellsforseason) | ✓ | ✓ | · | · | · |
+| [GetDelvesFactionForSeason](#c_delvesuigetdelvesfactionforseason) | ✓ | ✓ | · | · | · |
+| [GetDelvesMinRequiredLevel](#c_delvesuigetdelvesminrequiredlevel) | ✓ | ✓ | · | · | · |
+| [GetFactionForCompanion](#c_delvesuigetfactionforcompanion) | ✓ | ✓ | · | · | · |
+| [GetFlavorNodeForCompanion](#c_delvesuigetflavornodeforcompanion) | ✓ | ✓ | · | · | · |
+| [GetFlavorNodeNameForCompanion](#c_delvesuigetflavornodenameforcompanion) | ✓ | ✓ | · | · | · |
+| [GetLockedTextForCompanion](#c_delvesuigetlockedtextforcompanion) | ✓ | ✓ | · | · | · |
+| [GetModelSceneForCompanion](#c_delvesuigetmodelsceneforcompanion) | ✓ | ✓ | · | · | · |
+| [GetPlayerCompanionPDEID](#c_delvesuigetplayercompanionpdeid) | ✓ | ✓ | · | · | · |
+| [GetRoleNodeForCompanion](#c_delvesuigetrolenodeforcompanion) | ✓ | ✓ | · | · | · |
+| [GetRoleSubtreeForCompanion](#c_delvesuigetrolesubtreeforcompanion) | ✓ | ✓ | · | · | · |
+| [GetTieredEntranceOptionalAffixTraitTreeID](#c_delvesuigettieredentranceoptionalaffixtraittreeid) | ✓ | ✓ | · | · | · |
+| [GetTieredEntrancePDEID](#c_delvesuigettieredentrancepdeid) | ✓ | ✓ | · | · | · |
+| [GetTieredEntranceType](#c_delvesuigettieredentrancetype) | ✓ | ✓ | · | · | · |
+| [GetTraitTreeForCompanion](#c_delvesuigettraittreeforcompanion) | ✓ | ✓ | · | · | · |
+| [GetUnseenCuriosBySlotType](#c_delvesuigetunseencuriosbyslottype) | ✓ | ✓ | · | · | · |
+| [GetWorldTierDifficultyForActivePlayer](#c_delvesuigetworldtierdifficultyforactiveplayer) | ✓ | ✓ | · | · | · |
+| [HasActiveDelve](#c_delvesuihasactivedelve) | ✓ | ✓ | · | · | · |
+| [HasActiveLFGLair](#c_delvesuihasactivelfglair) | ✓ | ✓ | · | · | · |
+| [HasActiveLair](#c_delvesuihasactivelair) | ✓ | ✓ | · | · | · |
+| [IsDelveEntranceTierEnabled](#c_delvesuiisdelveentrancetierenabled) | ✓ | ✓ | · | · | · |
+| [IsEligibleForActiveDelveRewards](#c_delvesuiiseligibleforactivedelverewards) | ✓ | ✓ | · | · | · |
+| [IsInLair](#c_delvesuiisinlair) | ✓ | ✓ | · | · | · |
+| [IsTraitTreeForCompanion](#c_delvesuiistraittreeforcompanion) | ✓ | ✓ | · | · | · |
+| [RequestPartyEligibilityForDelveTiers](#c_delvesuirequestpartyeligibilityfordelvetiers) | ✓ | ✓ | · | · | · |
+| [SaveSeenCuriosBySlotType](#c_delvesuisaveseencuriosbyslottype) | ✓ | ✓ | · | · | · |
+| [SelectDelveEntranceTier](#c_delvesuiselectdelveentrancetier) | ✓ | ✓ | · | · | · |
 
 ### C_DelvesUI.GetActiveDelveTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tierInfo = C_DelvesUI.GetActiveDelveTier()
@@ -68,7 +68,7 @@ tierInfo = C_DelvesUI.GetActiveDelveTier()
 
 ### C_DelvesUI.GetCompanionInfoForActivePlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 playerCompanionInfoID = C_DelvesUI.GetCompanionInfoForActivePlayer()
@@ -80,7 +80,7 @@ playerCompanionInfoID = C_DelvesUI.GetCompanionInfoForActivePlayer()
 
 ### C_DelvesUI.GetCreatureDisplayInfoForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 creatureDisplayInfoID = C_DelvesUI.GetCreatureDisplayInfoForCompanion(companionID?)
@@ -98,7 +98,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetCurioLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 curioLink = C_DelvesUI.GetCurioLink(spellID, rarity)
@@ -119,7 +119,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_DelvesUI.GetCurioNodeForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_DelvesUI.GetCurioNodeForCompanion(curioType, companionID?)
@@ -138,7 +138,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetCurioRarityByTraitCondAccountElementID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rarity = C_DelvesUI.GetCurioRarityByTraitCondAccountElementID(traitCondAccountElementID)
@@ -156,7 +156,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetCurrentDelvesSeasonNumber
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 seasonNumber = C_DelvesUI.GetCurrentDelvesSeasonNumber()
@@ -168,7 +168,7 @@ seasonNumber = C_DelvesUI.GetCurrentDelvesSeasonNumber()
 
 ### C_DelvesUI.GetDelveEntranceBackgroundWidgetSetID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 backgroundWidgetSetID = C_DelvesUI.GetDelveEntranceBackgroundWidgetSetID()
@@ -180,7 +180,7 @@ backgroundWidgetSetID = C_DelvesUI.GetDelveEntranceBackgroundWidgetSetID()
 
 ### C_DelvesUI.GetDelveEntranceDescriptionString
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_DelvesUI.GetDelveEntranceDescriptionString()
@@ -192,7 +192,7 @@ description = C_DelvesUI.GetDelveEntranceDescriptionString()
 
 ### C_DelvesUI.GetDelveEntranceHeaderString
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 header = C_DelvesUI.GetDelveEntranceHeaderString()
@@ -204,7 +204,7 @@ header = C_DelvesUI.GetDelveEntranceHeaderString()
 
 ### C_DelvesUI.GetDelveEntranceMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 mapID = C_DelvesUI.GetDelveEntranceMapID()
@@ -216,7 +216,7 @@ mapID = C_DelvesUI.GetDelveEntranceMapID()
 
 ### C_DelvesUI.GetDelveEntranceTiers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 levelInfo = C_DelvesUI.GetDelveEntranceTiers()
@@ -228,7 +228,7 @@ levelInfo = C_DelvesUI.GetDelveEntranceTiers()
 
 ### C_DelvesUI.GetDelveEntranceTitleString
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 title = C_DelvesUI.GetDelveEntranceTitleString()
@@ -240,7 +240,7 @@ title = C_DelvesUI.GetDelveEntranceTitleString()
 
 ### C_DelvesUI.GetDelvesAffixSpellsForSeason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 affixSpellIDs = C_DelvesUI.GetDelvesAffixSpellsForSeason()
@@ -252,7 +252,7 @@ affixSpellIDs = C_DelvesUI.GetDelvesAffixSpellsForSeason()
 
 ### C_DelvesUI.GetDelvesFactionForSeason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 factionID = C_DelvesUI.GetDelvesFactionForSeason()
@@ -264,7 +264,7 @@ factionID = C_DelvesUI.GetDelvesFactionForSeason()
 
 ### C_DelvesUI.GetDelvesMinRequiredLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 minRequiredLevel = C_DelvesUI.GetDelvesMinRequiredLevel()
@@ -278,7 +278,7 @@ minRequiredLevel = C_DelvesUI.GetDelvesMinRequiredLevel()
 
 ### C_DelvesUI.GetFactionForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 factionID = C_DelvesUI.GetFactionForCompanion(companionID?)
@@ -296,7 +296,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetFlavorNodeForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_DelvesUI.GetFlavorNodeForCompanion(companionID?)
@@ -314,7 +314,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetFlavorNodeNameForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_DelvesUI.GetFlavorNodeNameForCompanion(companionID?)
@@ -332,7 +332,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetLockedTextForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 text = C_DelvesUI.GetLockedTextForCompanion(companionID?)
@@ -350,7 +350,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetModelSceneForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 modelSceneID = C_DelvesUI.GetModelSceneForCompanion(companionID?)
@@ -368,7 +368,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetPlayerCompanionPDEID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pdeID = C_DelvesUI.GetPlayerCompanionPDEID(companionID?)
@@ -386,7 +386,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetRoleNodeForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_DelvesUI.GetRoleNodeForCompanion(companionID?)
@@ -404,7 +404,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetRoleSubtreeForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 subTreeID = C_DelvesUI.GetRoleSubtreeForCompanion(roleType, companionID?)
@@ -423,7 +423,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetTieredEntranceOptionalAffixTraitTreeID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 treeID = C_DelvesUI.GetTieredEntranceOptionalAffixTraitTreeID()
@@ -435,7 +435,7 @@ treeID = C_DelvesUI.GetTieredEntranceOptionalAffixTraitTreeID()
 
 ### C_DelvesUI.GetTieredEntrancePDEID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pdeID = C_DelvesUI.GetTieredEntrancePDEID()
@@ -447,7 +447,7 @@ pdeID = C_DelvesUI.GetTieredEntrancePDEID()
 
 ### C_DelvesUI.GetTieredEntranceType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 entranceType = C_DelvesUI.GetTieredEntranceType()
@@ -459,7 +459,7 @@ entranceType = C_DelvesUI.GetTieredEntranceType()
 
 ### C_DelvesUI.GetTraitTreeForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 treeID = C_DelvesUI.GetTraitTreeForCompanion(companionID?)
@@ -477,7 +477,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetUnseenCuriosBySlotType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 unseenCurioNodeIDs = C_DelvesUI.GetUnseenCuriosBySlotType(slotType, ownedCurioNodeIDs)
@@ -496,7 +496,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.GetWorldTierDifficultyForActivePlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 difficulty = C_DelvesUI.GetWorldTierDifficultyForActivePlayer()
@@ -508,7 +508,7 @@ difficulty = C_DelvesUI.GetWorldTierDifficultyForActivePlayer()
 
 ### C_DelvesUI.HasActiveDelve
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_DelvesUI.HasActiveDelve()
@@ -520,7 +520,7 @@ result = C_DelvesUI.HasActiveDelve()
 
 ### C_DelvesUI.HasActiveLFGLair
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_DelvesUI.HasActiveLFGLair()
@@ -532,7 +532,7 @@ result = C_DelvesUI.HasActiveLFGLair()
 
 ### C_DelvesUI.HasActiveLair
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_DelvesUI.HasActiveLair()
@@ -544,7 +544,7 @@ result = C_DelvesUI.HasActiveLair()
 
 ### C_DelvesUI.IsDelveEntranceTierEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEnabled, failureReason = C_DelvesUI.IsDelveEntranceTierEnabled(tier)
@@ -563,7 +563,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.IsEligibleForActiveDelveRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_DelvesUI.IsEligibleForActiveDelveRewards(unit)
@@ -581,7 +581,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.IsInLair
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_DelvesUI.IsInLair()
@@ -593,7 +593,7 @@ result = C_DelvesUI.IsInLair()
 
 ### C_DelvesUI.IsTraitTreeForCompanion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isForCompanion = C_DelvesUI.IsTraitTreeForCompanion(traitTreeID)
@@ -611,7 +611,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.RequestPartyEligibilityForDelveTiers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_DelvesUI.RequestPartyEligibilityForDelveTiers(mapID)
@@ -627,7 +627,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.SaveSeenCuriosBySlotType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_DelvesUI.SaveSeenCuriosBySlotType(slotType, ownedCurioNodeIDs)
@@ -642,7 +642,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DelvesUI.SelectDelveEntranceTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_DelvesUI.SelectDelveEntranceTier(tier)
@@ -656,18 +656,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACTIVE_DELVE_DATA_UPDATE](#active_delve_data_update) | ✓ | · | · | · |
-| [DELVES_ACCOUNT_DATA_ELEMENT_CHANGED](#delves_account_data_element_changed) | ✓ | · | · | · |
-| [DELVE_ASSIST_ACTION](#delve_assist_action) | ✓ | · | · | · |
-| [PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED](#party_eligibility_for_delve_tiers_changed) | ✓ | · | · | · |
-| [SHOW_DELVES_COMPANION_CONFIGURATION_UI](#show_delves_companion_configuration_ui) | ✓ | · | · | · |
-| [WALK_IN_DATA_UPDATE](#walk_in_data_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACTIVE_DELVE_DATA_UPDATE](#active_delve_data_update) | ✓ | ✓ | · | · | · |
+| [DELVES_ACCOUNT_DATA_ELEMENT_CHANGED](#delves_account_data_element_changed) | ✓ | ✓ | · | · | · |
+| [DELVE_ASSIST_ACTION](#delve_assist_action) | ✓ | ✓ | · | · | · |
+| [PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED](#party_eligibility_for_delve_tiers_changed) | ✓ | ✓ | · | · | · |
+| [SHOW_DELVES_COMPANION_CONFIGURATION_UI](#show_delves_companion_configuration_ui) | ✓ | ✓ | · | · | · |
+| [WALK_IN_DATA_UPDATE](#walk_in_data_update) | ✓ | ✓ | · | · | · |
 
 ### ACTIVE_DELVE_DATA_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -676,7 +676,7 @@ Flags: `SynchronousEvent`
 
 ### DELVES_ACCOUNT_DATA_ELEMENT_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -685,7 +685,7 @@ Flags: `SynchronousEvent`
 
 ### DELVE_ASSIST_ACTION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -696,7 +696,7 @@ Flags: `SynchronousEvent`
 
 ### PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -708,7 +708,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_DELVES_COMPANION_CONFIGURATION_UI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -717,7 +717,7 @@ Flags: `SynchronousEvent`
 
 ### WALK_IN_DATA_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -730,7 +730,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.CompanionRoleType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -742,7 +742,7 @@ Lua: `Enum.CompanionRoleType`
 
 Lua: `Enum.CurioType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -751,7 +751,7 @@ Lua: `Enum.CurioType`
 
 ### TieredEntranceRewardInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -764,7 +764,7 @@ Lua: `Enum.CurioType`
 
 Lua: `Enum.TieredEntranceRewardType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -773,7 +773,7 @@ Lua: `Enum.TieredEntranceRewardType`
 
 ### TieredEntranceTierInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

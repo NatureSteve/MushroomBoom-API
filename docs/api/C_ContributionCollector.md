@@ -5,34 +5,34 @@
 - **Blizzard system name(s):** ContributionCollector
 - **Source file(s):** `ContributionCollectorDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Close](#c_contributioncollectorclose) | ✓ | · | · | · |
-| [Contribute](#c_contributioncollectorcontribute) | ✓ | · | · | · |
-| [GetActive](#c_contributioncollectorgetactive) | ✓ | · | · | · |
-| [GetAtlases](#c_contributioncollectorgetatlases) | ✓ | · | · | · |
-| [GetBuffs](#c_contributioncollectorgetbuffs) | ✓ | · | · | · |
-| [GetContributionAppearance](#c_contributioncollectorgetcontributionappearance) | ✓ | · | · | · |
-| [GetContributionCollectorsForMap](#c_contributioncollectorgetcontributioncollectorsformap) | ✓ | · | · | · |
-| [GetContributionResult](#c_contributioncollectorgetcontributionresult) | ✓ | · | · | · |
-| [GetDescription](#c_contributioncollectorgetdescription) | ✓ | · | · | · |
-| [GetManagedContributionsForCreatureID](#c_contributioncollectorgetmanagedcontributionsforcreatureid) | ✓ | · | · | · |
-| [GetName](#c_contributioncollectorgetname) | ✓ | · | · | · |
-| [GetOrderIndex](#c_contributioncollectorgetorderindex) | ✓ | · | · | · |
-| [GetRequiredContributionCurrency](#c_contributioncollectorgetrequiredcontributioncurrency) | ✓ | · | · | · |
-| [GetRequiredContributionItem](#c_contributioncollectorgetrequiredcontributionitem) | ✓ | · | · | · |
-| [GetRewardQuestID](#c_contributioncollectorgetrewardquestid) | ✓ | · | · | · |
-| [GetState](#c_contributioncollectorgetstate) | ✓ | · | · | · |
-| [HasPendingContribution](#c_contributioncollectorhaspendingcontribution) | ✓ | · | · | · |
-| [IsAwaitingRewardQuestData](#c_contributioncollectorisawaitingrewardquestdata) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Close](#c_contributioncollectorclose) | ✓ | ✓ | · | · | · |
+| [Contribute](#c_contributioncollectorcontribute) | ✓ | ✓ | · | · | · |
+| [GetActive](#c_contributioncollectorgetactive) | ✓ | ✓ | · | · | · |
+| [GetAtlases](#c_contributioncollectorgetatlases) | ✓ | ✓ | · | · | · |
+| [GetBuffs](#c_contributioncollectorgetbuffs) | ✓ | ✓ | · | · | · |
+| [GetContributionAppearance](#c_contributioncollectorgetcontributionappearance) | ✓ | ✓ | · | · | · |
+| [GetContributionCollectorsForMap](#c_contributioncollectorgetcontributioncollectorsformap) | ✓ | ✓ | · | · | · |
+| [GetContributionResult](#c_contributioncollectorgetcontributionresult) | ✓ | ✓ | · | · | · |
+| [GetDescription](#c_contributioncollectorgetdescription) | ✓ | ✓ | · | · | · |
+| [GetManagedContributionsForCreatureID](#c_contributioncollectorgetmanagedcontributionsforcreatureid) | ✓ | ✓ | · | · | · |
+| [GetName](#c_contributioncollectorgetname) | ✓ | ✓ | · | · | · |
+| [GetOrderIndex](#c_contributioncollectorgetorderindex) | ✓ | ✓ | · | · | · |
+| [GetRequiredContributionCurrency](#c_contributioncollectorgetrequiredcontributioncurrency) | ✓ | ✓ | · | · | · |
+| [GetRequiredContributionItem](#c_contributioncollectorgetrequiredcontributionitem) | ✓ | ✓ | · | · | · |
+| [GetRewardQuestID](#c_contributioncollectorgetrewardquestid) | ✓ | ✓ | · | · | · |
+| [GetState](#c_contributioncollectorgetstate) | ✓ | ✓ | · | · | · |
+| [HasPendingContribution](#c_contributioncollectorhaspendingcontribution) | ✓ | ✓ | · | · | · |
+| [IsAwaitingRewardQuestData](#c_contributioncollectorisawaitingrewardquestdata) | ✓ | ✓ | · | · | · |
 
 ### C_ContributionCollector.Close
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ContributionCollector.Close()
@@ -40,7 +40,7 @@ C_ContributionCollector.Close()
 
 ### C_ContributionCollector.Contribute
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ContributionCollector.Contribute(contributionID)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 contributionID = C_ContributionCollector.GetActive()
@@ -66,7 +66,7 @@ contributionID = C_ContributionCollector.GetActive()
 
 ### C_ContributionCollector.GetAtlases
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 atlasName = C_ContributionCollector.GetAtlases(contributionID)
@@ -84,7 +84,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetBuffs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_ContributionCollector.GetBuffs(contributionID)
@@ -102,7 +102,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetContributionAppearance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 appearance = C_ContributionCollector.GetContributionAppearance(contributionID, contributionState)
@@ -121,7 +121,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetContributionCollectorsForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 contributionCollectors = C_ContributionCollector.GetContributionCollectorsForMap(uiMapID)
@@ -139,7 +139,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetContributionResult
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_ContributionCollector.GetContributionResult(contributionID)
@@ -157,7 +157,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetDescription
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_ContributionCollector.GetDescription(contributionID)
@@ -175,7 +175,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetManagedContributionsForCreatureID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 contributionID = C_ContributionCollector.GetManagedContributionsForCreatureID(creatureID)
@@ -193,7 +193,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_ContributionCollector.GetName(contributionID)
@@ -211,7 +211,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetOrderIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 orderIndex = C_ContributionCollector.GetOrderIndex(contributionID)
@@ -229,7 +229,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetRequiredContributionCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyID, currencyAmount = C_ContributionCollector.GetRequiredContributionCurrency(contributionID)
@@ -248,7 +248,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetRequiredContributionItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID, itemCount = C_ContributionCollector.GetRequiredContributionItem(contributionID)
@@ -267,7 +267,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetRewardQuestID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_ContributionCollector.GetRewardQuestID(contributionID)
@@ -285,7 +285,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.GetState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 contributionState, contributionPercentageComplete, timeOfNextStateChange, startTime = C_ContributionCollector.GetState(contributionID)
@@ -306,7 +306,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.HasPendingContribution
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasPending = C_ContributionCollector.HasPendingContribution(contributionID)
@@ -324,7 +324,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContributionCollector.IsAwaitingRewardQuestData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 awaitingData = C_ContributionCollector.IsAwaitingRewardQuestData(contributionID)
@@ -342,16 +342,16 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CONTRIBUTION_CHANGED](#contribution_changed) | ✓ | · | · | · |
-| [CONTRIBUTION_COLLECTOR_PENDING](#contribution_collector_pending) | ✓ | · | · | · |
-| [CONTRIBUTION_COLLECTOR_UPDATE](#contribution_collector_update) | ✓ | · | · | · |
-| [CONTRIBUTION_COLLECTOR_UPDATE_SINGLE](#contribution_collector_update_single) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CONTRIBUTION_CHANGED](#contribution_changed) | ✓ | ✓ | · | · | · |
+| [CONTRIBUTION_COLLECTOR_PENDING](#contribution_collector_pending) | ✓ | ✓ | · | · | · |
+| [CONTRIBUTION_COLLECTOR_UPDATE](#contribution_collector_update) | ✓ | ✓ | · | · | · |
+| [CONTRIBUTION_COLLECTOR_UPDATE_SINGLE](#contribution_collector_update_single) | ✓ | ✓ | · | · | · |
 
 ### CONTRIBUTION_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -364,7 +364,7 @@ Flags: `SynchronousEvent`
 
 ### CONTRIBUTION_COLLECTOR_PENDING
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -376,7 +376,7 @@ Flags: `SynchronousEvent`
 
 ### CONTRIBUTION_COLLECTOR_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -384,7 +384,7 @@ Flags: `UniqueEvent`
 
 ### CONTRIBUTION_COLLECTOR_UPDATE_SINGLE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -396,7 +396,7 @@ Flags: `SynchronousEvent`
 
 ### ContributionAppearance
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -410,7 +410,7 @@ Flags: `SynchronousEvent`
 
 ### ContributionMapInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -424,7 +424,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ContributionResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

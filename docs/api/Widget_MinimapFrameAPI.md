@@ -5,51 +5,53 @@
 - **Blizzard system name(s):** MinimapFrameAPI
 - **Source file(s):** `MinimapFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetPingPosition](#objgetpingposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetZoom](#objgetzoom) | ✓ | ✓ | ✓ | ✓ |
-| [GetZoomLevels](#objgetzoomlevels) | ✓ | ✓ | ✓ | ✓ |
-| [PingLocation](#objpinglocation) | ✓ | ✓ | ✓ | ✓ |
-| [SetArchBlobInsideAlpha](#objsetarchblobinsidealpha) | ✓ | · | · | · |
-| [SetArchBlobInsideTexture](#objsetarchblobinsidetexture) | ✓ | · | · | · |
-| [SetArchBlobOutsideAlpha](#objsetarchbloboutsidealpha) | ✓ | · | · | · |
-| [SetArchBlobOutsideTexture](#objsetarchbloboutsidetexture) | ✓ | · | · | · |
-| [SetArchBlobRingAlpha](#objsetarchblobringalpha) | ✓ | · | · | · |
-| [SetArchBlobRingScalar](#objsetarchblobringscalar) | ✓ | · | · | · |
-| [SetArchBlobRingTexture](#objsetarchblobringtexture) | ✓ | · | · | · |
-| [SetBlipTexture](#objsetbliptexture) | · | ✓ | ✓ | ✓ |
-| [SetCorpsePOIArrowTexture](#objsetcorpsepoiarrowtexture) | · | ✓ | ✓ | ✓ |
-| [SetIconScale](#objseticonscale) | ✓ | · | · | · |
-| [SetIconTexture](#objseticontexture) | · | ✓ | ✓ | ✓ |
-| [SetMaskTexture](#objsetmasktexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetPOIArrowTexture](#objsetpoiarrowtexture) | · | ✓ | ✓ | ✓ |
-| [SetPlayerTexture](#objsetplayertexture) | · | ✓ | ✓ | ✓ |
-| [SetQuestBlobInsideAlpha](#objsetquestblobinsidealpha) | ✓ | · | · | · |
-| [SetQuestBlobInsideTexture](#objsetquestblobinsidetexture) | ✓ | · | · | · |
-| [SetQuestBlobOutsideAlpha](#objsetquestbloboutsidealpha) | ✓ | · | · | · |
-| [SetQuestBlobOutsideTexture](#objsetquestbloboutsidetexture) | ✓ | · | · | · |
-| [SetQuestBlobRingAlpha](#objsetquestblobringalpha) | ✓ | · | · | · |
-| [SetQuestBlobRingScalar](#objsetquestblobringscalar) | ✓ | · | · | · |
-| [SetQuestBlobRingTexture](#objsetquestblobringtexture) | ✓ | · | · | · |
-| [SetStaticPOIArrowTexture](#objsetstaticpoiarrowtexture) | · | ✓ | ✓ | ✓ |
-| [SetTaskBlobInsideAlpha](#objsettaskblobinsidealpha) | ✓ | · | · | · |
-| [SetTaskBlobInsideTexture](#objsettaskblobinsidetexture) | ✓ | · | · | · |
-| [SetTaskBlobOutsideAlpha](#objsettaskbloboutsidealpha) | ✓ | · | · | · |
-| [SetTaskBlobOutsideTexture](#objsettaskbloboutsidetexture) | ✓ | · | · | · |
-| [SetTaskBlobRingAlpha](#objsettaskblobringalpha) | ✓ | · | · | · |
-| [SetTaskBlobRingScalar](#objsettaskblobringscalar) | ✓ | · | · | · |
-| [SetTaskBlobRingTexture](#objsettaskblobringtexture) | ✓ | · | · | · |
-| [SetZoom](#objsetzoom) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateBlips](#objupdateblips) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetPingPosition](#objgetpingposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetZoom](#objgetzoom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetZoomLevels](#objgetzoomlevels) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PingLocation](#objpinglocation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetArchBlobInsideAlpha](#objsetarchblobinsidealpha) | ✓ | ✓ | · | · | · |
+| [SetArchBlobInsideTexture](#objsetarchblobinsidetexture) | ✓ | ✓ | · | · | · |
+| [SetArchBlobOutsideAlpha](#objsetarchbloboutsidealpha) | ✓ | ✓ | · | · | · |
+| [SetArchBlobOutsideTexture](#objsetarchbloboutsidetexture) | ✓ | ✓ | · | · | · |
+| [SetArchBlobRingAlpha](#objsetarchblobringalpha) | ✓ | ✓ | · | · | · |
+| [SetArchBlobRingScalar](#objsetarchblobringscalar) | ✓ | ✓ | · | · | · |
+| [SetArchBlobRingTexture](#objsetarchblobringtexture) | ✓ | ✓ | · | · | · |
+| [SetBlipTexture](#objsetbliptexture) | · | · | ✓ | ✓ | ✓ |
+| [SetCorpsePOIArrowTexture](#objsetcorpsepoiarrowtexture) | · | · | ✓ | ✓ | ✓ |
+| [SetIconScale](#objseticonscale) | ✓ | ✓ | · | · | · |
+| [SetIconTexture](#objseticontexture) | · | · | ✓ | ✓ | ✓ |
+| [SetMaskTexture](#objsetmasktexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPOIArrowTexture](#objsetpoiarrowtexture) | · | · | ✓ | ✓ | ✓ |
+| [SetPlayerTexture](#objsetplayertexture) | · | · | ✓ | ✓ | ✓ |
+| [SetQuestBlobInsideAlpha](#objsetquestblobinsidealpha) | ✓ | ✓ | · | · | · |
+| [SetQuestBlobInsideTexture](#objsetquestblobinsidetexture) | ✓ | ✓ | · | · | · |
+| [SetQuestBlobOutsideAlpha](#objsetquestbloboutsidealpha) | ✓ | ✓ | · | · | · |
+| [SetQuestBlobOutsideTexture](#objsetquestbloboutsidetexture) | ✓ | ✓ | · | · | · |
+| [SetQuestBlobRingAlpha](#objsetquestblobringalpha) | ✓ | ✓ | · | · | · |
+| [SetQuestBlobRingScalar](#objsetquestblobringscalar) | ✓ | ✓ | · | · | · |
+| [SetQuestBlobRingTexture](#objsetquestblobringtexture) | ✓ | ✓ | · | · | · |
+| [SetStaticPOIArrowTexture](#objsetstaticpoiarrowtexture) | · | · | ✓ | ✓ | ✓ |
+| [SetTaskBlobInsideAlpha](#objsettaskblobinsidealpha) | ✓ | ✓ | · | · | · |
+| [SetTaskBlobInsideTexture](#objsettaskblobinsidetexture) | ✓ | ✓ | · | · | · |
+| [SetTaskBlobOutsideAlpha](#objsettaskbloboutsidealpha) | ✓ | ✓ | · | · | · |
+| [SetTaskBlobOutsideTexture](#objsettaskbloboutsidetexture) | ✓ | ✓ | · | · | · |
+| [SetTaskBlobRingAlpha](#objsettaskblobringalpha) | ✓ | ✓ | · | · | · |
+| [SetTaskBlobRingScalar](#objsettaskblobringscalar) | ✓ | ✓ | · | · | · |
+| [SetTaskBlobRingTexture](#objsettaskblobringtexture) | ✓ | ✓ | · | · | · |
+| [SetUsingSoftCursor](#objsetusingsoftcursor) | ✓ | · | · | · | · |
+| [SetZoom](#objsetzoom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateBlips](#objupdateblips) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateMouseoverAtPoint](#objupdatemouseoveratpoint) | ✓ | · | · | · | · |
 
 ### GetPingPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 positionX, positionY = obj:GetPingPosition()
@@ -62,7 +64,7 @@ positionX, positionY = obj:GetPingPosition()
 
 ### GetZoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 zoomFactor = obj:GetZoom()
@@ -74,7 +76,7 @@ zoomFactor = obj:GetZoom()
 
 ### GetZoomLevels
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 zoomLevels = obj:GetZoomLevels()
@@ -86,7 +88,7 @@ zoomLevels = obj:GetZoomLevels()
 
 ### PingLocation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:PingLocation(locationX, locationY)
@@ -101,7 +103,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobInsideAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobInsideAlpha(alpha)
@@ -115,7 +117,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobInsideTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobInsideTexture(asset)
@@ -129,7 +131,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobOutsideAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobOutsideAlpha(alpha)
@@ -143,7 +145,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobOutsideTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobOutsideTexture(asset)
@@ -157,7 +159,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobRingAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobRingAlpha(alpha)
@@ -171,7 +173,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobRingScalar
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobRingScalar(scalar)
@@ -185,7 +187,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetArchBlobRingTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetArchBlobRingTexture(asset)
@@ -199,7 +201,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBlipTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 obj:SetBlipTexture(asset)
@@ -211,7 +213,7 @@ obj:SetBlipTexture(asset)
 
 ### SetCorpsePOIArrowTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 obj:SetCorpsePOIArrowTexture(asset)
@@ -223,7 +225,7 @@ obj:SetCorpsePOIArrowTexture(asset)
 
 ### SetIconScale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetIconScale(scale)
@@ -237,7 +239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIconTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 obj:SetIconTexture(asset)
@@ -249,7 +251,7 @@ obj:SetIconTexture(asset)
 
 ### SetMaskTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaskTexture(asset)
@@ -263,7 +265,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPOIArrowTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 obj:SetPOIArrowTexture(asset)
@@ -275,7 +277,7 @@ obj:SetPOIArrowTexture(asset)
 
 ### SetPlayerTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 obj:SetPlayerTexture(asset)
@@ -287,7 +289,7 @@ obj:SetPlayerTexture(asset)
 
 ### SetQuestBlobInsideAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobInsideAlpha(alpha)
@@ -301,7 +303,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetQuestBlobInsideTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobInsideTexture(asset)
@@ -315,7 +317,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetQuestBlobOutsideAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobOutsideAlpha(alpha)
@@ -329,7 +331,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetQuestBlobOutsideTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobOutsideTexture(asset)
@@ -343,7 +345,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetQuestBlobRingAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobRingAlpha(alpha)
@@ -357,7 +359,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetQuestBlobRingScalar
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobRingScalar(scalar)
@@ -371,7 +373,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetQuestBlobRingTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetQuestBlobRingTexture(asset)
@@ -385,7 +387,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStaticPOIArrowTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 obj:SetStaticPOIArrowTexture(asset)
@@ -397,7 +399,7 @@ obj:SetStaticPOIArrowTexture(asset)
 
 ### SetTaskBlobInsideAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobInsideAlpha(alpha)
@@ -411,7 +413,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaskBlobInsideTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobInsideTexture(asset)
@@ -425,7 +427,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaskBlobOutsideAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobOutsideAlpha(alpha)
@@ -439,7 +441,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaskBlobOutsideTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobOutsideTexture(asset)
@@ -453,7 +455,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaskBlobRingAlpha
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobRingAlpha(alpha)
@@ -467,7 +469,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaskBlobRingScalar
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobRingScalar(scalar)
@@ -481,7 +483,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaskBlobRingTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTaskBlobRingTexture(asset)
@@ -493,9 +495,23 @@ obj:SetTaskBlobRingTexture(asset)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### SetUsingSoftCursor
+
+**Versions:** Forever `[F----]`
+
+```lua
+obj:SetUsingSoftCursor(usingSoftCursor)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `usingSoftCursor` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### SetZoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetZoom(zoomFactor)
@@ -509,8 +525,23 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UpdateBlips
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UpdateBlips()
 ```
+
+### UpdateMouseoverAtPoint
+
+**Versions:** Forever `[F----]`
+
+```lua
+obj:UpdateMouseoverAtPoint(pointX, pointY)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `pointX` | `number` |  |
+| `pointY` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`

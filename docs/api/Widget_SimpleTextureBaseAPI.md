@@ -5,68 +5,68 @@
 - **Blizzard system name(s):** SimpleTextureBaseAPI
 - **Source file(s):** `SimpleTextureBaseAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearRadialProgressBar](#objclearradialprogressbar) | ✓ | · | · | · |
-| [ClearSVG](#objclearsvg) | ✓ | · | · | · |
-| [ClearTextureSlice](#objcleartextureslice) | ✓ | ✓ | ✓ | ✓ |
-| [ClearVertexOffsets](#objclearvertexoffsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetAtlas](#objgetatlas) | ✓ | ✓ | ✓ | ✓ |
-| [GetBlendMode](#objgetblendmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetDesaturation](#objgetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [GetHorizTile](#objgethoriztile) | ✓ | ✓ | ✓ | ✓ |
-| [GetRadialProgressBarEndOffset](#objgetradialprogressbarendoffset) | ✓ | · | · | · |
-| [GetRadialProgressBarFeather](#objgetradialprogressbarfeather) | ✓ | · | · | · |
-| [GetRadialProgressBarPercent](#objgetradialprogressbarpercent) | ✓ | · | · | · |
-| [GetRadialProgressBarReverse](#objgetradialprogressbarreverse) | ✓ | · | · | · |
-| [GetRadialProgressBarStartOffset](#objgetradialprogressbarstartoffset) | ✓ | · | · | · |
-| [GetRotation](#objgetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [GetTexCoord](#objgettexcoord) | ✓ | ✓ | ✓ | ✓ |
-| [GetTexelSnappingBias](#objgettexelsnappingbias) | ✓ | ✓ | ✓ | ✓ |
-| [GetTexture](#objgettexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureFileID](#objgettexturefileid) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureFilePath](#objgettexturefilepath) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureSliceMargins](#objgettextureslicemargins) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureSliceMode](#objgettextureslicemode) | ✓ | ✓ | ✓ | ✓ |
-| [GetVertTile](#objgetverttile) | ✓ | ✓ | ✓ | ✓ |
-| [GetVertexOffset](#objgetvertexoffset) | ✓ | ✓ | ✓ | ✓ |
-| [IsBlockingLoadRequested](#objisblockingloadrequested) | ✓ | ✓ | ✓ | ✓ |
-| [IsDesaturated](#objisdesaturated) | ✓ | ✓ | ✓ | ✓ |
-| [IsSnappingToPixelGrid](#objissnappingtopixelgrid) | ✓ | ✓ | ✓ | ✓ |
-| [ResetTexCoord](#objresettexcoord) | ✓ | ✓ | ✓ | ✓ |
-| [SetAtlas](#objsetatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlendMode](#objsetblendmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlockingLoadsRequested](#objsetblockingloadsrequested) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorTexture](#objsetcolortexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesaturated](#objsetdesaturated) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [SetGradient](#objsetgradient) | ✓ | ✓ | ✓ | ✓ |
-| [SetHorizTile](#objsethoriztile) | ✓ | ✓ | ✓ | ✓ |
-| [SetMask](#objsetmask) | ✓ | ✓ | ✓ | ✓ |
-| [SetRadialProgressBarEndOffset](#objsetradialprogressbarendoffset) | ✓ | · | · | · |
-| [SetRadialProgressBarFeather](#objsetradialprogressbarfeather) | ✓ | · | · | · |
-| [SetRadialProgressBarPercent](#objsetradialprogressbarpercent) | ✓ | · | · | · |
-| [SetRadialProgressBarReverse](#objsetradialprogressbarreverse) | ✓ | · | · | · |
-| [SetRadialProgressBarStartOffset](#objsetradialprogressbarstartoffset) | ✓ | · | · | · |
-| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [SetSVG](#objsetsvg) | ✓ | · | · | · |
-| [SetSnapToPixelGrid](#objsetsnaptopixelgrid) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpriteSheetCell](#objsetspritesheetcell) | ✓ | ✓ | ✓ | ✓ |
-| [SetTexCoord](#objsettexcoord) | ✓ | ✓ | ✓ | ✓ |
-| [SetTexelSnappingBias](#objsettexelsnappingbias) | ✓ | ✓ | ✓ | ✓ |
-| [SetTexture](#objsettexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextureSliceMargins](#objsettextureslicemargins) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextureSliceMode](#objsettextureslicemode) | ✓ | ✓ | ✓ | ✓ |
-| [SetVertTile](#objsetverttile) | ✓ | ✓ | ✓ | ✓ |
-| [SetVertexOffset](#objsetvertexoffset) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearRadialProgressBar](#objclearradialprogressbar) | ✓ | ✓ | · | · | · |
+| [ClearSVG](#objclearsvg) | ✓ | ✓ | · | · | · |
+| [ClearTextureSlice](#objcleartextureslice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearVertexOffsets](#objclearvertexoffsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAtlas](#objgetatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBlendMode](#objgetblendmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDesaturation](#objgetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHorizTile](#objgethoriztile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRadialProgressBarEndOffset](#objgetradialprogressbarendoffset) | ✓ | ✓ | · | · | · |
+| [GetRadialProgressBarFeather](#objgetradialprogressbarfeather) | ✓ | ✓ | · | · | · |
+| [GetRadialProgressBarPercent](#objgetradialprogressbarpercent) | ✓ | ✓ | · | · | · |
+| [GetRadialProgressBarReverse](#objgetradialprogressbarreverse) | ✓ | ✓ | · | · | · |
+| [GetRadialProgressBarStartOffset](#objgetradialprogressbarstartoffset) | ✓ | ✓ | · | · | · |
+| [GetRotation](#objgetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTexCoord](#objgettexcoord) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTexelSnappingBias](#objgettexelsnappingbias) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTexture](#objgettexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureFileID](#objgettexturefileid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureFilePath](#objgettexturefilepath) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureSliceMargins](#objgettextureslicemargins) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureSliceMode](#objgettextureslicemode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVertTile](#objgetverttile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVertexOffset](#objgetvertexoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBlockingLoadRequested](#objisblockingloadrequested) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDesaturated](#objisdesaturated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSnappingToPixelGrid](#objissnappingtopixelgrid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetTexCoord](#objresettexcoord) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAtlas](#objsetatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlendMode](#objsetblendmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlockingLoadsRequested](#objsetblockingloadsrequested) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorTexture](#objsetcolortexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesaturated](#objsetdesaturated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGradient](#objsetgradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHorizTile](#objsethoriztile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMask](#objsetmask) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRadialProgressBarEndOffset](#objsetradialprogressbarendoffset) | ✓ | ✓ | · | · | · |
+| [SetRadialProgressBarFeather](#objsetradialprogressbarfeather) | ✓ | ✓ | · | · | · |
+| [SetRadialProgressBarPercent](#objsetradialprogressbarpercent) | ✓ | ✓ | · | · | · |
+| [SetRadialProgressBarReverse](#objsetradialprogressbarreverse) | ✓ | ✓ | · | · | · |
+| [SetRadialProgressBarStartOffset](#objsetradialprogressbarstartoffset) | ✓ | ✓ | · | · | · |
+| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSVG](#objsetsvg) | ✓ | ✓ | · | · | · |
+| [SetSnapToPixelGrid](#objsetsnaptopixelgrid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpriteSheetCell](#objsetspritesheetcell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTexCoord](#objsettexcoord) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTexelSnappingBias](#objsettexelsnappingbias) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTexture](#objsettexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextureSliceMargins](#objsettextureslicemargins) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextureSliceMode](#objsettextureslicemode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVertTile](#objsetverttile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVertexOffset](#objsetvertexoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearRadialProgressBar
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:ClearRadialProgressBar()
@@ -76,7 +76,7 @@ obj:ClearRadialProgressBar()
 
 ### ClearSVG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:ClearSVG()
@@ -86,7 +86,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### ClearTextureSlice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearTextureSlice()
@@ -96,7 +96,7 @@ obj:ClearTextureSlice()
 
 ### ClearVertexOffsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearVertexOffsets()
@@ -104,7 +104,7 @@ obj:ClearVertexOffsets()
 
 ### GetAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 atlas = obj:GetAtlas()
@@ -116,7 +116,7 @@ atlas = obj:GetAtlas()
 
 ### GetBlendMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 blendMode = obj:GetBlendMode()
@@ -128,7 +128,7 @@ blendMode = obj:GetBlendMode()
 
 ### GetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 desaturation = obj:GetDesaturation()
@@ -142,7 +142,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Desaturation']`
 
 ### GetHorizTile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tiling = obj:GetHorizTile()
@@ -154,7 +154,7 @@ tiling = obj:GetHorizTile()
 
 ### GetRadialProgressBarEndOffset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 offset = obj:GetRadialProgressBarEndOffset()
@@ -168,7 +168,7 @@ offset = obj:GetRadialProgressBarEndOffset()
 
 ### GetRadialProgressBarFeather
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 feather = obj:GetRadialProgressBarFeather()
@@ -182,7 +182,7 @@ feather = obj:GetRadialProgressBarFeather()
 
 ### GetRadialProgressBarPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 percent = obj:GetRadialProgressBarPercent()
@@ -198,7 +198,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.RadialProgress']`
 
 ### GetRadialProgressBarReverse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 reverse = obj:GetRadialProgressBarReverse()
@@ -212,7 +212,7 @@ reverse = obj:GetRadialProgressBarReverse()
 
 ### GetRadialProgressBarStartOffset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 offset = obj:GetRadialProgressBarStartOffset()
@@ -226,7 +226,7 @@ offset = obj:GetRadialProgressBarStartOffset()
 
 ### GetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 radians, normalizedRotationPoint = obj:GetRotation()
@@ -241,7 +241,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Rotation']`, `ChecksForbidden
 
 ### GetTexCoord
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ulX, ulY, llX, llY, urX, urY, lrX, lrY = obj:GetTexCoord()
@@ -262,7 +262,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.TexCoords']`
 
 ### GetTexelSnappingBias
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bias = obj:GetTexelSnappingBias()
@@ -274,7 +274,7 @@ bias = obj:GetTexelSnappingBias()
 
 ### GetTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textureFile = obj:GetTexture()
@@ -286,7 +286,7 @@ textureFile = obj:GetTexture()
 
 ### GetTextureFileID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textureFile = obj:GetTextureFileID()
@@ -298,7 +298,7 @@ textureFile = obj:GetTextureFileID()
 
 ### GetTextureFilePath
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textureFile = obj:GetTextureFilePath()
@@ -310,7 +310,7 @@ textureFile = obj:GetTextureFilePath()
 
 ### GetTextureSliceMargins
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, top, right, bottom = obj:GetTextureSliceMargins()
@@ -327,7 +327,7 @@ Flags: `MayReturnNothing`
 
 ### GetTextureSliceMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sliceMode = obj:GetTextureSliceMode()
@@ -341,7 +341,7 @@ Flags: `MayReturnNothing`
 
 ### GetVertTile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tiling = obj:GetVertTile()
@@ -353,7 +353,7 @@ tiling = obj:GetVertTile()
 
 ### GetVertexOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetVertexOffset(vertexIndex)
@@ -372,7 +372,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### IsBlockingLoadRequested
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 blocking = obj:IsBlockingLoadRequested()
@@ -384,7 +384,7 @@ blocking = obj:IsBlockingLoadRequested()
 
 ### IsDesaturated
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 desaturated = obj:IsDesaturated()
@@ -398,7 +398,7 @@ Flags: `RequiresScriptObjectDesaturationAccess`, `SecretReturnsForAspect=['Enum.
 
 ### IsSnappingToPixelGrid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 snap = obj:IsSnappingToPixelGrid()
@@ -410,7 +410,7 @@ snap = obj:IsSnappingToPixelGrid()
 
 ### ResetTexCoord
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetTexCoord()
@@ -418,7 +418,7 @@ obj:ResetTexCoord()
 
 ### SetAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAtlas(atlas, useAtlasSize, filterMode?, resetTexCoords?, wrapModeHorizontal?, wrapModeVertical?)
@@ -437,7 +437,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### SetBlendMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBlendMode(blendMode)
@@ -451,7 +451,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBlockingLoadsRequested
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBlockingLoadsRequested(blocking)
@@ -465,7 +465,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetColorTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorTexture(colorR, colorG, colorB, a?)
@@ -482,7 +482,7 @@ Flags: `SecretArguments=AllowedWhenTainted`, `ChecksForbiddenAspects=[{'Argument
 
 ### SetDesaturated
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesaturated(desaturated)
@@ -496,7 +496,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Desaturation']`, `SecretArg
 
 ### SetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesaturation(desaturation)
@@ -510,7 +510,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Desaturation']`, `SecretArg
 
 ### SetGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetGradient(orientation, minColor, maxColor)
@@ -526,7 +526,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHorizTile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHorizTile(tiling)
@@ -540,7 +540,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMask
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMask(file)
@@ -554,7 +554,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRadialProgressBarEndOffset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRadialProgressBarEndOffset(offset)
@@ -570,7 +570,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRadialProgressBarFeather
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRadialProgressBarFeather(feather)
@@ -586,7 +586,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRadialProgressBarPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRadialProgressBarPercent(percent)
@@ -602,7 +602,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.RadialProgress']`, `SecretA
 
 ### SetRadialProgressBarReverse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRadialProgressBarReverse(reverse)
@@ -618,7 +618,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRadialProgressBarStartOffset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRadialProgressBarStartOffset(offset)
@@ -634,7 +634,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRotation(radians, normalizedRotationPoint?)
@@ -649,7 +649,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Rotation']`, `SecretArgumen
 
 ### SetSVG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:SetSVG(svgAsset)
@@ -667,7 +667,7 @@ Flags: `SecretArguments=AllowedWhenTainted`, `ChecksForbiddenAspects=[{'Argument
 
 ### SetSnapToPixelGrid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSnapToPixelGrid(snap)
@@ -681,7 +681,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpriteSheetCell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpriteSheetCell(cell, numRows, numColumns, cellWidth?, cellHeight?)
@@ -699,7 +699,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.TexCoords']`, `SecretArgume
 
 ### SetTexCoord
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTexCoord(left, right, bottom, top)
@@ -716,7 +716,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.TexCoords']`, `SecretArgume
 
 ### SetTexelSnappingBias
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTexelSnappingBias(bias)
@@ -730,7 +730,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetTexture(textureAsset?, wrapModeHorizontal?, wrapModeVertical?, filterMode?)
@@ -751,7 +751,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### SetTextureSliceMargins
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextureSliceMargins(left, top, right, bottom)
@@ -770,7 +770,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextureSliceMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextureSliceMode(sliceMode)
@@ -786,7 +786,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetVertTile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetVertTile(tiling)
@@ -800,7 +800,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetVertexOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetVertexOffset(vertexIndex, offsetX, offsetY)

@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** SimpleAnimAlphaAPI
 - **Source file(s):** `SimpleAnimAlphaAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFromAlpha](#objgetfromalpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetToAlpha](#objgettoalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetFromAlpha](#objsetfromalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetToAlpha](#objsettoalpha) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFromAlpha](#objgetfromalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetToAlpha](#objgettoalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFromAlpha](#objsetfromalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToAlpha](#objsettoalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetFromAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 normalizedAlpha = obj:GetFromAlpha()
@@ -32,7 +32,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Alpha']`
 
 ### GetToAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 normalizedAlpha = obj:GetToAlpha()
@@ -46,7 +46,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Alpha']`
 
 ### SetFromAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFromAlpha(normalizedAlpha)
@@ -60,7 +60,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Alpha']`, `SecretArguments=
 
 ### SetToAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToAlpha(normalizedAlpha)

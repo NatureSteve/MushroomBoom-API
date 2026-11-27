@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** CooldownViewer
 - **Source file(s):** `CooldownViewerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCooldownViewerCategorySet](#c_cooldownviewergetcooldownviewercategoryset) | ✓ | ✓ | ✓ | ✓ |
-| [GetCooldownViewerCooldownInfo](#c_cooldownviewergetcooldownviewercooldowninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetGroupBuffItems](#c_cooldownviewergetgroupbuffitems) | ✓ | · | · | · |
-| [GetLayoutData](#c_cooldownviewergetlayoutdata) | ✓ | ✓ | ✓ | ✓ |
-| [GetValidAlertTypes](#c_cooldownviewergetvalidalerttypes) | ✓ | ✓ | ✓ | ✓ |
-| [IsCooldownViewerAvailable](#c_cooldownvieweriscooldownvieweravailable) | ✓ | ✓ | ✓ | ✓ |
-| [SetLayoutData](#c_cooldownviewersetlayoutdata) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCooldownViewerCategorySet](#c_cooldownviewergetcooldownviewercategoryset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCooldownViewerCooldownInfo](#c_cooldownviewergetcooldownviewercooldowninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGroupBuffItems](#c_cooldownviewergetgroupbuffitems) | ✓ | ✓ | · | · | · |
+| [GetLayoutData](#c_cooldownviewergetlayoutdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetValidAlertTypes](#c_cooldownviewergetvalidalerttypes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCooldownViewerAvailable](#c_cooldownvieweriscooldownvieweravailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLayoutData](#c_cooldownviewersetlayoutdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_CooldownViewer.GetCooldownViewerCategorySet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cooldownIDs = C_CooldownViewer.GetCooldownViewerCategorySet(category, allowUnlearned)
@@ -40,7 +40,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CooldownViewer.GetCooldownViewerCooldownInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cooldownInfo = C_CooldownViewer.GetCooldownViewerCooldownInfo(cooldownID)
@@ -58,7 +58,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CooldownViewer.GetGroupBuffItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 groupBuffItems = C_CooldownViewer.GetGroupBuffItems()
@@ -70,7 +70,7 @@ groupBuffItems = C_CooldownViewer.GetGroupBuffItems()
 
 ### C_CooldownViewer.GetLayoutData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 data = C_CooldownViewer.GetLayoutData()
@@ -82,7 +82,7 @@ data = C_CooldownViewer.GetLayoutData()
 
 ### C_CooldownViewer.GetValidAlertTypes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 validAlertTypes = C_CooldownViewer.GetValidAlertTypes(cooldownID)
@@ -100,7 +100,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CooldownViewer.IsCooldownViewerAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailable, failureReason = C_CooldownViewer.IsCooldownViewerAvailable()
@@ -113,7 +113,7 @@ isAvailable, failureReason = C_CooldownViewer.IsCooldownViewerAvailable()
 
 ### C_CooldownViewer.SetLayoutData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CooldownViewer.SetLayoutData(data)
@@ -127,15 +127,15 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COOLDOWN_VIEWER_DATA_LOADED](#cooldown_viewer_data_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED](#cooldown_viewer_spell_override_updated) | ✓ | ✓ | ✓ | ✓ |
-| [COOLDOWN_VIEWER_TABLE_HOTFIXED](#cooldown_viewer_table_hotfixed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COOLDOWN_VIEWER_DATA_LOADED](#cooldown_viewer_data_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED](#cooldown_viewer_spell_override_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COOLDOWN_VIEWER_TABLE_HOTFIXED](#cooldown_viewer_table_hotfixed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### COOLDOWN_VIEWER_DATA_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -143,7 +143,7 @@ Flags: `SynchronousEvent`
 
 ### COOLDOWN_VIEWER_SPELL_OVERRIDE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -154,7 +154,7 @@ Flags: `SynchronousEvent`
 
 ### COOLDOWN_VIEWER_TABLE_HOTFIXED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -164,9 +164,9 @@ Flags: `SynchronousEvent`
 
 ### CooldownViewerCooldown
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -204,7 +204,20 @@ Flags: `SynchronousEvent`
 
 ### GroupBuffItem
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `spellID` | `number` | The persisted key for this item, shared by every rank of the spell. |
+| `displaySpellID` | `number` | The spell used for name, icon and tooltip: the highest known rank, or the lowest rank if none are known. |
+| `name` | `cstring` |  |
+| `iconID` | `fileID` |  |
+| `flags` | [`GroupBuffItemFlags`](CooldownViewerConstants.md#groupbuffitemflags) |  |
+| `isKnown` | `bool` |  |
+
+**In Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

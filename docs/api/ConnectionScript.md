@@ -5,29 +5,29 @@
 - **Blizzard system name(s):** ConnectionScript
 - **Source file(s):** `ConnectionDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelLogout](#cancellogout) | ✓ | ✓ | ✓ | ✓ |
-| [ForceLogout](#forcelogout) | ✓ | ✓ | ✓ | ✓ |
-| [ForceQuit](#forcequit) | ✓ | ✓ | ✓ | ✓ |
-| [GetNativeRealmID](#getnativerealmid) | ✓ | ✓ | ✓ | ✓ |
-| [GetNetIpTypes](#getnetiptypes) | ✓ | ✓ | ✓ | ✓ |
-| [GetNetStats](#getnetstats) | ✓ | ✓ | ✓ | ✓ |
-| [GetProtocolTypes](#getprotocoltypes) | ✓ | ✓ | ✓ | ✓ |
-| [GetRealmID](#getrealmid) | ✓ | ✓ | ✓ | ✓ |
-| [GetRealmName](#getrealmname) | ✓ | ✓ | ✓ | ✓ |
-| [IsOnTournamentRealm](#isontournamentrealm) | ✓ | ✓ | ✓ | ✓ |
-| [Logout](#logout) | ✓ | ✓ | ✓ | ✓ |
-| [Quit](#quit) | ✓ | ✓ | ✓ | ✓ |
-| [SelectedRealmName](#selectedrealmname) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelLogout](#cancellogout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ForceLogout](#forcelogout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ForceQuit](#forcequit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNativeRealmID](#getnativerealmid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNetIpTypes](#getnetiptypes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNetStats](#getnetstats) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProtocolTypes](#getprotocoltypes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRealmID](#getrealmid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRealmName](#getrealmname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsOnTournamentRealm](#isontournamentrealm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Logout](#logout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Quit](#quit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectedRealmName](#selectedrealmname) | ✓ | ✓ | · | · | · |
 
 ### CancelLogout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 CancelLogout()
@@ -35,7 +35,7 @@ CancelLogout()
 
 ### ForceLogout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ForceLogout()
@@ -43,7 +43,7 @@ ForceLogout()
 
 ### ForceQuit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ForceQuit()
@@ -51,7 +51,7 @@ ForceQuit()
 
 ### GetNativeRealmID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 nativeRealmID = GetNativeRealmID()
@@ -63,7 +63,7 @@ nativeRealmID = GetNativeRealmID()
 
 ### GetNetIpTypes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ipTypes = GetNetIpTypes()
@@ -75,7 +75,7 @@ ipTypes = GetNetIpTypes()
 
 ### GetNetStats
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 in, out, latencyList = GetNetStats()
@@ -89,7 +89,7 @@ in, out, latencyList = GetNetStats()
 
 ### GetProtocolTypes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 protocolTypes = GetProtocolTypes()
@@ -101,7 +101,7 @@ protocolTypes = GetProtocolTypes()
 
 ### GetRealmID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 realmID = GetRealmID()
@@ -113,7 +113,7 @@ realmID = GetRealmID()
 
 ### GetRealmName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 realmName = GetRealmName()
@@ -125,7 +125,7 @@ realmName = GetRealmName()
 
 ### IsOnTournamentRealm
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsOnTournamentRealm()
@@ -137,7 +137,7 @@ result = IsOnTournamentRealm()
 
 ### Logout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 Logout()
@@ -145,7 +145,7 @@ Logout()
 
 ### Quit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 Quit()
@@ -153,7 +153,7 @@ Quit()
 
 ### SelectedRealmName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 selectedRealmName = SelectedRealmName()

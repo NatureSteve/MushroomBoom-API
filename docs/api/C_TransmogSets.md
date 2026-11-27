@@ -5,57 +5,58 @@
 - **Blizzard system name(s):** TransmogrifySets
 - **Source file(s):** `TransmogSetsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearLatestSource](#c_transmogsetsclearlatestsource) | ✓ | ✓ | ✓ | ✓ |
-| [ClearNewSource](#c_transmogsetsclearnewsource) | ✓ | ✓ | ✓ | ✓ |
-| [ClearSetNewSourcesForSlot](#c_transmogsetsclearsetnewsourcesforslot) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllSets](#c_transmogsetsgetallsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllSourceIDs](#c_transmogsetsgetallsourceids) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableSets](#c_transmogsetsgetavailablesets) | ✓ | ✓ | ✓ | ✓ |
-| [GetBaseSetID](#c_transmogsetsgetbasesetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetBaseSets](#c_transmogsetsgetbasesets) | ✓ | ✓ | ✓ | ✓ |
-| [GetBaseSetsFilter](#c_transmogsetsgetbasesetsfilter) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraIDs](#c_transmogsetsgetcameraids) | ✓ | ✓ | ✓ | ✓ |
-| [GetFilteredBaseSetsCounts](#c_transmogsetsgetfilteredbasesetscounts) | ✓ | ✓ | ✓ | ✓ |
-| [GetFullBaseSetsCounts](#c_transmogsetsgetfullbasesetscounts) | ✓ | ✓ | ✓ | ✓ |
-| [GetIsFavorite](#c_transmogsetsgetisfavorite) | ✓ | ✓ | ✓ | ✓ |
-| [GetLatestSource](#c_transmogsetsgetlatestsource) | ✓ | ✓ | ✓ | ✓ |
-| [GetSetInfo](#c_transmogsetsgetsetinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSetNewSources](#c_transmogsetsgetsetnewsources) | ✓ | ✓ | ✓ | ✓ |
-| [GetSetPrimaryAppearances](#c_transmogsetsgetsetprimaryappearances) | ✓ | ✓ | ✓ | ✓ |
-| [GetSetsContainingSourceID](#c_transmogsetsgetsetscontainingsourceid) | ✓ | ✓ | ✓ | ✓ |
-| [GetSetsFilter](#c_transmogsetsgetsetsfilter) | ✓ | ✓ | ✓ | ✓ |
-| [GetSourceIDsForSlot](#c_transmogsetsgetsourceidsforslot) | ✓ | ✓ | ✓ | ✓ |
-| [GetSourcesForSlot](#c_transmogsetsgetsourcesforslot) | ✓ | ✓ | ✓ | ✓ |
-| [GetTransmogSetsClassFilter](#c_transmogsetsgettransmogsetsclassfilter) | ✓ | ✓ | ✓ | ✓ |
-| [GetUsableSets](#c_transmogsetsgetusablesets) | ✓ | ✓ | ✓ | ✓ |
-| [GetValidBaseSetsCountsForCharacter](#c_transmogsetsgetvalidbasesetscountsforcharacter) | ✓ | ✓ | ✓ | ✓ |
-| [GetValidClassForSet](#c_transmogsetsgetvalidclassforset) | ✓ | ✓ | ✓ | ✓ |
-| [GetVariantSets](#c_transmogsetsgetvariantsets) | ✓ | ✓ | ✓ | ✓ |
-| [HasAvailableSets](#c_transmogsetshasavailablesets) | ✓ | ✓ | ✓ | ✓ |
-| [HasUsableSets](#c_transmogsetshasusablesets) | ✓ | ✓ | ✓ | ✓ |
-| [IsBaseSetCollected](#c_transmogsetsisbasesetcollected) | ✓ | ✓ | ✓ | ✓ |
-| [IsNewSource](#c_transmogsetsisnewsource) | ✓ | ✓ | ✓ | ✓ |
-| [IsSetVisible](#c_transmogsetsissetvisible) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingDefaultBaseSetsFilters](#c_transmogsetsisusingdefaultbasesetsfilters) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingDefaultSetsFilters](#c_transmogsetsisusingdefaultsetsfilters) | ✓ | ✓ | ✓ | ✓ |
-| [SetBaseSetsFilter](#c_transmogsetssetbasesetsfilter) | ✓ | ✓ | ✓ | ✓ |
-| [SetDefaultBaseSetsFilters](#c_transmogsetssetdefaultbasesetsfilters) | ✓ | ✓ | ✓ | ✓ |
-| [SetDefaultSetsFilters](#c_transmogsetssetdefaultsetsfilters) | ✓ | ✓ | ✓ | ✓ |
-| [SetHasNewSources](#c_transmogsetssethasnewsources) | ✓ | ✓ | ✓ | ✓ |
-| [SetHasNewSourcesForSlot](#c_transmogsetssethasnewsourcesforslot) | ✓ | ✓ | ✓ | ✓ |
-| [SetIsFavorite](#c_transmogsetssetisfavorite) | ✓ | ✓ | ✓ | ✓ |
-| [SetSetsFilter](#c_transmogsetssetsetsfilter) | ✓ | ✓ | ✓ | ✓ |
-| [SetTransmogSetsClassFilter](#c_transmogsetssettransmogsetsclassfilter) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearLatestSource](#c_transmogsetsclearlatestsource) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearNewSource](#c_transmogsetsclearnewsource) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearSetNewSourcesForSlot](#c_transmogsetsclearsetnewsourcesforslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllSets](#c_transmogsetsgetallsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllSourceIDs](#c_transmogsetsgetallsourceids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableSets](#c_transmogsetsgetavailablesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBaseSetID](#c_transmogsetsgetbasesetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBaseSets](#c_transmogsetsgetbasesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBaseSetsFilter](#c_transmogsetsgetbasesetsfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraIDs](#c_transmogsetsgetcameraids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFilteredBaseSetsCounts](#c_transmogsetsgetfilteredbasesetscounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFullBaseSetsCounts](#c_transmogsetsgetfullbasesetscounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIsFavorite](#c_transmogsetsgetisfavorite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLatestSource](#c_transmogsetsgetlatestsource) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSetInfo](#c_transmogsetsgetsetinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSetNewSources](#c_transmogsetsgetsetnewsources) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSetPrimaryAppearances](#c_transmogsetsgetsetprimaryappearances) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSetsContainingSourceID](#c_transmogsetsgetsetscontainingsourceid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSetsFilter](#c_transmogsetsgetsetsfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSourceIDsForSlot](#c_transmogsetsgetsourceidsforslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSourcesForSlot](#c_transmogsetsgetsourcesforslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTransmogSetsClassFilter](#c_transmogsetsgettransmogsetsclassfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUsableSets](#c_transmogsetsgetusablesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetValidBaseSetsCountsForCharacter](#c_transmogsetsgetvalidbasesetscountsforcharacter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetValidClassForSet](#c_transmogsetsgetvalidclassforset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVariantSets](#c_transmogsetsgetvariantsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAnyValidSets](#c_transmogsetshasanyvalidsets) | ✓ | · | · | · | · |
+| [HasAvailableSets](#c_transmogsetshasavailablesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasUsableSets](#c_transmogsetshasusablesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBaseSetCollected](#c_transmogsetsisbasesetcollected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNewSource](#c_transmogsetsisnewsource) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSetVisible](#c_transmogsetsissetvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingDefaultBaseSetsFilters](#c_transmogsetsisusingdefaultbasesetsfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingDefaultSetsFilters](#c_transmogsetsisusingdefaultsetsfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBaseSetsFilter](#c_transmogsetssetbasesetsfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDefaultBaseSetsFilters](#c_transmogsetssetdefaultbasesetsfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDefaultSetsFilters](#c_transmogsetssetdefaultsetsfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHasNewSources](#c_transmogsetssethasnewsources) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHasNewSourcesForSlot](#c_transmogsetssethasnewsourcesforslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIsFavorite](#c_transmogsetssetisfavorite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSetsFilter](#c_transmogsetssetsetsfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTransmogSetsClassFilter](#c_transmogsetssettransmogsetsclassfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_TransmogSets.ClearLatestSource
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.ClearLatestSource()
@@ -63,7 +64,7 @@ C_TransmogSets.ClearLatestSource()
 
 ### C_TransmogSets.ClearNewSource
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.ClearNewSource(sourceID)
@@ -77,7 +78,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.ClearSetNewSourcesForSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.ClearSetNewSourcesForSlot(transmogSetID, slot)
@@ -92,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetAllSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sets = C_TransmogSets.GetAllSets()
@@ -104,7 +105,7 @@ sets = C_TransmogSets.GetAllSets()
 
 ### C_TransmogSets.GetAllSourceIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sources = C_TransmogSets.GetAllSourceIDs(transmogSetID)
@@ -122,7 +123,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetAvailableSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sets = C_TransmogSets.GetAvailableSets()
@@ -134,7 +135,7 @@ sets = C_TransmogSets.GetAvailableSets()
 
 ### C_TransmogSets.GetBaseSetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 baseTransmogSetID = C_TransmogSets.GetBaseSetID(transmogSetID)
@@ -152,7 +153,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetBaseSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sets = C_TransmogSets.GetBaseSets()
@@ -164,7 +165,7 @@ sets = C_TransmogSets.GetBaseSets()
 
 ### C_TransmogSets.GetBaseSetsFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isChecked = C_TransmogSets.GetBaseSetsFilter(index)
@@ -182,7 +183,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetCameraIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 detailsCameraID, vendorCameraID = C_TransmogSets.GetCameraIDs()
@@ -195,7 +196,7 @@ detailsCameraID, vendorCameraID = C_TransmogSets.GetCameraIDs()
 
 ### C_TransmogSets.GetFilteredBaseSetsCounts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numCollected, numTotal = C_TransmogSets.GetFilteredBaseSetsCounts()
@@ -208,7 +209,7 @@ numCollected, numTotal = C_TransmogSets.GetFilteredBaseSetsCounts()
 
 ### C_TransmogSets.GetFullBaseSetsCounts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numCollected, numTotal = C_TransmogSets.GetFullBaseSetsCounts()
@@ -221,7 +222,7 @@ numCollected, numTotal = C_TransmogSets.GetFullBaseSetsCounts()
 
 ### C_TransmogSets.GetIsFavorite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFavorite, isGroupFavorite = C_TransmogSets.GetIsFavorite(transmogSetID)
@@ -240,7 +241,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetLatestSource
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sourceID = C_TransmogSets.GetLatestSource()
@@ -252,7 +253,7 @@ sourceID = C_TransmogSets.GetLatestSource()
 
 ### C_TransmogSets.GetSetInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 set = C_TransmogSets.GetSetInfo(transmogSetID)
@@ -270,7 +271,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetSetNewSources
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sourceIDs = C_TransmogSets.GetSetNewSources(transmogSetID)
@@ -288,7 +289,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetSetPrimaryAppearances
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 apppearances = C_TransmogSets.GetSetPrimaryAppearances(transmogSetID)
@@ -306,7 +307,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetSetsContainingSourceID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 setIDs = C_TransmogSets.GetSetsContainingSourceID(sourceID)
@@ -324,7 +325,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetSetsFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isChecked = C_TransmogSets.GetSetsFilter(index)
@@ -342,7 +343,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetSourceIDsForSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sources = C_TransmogSets.GetSourceIDsForSlot(transmogSetID, slot)
@@ -361,7 +362,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetSourcesForSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sources = C_TransmogSets.GetSourcesForSlot(transmogSetID, slot)
@@ -380,7 +381,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetTransmogSetsClassFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 classID = C_TransmogSets.GetTransmogSetsClassFilter()
@@ -392,7 +393,7 @@ classID = C_TransmogSets.GetTransmogSetsClassFilter()
 
 ### C_TransmogSets.GetUsableSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sets = C_TransmogSets.GetUsableSets()
@@ -404,7 +405,7 @@ sets = C_TransmogSets.GetUsableSets()
 
 ### C_TransmogSets.GetValidBaseSetsCountsForCharacter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numCollected, numTotal = C_TransmogSets.GetValidBaseSetsCountsForCharacter()
@@ -417,7 +418,7 @@ numCollected, numTotal = C_TransmogSets.GetValidBaseSetsCountsForCharacter()
 
 ### C_TransmogSets.GetValidClassForSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 classID = C_TransmogSets.GetValidClassForSet(transmogSetID)
@@ -435,7 +436,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.GetVariantSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sets = C_TransmogSets.GetVariantSets(transmogSetID)
@@ -451,9 +452,21 @@ sets = C_TransmogSets.GetVariantSets(transmogSetID)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
+### C_TransmogSets.HasAnyValidSets
+
+**Versions:** Forever `[F----]`
+
+```lua
+hasAnyValidSets = C_TransmogSets.HasAnyValidSets()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasAnyValidSets` | `bool` |  |
+
 ### C_TransmogSets.HasAvailableSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAvailableSets = C_TransmogSets.HasAvailableSets()
@@ -465,7 +478,7 @@ hasAvailableSets = C_TransmogSets.HasAvailableSets()
 
 ### C_TransmogSets.HasUsableSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasUsableSets = C_TransmogSets.HasUsableSets()
@@ -477,7 +490,7 @@ hasUsableSets = C_TransmogSets.HasUsableSets()
 
 ### C_TransmogSets.IsBaseSetCollected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCollected = C_TransmogSets.IsBaseSetCollected(transmogSetID)
@@ -495,7 +508,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.IsNewSource
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isNew = C_TransmogSets.IsNewSource(sourceID)
@@ -513,7 +526,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.IsSetVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVisible = C_TransmogSets.IsSetVisible(transmogSetID)
@@ -531,7 +544,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.IsUsingDefaultBaseSetsFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsingDefaultBaseSetsFilters = C_TransmogSets.IsUsingDefaultBaseSetsFilters()
@@ -543,7 +556,7 @@ isUsingDefaultBaseSetsFilters = C_TransmogSets.IsUsingDefaultBaseSetsFilters()
 
 ### C_TransmogSets.IsUsingDefaultSetsFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsingDefaultSetsFilters = C_TransmogSets.IsUsingDefaultSetsFilters()
@@ -555,7 +568,7 @@ isUsingDefaultSetsFilters = C_TransmogSets.IsUsingDefaultSetsFilters()
 
 ### C_TransmogSets.SetBaseSetsFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.SetBaseSetsFilter(index, isChecked)
@@ -570,7 +583,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.SetDefaultBaseSetsFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.SetDefaultBaseSetsFilters()
@@ -578,7 +591,7 @@ C_TransmogSets.SetDefaultBaseSetsFilters()
 
 ### C_TransmogSets.SetDefaultSetsFilters
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.SetDefaultSetsFilters()
@@ -586,7 +599,7 @@ C_TransmogSets.SetDefaultSetsFilters()
 
 ### C_TransmogSets.SetHasNewSources
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasNewSources = C_TransmogSets.SetHasNewSources(transmogSetID)
@@ -604,7 +617,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.SetHasNewSourcesForSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasNewSources = C_TransmogSets.SetHasNewSourcesForSlot(transmogSetID, slot)
@@ -623,7 +636,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.SetIsFavorite
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.SetIsFavorite(transmogSetID, isFavorite)
@@ -638,7 +651,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.SetSetsFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.SetSetsFilter(index, isChecked)
@@ -653,7 +666,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.SetTransmogSetsClassFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TransmogSets.SetTransmogSetsClassFilter(classID)
@@ -669,7 +682,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TransmogSetInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -692,7 +705,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TransmogSetPrimaryAppearanceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

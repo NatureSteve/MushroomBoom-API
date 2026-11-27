@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** UI
 - **Source file(s):** `UIManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DoesAnyDisplayHaveNotch](#c_uidoesanydisplayhavenotch) | ✓ | ✓ | ✓ | ✓ |
-| [GetTopLeftNotchSafeRegion](#c_uigettopleftnotchsaferegion) | ✓ | ✓ | ✓ | ✓ |
-| [GetTopRightNotchSafeRegion](#c_uigettoprightnotchsaferegion) | ✓ | ✓ | ✓ | ✓ |
-| [GetUIParent](#c_uigetuiparent) | ✓ | · | · | · |
-| [GetWorldFrame](#c_uigetworldframe) | ✓ | · | · | · |
-| [Reload](#c_uireload) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUIParentAvoidNotch](#c_uishoulduiparentavoidnotch) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DoesAnyDisplayHaveNotch](#c_uidoesanydisplayhavenotch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTopLeftNotchSafeRegion](#c_uigettopleftnotchsaferegion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTopRightNotchSafeRegion](#c_uigettoprightnotchsaferegion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUIParent](#c_uigetuiparent) | ✓ | ✓ | · | · | · |
+| [GetWorldFrame](#c_uigetworldframe) | ✓ | ✓ | · | · | · |
+| [Reload](#c_uireload) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUIParentAvoidNotch](#c_uishoulduiparentavoidnotch) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_UI.DoesAnyDisplayHaveNotch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 notchPresent = C_UI.DoesAnyDisplayHaveNotch()
@@ -35,7 +35,7 @@ notchPresent = C_UI.DoesAnyDisplayHaveNotch()
 
 ### C_UI.GetTopLeftNotchSafeRegion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = C_UI.GetTopLeftNotchSafeRegion()
@@ -52,7 +52,7 @@ left, right, top, bottom = C_UI.GetTopLeftNotchSafeRegion()
 
 ### C_UI.GetTopRightNotchSafeRegion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = C_UI.GetTopRightNotchSafeRegion()
@@ -69,7 +69,7 @@ left, right, top, bottom = C_UI.GetTopRightNotchSafeRegion()
 
 ### C_UI.GetUIParent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiParent = C_UI.GetUIParent()
@@ -81,7 +81,7 @@ uiParent = C_UI.GetUIParent()
 
 ### C_UI.GetWorldFrame
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 worldFrame = C_UI.GetWorldFrame()
@@ -93,7 +93,7 @@ worldFrame = C_UI.GetWorldFrame()
 
 ### C_UI.Reload
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_UI.Reload()
@@ -101,7 +101,7 @@ C_UI.Reload()
 
 ### C_UI.ShouldUIParentAvoidNotch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 willAvoidNotch = C_UI.ShouldUIParentAvoidNotch()
@@ -115,14 +115,14 @@ willAvoidNotch = C_UI.ShouldUIParentAvoidNotch()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [NOTCHED_DISPLAY_MODE_CHANGED](#notched_display_mode_changed) | ✓ | ✓ | ✓ | ✓ |
-| [UI_SCALE_CHANGED](#ui_scale_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [NOTCHED_DISPLAY_MODE_CHANGED](#notched_display_mode_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UI_SCALE_CHANGED](#ui_scale_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### NOTCHED_DISPLAY_MODE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -130,7 +130,7 @@ Flags: `SynchronousEvent`
 
 ### UI_SCALE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

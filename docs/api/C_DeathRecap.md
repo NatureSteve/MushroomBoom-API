@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** DeathRecap
 - **Source file(s):** `DeathRecapDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetRecapEvents](#c_deathrecapgetrecapevents) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecapLink](#c_deathrecapgetrecaplink) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecapMaxHealth](#c_deathrecapgetrecapmaxhealth) | ✓ | ✓ | ✓ | ✓ |
-| [HasRecapEvents](#c_deathrecaphasrecapevents) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetRecapEvents](#c_deathrecapgetrecapevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecapLink](#c_deathrecapgetrecaplink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecapMaxHealth](#c_deathrecapgetrecapmaxhealth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasRecapEvents](#c_deathrecaphasrecapevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_DeathRecap.GetRecapEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 events = C_DeathRecap.GetRecapEvents(recapID?)
@@ -36,7 +36,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DeathRecap.GetRecapLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 link = C_DeathRecap.GetRecapLink(recapID?)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DeathRecap.GetRecapMaxHealth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxHealth = C_DeathRecap.GetRecapMaxHealth(recapID?)
@@ -74,7 +74,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DeathRecap.HasRecapEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasEvents = C_DeathRecap.HasRecapEvents(recapID?)
@@ -94,4 +94,4 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### DeathRecapEventInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`

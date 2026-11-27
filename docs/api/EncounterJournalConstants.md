@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** EncounterJournalConstants
 - **Source file(s):** `EncounterJournalConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.JournalEncounterFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -29,7 +29,7 @@ Lua: `Enum.JournalEncounterFlags`
 
 Lua: `Enum.JournalEncounterIconFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -52,7 +52,7 @@ Lua: `Enum.JournalEncounterIconFlags`
 
 Lua: `Enum.JournalEncounterItemFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -66,7 +66,7 @@ Lua: `Enum.JournalEncounterItemFlags`
 
 Lua: `Enum.JournalEncounterLocFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -76,7 +76,7 @@ Lua: `Enum.JournalEncounterLocFlags`
 
 Lua: `Enum.JournalEncounterSecTypes`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -89,7 +89,7 @@ Lua: `Enum.JournalEncounterSecTypes`
 
 Lua: `Enum.JournalEncounterSectionFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -100,7 +100,7 @@ Lua: `Enum.JournalEncounterSectionFlags`
 
 Lua: `Enum.JournalInstanceFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -112,7 +112,7 @@ Lua: `Enum.JournalInstanceFlags`
 
 Lua: `Enum.JournalLinkTypes`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

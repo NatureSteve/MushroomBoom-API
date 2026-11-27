@@ -1,11 +1,11 @@
 # MajorFactionsConstants
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** MajorFactionsConstants
 - **Source file(s):** `MajorFactionsConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.MajorFactionFeatureAbility`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +25,7 @@ Lua: `Enum.MajorFactionFeatureAbility`
 
 Lua: `Enum.MajorFactionType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -37,7 +37,18 @@ Lua: `Enum.MajorFactionType`
 
 ### MajorFactionsConsts
 
-*Constants* · **Versions:** Retail `[R---]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Name | Type | Value |
+|---|---|---|
+| `WORLD_STATE_RENOWN_CAP_10_0` | `number` | `19735` |
+| `WORLD_STATE_RAPID_RENOWN_CAP_10_0` | `number` | `20851` |
+| `PVP_RANK_POINTS_FACTION_ID` | `number` | `2800` |
+| `PLUNDERSTORM_MAJOR_FACTION_ID` | `number` | `2593` |
+
+**In Retail:**
 
 | Name | Type | Value |
 |---|---|---|

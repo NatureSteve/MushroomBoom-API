@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** RecruitAFriend
 - **Source file(s):** `RecruitAFriendDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanSummonFriend](#c_recruitafriendcansummonfriend) | ✓ | ✓ | ✓ | ✓ |
-| [ClaimActivityReward](#c_recruitafriendclaimactivityreward) | ✓ | ✓ | ✓ | ✓ |
-| [ClaimNextReward](#c_recruitafriendclaimnextreward) | ✓ | ✓ | ✓ | ✓ |
-| [GenerateRecruitmentLink](#c_recruitafriendgeneraterecruitmentlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetRAFInfo](#c_recruitafriendgetrafinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetRAFSystemInfo](#c_recruitafriendgetrafsysteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecruitActivityRequirementsText](#c_recruitafriendgetrecruitactivityrequirementstext) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecruitInfo](#c_recruitafriendgetrecruitinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSummonFriendCooldown](#c_recruitafriendgetsummonfriendcooldown) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_recruitafriendisenabled) | · | ✓ | ✓ | ✓ |
-| [IsRecruitAFriendLinked](#c_recruitafriendisrecruitafriendlinked) | ✓ | ✓ | ✓ | ✓ |
-| [IsRecruitingEnabled](#c_recruitafriendisrecruitingenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsSystemEnabled](#c_recruitafriendissystemenabled) | ✓ | · | · | · |
-| [IsSystemSupported](#c_recruitafriendissystemsupported) | ✓ | · | · | · |
-| [RemoveRAFRecruit](#c_recruitafriendremoverafrecruit) | ✓ | ✓ | ✓ | ✓ |
-| [RequestUpdatedRecruitmentInfo](#c_recruitafriendrequestupdatedrecruitmentinfo) | ✓ | ✓ | ✓ | ✓ |
-| [SummonFriend](#c_recruitafriendsummonfriend) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanSummonFriend](#c_recruitafriendcansummonfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClaimActivityReward](#c_recruitafriendclaimactivityreward) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClaimNextReward](#c_recruitafriendclaimnextreward) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GenerateRecruitmentLink](#c_recruitafriendgeneraterecruitmentlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRAFInfo](#c_recruitafriendgetrafinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRAFSystemInfo](#c_recruitafriendgetrafsysteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecruitActivityRequirementsText](#c_recruitafriendgetrecruitactivityrequirementstext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecruitInfo](#c_recruitafriendgetrecruitinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSummonFriendCooldown](#c_recruitafriendgetsummonfriendcooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_recruitafriendisenabled) | · | · | ✓ | ✓ | ✓ |
+| [IsRecruitAFriendLinked](#c_recruitafriendisrecruitafriendlinked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRecruitingEnabled](#c_recruitafriendisrecruitingenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSystemEnabled](#c_recruitafriendissystemenabled) | ✓ | ✓ | · | · | · |
+| [IsSystemSupported](#c_recruitafriendissystemsupported) | ✓ | ✓ | · | · | · |
+| [RemoveRAFRecruit](#c_recruitafriendremoverafrecruit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestUpdatedRecruitmentInfo](#c_recruitafriendrequestupdatedrecruitmentinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SummonFriend](#c_recruitafriendsummonfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_RecruitAFriend.CanSummonFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 canSummon, reason = C_RecruitAFriend.CanSummonFriend(guid)
@@ -66,7 +66,7 @@ result = C_RecruitAFriend.CanSummonFriend(guid)
 
 ### C_RecruitAFriend.ClaimActivityReward
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_RecruitAFriend.ClaimActivityReward(activityID, acceptanceID)
@@ -85,7 +85,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecruitAFriend.ClaimNextReward
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_RecruitAFriend.ClaimNextReward(rafVersion?)
@@ -103,7 +103,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecruitAFriend.GenerateRecruitmentLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_RecruitAFriend.GenerateRecruitmentLink()
@@ -117,7 +117,7 @@ Flags: `HasRestrictions`
 
 ### C_RecruitAFriend.GetRAFInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_RecruitAFriend.GetRAFInfo()
@@ -129,7 +129,7 @@ info = C_RecruitAFriend.GetRAFInfo()
 
 ### C_RecruitAFriend.GetRAFSystemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 systemInfo = C_RecruitAFriend.GetRAFSystemInfo()
@@ -141,7 +141,7 @@ systemInfo = C_RecruitAFriend.GetRAFSystemInfo()
 
 ### C_RecruitAFriend.GetRecruitActivityRequirementsText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 requirementsText = C_RecruitAFriend.GetRecruitActivityRequirementsText(activityID, acceptanceID)
@@ -160,7 +160,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecruitAFriend.GetRecruitInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active, faction = C_RecruitAFriend.GetRecruitInfo()
@@ -173,7 +173,7 @@ active, faction = C_RecruitAFriend.GetRecruitInfo()
 
 ### C_RecruitAFriend.GetSummonFriendCooldown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTimeSeconds, durationSeconds, enableCooldownTimer = C_RecruitAFriend.GetSummonFriendCooldown()
@@ -187,7 +187,7 @@ startTimeSeconds, durationSeconds, enableCooldownTimer = C_RecruitAFriend.GetSum
 
 ### C_RecruitAFriend.IsEnabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 enabled = C_RecruitAFriend.IsEnabled()
@@ -199,7 +199,7 @@ enabled = C_RecruitAFriend.IsEnabled()
 
 ### C_RecruitAFriend.IsRecruitAFriendLinked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_RecruitAFriend.IsRecruitAFriendLinked(guid)
@@ -217,7 +217,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecruitAFriend.IsRecruitingEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_RecruitAFriend.IsRecruitingEnabled()
@@ -229,7 +229,7 @@ enabled = C_RecruitAFriend.IsRecruitingEnabled()
 
 ### C_RecruitAFriend.IsSystemEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSystemEnabled = C_RecruitAFriend.IsSystemEnabled()
@@ -241,7 +241,7 @@ isSystemEnabled = C_RecruitAFriend.IsSystemEnabled()
 
 ### C_RecruitAFriend.IsSystemSupported
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSystemSupported = C_RecruitAFriend.IsSystemSupported()
@@ -253,7 +253,7 @@ isSystemSupported = C_RecruitAFriend.IsSystemSupported()
 
 ### C_RecruitAFriend.RemoveRAFRecruit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_RecruitAFriend.RemoveRAFRecruit(wowAccountGUID)
@@ -271,7 +271,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecruitAFriend.RequestUpdatedRecruitmentInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_RecruitAFriend.RequestUpdatedRecruitmentInfo()
@@ -285,7 +285,7 @@ Flags: `HasRestrictions`
 
 ### C_RecruitAFriend.SummonFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_RecruitAFriend.SummonFriend(target, name)
@@ -300,17 +300,17 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [RAF_INFO_UPDATED](#raf_info_updated) | ✓ | ✓ | ✓ | ✓ |
-| [RAF_RECRUITING_ENABLED_STATUS](#raf_recruiting_enabled_status) | ✓ | ✓ | ✓ | ✓ |
-| [RAF_REWARD_CLAIM_FAILED](#raf_reward_claim_failed) | ✓ | ✓ | ✓ | ✓ |
-| [RAF_SYSTEM_ENABLED_STATUS](#raf_system_enabled_status) | ✓ | ✓ | ✓ | ✓ |
-| [RAF_SYSTEM_INFO_UPDATED](#raf_system_info_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [RAF_INFO_UPDATED](#raf_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAF_RECRUITING_ENABLED_STATUS](#raf_recruiting_enabled_status) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAF_REWARD_CLAIM_FAILED](#raf_reward_claim_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAF_SYSTEM_ENABLED_STATUS](#raf_system_enabled_status) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAF_SYSTEM_INFO_UPDATED](#raf_system_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### RAF_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -320,7 +320,7 @@ Flags: `SynchronousEvent`
 
 ### RAF_RECRUITING_ENABLED_STATUS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -330,7 +330,7 @@ Flags: `SynchronousEvent`
 
 ### RAF_REWARD_CLAIM_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -338,7 +338,7 @@ Flags: `SynchronousEvent`
 
 ### RAF_SYSTEM_ENABLED_STATUS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -348,7 +348,7 @@ Flags: `SynchronousEvent`
 
 ### RAF_SYSTEM_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -360,7 +360,7 @@ Flags: `SynchronousEvent`
 
 ### RafAppearanceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -368,7 +368,7 @@ Flags: `SynchronousEvent`
 
 ### RafAppearanceSetInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -378,7 +378,7 @@ Flags: `SynchronousEvent`
 
 ### RafIllusionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -386,7 +386,7 @@ Flags: `SynchronousEvent`
 
 ### RafInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -397,7 +397,7 @@ Flags: `SynchronousEvent`
 
 ### RafMonthCount
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -407,7 +407,7 @@ Flags: `SynchronousEvent`
 
 ### RafMountInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -416,7 +416,7 @@ Flags: `SynchronousEvent`
 
 ### RafPetInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -428,7 +428,7 @@ Flags: `SynchronousEvent`
 
 ### RafRecruit
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -443,7 +443,7 @@ Flags: `SynchronousEvent`
 
 ### RafRecruitActivity
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -455,7 +455,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.RafRecruitActivityState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -467,7 +467,7 @@ Lua: `Enum.RafRecruitActivityState`
 
 Lua: `Enum.RafRecruitSubStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -477,7 +477,7 @@ Lua: `Enum.RafRecruitSubStatus`
 
 ### RafRecruitmentinfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -492,7 +492,7 @@ Lua: `Enum.RafRecruitSubStatus`
 
 ### RafReward
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -520,7 +520,7 @@ Lua: `Enum.RafRecruitSubStatus`
 
 Lua: `Enum.RafRewardType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -535,7 +535,7 @@ Lua: `Enum.RafRewardType`
 
 ### RafSystemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -546,7 +546,7 @@ Lua: `Enum.RafRewardType`
 
 ### RafTitleInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -554,7 +554,7 @@ Lua: `Enum.RafRewardType`
 
 ### RafVersionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

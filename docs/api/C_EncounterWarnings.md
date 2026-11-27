@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** EncounterWarnings
 - **Source file(s):** `EncounterWarningsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetColorForSeverity](#c_encounterwarningsgetcolorforseverity) | ✓ | ✓ | ✓ | ✓ |
-| [GetEditModeWarningInfo](#c_encounterwarningsgeteditmodewarninginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayCustomSoundsWhenHidden](#c_encounterwarningsgetplaycustomsoundswhenhidden) | ✓ | ✓ | ✓ | ✓ |
-| [GetSoundKitForSeverity](#c_encounterwarningsgetsoundkitforseverity) | ✓ | ✓ | ✓ | ✓ |
-| [GetWarningsShown](#c_encounterwarningsgetwarningsshown) | ✓ | ✓ | ✓ | ✓ |
-| [IsFeatureAvailable](#c_encounterwarningsisfeatureavailable) | ✓ | ✓ | ✓ | ✓ |
-| [IsFeatureEnabled](#c_encounterwarningsisfeatureenabled) | ✓ | ✓ | ✓ | ✓ |
-| [PlaySound](#c_encounterwarningsplaysound) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlayCustomSoundsWhenHidden](#c_encounterwarningssetplaycustomsoundswhenhidden) | ✓ | ✓ | ✓ | ✓ |
-| [SetWarningsShown](#c_encounterwarningssetwarningsshown) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetColorForSeverity](#c_encounterwarningsgetcolorforseverity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEditModeWarningInfo](#c_encounterwarningsgeteditmodewarninginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayCustomSoundsWhenHidden](#c_encounterwarningsgetplaycustomsoundswhenhidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSoundKitForSeverity](#c_encounterwarningsgetsoundkitforseverity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWarningsShown](#c_encounterwarningsgetwarningsshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFeatureAvailable](#c_encounterwarningsisfeatureavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFeatureEnabled](#c_encounterwarningsisfeatureenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlaySound](#c_encounterwarningsplaysound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlayCustomSoundsWhenHidden](#c_encounterwarningssetplaycustomsoundswhenhidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetWarningsShown](#c_encounterwarningssetwarningsshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EncounterWarnings.GetColorForSeverity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = C_EncounterWarnings.GetColorForSeverity(severity)
@@ -42,7 +42,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterWarnings.GetEditModeWarningInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 warningInfo = C_EncounterWarnings.GetEditModeWarningInfo(severity)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterWarnings.GetPlayCustomSoundsWhenHidden
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 play = C_EncounterWarnings.GetPlayCustomSoundsWhenHidden()
@@ -74,7 +74,7 @@ play = C_EncounterWarnings.GetPlayCustomSoundsWhenHidden()
 
 ### C_EncounterWarnings.GetSoundKitForSeverity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 soundKitID = C_EncounterWarnings.GetSoundKitForSeverity(severity)
@@ -92,7 +92,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterWarnings.GetWarningsShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shown = C_EncounterWarnings.GetWarningsShown()
@@ -106,7 +106,7 @@ shown = C_EncounterWarnings.GetWarningsShown()
 
 ### C_EncounterWarnings.IsFeatureAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailable = C_EncounterWarnings.IsFeatureAvailable()
@@ -118,7 +118,7 @@ isAvailable = C_EncounterWarnings.IsFeatureAvailable()
 
 ### C_EncounterWarnings.IsFeatureEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailableAndEnabled = C_EncounterWarnings.IsFeatureEnabled()
@@ -130,7 +130,7 @@ isAvailableAndEnabled = C_EncounterWarnings.IsFeatureEnabled()
 
 ### C_EncounterWarnings.PlaySound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 soundHandle = C_EncounterWarnings.PlaySound(severity)
@@ -148,7 +148,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterWarnings.SetPlayCustomSoundsWhenHidden
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterWarnings.SetPlayCustomSoundsWhenHidden(play)
@@ -164,7 +164,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_EncounterWarnings.SetWarningsShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterWarnings.SetWarningsShown(shown)
@@ -180,13 +180,13 @@ Flags: `SecretArguments=NotAllowed`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ENCOUNTER_WARNING](#encounter_warning) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ENCOUNTER_WARNING](#encounter_warning) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ENCOUNTER_WARNING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -198,9 +198,9 @@ Flags: `SynchronousEvent`
 
 ### EncounterWarningInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

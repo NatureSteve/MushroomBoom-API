@@ -1,32 +1,32 @@
 # table
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `table` (functions are called as `table.Name(...)`)
 - **Blizzard system name(s):** LuaTableExtensions
 - **Source file(s):** `LuaTableExtensionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [contains](#tablecontains) | ✓ | · | · | · |
-| [count](#tablecount) | ✓ | · | · | · |
-| [create](#tablecreate) | ✓ | · | · | · |
-| [freeze](#tablefreeze) | ✓ | · | · | · |
-| [getcountinfo](#tablegetcountinfo) | ✓ | · | · | · |
-| [indexof](#tableindexof) | ✓ | · | · | · |
-| [isempty](#tableisempty) | ✓ | · | · | · |
-| [isfrozen](#tableisfrozen) | ✓ | · | · | · |
-| [keys](#tablekeys) | ✓ | · | · | · |
-| [removeunordered](#tableremoveunordered) | ✓ | · | · | · |
-| [removevalue](#tableremovevalue) | ✓ | · | · | · |
-| [values](#tablevalues) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [contains](#tablecontains) | ✓ | ✓ | · | · | · |
+| [count](#tablecount) | ✓ | ✓ | · | · | · |
+| [create](#tablecreate) | ✓ | ✓ | · | · | · |
+| [freeze](#tablefreeze) | ✓ | ✓ | · | · | · |
+| [getcountinfo](#tablegetcountinfo) | ✓ | ✓ | · | · | · |
+| [indexof](#tableindexof) | ✓ | ✓ | · | · | · |
+| [isempty](#tableisempty) | ✓ | ✓ | · | · | · |
+| [isfrozen](#tableisfrozen) | ✓ | ✓ | · | · | · |
+| [keys](#tablekeys) | ✓ | ✓ | · | · | · |
+| [removeunordered](#tableremoveunordered) | ✓ | ✓ | · | · | · |
+| [removevalue](#tableremovevalue) | ✓ | ✓ | · | · | · |
+| [values](#tablevalues) | ✓ | ✓ | · | · | · |
 
 ### table.contains
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 containsValue = table.contains(table, value?)
@@ -47,7 +47,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.count
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 count = table.count(table)
@@ -67,7 +67,7 @@ Flags: `SecretWhenLuaTableHasSecretKeys`, `SecretArguments=AllowedWhenUntainted`
 
 ### table.create
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 table = table.create(arraySizeHint, nodeSizeHint)
@@ -88,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.freeze
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 frozen = table.freeze(table)
@@ -108,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.getcountinfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numEntries, numPositiveIntegerKeys, maxPositiveIntegerKey = table.getcountinfo(table)
@@ -130,7 +130,7 @@ Flags: `SecretWhenLuaTableHasSecretKeys`, `SecretArguments=AllowedWhenUntainted`
 
 ### table.indexof
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 index = table.indexof(table, value?)
@@ -151,7 +151,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.isempty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 empty = table.isempty(table)
@@ -171,7 +171,7 @@ Flags: `SecretWhenLuaTableHasSecretKeys`, `SecretArguments=AllowedWhenUntainted`
 
 ### table.isfrozen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 frozen = table.isfrozen(table)
@@ -191,7 +191,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.keys
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 keys = table.keys(table)
@@ -211,7 +211,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.removeunordered
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 value = table.removeunordered(table, index?)
@@ -232,7 +232,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.removevalue
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 removedCount = table.removevalue(table, value?)
@@ -253,7 +253,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### table.values
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 values = table.values(table)

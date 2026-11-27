@@ -1,30 +1,30 @@
 # C_AuraContainerUtil
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_AuraContainerUtil` (functions are called as `C_AuraContainerUtil.Name(...)`)
 - **Blizzard system name(s):** AuraContainerUtil
 - **Source file(s):** `AuraContainerUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ProcessAuraTooltipBackdropOptions](#c_auracontainerutilprocessauratooltipbackdropoptions) | ✓ | · | · | · |
-| [ProcessAuraTooltipNineSliceOptions](#c_auracontainerutilprocessauratooltipninesliceoptions) | ✓ | · | · | · |
-| [ProcessAuraTooltipTextureSliceOptions](#c_auracontainerutilprocessauratooltiptexturesliceoptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonApplicationBarOptions](#c_auracontainerutilprocesscustomaurabuttonapplicationbaroptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonApplicationCountOptions](#c_auracontainerutilprocesscustomaurabuttonapplicationcountoptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonCasterNameOptions](#c_auracontainerutilprocesscustomaurabuttoncasternameoptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonDispelTypeTextOptions](#c_auracontainerutilprocesscustomaurabuttondispeltypetextoptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonDispelTypeTextureOptions](#c_auracontainerutilprocesscustomaurabuttondispeltypetextureoptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonDurationBarOptions](#c_auracontainerutilprocesscustomaurabuttondurationbaroptions) | ✓ | · | · | · |
-| [ProcessCustomAuraButtonDurationTextOptions](#c_auracontainerutilprocesscustomaurabuttondurationtextoptions) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ProcessAuraTooltipBackdropOptions](#c_auracontainerutilprocessauratooltipbackdropoptions) | ✓ | ✓ | · | · | · |
+| [ProcessAuraTooltipNineSliceOptions](#c_auracontainerutilprocessauratooltipninesliceoptions) | ✓ | ✓ | · | · | · |
+| [ProcessAuraTooltipTextureSliceOptions](#c_auracontainerutilprocessauratooltiptexturesliceoptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonApplicationBarOptions](#c_auracontainerutilprocesscustomaurabuttonapplicationbaroptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonApplicationCountOptions](#c_auracontainerutilprocesscustomaurabuttonapplicationcountoptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonCasterNameOptions](#c_auracontainerutilprocesscustomaurabuttoncasternameoptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonDispelTypeTextOptions](#c_auracontainerutilprocesscustomaurabuttondispeltypetextoptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonDispelTypeTextureOptions](#c_auracontainerutilprocesscustomaurabuttondispeltypetextureoptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonDurationBarOptions](#c_auracontainerutilprocesscustomaurabuttondurationbaroptions) | ✓ | ✓ | · | · | · |
+| [ProcessCustomAuraButtonDurationTextOptions](#c_auracontainerutilprocesscustomaurabuttondurationtextoptions) | ✓ | ✓ | · | · | · |
 
 ### C_AuraContainerUtil.ProcessAuraTooltipBackdropOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessAuraTooltipBackdropOptions(options)
@@ -42,7 +42,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessAuraTooltipNineSliceOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessAuraTooltipNineSliceOptions(options)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessAuraTooltipTextureSliceOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessAuraTooltipTextureSliceOptions(options)
@@ -78,7 +78,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonApplicationBarOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonApplicationBarOptions(options)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonApplicationCountOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonApplicationCountOptions(options?)
@@ -114,7 +114,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonCasterNameOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonCasterNameOptions(options?)
@@ -132,7 +132,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextOptions(options?)
@@ -150,7 +150,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextureOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonDispelTypeTextureOptions(options?)
@@ -168,7 +168,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonDurationBarOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonDurationBarOptions(options?)
@@ -186,7 +186,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuraContainerUtil.ProcessCustomAuraButtonDurationTextOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_AuraContainerUtil.ProcessCustomAuraButtonDurationTextOptions(options?)
@@ -206,7 +206,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AuraContainerTooltipAnchorOffsets
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -217,7 +217,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AuraContainerTooltipBackdropInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -231,7 +231,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AuraContainerTooltipBackdropInsets
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -242,7 +242,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AuraContainerTooltipBackdropOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -253,7 +253,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AuraContainerTooltipNineSliceOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -264,7 +264,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AuraContainerTooltipTextureSliceOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -278,7 +278,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonApplicationBarOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -288,7 +288,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonApplicationCountOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -296,7 +296,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonCasterNameOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -305,7 +305,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonDispelTypeTextOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -316,7 +316,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonDispelTypeTextureAsset
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -326,7 +326,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonDispelTypeTextureOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -342,7 +342,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonDispelTypeTextureTexCoords
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -353,7 +353,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonDurationBarOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -362,7 +362,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CustomAuraButtonDurationTextOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

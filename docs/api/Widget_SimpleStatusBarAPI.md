@@ -5,44 +5,44 @@
 - **Blizzard system name(s):** SimpleStatusBarAPI
 - **Source file(s):** `SimpleStatusBarAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFillStyle](#objgetfillstyle) | ✓ | ✓ | ✓ | ✓ |
-| [GetInterpolatedValue](#objgetinterpolatedvalue) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinMaxValues](#objgetminmaxvalues) | ✓ | ✓ | ✓ | ✓ |
-| [GetOrientation](#objgetorientation) | ✓ | ✓ | ✓ | ✓ |
-| [GetRenderMode](#objgetrendermode) | ✓ | · | · | · |
-| [GetReverseFill](#objgetreversefill) | ✓ | ✓ | ✓ | ✓ |
-| [GetRotatesTexture](#objgetrotatestexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetStatusBarColor](#objgetstatusbarcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetStatusBarDesaturation](#objgetstatusbardesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [GetStatusBarTexture](#objgetstatusbartexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetTimerDuration](#objgettimerduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetValue](#objgetvalue) | ✓ | ✓ | ✓ | ✓ |
-| [IsInterpolating](#objisinterpolating) | ✓ | ✓ | ✓ | ✓ |
-| [IsStatusBarDesaturated](#objisstatusbardesaturated) | ✓ | ✓ | ✓ | ✓ |
-| [SetColorFill](#objsetcolorfill) | ✓ | ✓ | ✓ | ✓ |
-| [SetFillStyle](#objsetfillstyle) | ✓ | ✓ | ✓ | ✓ |
-| [SetMinMaxValues](#objsetminmaxvalues) | ✓ | ✓ | ✓ | ✓ |
-| [SetOrientation](#objsetorientation) | ✓ | ✓ | ✓ | ✓ |
-| [SetRenderMode](#objsetrendermode) | ✓ | · | · | · |
-| [SetReverseFill](#objsetreversefill) | ✓ | ✓ | ✓ | ✓ |
-| [SetRotatesTexture](#objsetrotatestexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetStatusBarColor](#objsetstatusbarcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetStatusBarDesaturated](#objsetstatusbardesaturated) | ✓ | ✓ | ✓ | ✓ |
-| [SetStatusBarDesaturation](#objsetstatusbardesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [SetStatusBarTexture](#objsetstatusbartexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetTimerDuration](#objsettimerduration) | ✓ | ✓ | ✓ | ✓ |
-| [SetToTargetValue](#objsettotargetvalue) | ✓ | ✓ | ✓ | ✓ |
-| [SetValue](#objsetvalue) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFillStyle](#objgetfillstyle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInterpolatedValue](#objgetinterpolatedvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinMaxValues](#objgetminmaxvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOrientation](#objgetorientation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRenderMode](#objgetrendermode) | ✓ | ✓ | · | · | · |
+| [GetReverseFill](#objgetreversefill) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRotatesTexture](#objgetrotatestexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStatusBarColor](#objgetstatusbarcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStatusBarDesaturation](#objgetstatusbardesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStatusBarTexture](#objgetstatusbartexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTimerDuration](#objgettimerduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetValue](#objgetvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInterpolating](#objisinterpolating) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsStatusBarDesaturated](#objisstatusbardesaturated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetColorFill](#objsetcolorfill) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFillStyle](#objsetfillstyle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMinMaxValues](#objsetminmaxvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOrientation](#objsetorientation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRenderMode](#objsetrendermode) | ✓ | ✓ | · | · | · |
+| [SetReverseFill](#objsetreversefill) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRotatesTexture](#objsetrotatestexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStatusBarColor](#objsetstatusbarcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStatusBarDesaturated](#objsetstatusbardesaturated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStatusBarDesaturation](#objsetstatusbardesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStatusBarTexture](#objsetstatusbartexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTimerDuration](#objsettimerduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToTargetValue](#objsettotargetvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetValue](#objsetvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetFillStyle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fillStyle = obj:GetFillStyle()
@@ -54,7 +54,7 @@ fillStyle = obj:GetFillStyle()
 
 ### GetInterpolatedValue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = obj:GetInterpolatedValue()
@@ -70,7 +70,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.BarValue']`
 
 ### GetMinMaxValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minValue, maxValue = obj:GetMinMaxValues()
@@ -85,7 +85,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.BarValue']`
 
 ### GetOrientation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 orientation = obj:GetOrientation()
@@ -97,7 +97,7 @@ orientation = obj:GetOrientation()
 
 ### GetRenderMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 renderMode = obj:GetRenderMode()
@@ -109,7 +109,7 @@ renderMode = obj:GetRenderMode()
 
 ### GetReverseFill
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isReverseFill = obj:GetReverseFill()
@@ -121,7 +121,7 @@ isReverseFill = obj:GetReverseFill()
 
 ### GetRotatesTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rotatesTexture = obj:GetRotatesTexture()
@@ -133,7 +133,7 @@ rotatesTexture = obj:GetRotatesTexture()
 
 ### GetStatusBarColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetStatusBarColor()
@@ -150,7 +150,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.VertexColor', 'Enum.SecretAsp
 
 ### GetStatusBarDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 desaturation = obj:GetStatusBarDesaturation()
@@ -164,7 +164,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Desaturation']`
 
 ### GetStatusBarTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetStatusBarTexture()
@@ -176,7 +176,7 @@ texture = obj:GetStatusBarTexture()
 
 ### GetTimerDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = obj:GetTimerDuration()
@@ -188,7 +188,7 @@ duration = obj:GetTimerDuration()
 
 ### GetValue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = obj:GetValue()
@@ -202,7 +202,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.BarValue']`
 
 ### IsInterpolating
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInterpolating = obj:IsInterpolating()
@@ -218,7 +218,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.BarValue']`
 
 ### IsStatusBarDesaturated
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 desaturated = obj:IsStatusBarDesaturated()
@@ -232,7 +232,7 @@ Flags: `RequiresStatusBarDesaturationAccess`, `SecretReturnsForAspect=['Enum.Sec
 
 ### SetColorFill
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetColorFill(colorR, colorG, colorB, a?)
@@ -249,7 +249,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFillStyle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFillStyle(fillStyle)
@@ -263,7 +263,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMinMaxValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMinMaxValues(minValue, maxValue, interpolation)
@@ -279,7 +279,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.BarValue']`, `SecretArgumen
 
 ### SetOrientation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOrientation(orientation)
@@ -293,7 +293,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRenderMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRenderMode(renderMode)
@@ -307,7 +307,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetReverseFill
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetReverseFill(isReverseFill)
@@ -321,7 +321,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRotatesTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRotatesTexture(rotatesTexture)
@@ -335,7 +335,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStatusBarColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStatusBarColor(colorR, colorG, colorB, a?)
@@ -352,7 +352,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.VertexColor', 'Enum.SecretA
 
 ### SetStatusBarDesaturated
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStatusBarDesaturated(desaturated)
@@ -366,7 +366,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Desaturation']`, `SecretArg
 
 ### SetStatusBarDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStatusBarDesaturation(desaturation)
@@ -380,7 +380,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Desaturation']`, `SecretArg
 
 ### SetStatusBarTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetStatusBarTexture(asset)
@@ -398,7 +398,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetTimerDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTimerDuration(duration, interpolation, direction)
@@ -414,7 +414,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetToTargetValue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToTargetValue()
@@ -424,7 +424,7 @@ obj:SetToTargetValue()
 
 ### SetValue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetValue(value, interpolation)

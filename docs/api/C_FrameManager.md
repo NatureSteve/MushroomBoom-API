@@ -1,21 +1,21 @@
 # C_FrameManager
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_FrameManager` (functions are called as `C_FrameManager.Name(...)`)
 - **Blizzard system name(s):** UIFrameManager
 - **Source file(s):** `UIFrameManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFrameVisibilityState](#c_framemanagergetframevisibilitystate) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFrameVisibilityState](#c_framemanagergetframevisibilitystate) | ✓ | ✓ | · | · | · |
 
 ### C_FrameManager.GetFrameVisibilityState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 shouldShow = C_FrameManager.GetFrameVisibilityState(frameType)
@@ -33,14 +33,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FRAME_MANAGER_UPDATE_ALL](#frame_manager_update_all) | ✓ | · | · | · |
-| [FRAME_MANAGER_UPDATE_FRAME](#frame_manager_update_frame) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FRAME_MANAGER_UPDATE_ALL](#frame_manager_update_all) | ✓ | ✓ | · | · | · |
+| [FRAME_MANAGER_UPDATE_FRAME](#frame_manager_update_frame) | ✓ | ✓ | · | · | · |
 
 ### FRAME_MANAGER_UPDATE_ALL
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -48,7 +48,7 @@ Flags: `SynchronousEvent`
 
 ### FRAME_MANAGER_UPDATE_FRAME
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -63,7 +63,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.UIFrameType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

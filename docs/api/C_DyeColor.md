@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** DyeColorInfo
 - **Source file(s):** `DyeColorInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllDyeColorCategories](#c_dyecolorgetalldyecolorcategories) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllDyeColors](#c_dyecolorgetalldyecolors) | ✓ | ✓ | ✓ | ✓ |
-| [GetDyeColorCategoryInfo](#c_dyecolorgetdyecolorcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDyeColorForItem](#c_dyecolorgetdyecolorforitem) | · | ✓ | ✓ | ✓ |
-| [GetDyeColorForItemLocation](#c_dyecolorgetdyecolorforitemlocation) | · | ✓ | ✓ | ✓ |
-| [GetDyeColorInfo](#c_dyecolorgetdyecolorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDyeColorsForItem](#c_dyecolorgetdyecolorsforitem) | ✓ | · | · | · |
-| [GetDyeColorsForItemLocation](#c_dyecolorgetdyecolorsforitemlocation) | ✓ | · | · | · |
-| [GetDyeColorsInCategory](#c_dyecolorgetdyecolorsincategory) | ✓ | ✓ | ✓ | ✓ |
-| [IsDyeColorOwned](#c_dyecolorisdyecolorowned) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllDyeColorCategories](#c_dyecolorgetalldyecolorcategories) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllDyeColors](#c_dyecolorgetalldyecolors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDyeColorCategoryInfo](#c_dyecolorgetdyecolorcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDyeColorForItem](#c_dyecolorgetdyecolorforitem) | · | · | ✓ | ✓ | ✓ |
+| [GetDyeColorForItemLocation](#c_dyecolorgetdyecolorforitemlocation) | · | · | ✓ | ✓ | ✓ |
+| [GetDyeColorInfo](#c_dyecolorgetdyecolorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDyeColorsForItem](#c_dyecolorgetdyecolorsforitem) | ✓ | ✓ | · | · | · |
+| [GetDyeColorsForItemLocation](#c_dyecolorgetdyecolorsforitemlocation) | ✓ | ✓ | · | · | · |
+| [GetDyeColorsInCategory](#c_dyecolorgetdyecolorsincategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDyeColorOwned](#c_dyecolorisdyecolorowned) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_DyeColor.GetAllDyeColorCategories
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dyeColorCategoryIDs = C_DyeColor.GetAllDyeColorCategories()
@@ -36,7 +36,7 @@ dyeColorCategoryIDs = C_DyeColor.GetAllDyeColorCategories()
 
 ### C_DyeColor.GetAllDyeColors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dyeColorIDs = C_DyeColor.GetAllDyeColors(ownedColorsOnly)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DyeColor.GetDyeColorCategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dyeColorCategoryInfo = C_DyeColor.GetDyeColorCategoryInfo(dyeColorCategoryID)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DyeColor.GetDyeColorForItem
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 dyeColorID = C_DyeColor.GetDyeColorForItem(itemLinkOrID)
@@ -88,7 +88,7 @@ dyeColorID = C_DyeColor.GetDyeColorForItem(itemLinkOrID)
 
 ### C_DyeColor.GetDyeColorForItemLocation
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 dyeColorID = C_DyeColor.GetDyeColorForItemLocation(itemLocation)
@@ -104,7 +104,7 @@ dyeColorID = C_DyeColor.GetDyeColorForItemLocation(itemLocation)
 
 ### C_DyeColor.GetDyeColorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dyeColorInfo = C_DyeColor.GetDyeColorInfo(dyeColorID)
@@ -122,7 +122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DyeColor.GetDyeColorsForItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 dyeColorIDs = C_DyeColor.GetDyeColorsForItem(itemLinkOrID)
@@ -140,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DyeColor.GetDyeColorsForItemLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 dyeColorIDs = C_DyeColor.GetDyeColorsForItemLocation(itemLocation)
@@ -158,7 +158,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DyeColor.GetDyeColorsInCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dyeColorIDs = C_DyeColor.GetDyeColorsInCategory(dyeColorCategory, ownedColorsOnly)
@@ -177,7 +177,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DyeColor.IsDyeColorOwned
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOwned = C_DyeColor.IsDyeColorOwned(dyeColorID)
@@ -197,14 +197,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DYE_COLOR_CATEGORY_UPDATED](#dye_color_category_updated) | ✓ | ✓ | ✓ | ✓ |
-| [DYE_COLOR_UPDATED](#dye_color_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DYE_COLOR_CATEGORY_UPDATED](#dye_color_category_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DYE_COLOR_UPDATED](#dye_color_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### DYE_COLOR_CATEGORY_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -214,7 +214,7 @@ Flags: `SynchronousEvent`
 
 ### DYE_COLOR_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

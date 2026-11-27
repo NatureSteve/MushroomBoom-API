@@ -5,55 +5,55 @@
 - **Blizzard system name(s):** FrameScript
 - **Source file(s):** `FrameScriptDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddSourceLocationExclude](#addsourcelocationexclude) | ✓ | ✓ | ✓ | ✓ |
-| [CreateFrameWithOptions](#createframewithoptions) | ✓ | · | · | · |
-| [CreateFromMixins](#createfrommixins) | ✓ | ✓ | ✓ | ✓ |
-| [CreateSecureDelegate](#createsecuredelegate) | ◦ | ◦ | ◦ | ◦ |
-| [CreateWindow](#createwindow) | ✓ | ✓ | ✓ | ✓ |
-| [GetCallstackHeight](#getcallstackheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentEventID](#getcurrenteventid) | ✓ | ✓ | ✓ | ✓ |
-| [GetErrorCallstackHeight](#geterrorcallstackheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventTime](#geteventtime) | ✓ | ✓ | ✓ | ✓ |
-| [GetForbiddenObjectTable](#getforbiddenobjecttable) | ◦ | · | · | · |
-| [GetScriptBucketThrottleLimits](#getscriptbucketthrottlelimits) | ✓ | · | · | · |
-| [GetSourceLocation](#getsourcelocation) | ✓ | ✓ | ✓ | ✓ |
-| [Mixin](#mixin) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterEventCallback](#registereventcallback) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterUnitEventCallback](#registeruniteventcallback) | ✓ | ✓ | ✓ | ✓ |
-| [RunScript](#runscript) | ✓ | ✓ | ✓ | ✓ |
-| [SetErrorCallstackHeight](#seterrorcallstackheight) | ✓ | ✓ | ✓ | ✓ |
-| [SetTableSecurityOption](#settablesecurityoption) | · | ✓ | ✓ | ✓ |
-| [UnregisterEventCallback](#unregistereventcallback) | ✓ | ✓ | ✓ | ✓ |
-| [UnregisterUnitEventCallback](#unregisteruniteventcallback) | ✓ | ✓ | ✓ | ✓ |
-| [canaccessallvalues](#canaccessallvalues) | ✓ | ✓ | ✓ | ✓ |
-| [canaccesssecrets](#canaccesssecrets) | ✓ | ✓ | ✓ | ✓ |
-| [canaccesstable](#canaccesstable) | ✓ | ✓ | ✓ | ✓ |
-| [canaccessvalue](#canaccessvalue) | ✓ | ✓ | ✓ | ✓ |
-| [debugprofilestart](#debugprofilestart) | ✓ | ✓ | ✓ | ✓ |
-| [debugprofilestop](#debugprofilestop) | ✓ | ✓ | ✓ | ✓ |
-| [dropsecretaccess](#dropsecretaccess) | ✓ | ✓ | ✓ | ✓ |
-| [dumpobject](#dumpobject) | ✓ | ✓ | ✓ | ✓ |
-| [hasanysecretvalues](#hasanysecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [issecrettable](#issecrettable) | ✓ | ✓ | ✓ | ✓ |
-| [issecretvalue](#issecretvalue) | ✓ | ✓ | ✓ | ✓ |
-| [mapvalues](#mapvalues) | ✓ | ✓ | ✓ | ✓ |
-| [scrub](#scrub) | ✓ | ✓ | ✓ | ✓ |
-| [scrubsecretvalues](#scrubsecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [secretunwrap](#secretunwrap) | ◦ | ◦ | ◦ | ◦ |
-| [secretwrap](#secretwrap) | ✓ | ✓ | ✓ | ✓ |
-| [securecallmethod](#securecallmethod) | ✓ | ✓ | ✓ | ✓ |
-| [securecopy](#securecopy) | ✓ | · | · | · |
-| [settablesecurity](#settablesecurity) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddSourceLocationExclude](#addsourcelocationexclude) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateFrameWithOptions](#createframewithoptions) | ✓ | ✓ | · | · | · |
+| [CreateFromMixins](#createfrommixins) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateSecureDelegate](#createsecuredelegate) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [CreateWindow](#createwindow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCallstackHeight](#getcallstackheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentEventID](#getcurrenteventid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetErrorCallstackHeight](#geterrorcallstackheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventTime](#geteventtime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetForbiddenObjectTable](#getforbiddenobjecttable) | ◦ | ◦ | · | · | · |
+| [GetScriptBucketThrottleLimits](#getscriptbucketthrottlelimits) | ✓ | ✓ | · | · | · |
+| [GetSourceLocation](#getsourcelocation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Mixin](#mixin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterEventCallback](#registereventcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterUnitEventCallback](#registeruniteventcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RunScript](#runscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetErrorCallstackHeight](#seterrorcallstackheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTableSecurityOption](#settablesecurityoption) | · | · | ✓ | ✓ | ✓ |
+| [UnregisterEventCallback](#unregistereventcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnregisterUnitEventCallback](#unregisteruniteventcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [canaccessallvalues](#canaccessallvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [canaccesssecrets](#canaccesssecrets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [canaccesstable](#canaccesstable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [canaccessvalue](#canaccessvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [debugprofilestart](#debugprofilestart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [debugprofilestop](#debugprofilestop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [dropsecretaccess](#dropsecretaccess) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [dumpobject](#dumpobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [hasanysecretvalues](#hasanysecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [issecrettable](#issecrettable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [issecretvalue](#issecretvalue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [mapvalues](#mapvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [scrub](#scrub) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [scrubsecretvalues](#scrubsecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [secretunwrap](#secretunwrap) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [secretwrap](#secretwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [securecallmethod](#securecallmethod) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [securecopy](#securecopy) | ✓ | ✓ | · | · | · |
+| [settablesecurity](#settablesecurity) | ✓ | ✓ | · | · | · |
 
 ### AddSourceLocationExclude
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 AddSourceLocationExclude(fileName)
@@ -67,7 +67,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CreateFrameWithOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 frame = CreateFrameWithOptions(options)
@@ -85,7 +85,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CreateFromMixins
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 object = CreateFromMixins(mixins)
@@ -103,9 +103,9 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### CreateSecureDelegate
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 secureDelegateFunction = CreateSecureDelegate(luaFunction, options?)
@@ -142,7 +142,7 @@ Flags: `SecureHooksAllowed=False`, `HasRestrictions`
 
 ### CreateWindow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 window = CreateWindow(popupStyle, topMost)
@@ -161,7 +161,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetCallstackHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = GetCallstackHeight()
@@ -173,7 +173,7 @@ height = GetCallstackHeight()
 
 ### GetCurrentEventID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 eventID = GetCurrentEventID()
@@ -185,7 +185,7 @@ eventID = GetCurrentEventID()
 
 ### GetErrorCallstackHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = GetErrorCallstackHeight()
@@ -197,7 +197,7 @@ height = GetErrorCallstackHeight()
 
 ### GetEventTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalElapsedTime, numExecutedHandlers, slowestHandlerName, slowestHandlerTime = GetEventTime(eventProfileIndex)
@@ -218,7 +218,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetForbiddenObjectTable
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 forbiddenTable = GetForbiddenObjectTable(object)
@@ -236,7 +236,7 @@ Flags: `Environment=SecureOnly`, `SecureHooksAllowed=False`, `SecretArguments=Al
 
 ### GetScriptBucketThrottleLimits
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 limits = GetScriptBucketThrottleLimits()
@@ -248,7 +248,7 @@ limits = GetScriptBucketThrottleLimits()
 
 ### GetSourceLocation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 location = GetSourceLocation()
@@ -262,7 +262,7 @@ Flags: `MayReturnNothing`
 
 ### Mixin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 outObject = Mixin(object, mixins)
@@ -281,7 +281,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### RegisterEventCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RegisterEventCallback(eventName, callback)
@@ -296,7 +296,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### RegisterUnitEventCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RegisterUnitEventCallback(eventName, callback, unit)
@@ -312,7 +312,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### RunScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RunScript(text)
@@ -326,7 +326,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetErrorCallstackHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetErrorCallstackHeight(height?)
@@ -340,7 +340,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTableSecurityOption
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 SetTableSecurityOption(table, option)
@@ -355,7 +355,7 @@ Flags: `SecureHooksAllowed=False`, `HasRestrictions`
 
 ### UnregisterEventCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 UnregisterEventCallback(eventName, callback)
@@ -370,7 +370,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### UnregisterUnitEventCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 UnregisterUnitEventCallback(eventName, callback, unit)
@@ -386,7 +386,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### canaccessallvalues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canAccessAllValues = canaccessallvalues(values)
@@ -406,7 +406,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### canaccesssecrets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canAccessSecrets = canaccesssecrets()
@@ -422,7 +422,7 @@ Flags: `SecureHooksAllowed=False`
 
 ### canaccesstable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canAccessTable = canaccesstable(table)
@@ -442,7 +442,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### canaccessvalue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canAccessValue = canaccessvalue(value)
@@ -462,7 +462,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### debugprofilestart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 debugprofilestart()
@@ -472,7 +472,7 @@ debugprofilestart()
 
 ### debugprofilestop
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 elapsedMilliseconds = debugprofilestop()
@@ -486,7 +486,7 @@ elapsedMilliseconds = debugprofilestop()
 
 ### dropsecretaccess
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dropsecretaccess()
@@ -498,7 +498,7 @@ Flags: `SecureHooksAllowed=False`
 
 ### dumpobject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = dumpobject(value?)
@@ -518,7 +518,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### hasanysecretvalues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAnyValueSecret = hasanysecretvalues(values)
@@ -538,7 +538,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### issecrettable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSecretOrContentsSecret = issecrettable(table)
@@ -558,7 +558,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### issecretvalue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSecret = issecretvalue(value)
@@ -578,7 +578,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### mapvalues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapped = mapvalues(func, values)
@@ -599,7 +599,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### scrub
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scrubbed = scrub(values)
@@ -619,7 +619,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### scrubsecretvalues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scrubbed = scrubsecretvalues(values)
@@ -639,7 +639,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### secretunwrap
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 unwrapped = secretunwrap(values)
@@ -659,7 +659,7 @@ Flags: `SecureHooksAllowed=False`, `HasRestrictions`, `SecretArguments=AllowedWh
 
 ### secretwrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 wrapped = secretwrap(values)
@@ -679,7 +679,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### securecallmethod
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 results = securecallmethod(object, method, arguments)
@@ -701,7 +701,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### securecopy
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 copy = securecopy(value?, options?)
@@ -722,7 +722,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### settablesecurity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 settablesecurity(table, option)
@@ -739,7 +739,7 @@ Flags: `SecureHooksAllowed=False`, `HasRestrictions`, `SecretArguments=AllowedWh
 
 ### CreateFrameOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -753,7 +753,7 @@ Flags: `SecureHooksAllowed=False`, `HasRestrictions`, `SecretArguments=AllowedWh
 
 ### EventCallbackType
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function()
@@ -761,7 +761,7 @@ function()
 
 ### ScriptBucketThrottleLimits
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -772,7 +772,7 @@ function()
 
 ### SecureCopyOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -782,7 +782,7 @@ function()
 
 ### SecureDelegateOptions
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -792,7 +792,7 @@ function()
 
 Lua: `Enum.TableSecurityOption`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

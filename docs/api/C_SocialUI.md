@@ -1,21 +1,21 @@
 # C_SocialUI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_SocialUI` (functions are called as `C_SocialUI.Name(...)`)
 - **Blizzard system name(s):** SocialUI
 - **Source file(s):** `SocialUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsSystemEnabled](#c_socialuiissystemenabled) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsSystemEnabled](#c_socialuiissystemenabled) | ✓ | ✓ | · | · | · |
 
 ### C_SocialUI.IsSystemEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSocialUISystemEnabled = C_SocialUI.IsSystemEnabled()
@@ -27,13 +27,13 @@ isSocialUISystemEnabled = C_SocialUI.IsSystemEnabled()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SOCIAL_UI_SYSTEM_STATUS_UPDATED](#social_ui_system_status_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SOCIAL_UI_SYSTEM_STATUS_UPDATED](#social_ui_system_status_updated) | ✓ | ✓ | · | · | · |
 
 ### SOCIAL_UI_SYSTEM_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -45,7 +45,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.SocialSystemType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -59,7 +59,7 @@ Lua: `Enum.SocialSystemType`
 
 Lua: `Enum.SocialUIBlockType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -71,7 +71,7 @@ Lua: `Enum.SocialUIBlockType`
 
 Lua: `Enum.SocialUIPresenceType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

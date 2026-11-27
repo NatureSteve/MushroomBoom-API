@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** HousingCatalogConstants
 - **Source file(s):** `HousingCatalogConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### HousingCatalogConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -21,7 +21,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### HousingCatalogEntryID
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -33,7 +33,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.HousingCatalogEntryModelScenePresets`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -52,7 +52,7 @@ Lua: `Enum.HousingCatalogEntryModelScenePresets`
 
 Lua: `Enum.HousingCatalogEntrySize`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -67,7 +67,7 @@ Lua: `Enum.HousingCatalogEntrySize`
 
 Lua: `Enum.HousingCatalogEntryType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -77,7 +77,7 @@ Lua: `Enum.HousingCatalogEntryType`
 
 ### HousingCatalogEntryVariantID
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -88,7 +88,7 @@ Lua: `Enum.HousingCatalogEntryType`
 > Compound Identifier for entry variant stacks in the catalog
 ### HousingCatalogFilterTagGroupInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -98,7 +98,7 @@ Lua: `Enum.HousingCatalogEntryType`
 
 ### HousingCatalogFilterTagInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -111,7 +111,7 @@ Lua: `Enum.HousingCatalogEntryType`
 
 Lua: `Enum.HousingCatalogSortType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

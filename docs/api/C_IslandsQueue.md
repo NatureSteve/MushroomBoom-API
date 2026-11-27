@@ -1,26 +1,26 @@
 # C_IslandsQueue
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_IslandsQueue` (functions are called as `C_IslandsQueue.Name(...)`)
 - **Blizzard system name(s):** IslandsQueue
 - **Source file(s):** `IslandsQueueUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseIslandsQueueScreen](#c_islandsqueuecloseislandsqueuescreen) | ✓ | · | · | · |
-| [GetIslandDifficultyInfo](#c_islandsqueuegetislanddifficultyinfo) | ✓ | · | · | · |
-| [GetIslandsMaxGroupSize](#c_islandsqueuegetislandsmaxgroupsize) | ✓ | · | · | · |
-| [GetIslandsWeeklyQuestID](#c_islandsqueuegetislandsweeklyquestid) | ✓ | · | · | · |
-| [QueueForIsland](#c_islandsqueuequeueforisland) | ✓ | · | · | · |
-| [RequestPreloadRewardData](#c_islandsqueuerequestpreloadrewarddata) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseIslandsQueueScreen](#c_islandsqueuecloseislandsqueuescreen) | ✓ | ✓ | · | · | · |
+| [GetIslandDifficultyInfo](#c_islandsqueuegetislanddifficultyinfo) | ✓ | ✓ | · | · | · |
+| [GetIslandsMaxGroupSize](#c_islandsqueuegetislandsmaxgroupsize) | ✓ | ✓ | · | · | · |
+| [GetIslandsWeeklyQuestID](#c_islandsqueuegetislandsweeklyquestid) | ✓ | ✓ | · | · | · |
+| [QueueForIsland](#c_islandsqueuequeueforisland) | ✓ | ✓ | · | · | · |
+| [RequestPreloadRewardData](#c_islandsqueuerequestpreloadrewarddata) | ✓ | ✓ | · | · | · |
 
 ### C_IslandsQueue.CloseIslandsQueueScreen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_IslandsQueue.CloseIslandsQueueScreen()
@@ -28,7 +28,7 @@ C_IslandsQueue.CloseIslandsQueueScreen()
 
 ### C_IslandsQueue.GetIslandDifficultyInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 islandDifficultyInfo = C_IslandsQueue.GetIslandDifficultyInfo()
@@ -40,7 +40,7 @@ islandDifficultyInfo = C_IslandsQueue.GetIslandDifficultyInfo()
 
 ### C_IslandsQueue.GetIslandsMaxGroupSize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxGroupSize = C_IslandsQueue.GetIslandsMaxGroupSize()
@@ -52,7 +52,7 @@ maxGroupSize = C_IslandsQueue.GetIslandsMaxGroupSize()
 
 ### C_IslandsQueue.GetIslandsWeeklyQuestID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_IslandsQueue.GetIslandsWeeklyQuestID()
@@ -64,7 +64,7 @@ questID = C_IslandsQueue.GetIslandsWeeklyQuestID()
 
 ### C_IslandsQueue.QueueForIsland
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_IslandsQueue.QueueForIsland(difficultyID)
@@ -78,7 +78,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_IslandsQueue.RequestPreloadRewardData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_IslandsQueue.RequestPreloadRewardData(questId)
@@ -92,14 +92,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ISLANDS_QUEUE_CLOSE](#islands_queue_close) | ✓ | · | · | · |
-| [ISLANDS_QUEUE_OPEN](#islands_queue_open) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ISLANDS_QUEUE_CLOSE](#islands_queue_close) | ✓ | ✓ | · | · | · |
+| [ISLANDS_QUEUE_OPEN](#islands_queue_open) | ✓ | ✓ | · | · | · |
 
 ### ISLANDS_QUEUE_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -107,7 +107,7 @@ Flags: `SynchronousEvent`
 
 ### ISLANDS_QUEUE_OPEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -117,7 +117,7 @@ Flags: `SynchronousEvent`
 
 ### IslandsQueueDifficultyInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

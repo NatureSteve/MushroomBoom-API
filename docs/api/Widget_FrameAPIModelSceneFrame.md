@@ -5,63 +5,63 @@
 - **Blizzard system name(s):** FrameAPIModelSceneFrame
 - **Source file(s):** `FrameAPIModelSceneFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearFog](#objclearfog) | ✓ | ✓ | ✓ | ✓ |
-| [CreateActor](#objcreateactor) | ✓ | ✓ | ✓ | ✓ |
-| [GetActorAtIndex](#objgetactoratindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllowOverlappedModels](#objgetallowoverlappedmodels) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraFarClip](#objgetcamerafarclip) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraFieldOfView](#objgetcamerafieldofview) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraForward](#objgetcameraforward) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraNearClip](#objgetcameranearclip) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraPosition](#objgetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraRight](#objgetcameraright) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraUp](#objgetcameraup) | ✓ | ✓ | ✓ | ✓ |
-| [GetDrawLayer](#objgetdrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogColor](#objgetfogcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogFar](#objgetfogfar) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogNear](#objgetfognear) | ✓ | ✓ | ✓ | ✓ |
-| [GetLightAmbientColor](#objgetlightambientcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetLightDiffuseColor](#objgetlightdiffusecolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetLightDirection](#objgetlightdirection) | ✓ | ✓ | ✓ | ✓ |
-| [GetLightPosition](#objgetlightposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetLightType](#objgetlighttype) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumActors](#objgetnumactors) | ✓ | ✓ | ✓ | ✓ |
-| [GetViewInsets](#objgetviewinsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetViewTranslation](#objgetviewtranslation) | ✓ | ✓ | ✓ | ✓ |
-| [IsLightVisible](#objislightvisible) | ✓ | ✓ | ✓ | ✓ |
-| [Project3DPointTo2D](#objproject3dpointto2d) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllowOverlappedModels](#objsetallowoverlappedmodels) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraFarClip](#objsetcamerafarclip) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraFieldOfView](#objsetcamerafieldofview) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraNearClip](#objsetcameranearclip) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraOrientationByAxisVectors](#objsetcameraorientationbyaxisvectors) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraOrientationByYawPitchRoll](#objsetcameraorientationbyyawpitchroll) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraPosition](#objsetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [SetDrawLayer](#objsetdrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogColor](#objsetfogcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogFar](#objsetfogfar) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogNear](#objsetfognear) | ✓ | ✓ | ✓ | ✓ |
-| [SetLightAmbientColor](#objsetlightambientcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetLightDiffuseColor](#objsetlightdiffusecolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetLightDirection](#objsetlightdirection) | ✓ | ✓ | ✓ | ✓ |
-| [SetLightPosition](#objsetlightposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetLightType](#objsetlighttype) | ✓ | ✓ | ✓ | ✓ |
-| [SetLightVisible](#objsetlightvisible) | ✓ | ✓ | ✓ | ✓ |
-| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ |
-| [SetViewInsets](#objsetviewinsets) | ✓ | ✓ | ✓ | ✓ |
-| [SetViewTranslation](#objsetviewtranslation) | ✓ | ✓ | ✓ | ✓ |
-| [TakeActor](#objtakeactor) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearFog](#objclearfog) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateActor](#objcreateactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActorAtIndex](#objgetactoratindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllowOverlappedModels](#objgetallowoverlappedmodels) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraFarClip](#objgetcamerafarclip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraFieldOfView](#objgetcamerafieldofview) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraForward](#objgetcameraforward) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraNearClip](#objgetcameranearclip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraPosition](#objgetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraRight](#objgetcameraright) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraUp](#objgetcameraup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDrawLayer](#objgetdrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogColor](#objgetfogcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogFar](#objgetfogfar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogNear](#objgetfognear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLightAmbientColor](#objgetlightambientcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLightDiffuseColor](#objgetlightdiffusecolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLightDirection](#objgetlightdirection) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLightPosition](#objgetlightposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLightType](#objgetlighttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumActors](#objgetnumactors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetViewInsets](#objgetviewinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetViewTranslation](#objgetviewtranslation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLightVisible](#objislightvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Project3DPointTo2D](#objproject3dpointto2d) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllowOverlappedModels](#objsetallowoverlappedmodels) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraFarClip](#objsetcamerafarclip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraFieldOfView](#objsetcamerafieldofview) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraNearClip](#objsetcameranearclip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraOrientationByAxisVectors](#objsetcameraorientationbyaxisvectors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraOrientationByYawPitchRoll](#objsetcameraorientationbyyawpitchroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraPosition](#objsetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDrawLayer](#objsetdrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogColor](#objsetfogcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogFar](#objsetfogfar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogNear](#objsetfognear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLightAmbientColor](#objsetlightambientcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLightDiffuseColor](#objsetlightdiffusecolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLightDirection](#objsetlightdirection) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLightPosition](#objsetlightposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLightType](#objsetlighttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLightVisible](#objsetlightvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetViewInsets](#objsetviewinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetViewTranslation](#objsetviewtranslation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TakeActor](#objtakeactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearFog
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearFog()
@@ -69,7 +69,7 @@ obj:ClearFog()
 
 ### CreateActor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:CreateActor(name, template)
@@ -84,7 +84,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetActorAtIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:GetActorAtIndex(index)
@@ -98,7 +98,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetAllowOverlappedModels
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 allowOverlappedModels = obj:GetAllowOverlappedModels()
@@ -110,7 +110,7 @@ allowOverlappedModels = obj:GetAllowOverlappedModels()
 
 ### GetCameraFarClip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 farClip = obj:GetCameraFarClip()
@@ -122,7 +122,7 @@ farClip = obj:GetCameraFarClip()
 
 ### GetCameraFieldOfView
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fov = obj:GetCameraFieldOfView()
@@ -136,7 +136,7 @@ fov = obj:GetCameraFieldOfView()
 
 ### GetCameraForward
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 forwardX, forwardY, forwardZ = obj:GetCameraForward()
@@ -150,7 +150,7 @@ forwardX, forwardY, forwardZ = obj:GetCameraForward()
 
 ### GetCameraNearClip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 nearClip = obj:GetCameraNearClip()
@@ -162,7 +162,7 @@ nearClip = obj:GetCameraNearClip()
 
 ### GetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 positionX, positionY, positionZ = obj:GetCameraPosition()
@@ -176,7 +176,7 @@ positionX, positionY, positionZ = obj:GetCameraPosition()
 
 ### GetCameraRight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rightX, rightY, rightZ = obj:GetCameraRight()
@@ -190,7 +190,7 @@ rightX, rightY, rightZ = obj:GetCameraRight()
 
 ### GetCameraUp
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 upX, upY, upZ = obj:GetCameraUp()
@@ -204,7 +204,7 @@ upX, upY, upZ = obj:GetCameraUp()
 
 ### GetDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layer, sublevel = obj:GetDrawLayer()
@@ -217,7 +217,7 @@ layer, sublevel = obj:GetDrawLayer()
 
 ### GetFogColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB = obj:GetFogColor()
@@ -231,7 +231,7 @@ colorR, colorG, colorB = obj:GetFogColor()
 
 ### GetFogFar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 far = obj:GetFogFar()
@@ -243,7 +243,7 @@ far = obj:GetFogFar()
 
 ### GetFogNear
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 near = obj:GetFogNear()
@@ -255,7 +255,7 @@ near = obj:GetFogNear()
 
 ### GetLightAmbientColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB = obj:GetLightAmbientColor()
@@ -269,7 +269,7 @@ colorR, colorG, colorB = obj:GetLightAmbientColor()
 
 ### GetLightDiffuseColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB = obj:GetLightDiffuseColor()
@@ -283,7 +283,7 @@ colorR, colorG, colorB = obj:GetLightDiffuseColor()
 
 ### GetLightDirection
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 directionX, directionY, directionZ = obj:GetLightDirection()
@@ -297,7 +297,7 @@ directionX, directionY, directionZ = obj:GetLightDirection()
 
 ### GetLightPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 positionX, positionY, positionZ = obj:GetLightPosition()
@@ -311,7 +311,7 @@ positionX, positionY, positionZ = obj:GetLightPosition()
 
 ### GetLightType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lightType = obj:GetLightType()
@@ -323,7 +323,7 @@ lightType = obj:GetLightType()
 
 ### GetNumActors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numActors = obj:GetNumActors()
@@ -335,7 +335,7 @@ numActors = obj:GetNumActors()
 
 ### GetViewInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 insets = obj:GetViewInsets()
@@ -347,7 +347,7 @@ insets = obj:GetViewInsets()
 
 ### GetViewTranslation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 translationX, translationY = obj:GetViewTranslation()
@@ -360,7 +360,7 @@ translationX, translationY = obj:GetViewTranslation()
 
 ### IsLightVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVisible = obj:IsLightVisible()
@@ -372,7 +372,7 @@ isVisible = obj:IsLightVisible()
 
 ### Project3DPointTo2D
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point2DX, point2DY, depth = obj:Project3DPointTo2D(pointX, pointY, pointZ)
@@ -394,7 +394,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetAllowOverlappedModels
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAllowOverlappedModels(allowOverlappedModels)
@@ -408,7 +408,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraFarClip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraFarClip(farClip)
@@ -422,7 +422,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraFieldOfView
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraFieldOfView(fov)
@@ -438,7 +438,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraNearClip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraNearClip(nearClip)
@@ -452,7 +452,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraOrientationByAxisVectors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraOrientationByAxisVectors(forwardX, forwardY, forwardZ, rightX, rightY, rightZ, upX, upY, upZ)
@@ -474,7 +474,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraOrientationByYawPitchRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraOrientationByYawPitchRoll(yaw, pitch, roll)
@@ -490,7 +490,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraPosition(positionX, positionY, positionZ)
@@ -506,7 +506,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesaturation(strength)
@@ -520,7 +520,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDrawLayer(layer)
@@ -534,7 +534,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogColor(colorR, colorG, colorB)
@@ -550,7 +550,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogFar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogFar(far)
@@ -564,7 +564,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogNear
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogNear(near)
@@ -578,7 +578,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLightAmbientColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLightAmbientColor(colorR, colorG, colorB)
@@ -594,7 +594,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLightDiffuseColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLightDiffuseColor(colorR, colorG, colorB)
@@ -610,7 +610,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLightDirection
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLightDirection(directionX, directionY, directionZ)
@@ -626,7 +626,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLightPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLightPosition(positionX, positionY, positionZ)
@@ -642,7 +642,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLightType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLightType(lightType)
@@ -656,7 +656,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLightVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLightVisible(visible)
@@ -670,7 +670,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPaused(paused, affectsGlobalPause)
@@ -685,7 +685,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetViewInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetViewInsets(insets)
@@ -699,7 +699,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetViewTranslation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetViewTranslation(translationX, translationY)
@@ -714,7 +714,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TakeActor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:TakeActor()

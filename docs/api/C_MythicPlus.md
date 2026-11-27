@@ -5,38 +5,38 @@
 - **Blizzard system name(s):** MythicPlusInfo
 - **Source file(s):** `MythicPlusInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCurrentAffixes](#c_mythicplusgetcurrentaffixes) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentSeason](#c_mythicplusgetcurrentseason) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentSeasonValues](#c_mythicplusgetcurrentseasonvalues) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentUIDisplaySeason](#c_mythicplusgetcurrentuidisplayseason) | ✓ | ✓ | ✓ | ✓ |
-| [GetEndOfRunGearSequenceLevel](#c_mythicplusgetendofrungearsequencelevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetLastWeeklyBestInformation](#c_mythicplusgetlastweeklybestinformation) | ✓ | ✓ | ✓ | ✓ |
-| [GetOwnedKeystoneChallengeMapID](#c_mythicplusgetownedkeystonechallengemapid) | ✓ | ✓ | ✓ | ✓ |
-| [GetOwnedKeystoneLevel](#c_mythicplusgetownedkeystonelevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetOwnedKeystoneMapID](#c_mythicplusgetownedkeystonemapid) | ✓ | ✓ | ✓ | ✓ |
-| [GetRewardLevelForDifficultyLevel](#c_mythicplusgetrewardlevelfordifficultylevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetRewardLevelFromKeystoneLevel](#c_mythicplusgetrewardlevelfromkeystonelevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetRunHistory](#c_mythicplusgetrunhistory) | ✓ | ✓ | ✓ | ✓ |
-| [GetSeasonBestAffixScoreInfoForMap](#c_mythicplusgetseasonbestaffixscoreinfoformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetSeasonBestForMap](#c_mythicplusgetseasonbestformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetSeasonBestMythicRatingFromThisExpansion](#c_mythicplusgetseasonbestmythicratingfromthisexpansion) | ✓ | ✓ | ✓ | ✓ |
-| [GetSeasonTimesForMap](#c_mythicplusgetseasontimesformap) | · | ✓ | ✓ | ✓ |
-| [GetWeeklyBestForMap](#c_mythicplusgetweeklybestformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetWeeklyChestRewardLevel](#c_mythicplusgetweeklychestrewardlevel) | ✓ | ✓ | ✓ | ✓ |
-| [IsMythicPlusActive](#c_mythicplusismythicplusactive) | ✓ | ✓ | ✓ | ✓ |
-| [RequestCurrentAffixes](#c_mythicplusrequestcurrentaffixes) | ✓ | ✓ | ✓ | ✓ |
-| [RequestMapInfo](#c_mythicplusrequestmapinfo) | ✓ | ✓ | ✓ | ✓ |
-| [RequestRewards](#c_mythicplusrequestrewards) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCurrentAffixes](#c_mythicplusgetcurrentaffixes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentSeason](#c_mythicplusgetcurrentseason) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentSeasonValues](#c_mythicplusgetcurrentseasonvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentUIDisplaySeason](#c_mythicplusgetcurrentuidisplayseason) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEndOfRunGearSequenceLevel](#c_mythicplusgetendofrungearsequencelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLastWeeklyBestInformation](#c_mythicplusgetlastweeklybestinformation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOwnedKeystoneChallengeMapID](#c_mythicplusgetownedkeystonechallengemapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOwnedKeystoneLevel](#c_mythicplusgetownedkeystonelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOwnedKeystoneMapID](#c_mythicplusgetownedkeystonemapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRewardLevelForDifficultyLevel](#c_mythicplusgetrewardlevelfordifficultylevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRewardLevelFromKeystoneLevel](#c_mythicplusgetrewardlevelfromkeystonelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRunHistory](#c_mythicplusgetrunhistory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSeasonBestAffixScoreInfoForMap](#c_mythicplusgetseasonbestaffixscoreinfoformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSeasonBestForMap](#c_mythicplusgetseasonbestformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSeasonBestMythicRatingFromThisExpansion](#c_mythicplusgetseasonbestmythicratingfromthisexpansion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSeasonTimesForMap](#c_mythicplusgetseasontimesformap) | · | · | ✓ | ✓ | ✓ |
+| [GetWeeklyBestForMap](#c_mythicplusgetweeklybestformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWeeklyChestRewardLevel](#c_mythicplusgetweeklychestrewardlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMythicPlusActive](#c_mythicplusismythicplusactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestCurrentAffixes](#c_mythicplusrequestcurrentaffixes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestMapInfo](#c_mythicplusrequestmapinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestRewards](#c_mythicplusrequestrewards) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_MythicPlus.GetCurrentAffixes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 affixIDs = C_MythicPlus.GetCurrentAffixes()
@@ -50,7 +50,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetCurrentSeason
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 seasonID = C_MythicPlus.GetCurrentSeason()
@@ -62,7 +62,7 @@ seasonID = C_MythicPlus.GetCurrentSeason()
 
 ### C_MythicPlus.GetCurrentSeasonValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displaySeasonID, milestoneSeasonID, rewardSeasonID = C_MythicPlus.GetCurrentSeasonValues()
@@ -76,7 +76,7 @@ displaySeasonID, milestoneSeasonID, rewardSeasonID = C_MythicPlus.GetCurrentSeas
 
 ### C_MythicPlus.GetCurrentUIDisplaySeason
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 seasonID = C_MythicPlus.GetCurrentUIDisplaySeason()
@@ -88,7 +88,7 @@ seasonID = C_MythicPlus.GetCurrentUIDisplaySeason()
 
 ### C_MythicPlus.GetEndOfRunGearSequenceLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sequenceLevel = C_MythicPlus.GetEndOfRunGearSequenceLevel(keystoneLevel)
@@ -106,7 +106,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MythicPlus.GetLastWeeklyBestInformation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 challengeMapId, level = C_MythicPlus.GetLastWeeklyBestInformation()
@@ -121,7 +121,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetOwnedKeystoneChallengeMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 challengeMapID = C_MythicPlus.GetOwnedKeystoneChallengeMapID()
@@ -135,7 +135,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetOwnedKeystoneLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 keyStoneLevel = C_MythicPlus.GetOwnedKeystoneLevel()
@@ -149,7 +149,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetOwnedKeystoneMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapID = C_MythicPlus.GetOwnedKeystoneMapID()
@@ -163,7 +163,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetRewardLevelForDifficultyLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 weeklyRewardLevel, endOfRunRewardLevel = C_MythicPlus.GetRewardLevelForDifficultyLevel(difficultyLevel)
@@ -182,7 +182,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MythicPlus.GetRewardLevelFromKeystoneLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rewardLevel = C_MythicPlus.GetRewardLevelFromKeystoneLevel(keystoneLevel)
@@ -200,7 +200,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MythicPlus.GetRunHistory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 runs = C_MythicPlus.GetRunHistory(includePreviousWeeks, includeIncompleteRuns, currentSeasonOnly)
@@ -220,7 +220,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MythicPlus.GetSeasonBestAffixScoreInfoForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 affixScores, bestOverAllScore = C_MythicPlus.GetSeasonBestAffixScoreInfoForMap(mapChallengeModeID)
@@ -241,7 +241,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_MythicPlus.GetSeasonBestForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 intimeInfo, overtimeInfo = C_MythicPlus.GetSeasonBestForMap(mapChallengeModeID)
@@ -260,7 +260,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MythicPlus.GetSeasonBestMythicRatingFromThisExpansion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bestSeasonScore, bestSeason = C_MythicPlus.GetSeasonBestMythicRatingFromThisExpansion()
@@ -275,7 +275,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetSeasonTimesForMap
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 timeInfo = C_MythicPlus.GetSeasonTimesForMap(mapChallengeModeID)
@@ -295,9 +295,9 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetWeeklyBestForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail, Era, TBC:**
+**Signature in Forever, Retail, Era, TBC:**
 
 ```lua
 durationSec, level, completionDate, affixIDs, members, dungeonScore = C_MythicPlus.GetWeeklyBestForMap(mapChallengeModeID)
@@ -341,7 +341,7 @@ Flags: `MayReturnNothing`
 
 ### C_MythicPlus.GetWeeklyChestRewardLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currentWeekBestLevel, weeklyRewardLevel, nextDifficultyWeeklyRewardLevel, nextBestLevel = C_MythicPlus.GetWeeklyChestRewardLevel()
@@ -356,7 +356,7 @@ currentWeekBestLevel, weeklyRewardLevel, nextDifficultyWeeklyRewardLevel, nextBe
 
 ### C_MythicPlus.IsMythicPlusActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMythicPlusActive = C_MythicPlus.IsMythicPlusActive()
@@ -368,7 +368,7 @@ isMythicPlusActive = C_MythicPlus.IsMythicPlusActive()
 
 ### C_MythicPlus.RequestCurrentAffixes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MythicPlus.RequestCurrentAffixes()
@@ -376,7 +376,7 @@ C_MythicPlus.RequestCurrentAffixes()
 
 ### C_MythicPlus.RequestMapInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MythicPlus.RequestMapInfo()
@@ -384,7 +384,7 @@ C_MythicPlus.RequestMapInfo()
 
 ### C_MythicPlus.RequestRewards
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_MythicPlus.RequestRewards()
@@ -392,14 +392,14 @@ C_MythicPlus.RequestRewards()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MYTHIC_PLUS_CURRENT_AFFIX_UPDATE](#mythic_plus_current_affix_update) | ✓ | ✓ | ✓ | ✓ |
-| [MYTHIC_PLUS_NEW_WEEKLY_RECORD](#mythic_plus_new_weekly_record) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MYTHIC_PLUS_CURRENT_AFFIX_UPDATE](#mythic_plus_current_affix_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MYTHIC_PLUS_NEW_WEEKLY_RECORD](#mythic_plus_new_weekly_record) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### MYTHIC_PLUS_CURRENT_AFFIX_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -407,7 +407,7 @@ Flags: `SynchronousEvent`
 
 ### MYTHIC_PLUS_NEW_WEEKLY_RECORD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -421,9 +421,9 @@ Flags: `SynchronousEvent`
 
 ### MapSeasonBestInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail, Era, TBC:**
+**In Forever, Retail, Era, TBC:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -447,7 +447,7 @@ Flags: `SynchronousEvent`
 
 ### MythicPlusDate
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -460,7 +460,7 @@ Flags: `SynchronousEvent`
 
 ### MythicPlusKeystoneAffix
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -469,7 +469,7 @@ Flags: `SynchronousEvent`
 
 ### MythicPlusMember
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -479,9 +479,9 @@ Flags: `SynchronousEvent`
 
 ### MythicPlusRunInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail, Era, TBC:**
+**In Forever, Retail, Era, TBC:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -509,7 +509,7 @@ Flags: `SynchronousEvent`
 
 ### SeasonTimeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

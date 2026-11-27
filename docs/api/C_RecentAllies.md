@@ -5,30 +5,31 @@
 - **Blizzard system name(s):** RecentAllies
 - **Source file(s):** `RecentAlliesDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanSetRecentAllyNote](#c_recentalliescansetrecentallynote) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecentAllies](#c_recentalliesgetrecentallies) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecentAllyByFullName](#c_recentalliesgetrecentallybyfullname) | ✓ | ✓ | ✓ | ✓ |
-| [GetRecentAllyByGUID](#c_recentalliesgetrecentallybyguid) | ✓ | ✓ | ✓ | ✓ |
-| [IsRecentAllyByFullName](#c_recentalliesisrecentallybyfullname) | ✓ | ✓ | ✓ | ✓ |
-| [IsRecentAllyByGUID](#c_recentalliesisrecentallybyguid) | ✓ | ✓ | ✓ | ✓ |
-| [IsRecentAllyDataReady](#c_recentalliesisrecentallydataready) | ✓ | ✓ | ✓ | ✓ |
-| [IsRecentAllyPinned](#c_recentalliesisrecentallypinned) | ✓ | ✓ | ✓ | ✓ |
-| [IsSystemEnabled](#c_recentalliesissystemenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsSystemSupported](#c_recentalliesissystemsupported) | ✓ | ✓ | ✓ | ✓ |
-| [SearchRecentAllies](#c_recentalliessearchrecentallies) | ✓ | · | · | · |
-| [SetRecentAllyNote](#c_recentalliessetrecentallynote) | ✓ | ✓ | ✓ | ✓ |
-| [SetRecentAllyPinned](#c_recentalliessetrecentallypinned) | ✓ | ✓ | ✓ | ✓ |
-| [TryRequestRecentAlliesData](#c_recentalliestryrequestrecentalliesdata) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanSetRecentAllyNote](#c_recentalliescansetrecentallynote) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecentAllies](#c_recentalliesgetrecentallies) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecentAllyByFullName](#c_recentalliesgetrecentallybyfullname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRecentAllyByGUID](#c_recentalliesgetrecentallybyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInteractionCategoryFilterSupportedForCurrentGameType](#c_recentalliesisinteractioncategoryfiltersupportedforcurrentgametype) | ✓ | · | · | · | · |
+| [IsRecentAllyByFullName](#c_recentalliesisrecentallybyfullname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRecentAllyByGUID](#c_recentalliesisrecentallybyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRecentAllyDataReady](#c_recentalliesisrecentallydataready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRecentAllyPinned](#c_recentalliesisrecentallypinned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSystemEnabled](#c_recentalliesissystemenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSystemSupported](#c_recentalliesissystemsupported) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SearchRecentAllies](#c_recentalliessearchrecentallies) | ✓ | ✓ | · | · | · |
+| [SetRecentAllyNote](#c_recentalliessetrecentallynote) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRecentAllyPinned](#c_recentalliessetrecentallypinned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TryRequestRecentAlliesData](#c_recentalliestryrequestrecentalliesdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_RecentAllies.CanSetRecentAllyNote
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canSetNote = C_RecentAllies.CanSetRecentAllyNote(characterGUID)
@@ -46,7 +47,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.GetRecentAllies
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recentAlliesData = C_RecentAllies.GetRecentAllies()
@@ -60,7 +61,7 @@ Flags: `RequiresRecentAllies`
 
 ### C_RecentAllies.GetRecentAllyByFullName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recentAllyData = C_RecentAllies.GetRecentAllyByFullName(fullCharacterName)
@@ -78,7 +79,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.GetRecentAllyByGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 recentAllyData = C_RecentAllies.GetRecentAllyByGUID(characterGUID)
@@ -94,9 +95,27 @@ recentAllyData = C_RecentAllies.GetRecentAllyByGUID(characterGUID)
 
 Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
+### C_RecentAllies.IsInteractionCategoryFilterSupportedForCurrentGameType
+
+**Versions:** Forever `[F----]`
+
+```lua
+isInteractionCategoryFilterSupportedForCurrentGameType = C_RecentAllies.IsInteractionCategoryFilterSupportedForCurrentGameType(interactionCategoryFilter)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `interactionCategoryFilter` | [`RecentAlliesInteractionCategoryFilter`](RecentAlliesConstants.md#recentalliesinteractioncategoryfilter) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isInteractionCategoryFilterSupportedForCurrentGameType` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_RecentAllies.IsRecentAllyByFullName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRecentAlly = C_RecentAllies.IsRecentAllyByFullName(fullCharacterName)
@@ -114,7 +133,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.IsRecentAllyByGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRecentAlly = C_RecentAllies.IsRecentAllyByGUID(characterGUID)
@@ -132,7 +151,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.IsRecentAllyDataReady
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isReady = C_RecentAllies.IsRecentAllyDataReady()
@@ -146,7 +165,7 @@ Flags: `RequiresRecentAllies`
 
 ### C_RecentAllies.IsRecentAllyPinned
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPinned = C_RecentAllies.IsRecentAllyPinned(characterGUID)
@@ -164,7 +183,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.IsSystemEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRecentAllySystemEnabled = C_RecentAllies.IsSystemEnabled()
@@ -176,7 +195,7 @@ isRecentAllySystemEnabled = C_RecentAllies.IsSystemEnabled()
 
 ### C_RecentAllies.IsSystemSupported
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRecentAllySystemSupported = C_RecentAllies.IsSystemSupported()
@@ -188,7 +207,7 @@ isRecentAllySystemSupported = C_RecentAllies.IsSystemSupported()
 
 ### C_RecentAllies.SearchRecentAllies
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recentAlliesData = C_RecentAllies.SearchRecentAllies(searchInfo)
@@ -206,7 +225,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.SetRecentAllyNote
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_RecentAllies.SetRecentAllyNote(characterGUID, note)
@@ -221,7 +240,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.SetRecentAllyPinned
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_RecentAllies.SetRecentAllyPinned(characterGUID, isPinned)
@@ -236,7 +255,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.TryRequestRecentAlliesData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_RecentAllies.TryRequestRecentAlliesData()
@@ -246,17 +265,17 @@ Flags: `RequiresRecentAllies`, `HasRestrictions`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED](#let_recent_allies_see_location_setting_updated) | ✓ | ✓ | ✓ | ✓ |
-| [RECENT_ALLIES_CACHE_UPDATE](#recent_allies_cache_update) | ✓ | ✓ | ✓ | ✓ |
-| [RECENT_ALLIES_DATA_READY](#recent_allies_data_ready) | ✓ | ✓ | ✓ | ✓ |
-| [RECENT_ALLIES_SYSTEM_STATUS_UPDATED](#recent_allies_system_status_updated) | ✓ | ✓ | ✓ | ✓ |
-| [RECENT_ALLY_DATA_UPDATED](#recent_ally_data_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED](#let_recent_allies_see_location_setting_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RECENT_ALLIES_CACHE_UPDATE](#recent_allies_cache_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RECENT_ALLIES_DATA_READY](#recent_allies_data_ready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RECENT_ALLIES_SYSTEM_STATUS_UPDATED](#recent_allies_system_status_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RECENT_ALLY_DATA_UPDATED](#recent_ally_data_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### LET_RECENT_ALLIES_SEE_LOCATION_SETTING_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -264,7 +283,7 @@ Flags: `SynchronousEvent`
 
 ### RECENT_ALLIES_CACHE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -272,7 +291,7 @@ Flags: `UniqueEvent`
 
 ### RECENT_ALLIES_DATA_READY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -280,7 +299,7 @@ Flags: `SynchronousEvent`
 
 ### RECENT_ALLIES_SYSTEM_STATUS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -288,7 +307,7 @@ Flags: `SynchronousEvent`
 
 ### RECENT_ALLY_DATA_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -300,7 +319,20 @@ Flags: `SynchronousEvent`
 
 ### RecentAlliesSearchInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `searchText` | `string` |  |
+| `isOnline` | `bool` |  |
+| `isDND` | `bool` |  |
+| `isAFK` | `bool` |  |
+| `isOffline` | `bool` |  |
+| `interactionCategoryFilters` | [`RecentAlliesInteractionCategoryFilter[]`](RecentAlliesConstants.md#recentalliesinteractioncategoryfilter) |  |
+
+**In Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -313,7 +345,7 @@ Flags: `SynchronousEvent`
 
 ### RecentAllyCharacterData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -328,7 +360,7 @@ Flags: `SynchronousEvent`
 
 ### RecentAllyData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -338,7 +370,7 @@ Flags: `SynchronousEvent`
 
 ### RecentAllyInteraction
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -349,7 +381,7 @@ Flags: `SynchronousEvent`
 
 ### RecentAllyInteractionContextData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -360,7 +392,7 @@ Flags: `SynchronousEvent`
 
 ### RecentAllyInteractionData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -369,9 +401,9 @@ Flags: `SynchronousEvent`
 
 ### RecentAllyStateData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -398,6 +430,6 @@ Flags: `SynchronousEvent`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresRecentAllies` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresRecentAllies` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |

@@ -5,42 +5,42 @@
 - **Blizzard system name(s):** EngravingInfo
 - **Source file(s):** `EngravingInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddCategoryFilter](#c_engravingaddcategoryfilter) | · | ✓ | ✓ | ✓ |
-| [AddExclusiveCategoryFilter](#c_engravingaddexclusivecategoryfilter) | · | ✓ | ✓ | ✓ |
-| [CastRune](#c_engravingcastrune) | · | ✓ | ✓ | ✓ |
-| [ClearAllCategoryFilters](#c_engravingclearallcategoryfilters) | · | ✓ | ✓ | ✓ |
-| [ClearCategoryFilter](#c_engravingclearcategoryfilter) | · | ✓ | ✓ | ✓ |
-| [ClearExclusiveCategoryFilter](#c_engravingclearexclusivecategoryfilter) | · | ✓ | ✓ | ✓ |
-| [EnableEquippedFilter](#c_engravingenableequippedfilter) | · | ✓ | ✓ | ✓ |
-| [GetCurrentRuneCast](#c_engravinggetcurrentrunecast) | · | ✓ | ✓ | ✓ |
-| [GetEngravingModeEnabled](#c_engravinggetengravingmodeenabled) | · | ✓ | ✓ | ✓ |
-| [GetExclusiveCategoryFilter](#c_engravinggetexclusivecategoryfilter) | · | ✓ | ✓ | ✓ |
-| [GetNumRunesKnown](#c_engravinggetnumrunesknown) | · | ✓ | ✓ | ✓ |
-| [GetRuneCategories](#c_engravinggetrunecategories) | · | ✓ | ✓ | ✓ |
-| [GetRuneForEquipmentSlot](#c_engravinggetruneforequipmentslot) | · | ✓ | ✓ | ✓ |
-| [GetRuneForInventorySlot](#c_engravinggetruneforinventoryslot) | · | ✓ | ✓ | ✓ |
-| [GetRunesForCategory](#c_engravinggetrunesforcategory) | · | ✓ | ✓ | ✓ |
-| [HasCategoryFilter](#c_engravinghascategoryfilter) | · | ✓ | ✓ | ✓ |
-| [IsEngravingEnabled](#c_engravingisengravingenabled) | · | ✓ | ✓ | ✓ |
-| [IsEquipmentSlotEngravable](#c_engravingisequipmentslotengravable) | · | ✓ | ✓ | ✓ |
-| [IsEquippedFilterEnabled](#c_engravingisequippedfilterenabled) | · | ✓ | ✓ | ✓ |
-| [IsInventorySlotEngravable](#c_engravingisinventoryslotengravable) | · | ✓ | ✓ | ✓ |
-| [IsInventorySlotEngravableByCurrentRuneCast](#c_engravingisinventoryslotengravablebycurrentrunecast) | · | ✓ | ✓ | ✓ |
-| [IsKnownRuneSpell](#c_engravingisknownrunespell) | · | ✓ | ✓ | ✓ |
-| [IsRuneEquipped](#c_engravingisruneequipped) | · | ✓ | ✓ | ✓ |
-| [RefreshRunesList](#c_engravingrefreshruneslist) | · | ✓ | ✓ | ✓ |
-| [SetEngravingModeEnabled](#c_engravingsetengravingmodeenabled) | · | ✓ | ✓ | ✓ |
-| [SetSearchFilter](#c_engravingsetsearchfilter) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddCategoryFilter](#c_engravingaddcategoryfilter) | · | · | ✓ | ✓ | ✓ |
+| [AddExclusiveCategoryFilter](#c_engravingaddexclusivecategoryfilter) | · | · | ✓ | ✓ | ✓ |
+| [CastRune](#c_engravingcastrune) | · | · | ✓ | ✓ | ✓ |
+| [ClearAllCategoryFilters](#c_engravingclearallcategoryfilters) | · | · | ✓ | ✓ | ✓ |
+| [ClearCategoryFilter](#c_engravingclearcategoryfilter) | · | · | ✓ | ✓ | ✓ |
+| [ClearExclusiveCategoryFilter](#c_engravingclearexclusivecategoryfilter) | · | · | ✓ | ✓ | ✓ |
+| [EnableEquippedFilter](#c_engravingenableequippedfilter) | · | · | ✓ | ✓ | ✓ |
+| [GetCurrentRuneCast](#c_engravinggetcurrentrunecast) | · | · | ✓ | ✓ | ✓ |
+| [GetEngravingModeEnabled](#c_engravinggetengravingmodeenabled) | · | · | ✓ | ✓ | ✓ |
+| [GetExclusiveCategoryFilter](#c_engravinggetexclusivecategoryfilter) | · | · | ✓ | ✓ | ✓ |
+| [GetNumRunesKnown](#c_engravinggetnumrunesknown) | · | · | ✓ | ✓ | ✓ |
+| [GetRuneCategories](#c_engravinggetrunecategories) | · | · | ✓ | ✓ | ✓ |
+| [GetRuneForEquipmentSlot](#c_engravinggetruneforequipmentslot) | · | · | ✓ | ✓ | ✓ |
+| [GetRuneForInventorySlot](#c_engravinggetruneforinventoryslot) | · | · | ✓ | ✓ | ✓ |
+| [GetRunesForCategory](#c_engravinggetrunesforcategory) | · | · | ✓ | ✓ | ✓ |
+| [HasCategoryFilter](#c_engravinghascategoryfilter) | · | · | ✓ | ✓ | ✓ |
+| [IsEngravingEnabled](#c_engravingisengravingenabled) | · | · | ✓ | ✓ | ✓ |
+| [IsEquipmentSlotEngravable](#c_engravingisequipmentslotengravable) | · | · | ✓ | ✓ | ✓ |
+| [IsEquippedFilterEnabled](#c_engravingisequippedfilterenabled) | · | · | ✓ | ✓ | ✓ |
+| [IsInventorySlotEngravable](#c_engravingisinventoryslotengravable) | · | · | ✓ | ✓ | ✓ |
+| [IsInventorySlotEngravableByCurrentRuneCast](#c_engravingisinventoryslotengravablebycurrentrunecast) | · | · | ✓ | ✓ | ✓ |
+| [IsKnownRuneSpell](#c_engravingisknownrunespell) | · | · | ✓ | ✓ | ✓ |
+| [IsRuneEquipped](#c_engravingisruneequipped) | · | · | ✓ | ✓ | ✓ |
+| [RefreshRunesList](#c_engravingrefreshruneslist) | · | · | ✓ | ✓ | ✓ |
+| [SetEngravingModeEnabled](#c_engravingsetengravingmodeenabled) | · | · | ✓ | ✓ | ✓ |
+| [SetSearchFilter](#c_engravingsetsearchfilter) | · | · | ✓ | ✓ | ✓ |
 
 ### C_Engraving.AddCategoryFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.AddCategoryFilter(category)
@@ -52,7 +52,7 @@ C_Engraving.AddCategoryFilter(category)
 
 ### C_Engraving.AddExclusiveCategoryFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.AddExclusiveCategoryFilter(category)
@@ -64,7 +64,7 @@ C_Engraving.AddExclusiveCategoryFilter(category)
 
 ### C_Engraving.CastRune
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.CastRune(skillLineAbilityID)
@@ -76,7 +76,7 @@ C_Engraving.CastRune(skillLineAbilityID)
 
 ### C_Engraving.ClearAllCategoryFilters
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.ClearAllCategoryFilters()
@@ -84,7 +84,7 @@ C_Engraving.ClearAllCategoryFilters()
 
 ### C_Engraving.ClearCategoryFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.ClearCategoryFilter(category)
@@ -96,7 +96,7 @@ C_Engraving.ClearCategoryFilter(category)
 
 ### C_Engraving.ClearExclusiveCategoryFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.ClearExclusiveCategoryFilter()
@@ -104,7 +104,7 @@ C_Engraving.ClearExclusiveCategoryFilter()
 
 ### C_Engraving.EnableEquippedFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.EnableEquippedFilter(enabled)
@@ -116,7 +116,7 @@ C_Engraving.EnableEquippedFilter(enabled)
 
 ### C_Engraving.GetCurrentRuneCast
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 engravingInfo = C_Engraving.GetCurrentRuneCast()
@@ -128,7 +128,7 @@ engravingInfo = C_Engraving.GetCurrentRuneCast()
 
 ### C_Engraving.GetEngravingModeEnabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 enabled = C_Engraving.GetEngravingModeEnabled()
@@ -140,7 +140,7 @@ enabled = C_Engraving.GetEngravingModeEnabled()
 
 ### C_Engraving.GetExclusiveCategoryFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 category = C_Engraving.GetExclusiveCategoryFilter()
@@ -152,7 +152,7 @@ category = C_Engraving.GetExclusiveCategoryFilter()
 
 ### C_Engraving.GetNumRunesKnown
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 known, max = C_Engraving.GetNumRunesKnown(equipmentSlot?)
@@ -169,7 +169,7 @@ known, max = C_Engraving.GetNumRunesKnown(equipmentSlot?)
 
 ### C_Engraving.GetRuneCategories
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 categories = C_Engraving.GetRuneCategories(shouldFilter, ownedOnly)
@@ -186,7 +186,7 @@ categories = C_Engraving.GetRuneCategories(shouldFilter, ownedOnly)
 
 ### C_Engraving.GetRuneForEquipmentSlot
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 engravingInfo = C_Engraving.GetRuneForEquipmentSlot(equipmentSlot)
@@ -202,7 +202,7 @@ engravingInfo = C_Engraving.GetRuneForEquipmentSlot(equipmentSlot)
 
 ### C_Engraving.GetRuneForInventorySlot
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 engravingInfo = C_Engraving.GetRuneForInventorySlot(containerIndex, slotIndex)
@@ -219,7 +219,7 @@ engravingInfo = C_Engraving.GetRuneForInventorySlot(containerIndex, slotIndex)
 
 ### C_Engraving.GetRunesForCategory
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 engravingInfo = C_Engraving.GetRunesForCategory(category, ownedOnly)
@@ -236,7 +236,7 @@ engravingInfo = C_Engraving.GetRunesForCategory(category, ownedOnly)
 
 ### C_Engraving.HasCategoryFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Engraving.HasCategoryFilter(category)
@@ -252,7 +252,7 @@ result = C_Engraving.HasCategoryFilter(category)
 
 ### C_Engraving.IsEngravingEnabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 value = C_Engraving.IsEngravingEnabled()
@@ -264,7 +264,7 @@ value = C_Engraving.IsEngravingEnabled()
 
 ### C_Engraving.IsEquipmentSlotEngravable
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Engraving.IsEquipmentSlotEngravable(equipmentSlot)
@@ -280,7 +280,7 @@ result = C_Engraving.IsEquipmentSlotEngravable(equipmentSlot)
 
 ### C_Engraving.IsEquippedFilterEnabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 enabled = C_Engraving.IsEquippedFilterEnabled()
@@ -292,7 +292,7 @@ enabled = C_Engraving.IsEquippedFilterEnabled()
 
 ### C_Engraving.IsInventorySlotEngravable
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Engraving.IsInventorySlotEngravable(containerIndex, slotIndex)
@@ -309,7 +309,7 @@ result = C_Engraving.IsInventorySlotEngravable(containerIndex, slotIndex)
 
 ### C_Engraving.IsInventorySlotEngravableByCurrentRuneCast
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Engraving.IsInventorySlotEngravableByCurrentRuneCast(containerIndex, slotIndex)
@@ -326,7 +326,7 @@ result = C_Engraving.IsInventorySlotEngravableByCurrentRuneCast(containerIndex, 
 
 ### C_Engraving.IsKnownRuneSpell
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Engraving.IsKnownRuneSpell(spellID)
@@ -342,7 +342,7 @@ result = C_Engraving.IsKnownRuneSpell(spellID)
 
 ### C_Engraving.IsRuneEquipped
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Engraving.IsRuneEquipped(skillLineAbilityID)
@@ -358,7 +358,7 @@ result = C_Engraving.IsRuneEquipped(skillLineAbilityID)
 
 ### C_Engraving.RefreshRunesList
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.RefreshRunesList()
@@ -366,7 +366,7 @@ C_Engraving.RefreshRunesList()
 
 ### C_Engraving.SetEngravingModeEnabled
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.SetEngravingModeEnabled(enabled)
@@ -378,7 +378,7 @@ C_Engraving.SetEngravingModeEnabled(enabled)
 
 ### C_Engraving.SetSearchFilter
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_Engraving.SetSearchFilter(filter)
@@ -390,15 +390,15 @@ C_Engraving.SetSearchFilter(filter)
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ENGRAVING_MODE_CHANGED](#engraving_mode_changed) | · | ✓ | ✓ | ✓ |
-| [ENGRAVING_TARGETING_MODE_CHANGED](#engraving_targeting_mode_changed) | · | ✓ | ✓ | ✓ |
-| [RUNE_UPDATED](#rune_updated) | · | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ENGRAVING_MODE_CHANGED](#engraving_mode_changed) | · | · | ✓ | ✓ | ✓ |
+| [ENGRAVING_TARGETING_MODE_CHANGED](#engraving_targeting_mode_changed) | · | · | ✓ | ✓ | ✓ |
+| [RUNE_UPDATED](#rune_updated) | · | · | ✓ | ✓ | ✓ |
 
 ### ENGRAVING_MODE_CHANGED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -408,7 +408,7 @@ Flags: `SynchronousEvent`
 
 ### ENGRAVING_TARGETING_MODE_CHANGED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -418,7 +418,7 @@ Flags: `SynchronousEvent`
 
 ### RUNE_UPDATED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -430,7 +430,7 @@ Flags: `SynchronousEvent`
 
 ### EngravingData
 
-*Structure* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|

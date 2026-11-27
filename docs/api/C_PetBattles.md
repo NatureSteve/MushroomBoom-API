@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** PetBattles
 - **Source file(s):** `PetBattlesDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetBreedQuality](#c_petbattlesgetbreedquality) | ✓ | ✓ | ✓ | ✓ |
-| [GetIcon](#c_petbattlesgeticon) | ✓ | ✓ | ✓ | ✓ |
-| [GetName](#c_petbattlesgetname) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerNPC](#c_petbattlesisplayernpc) | ✓ | ✓ | ✓ | ✓ |
-| [IsWildBattle](#c_petbattlesiswildbattle) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetBreedQuality](#c_petbattlesgetbreedquality) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIcon](#c_petbattlesgeticon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetName](#c_petbattlesgetname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerNPC](#c_petbattlesisplayernpc) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsWildBattle](#c_petbattlesiswildbattle) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_PetBattles.GetBreedQuality
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 quality = C_PetBattles.GetBreedQuality(petOwner, slot)
@@ -38,7 +38,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetBattles.GetIcon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 iconFileID = C_PetBattles.GetIcon(petOwner, slot)
@@ -57,7 +57,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetBattles.GetName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 customName, speciesName = C_PetBattles.GetName(petOwner, slot)
@@ -77,7 +77,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetBattles.IsPlayerNPC
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPlayerNPC = C_PetBattles.IsPlayerNPC()
@@ -89,7 +89,7 @@ isPlayerNPC = C_PetBattles.IsPlayerNPC()
 
 ### C_PetBattles.IsWildBattle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isWildBattle = C_PetBattles.IsWildBattle()

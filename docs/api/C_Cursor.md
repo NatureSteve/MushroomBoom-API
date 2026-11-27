@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** Cursor
 - **Source file(s):** `CursorDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCursorItem](#c_cursorgetcursoritem) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCursorItem](#c_cursorgetcursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Cursor.GetCursorItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 item = C_Cursor.GetCursorItem()
@@ -29,16 +29,16 @@ Flags: `MayReturnNothing`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BATTLE_PET_CURSOR_CLEAR](#battle_pet_cursor_clear) | ✓ | ✓ | ✓ | ✓ |
-| [CURSOR_CHANGED](#cursor_changed) | ✓ | ✓ | ✓ | ✓ |
-| [MOUNT_CURSOR_CLEAR](#mount_cursor_clear) | ✓ | ✓ | ✓ | ✓ |
-| [WORLD_CURSOR_TOOLTIP_UPDATE](#world_cursor_tooltip_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BATTLE_PET_CURSOR_CLEAR](#battle_pet_cursor_clear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CURSOR_CHANGED](#cursor_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MOUNT_CURSOR_CLEAR](#mount_cursor_clear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WORLD_CURSOR_TOOLTIP_UPDATE](#world_cursor_tooltip_update) | ✓ | ✓ | · | · | · |
 
 ### BATTLE_PET_CURSOR_CLEAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -46,7 +46,7 @@ Flags: `SynchronousEvent`
 
 ### CURSOR_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -59,7 +59,7 @@ Flags: `SynchronousEvent`
 
 ### MOUNT_CURSOR_CLEAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -67,7 +67,7 @@ Flags: `SynchronousEvent`
 
 ### WORLD_CURSOR_TOOLTIP_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

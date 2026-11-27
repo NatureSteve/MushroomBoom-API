@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** ProfessionConstants
 - **Source file(s):** `ProfessionConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CraftingOrderDuration`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +25,7 @@ Lua: `Enum.CraftingOrderDuration`
 
 Lua: `Enum.CraftingOrderFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -40,7 +40,7 @@ Lua: `Enum.CraftingOrderFlags`
 
 Lua: `Enum.CraftingOrderItemFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -52,7 +52,7 @@ Lua: `Enum.CraftingOrderItemFlags`
 
 Lua: `Enum.CraftingOrderItemType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -67,7 +67,7 @@ Lua: `Enum.CraftingOrderItemType`
 
 Lua: `Enum.CraftingOrderReagentSource`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -80,7 +80,7 @@ Lua: `Enum.CraftingOrderReagentSource`
 
 Lua: `Enum.CraftingOrderResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -138,7 +138,7 @@ Lua: `Enum.CraftingOrderResult`
 
 Lua: `Enum.CraftingOrderSortType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -155,7 +155,7 @@ Lua: `Enum.CraftingOrderSortType`
 
 Lua: `Enum.CraftingOrderState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -180,7 +180,7 @@ Lua: `Enum.CraftingOrderState`
 
 Lua: `Enum.CraftingOrderType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -193,7 +193,7 @@ Lua: `Enum.CraftingOrderType`
 
 Lua: `Enum.CraftingReagentType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -206,7 +206,7 @@ Lua: `Enum.CraftingReagentType`
 
 Lua: `Enum.ItemRecraftFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -216,7 +216,7 @@ Lua: `Enum.ItemRecraftFlags`
 
 Lua: `Enum.NpcCraftingOrderSetFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -227,7 +227,7 @@ Lua: `Enum.NpcCraftingOrderSetFlags`
 
 Lua: `Enum.Profession`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -251,7 +251,7 @@ Lua: `Enum.Profession`
 
 Lua: `Enum.ProfessionActionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -260,7 +260,7 @@ Lua: `Enum.ProfessionActionType`
 
 ### ProfessionConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -278,7 +278,7 @@ Lua: `Enum.ProfessionActionType`
 
 Lua: `Enum.ProfessionEffect`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -318,7 +318,7 @@ Lua: `Enum.ProfessionEffect`
 
 Lua: `Enum.ProfessionRating`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -336,7 +336,7 @@ Lua: `Enum.ProfessionRating`
 
 Lua: `Enum.ProfessionRatingType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -347,7 +347,7 @@ Lua: `Enum.ProfessionRatingType`
 
 Lua: `Enum.RcoCloseReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -363,7 +363,7 @@ Lua: `Enum.RcoCloseReason`
 
 Lua: `Enum.SkinningState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

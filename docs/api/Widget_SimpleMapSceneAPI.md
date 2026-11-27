@@ -1,25 +1,25 @@
 # SimpleMapSceneAPI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Kind:** script object / widget API (methods called as `object:Name(...)`)
 - **Blizzard system name(s):** SimpleMapSceneAPI
 - **Source file(s):** `SimpleMapSceneAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetMaxCharacterSlotCount](#objgetmaxcharacterslotcount) | ✓ | · | · | · |
-| [GetModelDrawLayer](#objgetmodeldrawlayer) | ✓ | · | · | · |
-| [GetViewInsets](#objgetviewinsets) | ✓ | · | · | · |
-| [SetModelDrawLayer](#objsetmodeldrawlayer) | ✓ | · | · | · |
-| [SetViewInsets](#objsetviewinsets) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetMaxCharacterSlotCount](#objgetmaxcharacterslotcount) | ✓ | ✓ | · | · | · |
+| [GetModelDrawLayer](#objgetmodeldrawlayer) | ✓ | ✓ | · | · | · |
+| [GetViewInsets](#objgetviewinsets) | ✓ | ✓ | · | · | · |
+| [SetModelDrawLayer](#objsetmodeldrawlayer) | ✓ | ✓ | · | · | · |
+| [SetViewInsets](#objsetviewinsets) | ✓ | ✓ | · | · | · |
 
 ### GetMaxCharacterSlotCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxCharacterSlotCount = obj:GetMaxCharacterSlotCount()
@@ -31,7 +31,7 @@ maxCharacterSlotCount = obj:GetMaxCharacterSlotCount()
 
 ### GetModelDrawLayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 layer, sublayer = obj:GetModelDrawLayer()
@@ -44,7 +44,7 @@ layer, sublayer = obj:GetModelDrawLayer()
 
 ### GetViewInsets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 left, right, top, bottom = obj:GetViewInsets()
@@ -59,7 +59,7 @@ left, right, top, bottom = obj:GetViewInsets()
 
 ### SetModelDrawLayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetModelDrawLayer(layer)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetViewInsets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetViewInsets(left, right, top, bottom)

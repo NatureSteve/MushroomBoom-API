@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** GameCursor
 - **Source file(s):** `GameCursorDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearCursor](#clearcursor) | ✓ | ✓ | ✓ | ✓ |
-| [ClearCursorHoveredItem](#clearcursorhovereditem) | ✓ | · | · | · |
-| [CursorHasItem](#cursorhasitem) | ✓ | ✓ | ✓ | ✓ |
-| [CursorHasMacro](#cursorhasmacro) | ✓ | ✓ | ✓ | ✓ |
-| [CursorHasMoney](#cursorhasmoney) | ✓ | ✓ | ✓ | ✓ |
-| [CursorHasSpell](#cursorhasspell) | ✓ | ✓ | ✓ | ✓ |
-| [DeleteCursorItem](#deletecursoritem) | ✓ | ✓ | ✓ | ✓ |
-| [DropCursorMoney](#dropcursormoney) | ✓ | ✓ | ✓ | ✓ |
-| [EquipCursorItem](#equipcursoritem) | ✓ | ✓ | ✓ | ✓ |
-| [GetCursorInfo](#getcursorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCursorMoney](#getcursormoney) | ✓ | ✓ | ✓ | ✓ |
-| [PickupPlayerMoney](#pickupplayermoney) | ✓ | ✓ | ✓ | ✓ |
-| [ResetCursor](#resetcursor) | ✓ | ✓ | ✓ | ✓ |
-| [SellCursorItem](#sellcursoritem) | ✓ | ✓ | ✓ | ✓ |
-| [SetCursor](#setcursor) | ✓ | ✓ | ✓ | ✓ |
-| [SetCursorByMode](#setcursorbymode) | ✓ | ✓ | ✓ | ✓ |
-| [SetCursorHoveredItem](#setcursorhovereditem) | ✓ | · | · | · |
-| [SetCursorHoveredItemTradeItem](#setcursorhovereditemtradeitem) | ✓ | · | · | · |
-| [SetCursorVirtualItem](#setcursorvirtualitem) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearCursor](#clearcursor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearCursorHoveredItem](#clearcursorhovereditem) | ✓ | ✓ | · | · | · |
+| [CursorHasItem](#cursorhasitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CursorHasMacro](#cursorhasmacro) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CursorHasMoney](#cursorhasmoney) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CursorHasSpell](#cursorhasspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeleteCursorItem](#deletecursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DropCursorMoney](#dropcursormoney) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EquipCursorItem](#equipcursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCursorInfo](#getcursorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCursorMoney](#getcursormoney) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupPlayerMoney](#pickupplayermoney) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetCursor](#resetcursor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SellCursorItem](#sellcursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCursor](#setcursor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCursorByMode](#setcursorbymode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCursorHoveredItem](#setcursorhovereditem) | ✓ | ✓ | · | · | · |
+| [SetCursorHoveredItemTradeItem](#setcursorhovereditemtradeitem) | ✓ | ✓ | · | · | · |
+| [SetCursorVirtualItem](#setcursorvirtualitem) | ✓ | ✓ | · | · | · |
 
 ### ClearCursor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ClearCursor()
@@ -41,7 +41,7 @@ ClearCursor()
 
 ### ClearCursorHoveredItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 ClearCursorHoveredItem()
@@ -49,7 +49,7 @@ ClearCursorHoveredItem()
 
 ### CursorHasItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CursorHasItem()
@@ -61,7 +61,7 @@ result = CursorHasItem()
 
 ### CursorHasMacro
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CursorHasMacro()
@@ -73,7 +73,7 @@ result = CursorHasMacro()
 
 ### CursorHasMoney
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CursorHasMoney()
@@ -85,7 +85,7 @@ result = CursorHasMoney()
 
 ### CursorHasSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CursorHasSpell()
@@ -97,7 +97,7 @@ result = CursorHasSpell()
 
 ### DeleteCursorItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 DeleteCursorItem()
@@ -107,7 +107,7 @@ Flags: `HasRestrictions`
 
 ### DropCursorMoney
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 DropCursorMoney()
@@ -117,7 +117,7 @@ Flags: `HasRestrictions`
 
 ### EquipCursorItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 EquipCursorItem(slot)
@@ -131,7 +131,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetCursorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 GetCursorInfo()
@@ -139,7 +139,7 @@ GetCursorInfo()
 
 ### GetCursorMoney
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount = GetCursorMoney()
@@ -151,7 +151,7 @@ amount = GetCursorMoney()
 
 ### PickupPlayerMoney
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 PickupPlayerMoney(amount)
@@ -165,7 +165,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### ResetCursor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ResetCursor()
@@ -173,7 +173,7 @@ ResetCursor()
 
 ### SellCursorItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SellCursorItem()
@@ -181,7 +181,7 @@ SellCursorItem()
 
 ### SetCursor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = SetCursor(name?)
@@ -199,7 +199,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCursorByMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = SetCursorByMode(mode)
@@ -217,7 +217,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCursorHoveredItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 SetCursorHoveredItem(item)
@@ -231,7 +231,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCursorHoveredItemTradeItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 SetCursorHoveredItemTradeItem(enabled)
@@ -245,7 +245,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCursorVirtualItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 SetCursorVirtualItem(itemInfo, cursorType)

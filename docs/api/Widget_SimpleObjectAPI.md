@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** SimpleObjectAPI
 - **Source file(s):** `SimpleObjectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearParentKey](#objclearparentkey) | ✓ | ✓ | ✓ | ✓ |
-| [GetDebugName](#objgetdebugname) | ✓ | ✓ | ✓ | ✓ |
-| [GetParent](#objgetparent) | ✓ | ✓ | ✓ | ✓ |
-| [GetParentKey](#objgetparentkey) | ✓ | ✓ | ✓ | ✓ |
-| [SetParentKey](#objsetparentkey) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearParentKey](#objclearparentkey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDebugName](#objgetdebugname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetParent](#objgetparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetParentKey](#objgetparentkey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetParentKey](#objsetparentkey) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearParentKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearParentKey()
@@ -27,7 +27,7 @@ obj:ClearParentKey()
 
 ### GetDebugName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 debugName = obj:GetDebugName(preferParentKey)
@@ -45,7 +45,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 parent = obj:GetParent()
@@ -59,7 +59,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Hierarchy']`
 
 ### GetParentKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 parentKey = obj:GetParentKey()
@@ -71,7 +71,7 @@ parentKey = obj:GetParentKey()
 
 ### SetParentKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetParentKey(parentKey, clearOtherKeys)

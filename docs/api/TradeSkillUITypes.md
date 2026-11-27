@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** TradeSkillUITypes
 - **Source file(s):** `TradeSkillUITypesDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### CraftingCurrencyResultData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -23,7 +23,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingItemResultData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -49,7 +49,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingItemSlotModification
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -58,7 +58,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingOperationBonusStatInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -70,7 +70,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingOperationInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -94,9 +94,9 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingQualityInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -133,7 +133,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingReagent
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -142,9 +142,9 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 ### CraftingReagentInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -164,7 +164,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CraftingReagentItemFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -172,7 +172,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingReagentSlotInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -182,7 +182,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingReagentSlotSchematic
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -200,7 +200,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingRecipeOutputInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -210,7 +210,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingRecipeRequirement
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -220,7 +220,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingRecipeSchematic
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -238,7 +238,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingRecipeSkillLineInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -247,7 +247,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingResourceReturnInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -256,7 +256,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingTargetItem
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -267,7 +267,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### CraftingVariableQuantities
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -276,7 +276,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### GatheringOperationBonusStatInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -288,7 +288,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### GatheringOperationInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -300,7 +300,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 ### ProfessionInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -320,7 +320,7 @@ Lua: `Enum.CraftingReagentItemFlag`
 
 Lua: `Enum.RecipeRequirementType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -330,7 +330,7 @@ Lua: `Enum.RecipeRequirementType`
 
 ### RegularReagentInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -339,7 +339,7 @@ Lua: `Enum.RecipeRequirementType`
 
 ### TradeSkillReagentInfo
 
-*Structure* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -351,9 +351,9 @@ Lua: `Enum.RecipeRequirementType`
 
 ### TradeSkillRecipeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -435,7 +435,7 @@ Lua: `Enum.RecipeRequirementType`
 
 Lua: `Enum.TradeskillOrderDuration`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -447,7 +447,7 @@ Lua: `Enum.TradeskillOrderDuration`
 
 Lua: `Enum.TradeskillOrderRecipient`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -459,7 +459,7 @@ Lua: `Enum.TradeskillOrderRecipient`
 
 Lua: `Enum.TradeskillOrderStatus`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -472,7 +472,7 @@ Lua: `Enum.TradeskillOrderStatus`
 
 Lua: `Enum.TradeskillRecipeType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -485,7 +485,7 @@ Lua: `Enum.TradeskillRecipeType`
 
 Lua: `Enum.TradeskillRelativeDifficulty`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -498,7 +498,7 @@ Lua: `Enum.TradeskillRelativeDifficulty`
 
 Lua: `Enum.TradeskillSlotDataType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

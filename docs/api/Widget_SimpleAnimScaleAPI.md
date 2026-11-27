@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** SimpleAnimScaleAPI
 - **Source file(s):** `SimpleAnimScaleAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetOrigin](#objgetorigin) | ✓ | ✓ | ✓ | ✓ |
-| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetScaleFrom](#objgetscalefrom) | ✓ | ✓ | ✓ | ✓ |
-| [GetScaleTo](#objgetscaleto) | ✓ | ✓ | ✓ | ✓ |
-| [SetOrigin](#objsetorigin) | ✓ | ✓ | ✓ | ✓ |
-| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetScaleFrom](#objsetscalefrom) | ✓ | ✓ | ✓ | ✓ |
-| [SetScaleTo](#objsetscaleto) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetOrigin](#objgetorigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScaleFrom](#objgetscalefrom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScaleTo](#objgetscaleto) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOrigin](#objsetorigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScaleFrom](#objsetscalefrom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScaleTo](#objsetscaleto) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetOrigin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point, originX, originY = obj:GetOrigin()
@@ -36,7 +36,7 @@ point, originX, originY = obj:GetOrigin()
 
 ### GetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scaleX, scaleY = obj:GetScale()
@@ -49,7 +49,7 @@ scaleX, scaleY = obj:GetScale()
 
 ### GetScaleFrom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scaleX, scaleY = obj:GetScaleFrom()
@@ -62,7 +62,7 @@ scaleX, scaleY = obj:GetScaleFrom()
 
 ### GetScaleTo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scaleX, scaleY = obj:GetScaleTo()
@@ -75,7 +75,7 @@ scaleX, scaleY = obj:GetScaleTo()
 
 ### SetOrigin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOrigin(point, originX, originY)
@@ -91,7 +91,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScale(scaleX, scaleY)
@@ -106,7 +106,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetScaleFrom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScaleFrom(scaleX, scaleY)
@@ -121,7 +121,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetScaleTo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScaleTo(scaleX, scaleY)

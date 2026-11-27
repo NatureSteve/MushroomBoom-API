@@ -1,7 +1,7 @@
 # ArchaeologyDigSiteFrame
 
-- **Present in:** Retail, MoP
+- **Present in:** Forever, Retail, MoP
 - **Inherits:** [Blob](Blob.md)
 
-| Method | Retail | Era | TBC | MoP | Signature |
-|---|---|---|---|---|---|
+| Method | Forever | Retail | Era | TBC | MoP | Signature |
+|---|---|---|---|---|---|---|

@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** InstanceEncounter
 - **Source file(s):** `InstanceEncounterDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsEncounterInProgress](#c_instanceencounterisencounterinprogress) | ✓ | ✓ | ✓ | ✓ |
-| [IsEncounterLimitingResurrections](#c_instanceencounterisencounterlimitingresurrections) | ✓ | ✓ | ✓ | ✓ |
-| [IsEncounterSuppressingRelease](#c_instanceencounterisencountersuppressingrelease) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldShowTimelineForEncounter](#c_instanceencountershouldshowtimelineforencounter) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsEncounterInProgress](#c_instanceencounterisencounterinprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEncounterLimitingResurrections](#c_instanceencounterisencounterlimitingresurrections) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEncounterSuppressingRelease](#c_instanceencounterisencountersuppressingrelease) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldShowTimelineForEncounter](#c_instanceencountershouldshowtimelineforencounter) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_InstanceEncounter.IsEncounterInProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInProgress = C_InstanceEncounter.IsEncounterInProgress()
@@ -30,7 +30,7 @@ isInProgress = C_InstanceEncounter.IsEncounterInProgress()
 
 ### C_InstanceEncounter.IsEncounterLimitingResurrections
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLimitingResurrections = C_InstanceEncounter.IsEncounterLimitingResurrections()
@@ -42,7 +42,7 @@ isLimitingResurrections = C_InstanceEncounter.IsEncounterLimitingResurrections()
 
 ### C_InstanceEncounter.IsEncounterSuppressingRelease
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSuppressingRelease = C_InstanceEncounter.IsEncounterSuppressingRelease()
@@ -54,7 +54,7 @@ isSuppressingRelease = C_InstanceEncounter.IsEncounterSuppressingRelease()
 
 ### C_InstanceEncounter.ShouldShowTimelineForEncounter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldShow = C_InstanceEncounter.ShouldShowTimelineForEncounter()
@@ -66,18 +66,18 @@ shouldShow = C_InstanceEncounter.ShouldShowTimelineForEncounter()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ENCOUNTER_STATE_CHANGED](#encounter_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ENCOUNTER_ADD_TIMER](#instance_encounter_add_timer) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ENCOUNTER_ENGAGE_UNIT](#instance_encounter_engage_unit) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ENCOUNTER_OBJECTIVE_COMPLETE](#instance_encounter_objective_complete) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ENCOUNTER_OBJECTIVE_START](#instance_encounter_objective_start) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_ENCOUNTER_OBJECTIVE_UPDATE](#instance_encounter_objective_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ENCOUNTER_STATE_CHANGED](#encounter_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ENCOUNTER_ADD_TIMER](#instance_encounter_add_timer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ENCOUNTER_ENGAGE_UNIT](#instance_encounter_engage_unit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ENCOUNTER_OBJECTIVE_COMPLETE](#instance_encounter_objective_complete) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ENCOUNTER_OBJECTIVE_START](#instance_encounter_objective_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_ENCOUNTER_OBJECTIVE_UPDATE](#instance_encounter_objective_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ENCOUNTER_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -88,7 +88,7 @@ Flags: `SynchronousEvent`, `CallbackEvent`
 
 ### INSTANCE_ENCOUNTER_ADD_TIMER
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -98,7 +98,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_ENCOUNTER_ENGAGE_UNIT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -106,7 +106,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_ENCOUNTER_OBJECTIVE_COMPLETE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -116,7 +116,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_ENCOUNTER_OBJECTIVE_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -127,7 +127,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_ENCOUNTER_OBJECTIVE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

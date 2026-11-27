@@ -5,31 +5,31 @@
 - **Blizzard system name(s):** StringUtil
 - **Source file(s):** `StringUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateAbbreviatedNumberFormatter](#c_stringutilcreateabbreviatednumberformatter) | ✓ | ✓ | ✓ | ✓ |
-| [CreateNumericRuleFormatter](#c_stringutilcreatenumericruleformatter) | ✓ | ✓ | ✓ | ✓ |
-| [CreateSecondsFormatter](#c_stringutilcreatesecondsformatter) | ✓ | ✓ | ✓ | ✓ |
-| [EscapeDecimalNonPrintables](#c_stringutilescapedecimalnonprintables) | ✓ | ✓ | ✓ | ✓ |
-| [EscapeLuaFormatString](#c_stringutilescapeluaformatstring) | ✓ | ✓ | ✓ | ✓ |
-| [EscapeLuaPatterns](#c_stringutilescapeluapatterns) | ✓ | ✓ | ✓ | ✓ |
-| [EscapeQuotedCodes](#c_stringutilescapequotedcodes) | ✓ | ✓ | ✓ | ✓ |
-| [FloorToNearestString](#c_stringutilfloortoneareststring) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveContiguousSpaces](#c_stringutilremovecontiguousspaces) | ✓ | ✓ | ✓ | ✓ |
-| [RoundToNearestString](#c_stringutilroundtoneareststring) | ✓ | ✓ | ✓ | ✓ |
-| [StripHyperlinks](#c_stringutilstriphyperlinks) | ✓ | ✓ | ✓ | ✓ |
-| [StripTextureMarkupForLooseFiles](#c_stringutilstriptexturemarkupforloosefiles) | ✓ | ✓ | ✓ | ✓ |
-| [TruncateWhenZero](#c_stringutiltruncatewhenzero) | ✓ | ✓ | ✓ | ✓ |
-| [WrapString](#c_stringutilwrapstring) | ✓ | ✓ | ✓ | ✓ |
-| [trim](#c_stringutiltrim) | · | ◦ | ◦ | ◦ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateAbbreviatedNumberFormatter](#c_stringutilcreateabbreviatednumberformatter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateNumericRuleFormatter](#c_stringutilcreatenumericruleformatter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateSecondsFormatter](#c_stringutilcreatesecondsformatter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EscapeDecimalNonPrintables](#c_stringutilescapedecimalnonprintables) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EscapeLuaFormatString](#c_stringutilescapeluaformatstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EscapeLuaPatterns](#c_stringutilescapeluapatterns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EscapeQuotedCodes](#c_stringutilescapequotedcodes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FloorToNearestString](#c_stringutilfloortoneareststring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveContiguousSpaces](#c_stringutilremovecontiguousspaces) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RoundToNearestString](#c_stringutilroundtoneareststring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StripHyperlinks](#c_stringutilstriphyperlinks) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StripTextureMarkupForLooseFiles](#c_stringutilstriptexturemarkupforloosefiles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TruncateWhenZero](#c_stringutiltruncatewhenzero) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WrapString](#c_stringutilwrapstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [trim](#c_stringutiltrim) | · | · | ◦ | ◦ | ◦ |
 
 ### C_StringUtil.CreateAbbreviatedNumberFormatter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatter = C_StringUtil.CreateAbbreviatedNumberFormatter()
@@ -43,7 +43,7 @@ formatter = C_StringUtil.CreateAbbreviatedNumberFormatter()
 
 ### C_StringUtil.CreateNumericRuleFormatter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatter = C_StringUtil.CreateNumericRuleFormatter()
@@ -57,7 +57,7 @@ formatter = C_StringUtil.CreateNumericRuleFormatter()
 
 ### C_StringUtil.CreateSecondsFormatter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatter = C_StringUtil.CreateSecondsFormatter()
@@ -71,7 +71,7 @@ formatter = C_StringUtil.CreateSecondsFormatter()
 
 ### C_StringUtil.EscapeDecimalNonPrintables
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 escapedText = C_StringUtil.EscapeDecimalNonPrintables(text)
@@ -92,7 +92,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.EscapeLuaFormatString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 escapedText = C_StringUtil.EscapeLuaFormatString(text)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.EscapeLuaPatterns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 escapedText = C_StringUtil.EscapeLuaPatterns(text)
@@ -132,7 +132,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.EscapeQuotedCodes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 escaped = C_StringUtil.EscapeQuotedCodes(text)
@@ -152,7 +152,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.FloorToNearestString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = C_StringUtil.FloorToNearestString(number)
@@ -170,7 +170,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.RemoveContiguousSpaces
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 trimmedText = C_StringUtil.RemoveContiguousSpaces(text, maxAllowedSpaces)
@@ -191,7 +191,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.RoundToNearestString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = C_StringUtil.RoundToNearestString(number)
@@ -209,7 +209,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.StripHyperlinks
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stripped = C_StringUtil.StripHyperlinks(text, maintainColor, maintainBrackets, stripNewlines, maintainAtlases, maintainTextures)
@@ -232,7 +232,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.StripTextureMarkupForLooseFiles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stripped = C_StringUtil.StripTextureMarkupForLooseFiles(text)
@@ -250,7 +250,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.TruncateWhenZero
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = C_StringUtil.TruncateWhenZero(number)
@@ -270,7 +270,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.WrapString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = C_StringUtil.WrapString(infix, prefix?, suffix?)
@@ -292,7 +292,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_StringUtil.trim
 
-**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[-etm]`
+**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[--etm]`
 
 ```lua
 trimmed = C_StringUtil.trim(str, characters)
@@ -315,7 +315,7 @@ Flags: `Namespace=string`
 
 ### StripHyperlinkOptions
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

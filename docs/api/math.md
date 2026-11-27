@@ -1,31 +1,31 @@
 # math
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `math` (functions are called as `math.Name(...)`)
 - **Blizzard system name(s):** LuaMathExtensions
 - **Source file(s):** `LuaMathExtensionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [clamp](#mathclamp) | ✓ | · | · | · |
-| [isfinite](#mathisfinite) | ✓ | · | · | · |
-| [isinf](#mathisinf) | ✓ | · | · | · |
-| [isnan](#mathisnan) | ✓ | · | · | · |
-| [lerp](#mathlerp) | ✓ | · | · | · |
-| [normalize](#mathnormalize) | ✓ | · | · | · |
-| [remap](#mathremap) | ✓ | · | · | · |
-| [round](#mathround) | ✓ | · | · | · |
-| [saturate](#mathsaturate) | ✓ | · | · | · |
-| [sign](#mathsign) | ✓ | · | · | · |
-| [wrap](#mathwrap) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [clamp](#mathclamp) | ✓ | ✓ | · | · | · |
+| [isfinite](#mathisfinite) | ✓ | ✓ | · | · | · |
+| [isinf](#mathisinf) | ✓ | ✓ | · | · | · |
+| [isnan](#mathisnan) | ✓ | ✓ | · | · | · |
+| [lerp](#mathlerp) | ✓ | ✓ | · | · | · |
+| [normalize](#mathnormalize) | ✓ | ✓ | · | · | · |
+| [remap](#mathremap) | ✓ | ✓ | · | · | · |
+| [round](#mathround) | ✓ | ✓ | · | · | · |
+| [saturate](#mathsaturate) | ✓ | ✓ | · | · | · |
+| [sign](#mathsign) | ✓ | ✓ | · | · | · |
+| [wrap](#mathwrap) | ✓ | ✓ | · | · | · |
 
 ### math.clamp
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 clampedValue = math.clamp(value, minimum, maximum)
@@ -47,7 +47,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.isfinite
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 finite = math.isfinite(value)
@@ -67,7 +67,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.isinf
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 infinite = math.isinf(value)
@@ -87,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.isnan
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nan = math.isnan(value)
@@ -107,7 +107,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.lerp
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 interpolatedValue = math.lerp(startValue, endValue, amount)
@@ -129,7 +129,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.normalize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 normalizedValue = math.normalize(value, minimum, maximum)
@@ -151,7 +151,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.remap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 remappedValue = math.remap(value, sourceMinimum, sourceMaximum, destinationMinimum, destinationMaximum)
@@ -175,7 +175,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.round
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 roundedValue = math.round(value, decimalPlaces)
@@ -196,7 +196,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.saturate
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 saturatedValue = math.saturate(value)
@@ -216,7 +216,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.sign
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sign = math.sign(value)
@@ -236,7 +236,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### math.wrap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wrapped = math.wrap(value, minimum, maximum)

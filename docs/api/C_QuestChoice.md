@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** QuestChoice
 - **Source file(s):** `QuestChoiceDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseQuestChoice](#c_questchoiceclosequestchoice) | · | ✓ | ✓ | ✓ |
-| [GetQuestChoiceInfo](#c_questchoicegetquestchoiceinfo) | · | ✓ | ✓ | ✓ |
-| [GetQuestChoiceOptionInfo](#c_questchoicegetquestchoiceoptioninfo) | · | ✓ | ✓ | ✓ |
-| [GetQuestChoiceRewardCurrency](#c_questchoicegetquestchoicerewardcurrency) | · | ✓ | ✓ | ✓ |
-| [GetQuestChoiceRewardFaction](#c_questchoicegetquestchoicerewardfaction) | · | ✓ | ✓ | ✓ |
-| [GetQuestChoiceRewardInfo](#c_questchoicegetquestchoicerewardinfo) | · | ✓ | ✓ | ✓ |
-| [GetQuestChoiceRewardItem](#c_questchoicegetquestchoicerewarditem) | · | ✓ | ✓ | ✓ |
-| [SendQuestChoiceResponse](#c_questchoicesendquestchoiceresponse) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseQuestChoice](#c_questchoiceclosequestchoice) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestChoiceInfo](#c_questchoicegetquestchoiceinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestChoiceOptionInfo](#c_questchoicegetquestchoiceoptioninfo) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestChoiceRewardCurrency](#c_questchoicegetquestchoicerewardcurrency) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestChoiceRewardFaction](#c_questchoicegetquestchoicerewardfaction) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestChoiceRewardInfo](#c_questchoicegetquestchoicerewardinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestChoiceRewardItem](#c_questchoicegetquestchoicerewarditem) | · | · | ✓ | ✓ | ✓ |
+| [SendQuestChoiceResponse](#c_questchoicesendquestchoiceresponse) | · | · | ✓ | ✓ | ✓ |
 
 ### C_QuestChoice.CloseQuestChoice
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_QuestChoice.CloseQuestChoice()
@@ -30,7 +30,7 @@ C_QuestChoice.CloseQuestChoice()
 
 ### C_QuestChoice.GetQuestChoiceInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 choiceID, questionText, numOptions = C_QuestChoice.GetQuestChoiceInfo()
@@ -44,7 +44,7 @@ choiceID, questionText, numOptions = C_QuestChoice.GetQuestChoiceInfo()
 
 ### C_QuestChoice.GetQuestChoiceOptionInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 responseID, answer, description, iconID = C_QuestChoice.GetQuestChoiceOptionInfo(index)
@@ -65,7 +65,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestChoice.GetQuestChoiceRewardCurrency
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 currencyID, iconID, quantity = C_QuestChoice.GetQuestChoiceRewardCurrency(optionIndex, currencyIndex)
@@ -86,7 +86,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestChoice.GetQuestChoiceRewardFaction
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 factionID, quantity = C_QuestChoice.GetQuestChoiceRewardFaction(optionIndex, currencyIndex)
@@ -106,7 +106,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestChoice.GetQuestChoiceRewardInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 title, skillLineID, skillPointCount, money, xp, numItems, numCurrencies, numItemChoices, numFactions = C_QuestChoice.GetQuestChoiceRewardInfo(index)
@@ -132,7 +132,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestChoice.GetQuestChoiceRewardItem
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 itemID, name, iconID, quantity = C_QuestChoice.GetQuestChoiceRewardItem(optionIndex, itemIndex)
@@ -154,7 +154,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestChoice.SendQuestChoiceResponse
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_QuestChoice.SendQuestChoiceResponse(responseID)
@@ -166,15 +166,15 @@ C_QuestChoice.SendQuestChoiceResponse(responseID)
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [QUEST_CHOICE_CLOSE](#quest_choice_close) | · | ✓ | ✓ | ✓ |
-| [QUEST_CHOICE_UPDATE](#quest_choice_update) | · | ✓ | ✓ | ✓ |
-| [UNIQUE_QUEST_CHOICE_UPDATE](#unique_quest_choice_update) | · | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [QUEST_CHOICE_CLOSE](#quest_choice_close) | · | · | ✓ | ✓ | ✓ |
+| [QUEST_CHOICE_UPDATE](#quest_choice_update) | · | · | ✓ | ✓ | ✓ |
+| [UNIQUE_QUEST_CHOICE_UPDATE](#unique_quest_choice_update) | · | · | ✓ | ✓ | ✓ |
 
 ### QUEST_CHOICE_CLOSE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -182,7 +182,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_CHOICE_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -190,7 +190,7 @@ Flags: `SynchronousEvent`
 
 ### UNIQUE_QUEST_CHOICE_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 

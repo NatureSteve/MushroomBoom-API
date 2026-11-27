@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** InputConstants
 - **Source file(s):** `InputConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.InputContext`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -21,3 +21,14 @@ Lua: `Enum.InputContext`
 | `Keyboard` | 1 |
 | `Mouse` | 2 |
 | `GamePad` | 3 |
+
+### InputDeviceInterfaceType
+
+Lua: `Enum.InputDeviceInterfaceType`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Mkb` | 0 |
+| `Gamepad` | 1 |

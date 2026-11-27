@@ -1,30 +1,30 @@
 # C_ItemInteraction
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ItemInteraction` (functions are called as `C_ItemInteraction.Name(...)`)
 - **Blizzard system name(s):** ItemInteractionUI
 - **Source file(s):** `ItemInteractionUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearPendingItem](#c_iteminteractionclearpendingitem) | ✓ | · | · | · |
-| [CloseUI](#c_iteminteractioncloseui) | ✓ | · | · | · |
-| [GetChargeInfo](#c_iteminteractiongetchargeinfo) | ✓ | · | · | · |
-| [GetItemConversionCurrencyCost](#c_iteminteractiongetitemconversioncurrencycost) | ✓ | · | · | · |
-| [GetItemInteractionInfo](#c_iteminteractiongetiteminteractioninfo) | ✓ | · | · | · |
-| [GetItemInteractionSpellId](#c_iteminteractiongetiteminteractionspellid) | ✓ | · | · | · |
-| [InitializeFrame](#c_iteminteractioninitializeframe) | ✓ | · | · | · |
-| [PerformItemInteraction](#c_iteminteractionperformiteminteraction) | ✓ | · | · | · |
-| [Reset](#c_iteminteractionreset) | ✓ | · | · | · |
-| [SetPendingItem](#c_iteminteractionsetpendingitem) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearPendingItem](#c_iteminteractionclearpendingitem) | ✓ | ✓ | · | · | · |
+| [CloseUI](#c_iteminteractioncloseui) | ✓ | ✓ | · | · | · |
+| [GetChargeInfo](#c_iteminteractiongetchargeinfo) | ✓ | ✓ | · | · | · |
+| [GetItemConversionCurrencyCost](#c_iteminteractiongetitemconversioncurrencycost) | ✓ | ✓ | · | · | · |
+| [GetItemInteractionInfo](#c_iteminteractiongetiteminteractioninfo) | ✓ | ✓ | · | · | · |
+| [GetItemInteractionSpellId](#c_iteminteractiongetiteminteractionspellid) | ✓ | ✓ | · | · | · |
+| [InitializeFrame](#c_iteminteractioninitializeframe) | ✓ | ✓ | · | · | · |
+| [PerformItemInteraction](#c_iteminteractionperformiteminteraction) | ✓ | ✓ | · | · | · |
+| [Reset](#c_iteminteractionreset) | ✓ | ✓ | · | · | · |
+| [SetPendingItem](#c_iteminteractionsetpendingitem) | ✓ | ✓ | · | · | · |
 
 ### C_ItemInteraction.ClearPendingItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ItemInteraction.ClearPendingItem()
@@ -32,7 +32,7 @@ C_ItemInteraction.ClearPendingItem()
 
 ### C_ItemInteraction.CloseUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ItemInteraction.CloseUI()
@@ -40,7 +40,7 @@ C_ItemInteraction.CloseUI()
 
 ### C_ItemInteraction.GetChargeInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 chargeInfo = C_ItemInteraction.GetChargeInfo()
@@ -52,7 +52,7 @@ chargeInfo = C_ItemInteraction.GetChargeInfo()
 
 ### C_ItemInteraction.GetItemConversionCurrencyCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 conversionCost = C_ItemInteraction.GetItemConversionCurrencyCost(item)
@@ -70,7 +70,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemInteraction.GetItemInteractionInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_ItemInteraction.GetItemInteractionInfo()
@@ -82,7 +82,7 @@ info = C_ItemInteraction.GetItemInteractionInfo()
 
 ### C_ItemInteraction.GetItemInteractionSpellId
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellId = C_ItemInteraction.GetItemInteractionSpellId()
@@ -94,7 +94,7 @@ spellId = C_ItemInteraction.GetItemInteractionSpellId()
 
 ### C_ItemInteraction.InitializeFrame
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ItemInteraction.InitializeFrame()
@@ -102,7 +102,7 @@ C_ItemInteraction.InitializeFrame()
 
 ### C_ItemInteraction.PerformItemInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ItemInteraction.PerformItemInteraction()
@@ -112,7 +112,7 @@ Flags: `HasRestrictions`
 
 ### C_ItemInteraction.Reset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ItemInteraction.Reset()
@@ -120,7 +120,7 @@ C_ItemInteraction.Reset()
 
 ### C_ItemInteraction.SetPendingItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ItemInteraction.SetPendingItem(item?)
@@ -138,14 +138,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ITEM_INTERACTION_CHARGE_INFO_UPDATED](#item_interaction_charge_info_updated) | ✓ | · | · | · |
-| [ITEM_INTERACTION_ITEM_SELECTION_UPDATED](#item_interaction_item_selection_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ITEM_INTERACTION_CHARGE_INFO_UPDATED](#item_interaction_charge_info_updated) | ✓ | ✓ | · | · | · |
+| [ITEM_INTERACTION_ITEM_SELECTION_UPDATED](#item_interaction_item_selection_updated) | ✓ | ✓ | · | · | · |
 
 ### ITEM_INTERACTION_CHARGE_INFO_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -153,7 +153,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_INTERACTION_ITEM_SELECTION_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -165,7 +165,7 @@ Flags: `SynchronousEvent`
 
 ### ConversionCurrencyCost
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -174,7 +174,7 @@ Flags: `SynchronousEvent`
 
 ### ItemInteractionChargeInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -184,7 +184,7 @@ Flags: `SynchronousEvent`
 
 ### ItemInteractionFrameInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,34 +5,34 @@
 - **Blizzard system name(s):** HousingExpertModeUI
 - **Source file(s):** `HousingExpertModeUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelActiveEditing](#c_housingexpertmodecancelactiveediting) | ✓ | ✓ | ✓ | ✓ |
-| [CommitDecorMovement](#c_housingexpertmodecommitdecormovement) | ✓ | ✓ | ✓ | ✓ |
-| [CommitHouseExteriorPosition](#c_housingexpertmodecommithouseexteriorposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetHoveredDecorInfo](#c_housingexpertmodegethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPrecisionSubmode](#c_housingexpertmodegetprecisionsubmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetPrecisionSubmodeRestriction](#c_housingexpertmodegetprecisionsubmoderestriction) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedDecorInfo](#c_housingexpertmodegetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsDecorSelected](#c_housingexpertmodeisdecorselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsGridVisible](#c_housingexpertmodeisgridvisible) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorHovered](#c_housingexpertmodeishouseexteriorhovered) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorSelected](#c_housingexpertmodeishouseexteriorselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsHoveringDecor](#c_housingexpertmodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveSelectedDecor](#c_housingexpertmoderemoveselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [ResetPrecisionChanges](#c_housingexpertmoderesetprecisionchanges) | ✓ | ✓ | ✓ | ✓ |
-| [SelectNextRotationAxis](#c_housingexpertmodeselectnextrotationaxis) | ✓ | ✓ | ✓ | ✓ |
-| [SetGridVisible](#c_housingexpertmodesetgridvisible) | ✓ | ✓ | ✓ | ✓ |
-| [SetPrecisionIncrementingActive](#c_housingexpertmodesetprecisionincrementingactive) | ✓ | ✓ | ✓ | ✓ |
-| [SetPrecisionSubmode](#c_housingexpertmodesetprecisionsubmode) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelActiveEditing](#c_housingexpertmodecancelactiveediting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CommitDecorMovement](#c_housingexpertmodecommitdecormovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CommitHouseExteriorPosition](#c_housingexpertmodecommithouseexteriorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHoveredDecorInfo](#c_housingexpertmodegethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPrecisionSubmode](#c_housingexpertmodegetprecisionsubmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPrecisionSubmodeRestriction](#c_housingexpertmodegetprecisionsubmoderestriction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedDecorInfo](#c_housingexpertmodegetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDecorSelected](#c_housingexpertmodeisdecorselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGridVisible](#c_housingexpertmodeisgridvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorHovered](#c_housingexpertmodeishouseexteriorhovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorSelected](#c_housingexpertmodeishouseexteriorselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHoveringDecor](#c_housingexpertmodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveSelectedDecor](#c_housingexpertmoderemoveselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetPrecisionChanges](#c_housingexpertmoderesetprecisionchanges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectNextRotationAxis](#c_housingexpertmodeselectnextrotationaxis) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGridVisible](#c_housingexpertmodesetgridvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPrecisionIncrementingActive](#c_housingexpertmodesetprecisionincrementingactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPrecisionSubmode](#c_housingexpertmodesetprecisionsubmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingExpertMode.CancelActiveEditing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.CancelActiveEditing()
@@ -42,7 +42,7 @@ C_HousingExpertMode.CancelActiveEditing()
 
 ### C_HousingExpertMode.CommitDecorMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.CommitDecorMovement()
@@ -52,7 +52,7 @@ C_HousingExpertMode.CommitDecorMovement()
 
 ### C_HousingExpertMode.CommitHouseExteriorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.CommitHouseExteriorPosition()
@@ -62,7 +62,7 @@ C_HousingExpertMode.CommitHouseExteriorPosition()
 
 ### C_HousingExpertMode.GetHoveredDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingExpertMode.GetHoveredDecorInfo()
@@ -76,7 +76,7 @@ info = C_HousingExpertMode.GetHoveredDecorInfo()
 
 ### C_HousingExpertMode.GetPrecisionSubmode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 activeSubMode = C_HousingExpertMode.GetPrecisionSubmode()
@@ -90,7 +90,7 @@ activeSubMode = C_HousingExpertMode.GetPrecisionSubmode()
 
 ### C_HousingExpertMode.GetPrecisionSubmodeRestriction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 restriction = C_HousingExpertMode.GetPrecisionSubmodeRestriction(subMode)
@@ -110,7 +110,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingExpertMode.GetSelectedDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingExpertMode.GetSelectedDecorInfo()
@@ -124,7 +124,7 @@ info = C_HousingExpertMode.GetSelectedDecorInfo()
 
 ### C_HousingExpertMode.IsDecorSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedDecor = C_HousingExpertMode.IsDecorSelected()
@@ -138,7 +138,7 @@ hasSelectedDecor = C_HousingExpertMode.IsDecorSelected()
 
 ### C_HousingExpertMode.IsGridVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gridVisible = C_HousingExpertMode.IsGridVisible()
@@ -150,7 +150,7 @@ gridVisible = C_HousingExpertMode.IsGridVisible()
 
 ### C_HousingExpertMode.IsHouseExteriorHovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorHovered = C_HousingExpertMode.IsHouseExteriorHovered()
@@ -164,7 +164,7 @@ isHouseExteriorHovered = C_HousingExpertMode.IsHouseExteriorHovered()
 
 ### C_HousingExpertMode.IsHouseExteriorSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorSelected = C_HousingExpertMode.IsHouseExteriorSelected()
@@ -178,7 +178,7 @@ isHouseExteriorSelected = C_HousingExpertMode.IsHouseExteriorSelected()
 
 ### C_HousingExpertMode.IsHoveringDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHoveringDecor = C_HousingExpertMode.IsHoveringDecor()
@@ -192,7 +192,7 @@ isHoveringDecor = C_HousingExpertMode.IsHoveringDecor()
 
 ### C_HousingExpertMode.RemoveSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.RemoveSelectedDecor()
@@ -202,7 +202,7 @@ C_HousingExpertMode.RemoveSelectedDecor()
 
 ### C_HousingExpertMode.ResetPrecisionChanges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.ResetPrecisionChanges(activeSubmodeOnly)
@@ -218,7 +218,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingExpertMode.SelectNextRotationAxis
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.SelectNextRotationAxis()
@@ -228,7 +228,7 @@ C_HousingExpertMode.SelectNextRotationAxis()
 
 ### C_HousingExpertMode.SetGridVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.SetGridVisible(gridVisible)
@@ -242,7 +242,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingExpertMode.SetPrecisionIncrementingActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.SetPrecisionIncrementingActive(incrementType, active)
@@ -259,7 +259,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingExpertMode.SetPrecisionSubmode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingExpertMode.SetPrecisionSubmode(subMode)
@@ -275,18 +275,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_DECOR_PRECISION_MANIPULATION_EVENT](#housing_decor_precision_manipulation_event) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED](#housing_decor_precision_manipulation_status_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PRECISION_SUBMODE_CHANGED](#housing_decor_precision_submode_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED](#housing_expert_mode_hovered_target_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED](#housing_expert_mode_placement_flags_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED](#housing_expert_mode_selected_target_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_DECOR_PRECISION_MANIPULATION_EVENT](#housing_decor_precision_manipulation_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED](#housing_decor_precision_manipulation_status_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PRECISION_SUBMODE_CHANGED](#housing_decor_precision_submode_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED](#housing_expert_mode_hovered_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED](#housing_expert_mode_placement_flags_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED](#housing_expert_mode_selected_target_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSING_DECOR_PRECISION_MANIPULATION_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -296,7 +296,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PRECISION_MANIPULATION_STATUS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -306,7 +306,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PRECISION_SUBMODE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -316,7 +316,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_EXPERT_MODE_HOVERED_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -327,7 +327,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_EXPERT_MODE_PLACEMENT_FLAGS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -338,7 +338,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_EXPERT_MODE_SELECTED_TARGET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -353,7 +353,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.HousingExpertModeTargetType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -365,7 +365,7 @@ Lua: `Enum.HousingExpertModeTargetType`
 
 Lua: `Enum.HousingExpertSubmodeRestriction`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -378,7 +378,7 @@ Lua: `Enum.HousingExpertSubmodeRestriction`
 
 Lua: `Enum.HousingIncrementType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -397,7 +397,7 @@ Lua: `Enum.HousingIncrementType`
 
 Lua: `Enum.HousingPrecisionSubmode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

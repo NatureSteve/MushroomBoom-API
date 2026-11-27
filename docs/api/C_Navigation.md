@@ -1,27 +1,27 @@
 # C_Navigation
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Navigation` (functions are called as `C_Navigation.Name(...)`)
 - **Blizzard system name(s):** InGameNavigation
 - **Source file(s):** `InGameNavigationDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetDistance](#c_navigationgetdistance) | ✓ | · | · | · |
-| [GetFrame](#c_navigationgetframe) | ✓ | · | · | · |
-| [GetNearestPartyMemberToken](#c_navigationgetnearestpartymembertoken) | ✓ | · | · | · |
-| [GetNextWaypointForMap](#c_navigationgetnextwaypointformap) | ✓ | · | · | · |
-| [GetTargetState](#c_navigationgettargetstate) | ✓ | · | · | · |
-| [HasValidScreenPosition](#c_navigationhasvalidscreenposition) | ✓ | · | · | · |
-| [WasClampedToScreen](#c_navigationwasclampedtoscreen) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetDistance](#c_navigationgetdistance) | ✓ | ✓ | · | · | · |
+| [GetFrame](#c_navigationgetframe) | ✓ | ✓ | · | · | · |
+| [GetNearestPartyMemberToken](#c_navigationgetnearestpartymembertoken) | ✓ | ✓ | · | · | · |
+| [GetNextWaypointForMap](#c_navigationgetnextwaypointformap) | ✓ | ✓ | · | · | · |
+| [GetTargetState](#c_navigationgettargetstate) | ✓ | ✓ | · | · | · |
+| [HasValidScreenPosition](#c_navigationhasvalidscreenposition) | ✓ | ✓ | · | · | · |
+| [WasClampedToScreen](#c_navigationwasclampedtoscreen) | ✓ | ✓ | · | · | · |
 
 ### C_Navigation.GetDistance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 distance = C_Navigation.GetDistance()
@@ -33,7 +33,7 @@ distance = C_Navigation.GetDistance()
 
 ### C_Navigation.GetFrame
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 frame = C_Navigation.GetFrame()
@@ -45,7 +45,7 @@ frame = C_Navigation.GetFrame()
 
 ### C_Navigation.GetNearestPartyMemberToken
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 unitToken = C_Navigation.GetNearestPartyMemberToken()
@@ -59,7 +59,7 @@ Flags: `HasRestrictions`
 
 ### C_Navigation.GetNextWaypointForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 x, y, waypointDescription = C_Navigation.GetNextWaypointForMap(uiMapID)
@@ -79,7 +79,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Navigation.GetTargetState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 state = C_Navigation.GetTargetState()
@@ -91,7 +91,7 @@ state = C_Navigation.GetTargetState()
 
 ### C_Navigation.HasValidScreenPosition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasValidScreenPosition = C_Navigation.HasValidScreenPosition()
@@ -103,7 +103,7 @@ hasValidScreenPosition = C_Navigation.HasValidScreenPosition()
 
 ### C_Navigation.WasClampedToScreen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasClamped = C_Navigation.WasClampedToScreen()
@@ -115,15 +115,15 @@ wasClamped = C_Navigation.WasClampedToScreen()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [NAVIGATION_DESTINATION_REACHED](#navigation_destination_reached) | ✓ | · | · | · |
-| [NAVIGATION_FRAME_CREATED](#navigation_frame_created) | ✓ | · | · | · |
-| [NAVIGATION_FRAME_DESTROYED](#navigation_frame_destroyed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [NAVIGATION_DESTINATION_REACHED](#navigation_destination_reached) | ✓ | ✓ | · | · | · |
+| [NAVIGATION_FRAME_CREATED](#navigation_frame_created) | ✓ | ✓ | · | · | · |
+| [NAVIGATION_FRAME_DESTROYED](#navigation_frame_destroyed) | ✓ | ✓ | · | · | · |
 
 ### NAVIGATION_DESTINATION_REACHED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -133,7 +133,7 @@ Flags: `SynchronousEvent`
 
 ### NAVIGATION_FRAME_CREATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -143,7 +143,7 @@ Flags: `SynchronousEvent`
 
 ### NAVIGATION_FRAME_DESTROYED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -155,7 +155,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.NavigationState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

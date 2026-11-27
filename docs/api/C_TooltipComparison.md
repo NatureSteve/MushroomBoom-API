@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** TooltipComparison
 - **Source file(s):** `TooltipComparisonDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CompareItem](#c_tooltipcomparisoncompareitem) | ✓ | · | · | · |
-| [GetItemComparisonDelta](#c_tooltipcomparisongetitemcomparisondelta) | ✓ | · | · | · |
-| [GetItemComparisonInfo](#c_tooltipcomparisongetitemcomparisoninfo) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CompareItem](#c_tooltipcomparisoncompareitem) | ✓ | ✓ | · | · | · |
+| [GetItemComparisonDelta](#c_tooltipcomparisongetitemcomparisondelta) | ✓ | ✓ | · | · | · |
+| [GetItemComparisonInfo](#c_tooltipcomparisongetitemcomparisoninfo) | ✓ | ✓ | · | · | · |
 
 ### C_TooltipComparison.CompareItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TooltipComparison.CompareItem(comparisonItem, tooltip, anchorFrame?)
@@ -33,7 +33,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TooltipComparison.GetItemComparisonDelta
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 lines = C_TooltipComparison.GetItemComparisonDelta(comparisonItem, equippedItem, pairedItem?, addPairedStats?)
@@ -54,7 +54,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TooltipComparison.GetItemComparisonInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TooltipComparison.GetItemComparisonInfo(comparisonItem)
@@ -72,13 +72,13 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [TOOLTIP_SHOW_ITEM_COMPARISON](#tooltip_show_item_comparison) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [TOOLTIP_SHOW_ITEM_COMPARISON](#tooltip_show_item_comparison) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### TOOLTIP_SHOW_ITEM_COMPARISON
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -94,7 +94,7 @@ Flags: `CallbackEvent`
 
 Lua: `Enum.TooltipComparisonMethod`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -105,7 +105,7 @@ Lua: `Enum.TooltipComparisonMethod`
 
 ### TooltipItemComparisonInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

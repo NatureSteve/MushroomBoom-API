@@ -5,45 +5,45 @@
 - **Blizzard system name(s):** AddOns
 - **Source file(s):** `AddOnsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DisableAddOn](#c_addonsdisableaddon) | ✓ | ✓ | ✓ | ✓ |
-| [DisableAllAddOns](#c_addonsdisablealladdons) | ✓ | ✓ | ✓ | ✓ |
-| [DoesAddOnExist](#c_addonsdoesaddonexist) | ✓ | ✓ | ✓ | ✓ |
-| [DoesAddOnHaveLoadError](#c_addonsdoesaddonhaveloaderror) | ✓ | ✓ | ✓ | ✓ |
-| [EnableAddOn](#c_addonsenableaddon) | ✓ | ✓ | ✓ | ✓ |
-| [EnableAllAddOns](#c_addonsenablealladdons) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnDependencies](#c_addonsgetaddondependencies) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnEnableState](#c_addonsgetaddonenablestate) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnInfo](#c_addonsgetaddoninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnInterfaceVersion](#c_addonsgetaddoninterfaceversion) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnLocalTable](#c_addonsgetaddonlocaltable) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnMetadata](#c_addonsgetaddonmetadata) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnName](#c_addonsgetaddonname) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnNotes](#c_addonsgetaddonnotes) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnOptionalDependencies](#c_addonsgetaddonoptionaldependencies) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnSecurity](#c_addonsgetaddonsecurity) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnTitle](#c_addonsgetaddontitle) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumAddOns](#c_addonsgetnumaddons) | ✓ | ✓ | ✓ | ✓ |
-| [GetScriptsDisallowedForBeta](#c_addonsgetscriptsdisallowedforbeta) | ✓ | ✓ | ✓ | ✓ |
-| [IsAddOnDefaultEnabled](#c_addonsisaddondefaultenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsAddOnLoadOnDemand](#c_addonsisaddonloadondemand) | ✓ | ✓ | ✓ | ✓ |
-| [IsAddOnLoadable](#c_addonsisaddonloadable) | ✓ | ✓ | ✓ | ✓ |
-| [IsAddOnLoaded](#c_addonsisaddonloaded) | ✓ | ✓ | ✓ | ✓ |
-| [IsAddonVersionCheckEnabled](#c_addonsisaddonversioncheckenabled) | ✓ | ✓ | ✓ | ✓ |
-| [LoadAddOn](#c_addonsloadaddon) | ✓ | ✓ | ✓ | ✓ |
-| [ResetAddOns](#c_addonsresetaddons) | ✓ | ✓ | ✓ | ✓ |
-| [ResetDisabledAddOns](#c_addonsresetdisabledaddons) | ✓ | ✓ | ✓ | ✓ |
-| [SaveAddOns](#c_addonssaveaddons) | ✓ | ✓ | ✓ | ✓ |
-| [SetAddonVersionCheck](#c_addonssetaddonversioncheck) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DisableAddOn](#c_addonsdisableaddon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DisableAllAddOns](#c_addonsdisablealladdons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesAddOnExist](#c_addonsdoesaddonexist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesAddOnHaveLoadError](#c_addonsdoesaddonhaveloaderror) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableAddOn](#c_addonsenableaddon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableAllAddOns](#c_addonsenablealladdons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnDependencies](#c_addonsgetaddondependencies) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnEnableState](#c_addonsgetaddonenablestate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnInfo](#c_addonsgetaddoninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnInterfaceVersion](#c_addonsgetaddoninterfaceversion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnLocalTable](#c_addonsgetaddonlocaltable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnMetadata](#c_addonsgetaddonmetadata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnName](#c_addonsgetaddonname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnNotes](#c_addonsgetaddonnotes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnOptionalDependencies](#c_addonsgetaddonoptionaldependencies) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnSecurity](#c_addonsgetaddonsecurity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnTitle](#c_addonsgetaddontitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumAddOns](#c_addonsgetnumaddons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScriptsDisallowedForBeta](#c_addonsgetscriptsdisallowedforbeta) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAddOnDefaultEnabled](#c_addonsisaddondefaultenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAddOnLoadOnDemand](#c_addonsisaddonloadondemand) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAddOnLoadable](#c_addonsisaddonloadable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAddOnLoaded](#c_addonsisaddonloaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAddonVersionCheckEnabled](#c_addonsisaddonversioncheckenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LoadAddOn](#c_addonsloadaddon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetAddOns](#c_addonsresetaddons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetDisabledAddOns](#c_addonsresetdisabledaddons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SaveAddOns](#c_addonssaveaddons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAddonVersionCheck](#c_addonssetaddonversioncheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AddOns.DisableAddOn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.DisableAddOn(name, character)
@@ -58,7 +58,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.DisableAllAddOns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.DisableAllAddOns(character?)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.DoesAddOnExist
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 exists = C_AddOns.DoesAddOnExist(name)
@@ -90,7 +90,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.DoesAddOnHaveLoadError
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hadError = C_AddOns.DoesAddOnHaveLoadError(name)
@@ -108,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.EnableAddOn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.EnableAddOn(name, character)
@@ -123,7 +123,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.EnableAllAddOns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.EnableAllAddOns(character?)
@@ -137,7 +137,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnDependencies
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 deps = C_AddOns.GetAddOnDependencies(name)
@@ -155,7 +155,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnEnableState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 state = C_AddOns.GetAddOnEnableState(name, character)
@@ -168,13 +168,13 @@ state = C_AddOns.GetAddOnEnableState(name, character)
 
 | Return | Type | Notes |
 |---|---|---|
-| `state` | [`AddOnEnableState`](#addonenablestate) |  |
+| `state` | [`AddOnEnableState`](AddOnConstants.md#addonenablestate) |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, title, notes, loadable, reason, security = C_AddOns.GetAddOnInfo(name)
@@ -197,7 +197,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnInterfaceVersion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 interfaceVersion = C_AddOns.GetAddOnInterfaceVersion(name)
@@ -215,7 +215,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnLocalTable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 table = C_AddOns.GetAddOnLocalTable(name)
@@ -235,7 +235,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnMetadata
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_AddOns.GetAddOnMetadata(name, variable)
@@ -254,7 +254,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = C_AddOns.GetAddOnName(index)
@@ -272,7 +272,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnNotes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 notes = C_AddOns.GetAddOnNotes(name)
@@ -290,7 +290,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnOptionalDependencies
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 deps = C_AddOns.GetAddOnOptionalDependencies(name)
@@ -308,7 +308,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnSecurity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 security = C_AddOns.GetAddOnSecurity(name)
@@ -320,13 +320,13 @@ security = C_AddOns.GetAddOnSecurity(name)
 
 | Return | Type | Notes |
 |---|---|---|
-| `security` | [`AddOnSecurityStatus`](#addonsecuritystatus) |  |
+| `security` | [`AddOnSecurityStatus`](AddOnConstants.md#addonsecuritystatus) |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetAddOnTitle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 title = C_AddOns.GetAddOnTitle(name)
@@ -344,7 +344,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.GetNumAddOns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numAddOns = C_AddOns.GetNumAddOns()
@@ -356,7 +356,7 @@ numAddOns = C_AddOns.GetNumAddOns()
 
 ### C_AddOns.GetScriptsDisallowedForBeta
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 disallowed = C_AddOns.GetScriptsDisallowedForBeta()
@@ -368,7 +368,7 @@ disallowed = C_AddOns.GetScriptsDisallowedForBeta()
 
 ### C_AddOns.IsAddOnDefaultEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 defaultEnabled = C_AddOns.IsAddOnDefaultEnabled(name)
@@ -386,7 +386,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.IsAddOnLoadOnDemand
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 loadOnDemand = C_AddOns.IsAddOnLoadOnDemand(name)
@@ -404,7 +404,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.IsAddOnLoadable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 loadable, reason = C_AddOns.IsAddOnLoadable(name, character, demandLoaded)
@@ -425,7 +425,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.IsAddOnLoaded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 loadedOrLoading, loaded = C_AddOns.IsAddOnLoaded(name)
@@ -444,7 +444,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.IsAddonVersionCheckEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_AddOns.IsAddonVersionCheckEnabled()
@@ -456,7 +456,7 @@ isEnabled = C_AddOns.IsAddonVersionCheckEnabled()
 
 ### C_AddOns.LoadAddOn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 loaded, value = C_AddOns.LoadAddOn(name)
@@ -475,7 +475,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOns.ResetAddOns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.ResetAddOns()
@@ -483,7 +483,7 @@ C_AddOns.ResetAddOns()
 
 ### C_AddOns.ResetDisabledAddOns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.ResetDisabledAddOns()
@@ -491,7 +491,7 @@ C_AddOns.ResetDisabledAddOns()
 
 ### C_AddOns.SaveAddOns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.SaveAddOns()
@@ -499,7 +499,7 @@ C_AddOns.SaveAddOns()
 
 ### C_AddOns.SetAddonVersionCheck
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOns.SetAddonVersionCheck(enabled)
@@ -513,15 +513,15 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ADDONS_UNLOADING](#addons_unloading) | ✓ | ✓ | ✓ | ✓ |
-| [ADDON_LOADED](#addon_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [SAVED_VARIABLES_TOO_LARGE](#saved_variables_too_large) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ADDONS_UNLOADING](#addons_unloading) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADDON_LOADED](#addon_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SAVED_VARIABLES_TOO_LARGE](#saved_variables_too_large) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ADDONS_UNLOADING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -531,7 +531,7 @@ Flags: `SynchronousEvent`
 
 ### ADDON_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -542,7 +542,7 @@ Flags: `SynchronousEvent`
 
 ### SAVED_VARIABLES_TOO_LARGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -556,7 +556,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.AddOnEnableState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
 
 | Name | Value |
 |---|---|
@@ -566,7 +566,7 @@ Lua: `Enum.AddOnEnableState`
 
 ### AddOnInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -579,7 +579,7 @@ Lua: `Enum.AddOnEnableState`
 
 ### AddOnLoadableInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -590,7 +590,7 @@ Lua: `Enum.AddOnEnableState`
 
 Lua: `Enum.AddOnSecurityStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
 
 | Name | Value |
 |---|---|

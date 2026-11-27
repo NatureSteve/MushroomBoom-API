@@ -1,60 +1,60 @@
 # C_Garrison
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Garrison` (functions are called as `C_Garrison.Name(...)`)
 - **Blizzard system name(s):** GarrisonInfo
 - **Source file(s):** `GarrisonInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddFollowerToMission](#c_garrisonaddfollowertomission) | ✓ | · | · | · |
-| [GetAutoCombatDamageClassValues](#c_garrisongetautocombatdamageclassvalues) | ✓ | · | · | · |
-| [GetAutoMissionBoardState](#c_garrisongetautomissionboardstate) | ✓ | · | · | · |
-| [GetAutoMissionEnvironmentEffect](#c_garrisongetautomissionenvironmenteffect) | ✓ | · | · | · |
-| [GetAutoMissionTargetingInfo](#c_garrisongetautomissiontargetinginfo) | ✓ | · | · | · |
-| [GetAutoMissionTargetingInfoForSpell](#c_garrisongetautomissiontargetinginfoforspell) | ✓ | · | · | · |
-| [GetAutoTroops](#c_garrisongetautotroops) | ✓ | · | · | · |
-| [GetCombatLogSpellInfo](#c_garrisongetcombatlogspellinfo) | ✓ | · | · | · |
-| [GetCurrentCypherEquipmentLevel](#c_garrisongetcurrentcypherequipmentlevel) | ✓ | · | · | · |
-| [GetCurrentGarrTalentTreeFriendshipFactionID](#c_garrisongetcurrentgarrtalenttreefriendshipfactionid) | ✓ | · | · | · |
-| [GetCurrentGarrTalentTreeID](#c_garrisongetcurrentgarrtalenttreeid) | ✓ | · | · | · |
-| [GetCyphersToNextEquipmentLevel](#c_garrisongetcypherstonextequipmentlevel) | ✓ | · | · | · |
-| [GetFollowerAutoCombatSpells](#c_garrisongetfollowerautocombatspells) | ✓ | · | · | · |
-| [GetFollowerAutoCombatStats](#c_garrisongetfollowerautocombatstats) | ✓ | · | · | · |
-| [GetFollowerMissionCompleteInfo](#c_garrisongetfollowermissioncompleteinfo) | ✓ | · | · | · |
-| [GetGarrisonPlotsInstancesForMap](#c_garrisongetgarrisonplotsinstancesformap) | ✓ | · | · | · |
-| [GetGarrisonTalentTreeCurrencyTypes](#c_garrisongetgarrisontalenttreecurrencytypes) | ✓ | · | · | · |
-| [GetGarrisonTalentTreeType](#c_garrisongetgarrisontalenttreetype) | ✓ | · | · | · |
-| [GetMaxCypherEquipmentLevel](#c_garrisongetmaxcypherequipmentlevel) | ✓ | · | · | · |
-| [GetMissionCompleteEncounters](#c_garrisongetmissioncompleteencounters) | ✓ | · | · | · |
-| [GetMissionDeploymentInfo](#c_garrisongetmissiondeploymentinfo) | ✓ | · | · | · |
-| [GetMissionEncounterIconInfo](#c_garrisongetmissionencountericoninfo) | ✓ | · | · | · |
-| [GetTalentInfo](#c_garrisongettalentinfo) | ✓ | · | · | · |
-| [GetTalentPointsSpentInTalentTree](#c_garrisongettalentpointsspentintalenttree) | ✓ | · | · | · |
-| [GetTalentTreeIDsByClassID](#c_garrisongettalenttreeidsbyclassid) | ✓ | · | · | · |
-| [GetTalentTreeInfo](#c_garrisongettalenttreeinfo) | ✓ | · | · | · |
-| [GetTalentTreeResetInfo](#c_garrisongettalenttreeresetinfo) | ✓ | · | · | · |
-| [GetTalentTreeTalentPointResearchInfo](#c_garrisongettalenttreetalentpointresearchinfo) | ✓ | · | · | · |
-| [GetTalentUnlockWorldQuest](#c_garrisongettalentunlockworldquest) | ✓ | · | · | · |
-| [HasAdventures](#c_garrisonhasadventures) | ✓ | · | · | · |
-| [IsAtGarrisonMissionNPC](#c_garrisonisatgarrisonmissionnpc) | ✓ | · | · | · |
-| [IsEnvironmentCountered](#c_garrisonisenvironmentcountered) | ✓ | · | · | · |
-| [IsFollowerOnCompletedMission](#c_garrisonisfolloweroncompletedmission) | ✓ | · | · | · |
-| [IsLandingPageMinimapButtonVisible](#c_garrisonislandingpageminimapbuttonvisible) | ✓ | · | · | · |
-| [IsTalentConditionMet](#c_garrisonistalentconditionmet) | ✓ | · | · | · |
-| [RegenerateCombatLog](#c_garrisonregeneratecombatlog) | ✓ | · | · | · |
-| [RemoveFollowerFromMission](#c_garrisonremovefollowerfrommission) | ✓ | · | · | · |
-| [RushHealAllFollowers](#c_garrisonrushhealallfollowers) | ✓ | · | · | · |
-| [RushHealFollower](#c_garrisonrushhealfollower) | ✓ | · | · | · |
-| [SetAutoCombatSpellFastForward](#c_garrisonsetautocombatspellfastforward) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddFollowerToMission](#c_garrisonaddfollowertomission) | ✓ | ✓ | · | · | · |
+| [GetAutoCombatDamageClassValues](#c_garrisongetautocombatdamageclassvalues) | ✓ | ✓ | · | · | · |
+| [GetAutoMissionBoardState](#c_garrisongetautomissionboardstate) | ✓ | ✓ | · | · | · |
+| [GetAutoMissionEnvironmentEffect](#c_garrisongetautomissionenvironmenteffect) | ✓ | ✓ | · | · | · |
+| [GetAutoMissionTargetingInfo](#c_garrisongetautomissiontargetinginfo) | ✓ | ✓ | · | · | · |
+| [GetAutoMissionTargetingInfoForSpell](#c_garrisongetautomissiontargetinginfoforspell) | ✓ | ✓ | · | · | · |
+| [GetAutoTroops](#c_garrisongetautotroops) | ✓ | ✓ | · | · | · |
+| [GetCombatLogSpellInfo](#c_garrisongetcombatlogspellinfo) | ✓ | ✓ | · | · | · |
+| [GetCurrentCypherEquipmentLevel](#c_garrisongetcurrentcypherequipmentlevel) | ✓ | ✓ | · | · | · |
+| [GetCurrentGarrTalentTreeFriendshipFactionID](#c_garrisongetcurrentgarrtalenttreefriendshipfactionid) | ✓ | ✓ | · | · | · |
+| [GetCurrentGarrTalentTreeID](#c_garrisongetcurrentgarrtalenttreeid) | ✓ | ✓ | · | · | · |
+| [GetCyphersToNextEquipmentLevel](#c_garrisongetcypherstonextequipmentlevel) | ✓ | ✓ | · | · | · |
+| [GetFollowerAutoCombatSpells](#c_garrisongetfollowerautocombatspells) | ✓ | ✓ | · | · | · |
+| [GetFollowerAutoCombatStats](#c_garrisongetfollowerautocombatstats) | ✓ | ✓ | · | · | · |
+| [GetFollowerMissionCompleteInfo](#c_garrisongetfollowermissioncompleteinfo) | ✓ | ✓ | · | · | · |
+| [GetGarrisonPlotsInstancesForMap](#c_garrisongetgarrisonplotsinstancesformap) | ✓ | ✓ | · | · | · |
+| [GetGarrisonTalentTreeCurrencyTypes](#c_garrisongetgarrisontalenttreecurrencytypes) | ✓ | ✓ | · | · | · |
+| [GetGarrisonTalentTreeType](#c_garrisongetgarrisontalenttreetype) | ✓ | ✓ | · | · | · |
+| [GetMaxCypherEquipmentLevel](#c_garrisongetmaxcypherequipmentlevel) | ✓ | ✓ | · | · | · |
+| [GetMissionCompleteEncounters](#c_garrisongetmissioncompleteencounters) | ✓ | ✓ | · | · | · |
+| [GetMissionDeploymentInfo](#c_garrisongetmissiondeploymentinfo) | ✓ | ✓ | · | · | · |
+| [GetMissionEncounterIconInfo](#c_garrisongetmissionencountericoninfo) | ✓ | ✓ | · | · | · |
+| [GetTalentInfo](#c_garrisongettalentinfo) | ✓ | ✓ | · | · | · |
+| [GetTalentPointsSpentInTalentTree](#c_garrisongettalentpointsspentintalenttree) | ✓ | ✓ | · | · | · |
+| [GetTalentTreeIDsByClassID](#c_garrisongettalenttreeidsbyclassid) | ✓ | ✓ | · | · | · |
+| [GetTalentTreeInfo](#c_garrisongettalenttreeinfo) | ✓ | ✓ | · | · | · |
+| [GetTalentTreeResetInfo](#c_garrisongettalenttreeresetinfo) | ✓ | ✓ | · | · | · |
+| [GetTalentTreeTalentPointResearchInfo](#c_garrisongettalenttreetalentpointresearchinfo) | ✓ | ✓ | · | · | · |
+| [GetTalentUnlockWorldQuest](#c_garrisongettalentunlockworldquest) | ✓ | ✓ | · | · | · |
+| [HasAdventures](#c_garrisonhasadventures) | ✓ | ✓ | · | · | · |
+| [IsAtGarrisonMissionNPC](#c_garrisonisatgarrisonmissionnpc) | ✓ | ✓ | · | · | · |
+| [IsEnvironmentCountered](#c_garrisonisenvironmentcountered) | ✓ | ✓ | · | · | · |
+| [IsFollowerOnCompletedMission](#c_garrisonisfolloweroncompletedmission) | ✓ | ✓ | · | · | · |
+| [IsLandingPageMinimapButtonVisible](#c_garrisonislandingpageminimapbuttonvisible) | ✓ | ✓ | · | · | · |
+| [IsTalentConditionMet](#c_garrisonistalentconditionmet) | ✓ | ✓ | · | · | · |
+| [RegenerateCombatLog](#c_garrisonregeneratecombatlog) | ✓ | ✓ | · | · | · |
+| [RemoveFollowerFromMission](#c_garrisonremovefollowerfrommission) | ✓ | ✓ | · | · | · |
+| [RushHealAllFollowers](#c_garrisonrushhealallfollowers) | ✓ | ✓ | · | · | · |
+| [RushHealFollower](#c_garrisonrushhealfollower) | ✓ | ✓ | · | · | · |
+| [SetAutoCombatSpellFastForward](#c_garrisonsetautocombatspellfastforward) | ✓ | ✓ | · | · | · |
 
 ### C_Garrison.AddFollowerToMission
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 followerAdded = C_Garrison.AddFollowerToMission(missionID, followerID, boardIndex?)
@@ -74,7 +74,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetAutoCombatDamageClassValues
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 damageClassStrings = C_Garrison.GetAutoCombatDamageClassValues()
@@ -86,7 +86,7 @@ damageClassStrings = C_Garrison.GetAutoCombatDamageClassValues()
 
 ### C_Garrison.GetAutoMissionBoardState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 targetInfo = C_Garrison.GetAutoMissionBoardState(missionID)
@@ -104,7 +104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetAutoMissionEnvironmentEffect
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 autoMissionEnvEffect = C_Garrison.GetAutoMissionEnvironmentEffect(missionID)
@@ -122,7 +122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetAutoMissionTargetingInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 targetInfo = C_Garrison.GetAutoMissionTargetingInfo(missionID, followerID, casterBoardIndex)
@@ -142,7 +142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetAutoMissionTargetingInfoForSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 targetInfo = C_Garrison.GetAutoMissionTargetingInfoForSpell(missionID, autoCombatSpellID, casterBoardIndex)
@@ -162,7 +162,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetAutoTroops
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 autoTroopInfo = C_Garrison.GetAutoTroops(followerType)
@@ -180,7 +180,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetCombatLogSpellInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellInfo = C_Garrison.GetCombatLogSpellInfo(autoCombatSpellID)
@@ -198,7 +198,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetCurrentCypherEquipmentLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 equipmentLevel = C_Garrison.GetCurrentCypherEquipmentLevel()
@@ -210,7 +210,7 @@ equipmentLevel = C_Garrison.GetCurrentCypherEquipmentLevel()
 
 ### C_Garrison.GetCurrentGarrTalentTreeFriendshipFactionID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currentGarrTalentTreeFriendshipFactionID = C_Garrison.GetCurrentGarrTalentTreeFriendshipFactionID()
@@ -222,7 +222,7 @@ currentGarrTalentTreeFriendshipFactionID = C_Garrison.GetCurrentGarrTalentTreeFr
 
 ### C_Garrison.GetCurrentGarrTalentTreeID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currentGarrTalentTreeID = C_Garrison.GetCurrentGarrTalentTreeID()
@@ -234,7 +234,7 @@ currentGarrTalentTreeID = C_Garrison.GetCurrentGarrTalentTreeID()
 
 ### C_Garrison.GetCyphersToNextEquipmentLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cyphersToNext = C_Garrison.GetCyphersToNextEquipmentLevel()
@@ -246,7 +246,7 @@ cyphersToNext = C_Garrison.GetCyphersToNextEquipmentLevel()
 
 ### C_Garrison.GetFollowerAutoCombatSpells
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 autoCombatSpells, autoCombatAutoAttack = C_Garrison.GetFollowerAutoCombatSpells(garrFollowerID, followerLevel)
@@ -266,7 +266,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetFollowerAutoCombatStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 autoCombatInfo = C_Garrison.GetFollowerAutoCombatStats(garrFollowerID)
@@ -284,7 +284,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetFollowerMissionCompleteInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 followerMissionCompleteInfo = C_Garrison.GetFollowerMissionCompleteInfo(followerID)
@@ -302,7 +302,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetGarrisonPlotsInstancesForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 garrisonPlotInstances = C_Garrison.GetGarrisonPlotsInstancesForMap(uiMapID)
@@ -320,7 +320,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetGarrisonTalentTreeCurrencyTypes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 garrTalentTreeCurrencyType = C_Garrison.GetGarrisonTalentTreeCurrencyTypes(garrTalentTreeID)
@@ -338,7 +338,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetGarrisonTalentTreeType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 garrTalentTreeType = C_Garrison.GetGarrisonTalentTreeType(garrTalentTreeID)
@@ -356,7 +356,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetMaxCypherEquipmentLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxEquipmentLevel = C_Garrison.GetMaxCypherEquipmentLevel()
@@ -368,7 +368,7 @@ maxEquipmentLevel = C_Garrison.GetMaxCypherEquipmentLevel()
 
 ### C_Garrison.GetMissionCompleteEncounters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 encounters = C_Garrison.GetMissionCompleteEncounters(missionID)
@@ -386,7 +386,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetMissionDeploymentInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 missionDeploymentInfo = C_Garrison.GetMissionDeploymentInfo(missionID)
@@ -404,7 +404,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetMissionEncounterIconInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 missionEncounterIconInfo = C_Garrison.GetMissionEncounterIconInfo(missionID)
@@ -422,7 +422,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_Garrison.GetTalentInfo(talentID)
@@ -440,7 +440,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentPointsSpentInTalentTree
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 talentPoints = C_Garrison.GetTalentPointsSpentInTalentTree(garrTalentTreeID)
@@ -458,7 +458,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentTreeIDsByClassID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 treeIDs = C_Garrison.GetTalentTreeIDsByClassID(garrType, classID)
@@ -477,7 +477,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentTreeInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_Garrison.GetTalentTreeInfo(treeID)
@@ -495,7 +495,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentTreeResetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 goldCost, currencyCosts = C_Garrison.GetTalentTreeResetInfo(garrTalentTreeID)
@@ -514,7 +514,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentTreeTalentPointResearchInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 goldCost, currencyCosts, durationSecs = C_Garrison.GetTalentTreeTalentPointResearchInfo(garrTalentID, researchRank, garrTalentTreeID, talentPointIndex, isRespec)
@@ -538,7 +538,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.GetTalentUnlockWorldQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 worldQuestID = C_Garrison.GetTalentUnlockWorldQuest(talentID)
@@ -556,7 +556,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.HasAdventures
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAdventures = C_Garrison.HasAdventures()
@@ -568,7 +568,7 @@ hasAdventures = C_Garrison.HasAdventures()
 
 ### C_Garrison.IsAtGarrisonMissionNPC
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 atGarrisonMissionNPC = C_Garrison.IsAtGarrisonMissionNPC()
@@ -580,7 +580,7 @@ atGarrisonMissionNPC = C_Garrison.IsAtGarrisonMissionNPC()
 
 ### C_Garrison.IsEnvironmentCountered
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 environmentCountered = C_Garrison.IsEnvironmentCountered(missionID)
@@ -598,7 +598,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.IsFollowerOnCompletedMission
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 followerOnCompletedMission = C_Garrison.IsFollowerOnCompletedMission(followerID)
@@ -616,7 +616,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.IsLandingPageMinimapButtonVisible
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isLandingPageMinimapButtonVisible = C_Garrison.IsLandingPageMinimapButtonVisible(garrType)
@@ -634,7 +634,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.IsTalentConditionMet
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMet, failureString = C_Garrison.IsTalentConditionMet(talentID)
@@ -653,7 +653,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.RegenerateCombatLog
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_Garrison.RegenerateCombatLog(missionID)
@@ -671,7 +671,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.RemoveFollowerFromMission
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Garrison.RemoveFollowerFromMission(missionID, followerID, boardIndex?)
@@ -687,7 +687,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.RushHealAllFollowers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Garrison.RushHealAllFollowers(followerType)
@@ -701,7 +701,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.RushHealFollower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Garrison.RushHealFollower(garrFollowerID)
@@ -715,7 +715,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Garrison.SetAutoCombatSpellFastForward
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Garrison.SetAutoCombatSpellFastForward(state)
@@ -729,77 +729,77 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GARRISON_ARCHITECT_CLOSED](#garrison_architect_closed) | ✓ | · | · | · |
-| [GARRISON_ARCHITECT_OPENED](#garrison_architect_opened) | ✓ | · | · | · |
-| [GARRISON_BUILDING_ACTIVATABLE](#garrison_building_activatable) | ✓ | · | · | · |
-| [GARRISON_BUILDING_ACTIVATED](#garrison_building_activated) | ✓ | · | · | · |
-| [GARRISON_BUILDING_ERROR](#garrison_building_error) | ✓ | · | · | · |
-| [GARRISON_BUILDING_LIST_UPDATE](#garrison_building_list_update) | ✓ | · | · | · |
-| [GARRISON_BUILDING_PLACED](#garrison_building_placed) | ✓ | · | · | · |
-| [GARRISON_BUILDING_REMOVED](#garrison_building_removed) | ✓ | · | · | · |
-| [GARRISON_BUILDING_UPDATE](#garrison_building_update) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_ADDED](#garrison_follower_added) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_CATEGORIES_UPDATED](#garrison_follower_categories_updated) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_DURABILITY_CHANGED](#garrison_follower_durability_changed) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_HEALED](#garrison_follower_healed) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_LIST_UPDATE](#garrison_follower_list_update) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_REMOVED](#garrison_follower_removed) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_UPGRADED](#garrison_follower_upgraded) | ✓ | · | · | · |
-| [GARRISON_FOLLOWER_XP_CHANGED](#garrison_follower_xp_changed) | ✓ | · | · | · |
-| [GARRISON_HIDE_LANDING_PAGE](#garrison_hide_landing_page) | ✓ | · | · | · |
-| [GARRISON_INVASION_AVAILABLE](#garrison_invasion_available) | ✓ | · | · | · |
-| [GARRISON_INVASION_UNAVAILABLE](#garrison_invasion_unavailable) | ✓ | · | · | · |
-| [GARRISON_LANDINGPAGE_SHIPMENTS](#garrison_landingpage_shipments) | ✓ | · | · | · |
-| [GARRISON_MISSION_AREA_BONUS_ADDED](#garrison_mission_area_bonus_added) | ✓ | · | · | · |
-| [GARRISON_MISSION_BONUS_ROLL_COMPLETE](#garrison_mission_bonus_roll_complete) | ✓ | · | · | · |
-| [GARRISON_MISSION_COMPLETE_RESPONSE](#garrison_mission_complete_response) | ✓ | · | · | · |
-| [GARRISON_MISSION_FINISHED](#garrison_mission_finished) | ✓ | · | · | · |
-| [GARRISON_MISSION_LIST_UPDATE](#garrison_mission_list_update) | ✓ | · | · | · |
-| [GARRISON_MISSION_NPC_CLOSED](#garrison_mission_npc_closed) | ✓ | · | · | · |
-| [GARRISON_MISSION_NPC_OPENED](#garrison_mission_npc_opened) | ✓ | · | · | · |
-| [GARRISON_MISSION_REWARD_INFO](#garrison_mission_reward_info) | ✓ | · | · | · |
-| [GARRISON_MISSION_STARTED](#garrison_mission_started) | ✓ | · | · | · |
-| [GARRISON_MONUMENT_CLOSE_UI](#garrison_monument_close_ui) | ✓ | · | · | · |
-| [GARRISON_MONUMENT_LIST_LOADED](#garrison_monument_list_loaded) | ✓ | · | · | · |
-| [GARRISON_MONUMENT_REPLACED](#garrison_monument_replaced) | ✓ | · | · | · |
-| [GARRISON_MONUMENT_SELECTED_TROPHY_ID_LOADED](#garrison_monument_selected_trophy_id_loaded) | ✓ | · | · | · |
-| [GARRISON_MONUMENT_SHOW_UI](#garrison_monument_show_ui) | ✓ | · | · | · |
-| [GARRISON_RANDOM_MISSION_ADDED](#garrison_random_mission_added) | ✓ | · | · | · |
-| [GARRISON_RECALL_PORTAL_LAST_USED_TIME](#garrison_recall_portal_last_used_time) | ✓ | · | · | · |
-| [GARRISON_RECALL_PORTAL_USED](#garrison_recall_portal_used) | ✓ | · | · | · |
-| [GARRISON_RECRUITMENT_FOLLOWERS_GENERATED](#garrison_recruitment_followers_generated) | ✓ | · | · | · |
-| [GARRISON_RECRUITMENT_NPC_CLOSED](#garrison_recruitment_npc_closed) | ✓ | · | · | · |
-| [GARRISON_RECRUITMENT_NPC_OPENED](#garrison_recruitment_npc_opened) | ✓ | · | · | · |
-| [GARRISON_RECRUITMENT_READY](#garrison_recruitment_ready) | ✓ | · | · | · |
-| [GARRISON_RECRUIT_FOLLOWER_RESULT](#garrison_recruit_follower_result) | ✓ | · | · | · |
-| [GARRISON_SHIPMENT_RECEIVED](#garrison_shipment_received) | ✓ | · | · | · |
-| [GARRISON_SHIPYARD_NPC_CLOSED](#garrison_shipyard_npc_closed) | ✓ | · | · | · |
-| [GARRISON_SHIPYARD_NPC_OPENED](#garrison_shipyard_npc_opened) | ✓ | · | · | · |
-| [GARRISON_SHOW_LANDING_PAGE](#garrison_show_landing_page) | ✓ | · | · | · |
-| [GARRISON_SPEC_GROUPS_CLEARED](#garrison_spec_groups_cleared) | ✓ | · | · | · |
-| [GARRISON_SPEC_GROUP_UPDATED](#garrison_spec_group_updated) | ✓ | · | · | · |
-| [GARRISON_TALENT_COMPLETE](#garrison_talent_complete) | ✓ | · | · | · |
-| [GARRISON_TALENT_EVENT_UPDATE](#garrison_talent_event_update) | ✓ | · | · | · |
-| [GARRISON_TALENT_NPC_CLOSED](#garrison_talent_npc_closed) | ✓ | · | · | · |
-| [GARRISON_TALENT_NPC_OPENED](#garrison_talent_npc_opened) | ✓ | · | · | · |
-| [GARRISON_TALENT_RESEARCH_STARTED](#garrison_talent_research_started) | ✓ | · | · | · |
-| [GARRISON_TALENT_UNLOCKS_RESULT](#garrison_talent_unlocks_result) | ✓ | · | · | · |
-| [GARRISON_TALENT_UPDATE](#garrison_talent_update) | ✓ | · | · | · |
-| [GARRISON_TRADESKILL_NPC_CLOSED](#garrison_tradeskill_npc_closed) | ✓ | · | · | · |
-| [GARRISON_UPDATE](#garrison_update) | ✓ | · | · | · |
-| [GARRISON_UPGRADEABLE_RESULT](#garrison_upgradeable_result) | ✓ | · | · | · |
-| [GARRISON_USE_PARTY_GARRISON_CHANGED](#garrison_use_party_garrison_changed) | ✓ | · | · | · |
-| [SHIPMENT_CRAFTER_CLOSED](#shipment_crafter_closed) | ✓ | · | · | · |
-| [SHIPMENT_CRAFTER_INFO](#shipment_crafter_info) | ✓ | · | · | · |
-| [SHIPMENT_CRAFTER_OPENED](#shipment_crafter_opened) | ✓ | · | · | · |
-| [SHIPMENT_CRAFTER_REAGENT_UPDATE](#shipment_crafter_reagent_update) | ✓ | · | · | · |
-| [SHIPMENT_UPDATE](#shipment_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GARRISON_ARCHITECT_CLOSED](#garrison_architect_closed) | ✓ | ✓ | · | · | · |
+| [GARRISON_ARCHITECT_OPENED](#garrison_architect_opened) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_ACTIVATABLE](#garrison_building_activatable) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_ACTIVATED](#garrison_building_activated) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_ERROR](#garrison_building_error) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_LIST_UPDATE](#garrison_building_list_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_PLACED](#garrison_building_placed) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_REMOVED](#garrison_building_removed) | ✓ | ✓ | · | · | · |
+| [GARRISON_BUILDING_UPDATE](#garrison_building_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_ADDED](#garrison_follower_added) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_CATEGORIES_UPDATED](#garrison_follower_categories_updated) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_DURABILITY_CHANGED](#garrison_follower_durability_changed) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_HEALED](#garrison_follower_healed) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_LIST_UPDATE](#garrison_follower_list_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_REMOVED](#garrison_follower_removed) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_UPGRADED](#garrison_follower_upgraded) | ✓ | ✓ | · | · | · |
+| [GARRISON_FOLLOWER_XP_CHANGED](#garrison_follower_xp_changed) | ✓ | ✓ | · | · | · |
+| [GARRISON_HIDE_LANDING_PAGE](#garrison_hide_landing_page) | ✓ | ✓ | · | · | · |
+| [GARRISON_INVASION_AVAILABLE](#garrison_invasion_available) | ✓ | ✓ | · | · | · |
+| [GARRISON_INVASION_UNAVAILABLE](#garrison_invasion_unavailable) | ✓ | ✓ | · | · | · |
+| [GARRISON_LANDINGPAGE_SHIPMENTS](#garrison_landingpage_shipments) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_AREA_BONUS_ADDED](#garrison_mission_area_bonus_added) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_BONUS_ROLL_COMPLETE](#garrison_mission_bonus_roll_complete) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_COMPLETE_RESPONSE](#garrison_mission_complete_response) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_FINISHED](#garrison_mission_finished) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_LIST_UPDATE](#garrison_mission_list_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_NPC_CLOSED](#garrison_mission_npc_closed) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_NPC_OPENED](#garrison_mission_npc_opened) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_REWARD_INFO](#garrison_mission_reward_info) | ✓ | ✓ | · | · | · |
+| [GARRISON_MISSION_STARTED](#garrison_mission_started) | ✓ | ✓ | · | · | · |
+| [GARRISON_MONUMENT_CLOSE_UI](#garrison_monument_close_ui) | ✓ | ✓ | · | · | · |
+| [GARRISON_MONUMENT_LIST_LOADED](#garrison_monument_list_loaded) | ✓ | ✓ | · | · | · |
+| [GARRISON_MONUMENT_REPLACED](#garrison_monument_replaced) | ✓ | ✓ | · | · | · |
+| [GARRISON_MONUMENT_SELECTED_TROPHY_ID_LOADED](#garrison_monument_selected_trophy_id_loaded) | ✓ | ✓ | · | · | · |
+| [GARRISON_MONUMENT_SHOW_UI](#garrison_monument_show_ui) | ✓ | ✓ | · | · | · |
+| [GARRISON_RANDOM_MISSION_ADDED](#garrison_random_mission_added) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECALL_PORTAL_LAST_USED_TIME](#garrison_recall_portal_last_used_time) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECALL_PORTAL_USED](#garrison_recall_portal_used) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECRUITMENT_FOLLOWERS_GENERATED](#garrison_recruitment_followers_generated) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECRUITMENT_NPC_CLOSED](#garrison_recruitment_npc_closed) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECRUITMENT_NPC_OPENED](#garrison_recruitment_npc_opened) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECRUITMENT_READY](#garrison_recruitment_ready) | ✓ | ✓ | · | · | · |
+| [GARRISON_RECRUIT_FOLLOWER_RESULT](#garrison_recruit_follower_result) | ✓ | ✓ | · | · | · |
+| [GARRISON_SHIPMENT_RECEIVED](#garrison_shipment_received) | ✓ | ✓ | · | · | · |
+| [GARRISON_SHIPYARD_NPC_CLOSED](#garrison_shipyard_npc_closed) | ✓ | ✓ | · | · | · |
+| [GARRISON_SHIPYARD_NPC_OPENED](#garrison_shipyard_npc_opened) | ✓ | ✓ | · | · | · |
+| [GARRISON_SHOW_LANDING_PAGE](#garrison_show_landing_page) | ✓ | ✓ | · | · | · |
+| [GARRISON_SPEC_GROUPS_CLEARED](#garrison_spec_groups_cleared) | ✓ | ✓ | · | · | · |
+| [GARRISON_SPEC_GROUP_UPDATED](#garrison_spec_group_updated) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_COMPLETE](#garrison_talent_complete) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_EVENT_UPDATE](#garrison_talent_event_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_NPC_CLOSED](#garrison_talent_npc_closed) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_NPC_OPENED](#garrison_talent_npc_opened) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_RESEARCH_STARTED](#garrison_talent_research_started) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_UNLOCKS_RESULT](#garrison_talent_unlocks_result) | ✓ | ✓ | · | · | · |
+| [GARRISON_TALENT_UPDATE](#garrison_talent_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_TRADESKILL_NPC_CLOSED](#garrison_tradeskill_npc_closed) | ✓ | ✓ | · | · | · |
+| [GARRISON_UPDATE](#garrison_update) | ✓ | ✓ | · | · | · |
+| [GARRISON_UPGRADEABLE_RESULT](#garrison_upgradeable_result) | ✓ | ✓ | · | · | · |
+| [GARRISON_USE_PARTY_GARRISON_CHANGED](#garrison_use_party_garrison_changed) | ✓ | ✓ | · | · | · |
+| [SHIPMENT_CRAFTER_CLOSED](#shipment_crafter_closed) | ✓ | ✓ | · | · | · |
+| [SHIPMENT_CRAFTER_INFO](#shipment_crafter_info) | ✓ | ✓ | · | · | · |
+| [SHIPMENT_CRAFTER_OPENED](#shipment_crafter_opened) | ✓ | ✓ | · | · | · |
+| [SHIPMENT_CRAFTER_REAGENT_UPDATE](#shipment_crafter_reagent_update) | ✓ | ✓ | · | · | · |
+| [SHIPMENT_UPDATE](#shipment_update) | ✓ | ✓ | · | · | · |
 
 ### GARRISON_ARCHITECT_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -807,7 +807,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_ARCHITECT_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -817,7 +817,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_ACTIVATABLE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -828,7 +828,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_ACTIVATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -839,7 +839,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_ERROR
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -847,7 +847,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_LIST_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -857,7 +857,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_PLACED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -868,7 +868,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_REMOVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -879,7 +879,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_BUILDING_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -890,7 +890,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -907,7 +907,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_CATEGORIES_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -915,7 +915,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_DURABILITY_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -927,7 +927,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_HEALED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -937,7 +937,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_LIST_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -947,7 +947,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_REMOVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -957,7 +957,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_UPGRADED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -967,7 +967,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_FOLLOWER_XP_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -982,7 +982,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_HIDE_LANDING_PAGE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -990,7 +990,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_INVASION_AVAILABLE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -998,7 +998,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_INVASION_UNAVAILABLE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1006,7 +1006,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_LANDINGPAGE_SHIPMENTS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1014,7 +1014,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### GARRISON_MISSION_AREA_BONUS_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1024,7 +1024,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_BONUS_ROLL_COMPLETE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1035,7 +1035,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_COMPLETE_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1050,7 +1050,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_FINISHED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1061,7 +1061,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_LIST_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1071,7 +1071,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_NPC_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1079,7 +1079,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_NPC_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1089,7 +1089,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_REWARD_INFO
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1100,7 +1100,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MISSION_STARTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1111,7 +1111,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MONUMENT_CLOSE_UI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1119,7 +1119,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MONUMENT_LIST_LOADED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1129,7 +1129,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MONUMENT_REPLACED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1139,7 +1139,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MONUMENT_SELECTED_TROPHY_ID_LOADED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1149,7 +1149,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_MONUMENT_SHOW_UI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1157,7 +1157,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RANDOM_MISSION_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1168,7 +1168,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECALL_PORTAL_LAST_USED_TIME
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1179,7 +1179,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECALL_PORTAL_USED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1189,7 +1189,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECRUITMENT_FOLLOWERS_GENERATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1197,7 +1197,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECRUITMENT_NPC_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1205,7 +1205,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECRUITMENT_NPC_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1215,7 +1215,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECRUITMENT_READY
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1223,7 +1223,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_RECRUIT_FOLLOWER_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1231,7 +1231,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_SHIPMENT_RECEIVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1239,7 +1239,7 @@ Flags: `UniqueEvent`
 
 ### GARRISON_SHIPYARD_NPC_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1247,7 +1247,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_SHIPYARD_NPC_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1257,7 +1257,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_SHOW_LANDING_PAGE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1265,7 +1265,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_SPEC_GROUPS_CLEARED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1275,7 +1275,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_SPEC_GROUP_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1286,7 +1286,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_COMPLETE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1297,7 +1297,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_EVENT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1308,7 +1308,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_NPC_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1316,7 +1316,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_NPC_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1327,7 +1327,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_RESEARCH_STARTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1339,7 +1339,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_UNLOCKS_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1347,7 +1347,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TALENT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1357,7 +1357,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_TRADESKILL_NPC_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1365,7 +1365,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1373,7 +1373,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_UPGRADEABLE_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1383,7 +1383,7 @@ Flags: `SynchronousEvent`
 
 ### GARRISON_USE_PARTY_GARRISON_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1391,7 +1391,7 @@ Flags: `SynchronousEvent`
 
 ### SHIPMENT_CRAFTER_CLOSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1399,7 +1399,7 @@ Flags: `SynchronousEvent`
 
 ### SHIPMENT_CRAFTER_INFO
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1413,7 +1413,7 @@ Flags: `SynchronousEvent`
 
 ### SHIPMENT_CRAFTER_OPENED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1423,7 +1423,7 @@ Flags: `SynchronousEvent`
 
 ### SHIPMENT_CRAFTER_REAGENT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1431,7 +1431,7 @@ Flags: `SynchronousEvent`
 
 ### SHIPMENT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1444,7 +1444,7 @@ Flags: `SynchronousEvent`
 
 ### AutoCombatDamageClassString
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1453,7 +1453,7 @@ Flags: `SynchronousEvent`
 
 ### AutoCombatResult
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1462,7 +1462,7 @@ Flags: `SynchronousEvent`
 
 ### AutoCombatSpellInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1479,7 +1479,7 @@ Flags: `SynchronousEvent`
 
 ### AutoCombatTroopInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1514,7 +1514,7 @@ Flags: `SynchronousEvent`
 
 ### AutoMissionCombatEventInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1526,7 +1526,7 @@ Flags: `SynchronousEvent`
 
 ### AutoMissionEnvironmentEffect
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1535,7 +1535,7 @@ Flags: `SynchronousEvent`
 
 ### AutoMissionEvent
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1549,7 +1549,7 @@ Flags: `SynchronousEvent`
 
 ### AutoMissionRound
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1557,7 +1557,7 @@ Flags: `SynchronousEvent`
 
 ### AutoMissionTargetingInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1568,7 +1568,7 @@ Flags: `SynchronousEvent`
 
 ### FollowerAutoCombatStatsInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1581,7 +1581,7 @@ Flags: `SynchronousEvent`
 
 ### FollowerDisplayID
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1591,7 +1591,7 @@ Flags: `SynchronousEvent`
 
 ### FollowerMissionCompleteInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1623,7 +1623,7 @@ Flags: `SynchronousEvent`
 
 ### GarrisonAbilityCounterInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1635,7 +1635,7 @@ Flags: `SynchronousEvent`
 
 ### GarrisonAbilityInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1652,7 +1652,7 @@ Flags: `SynchronousEvent`
 
 ### GarrisonEnemyEncounterInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1674,7 +1674,7 @@ Flags: `SynchronousEvent`
 
 ### GarrisonFollowerDeathInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1683,7 +1683,7 @@ Flags: `SynchronousEvent`
 
 ### GarrisonMechanicInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1696,7 +1696,7 @@ Flags: `SynchronousEvent`
 
 ### GarrisonPlotInstanceMapInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1707,7 +1707,7 @@ Flags: `SynchronousEvent`
 
 ### MissionDeploymentInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1722,7 +1722,7 @@ Flags: `SynchronousEvent`
 
 ### MissionEncounterIconInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

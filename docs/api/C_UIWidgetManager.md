@@ -5,58 +5,58 @@
 - **Blizzard system name(s):** UIWidgetManager
 - **Source file(s):** `UIWidgetManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllWidgetsBySetID](#c_uiwidgetmanagergetallwidgetsbysetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetBelowMinimapWidgetSetID](#c_uiwidgetmanagergetbelowminimapwidgetsetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetBulletTextListWidgetVisualizationInfo](#c_uiwidgetmanagergetbullettextlistwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetButtonHeaderWidgetVisualizationInfo](#c_uiwidgetmanagergetbuttonheaderwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCaptureBarWidgetVisualizationInfo](#c_uiwidgetmanagergetcapturebarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCaptureZoneVisualizationInfo](#c_uiwidgetmanagergetcapturezonevisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDiscreteProgressStepsVisualizationInfo](#c_uiwidgetmanagergetdiscreteprogressstepsvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDoubleIconAndTextWidgetVisualizationInfo](#c_uiwidgetmanagergetdoubleiconandtextwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDoubleStateIconRowVisualizationInfo](#c_uiwidgetmanagergetdoublestateiconrowvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDoubleStatusBarWidgetVisualizationInfo](#c_uiwidgetmanagergetdoublestatusbarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFillUpFramesWidgetVisualizationInfo](#c_uiwidgetmanagergetfillupframeswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetHorizontalCurrenciesWidgetVisualizationInfo](#c_uiwidgetmanagergethorizontalcurrencieswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetIconAndTextWidgetVisualizationInfo](#c_uiwidgetmanagergeticonandtextwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetIconTextAndBackgroundWidgetVisualizationInfo](#c_uiwidgetmanagergeticontextandbackgroundwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetIconTextAndCurrenciesWidgetVisualizationInfo](#c_uiwidgetmanagergeticontextandcurrencieswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemDisplayVisualizationInfo](#c_uiwidgetmanagergetitemdisplayvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapPinAnimationWidgetVisualizationInfo](#c_uiwidgetmanagergetmappinanimationwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetObjectiveTrackerWidgetSetID](#c_uiwidgetmanagergetobjectivetrackerwidgetsetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPowerBarWidgetSetID](#c_uiwidgetmanagergetpowerbarwidgetsetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPreyHuntProgressWidgetVisualizationInfo](#c_uiwidgetmanagergetpreyhuntprogresswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo](#c_uiwidgetmanagergetscenarioheadercurrenciesandbackgroundwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetScenarioHeaderDelvesWidgetVisualizationInfo](#c_uiwidgetmanagergetscenarioheaderdelveswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetScenarioHeaderTimerWidgetVisualizationInfo](#c_uiwidgetmanagergetscenarioheadertimerwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpacerVisualizationInfo](#c_uiwidgetmanagergetspacervisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellDisplayVisualizationInfo](#c_uiwidgetmanagergetspelldisplayvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetStackedResourceTrackerWidgetVisualizationInfo](#c_uiwidgetmanagergetstackedresourcetrackerwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetStatusBarWidgetVisualizationInfo](#c_uiwidgetmanagergetstatusbarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextColumnRowVisualizationInfo](#c_uiwidgetmanagergettextcolumnrowvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextWithStateWidgetVisualizationInfo](#c_uiwidgetmanagergettextwithstatewidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextWithSubtextWidgetVisualizationInfo](#c_uiwidgetmanagergettextwithsubtextwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureAndTextRowVisualizationInfo](#c_uiwidgetmanagergettextureandtextrowvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureAndTextVisualizationInfo](#c_uiwidgetmanagergettextureandtextvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextureWithAnimationVisualizationInfo](#c_uiwidgetmanagergettexturewithanimationvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTopCenterWidgetSetID](#c_uiwidgetmanagergettopcenterwidgetsetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetTugOfWarWidgetVisualizationInfo](#c_uiwidgetmanagergettugofwarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetUnitPowerBarWidgetVisualizationInfo](#c_uiwidgetmanagergetunitpowerbarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetWidgetSetInfo](#c_uiwidgetmanagergetwidgetsetinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetZoneControlVisualizationInfo](#c_uiwidgetmanagergetzonecontrolvisualizationinfo) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterUnitForWidgetUpdates](#c_uiwidgetmanagerregisterunitforwidgetupdates) | ✓ | ✓ | ✓ | ✓ |
-| [SetProcessingUnit](#c_uiwidgetmanagersetprocessingunit) | ✓ | ✓ | ✓ | ✓ |
-| [SetProcessingUnitGuid](#c_uiwidgetmanagersetprocessingunitguid) | ✓ | ✓ | ✓ | ✓ |
-| [UnregisterUnitForWidgetUpdates](#c_uiwidgetmanagerunregisterunitforwidgetupdates) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllWidgetsBySetID](#c_uiwidgetmanagergetallwidgetsbysetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBelowMinimapWidgetSetID](#c_uiwidgetmanagergetbelowminimapwidgetsetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBulletTextListWidgetVisualizationInfo](#c_uiwidgetmanagergetbullettextlistwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetButtonHeaderWidgetVisualizationInfo](#c_uiwidgetmanagergetbuttonheaderwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCaptureBarWidgetVisualizationInfo](#c_uiwidgetmanagergetcapturebarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCaptureZoneVisualizationInfo](#c_uiwidgetmanagergetcapturezonevisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDiscreteProgressStepsVisualizationInfo](#c_uiwidgetmanagergetdiscreteprogressstepsvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDoubleIconAndTextWidgetVisualizationInfo](#c_uiwidgetmanagergetdoubleiconandtextwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDoubleStateIconRowVisualizationInfo](#c_uiwidgetmanagergetdoublestateiconrowvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDoubleStatusBarWidgetVisualizationInfo](#c_uiwidgetmanagergetdoublestatusbarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFillUpFramesWidgetVisualizationInfo](#c_uiwidgetmanagergetfillupframeswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHorizontalCurrenciesWidgetVisualizationInfo](#c_uiwidgetmanagergethorizontalcurrencieswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIconAndTextWidgetVisualizationInfo](#c_uiwidgetmanagergeticonandtextwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIconTextAndBackgroundWidgetVisualizationInfo](#c_uiwidgetmanagergeticontextandbackgroundwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIconTextAndCurrenciesWidgetVisualizationInfo](#c_uiwidgetmanagergeticontextandcurrencieswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemDisplayVisualizationInfo](#c_uiwidgetmanagergetitemdisplayvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapPinAnimationWidgetVisualizationInfo](#c_uiwidgetmanagergetmappinanimationwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetObjectiveTrackerWidgetSetID](#c_uiwidgetmanagergetobjectivetrackerwidgetsetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPowerBarWidgetSetID](#c_uiwidgetmanagergetpowerbarwidgetsetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPreyHuntProgressWidgetVisualizationInfo](#c_uiwidgetmanagergetpreyhuntprogresswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo](#c_uiwidgetmanagergetscenarioheadercurrenciesandbackgroundwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScenarioHeaderDelvesWidgetVisualizationInfo](#c_uiwidgetmanagergetscenarioheaderdelveswidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScenarioHeaderTimerWidgetVisualizationInfo](#c_uiwidgetmanagergetscenarioheadertimerwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpacerVisualizationInfo](#c_uiwidgetmanagergetspacervisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellDisplayVisualizationInfo](#c_uiwidgetmanagergetspelldisplayvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStackedResourceTrackerWidgetVisualizationInfo](#c_uiwidgetmanagergetstackedresourcetrackerwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStatusBarWidgetVisualizationInfo](#c_uiwidgetmanagergetstatusbarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextColumnRowVisualizationInfo](#c_uiwidgetmanagergettextcolumnrowvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextWithStateWidgetVisualizationInfo](#c_uiwidgetmanagergettextwithstatewidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextWithSubtextWidgetVisualizationInfo](#c_uiwidgetmanagergettextwithsubtextwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureAndTextRowVisualizationInfo](#c_uiwidgetmanagergettextureandtextrowvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureAndTextVisualizationInfo](#c_uiwidgetmanagergettextureandtextvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextureWithAnimationVisualizationInfo](#c_uiwidgetmanagergettexturewithanimationvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTopCenterWidgetSetID](#c_uiwidgetmanagergettopcenterwidgetsetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTugOfWarWidgetVisualizationInfo](#c_uiwidgetmanagergettugofwarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUnitPowerBarWidgetVisualizationInfo](#c_uiwidgetmanagergetunitpowerbarwidgetvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWidgetSetInfo](#c_uiwidgetmanagergetwidgetsetinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetZoneControlVisualizationInfo](#c_uiwidgetmanagergetzonecontrolvisualizationinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterUnitForWidgetUpdates](#c_uiwidgetmanagerregisterunitforwidgetupdates) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetProcessingUnit](#c_uiwidgetmanagersetprocessingunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetProcessingUnitGuid](#c_uiwidgetmanagersetprocessingunitguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnregisterUnitForWidgetUpdates](#c_uiwidgetmanagerunregisterunitforwidgetupdates) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_UIWidgetManager.GetAllWidgetsBySetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgets = C_UIWidgetManager.GetAllWidgetsBySetID(setID)
@@ -74,7 +74,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetBelowMinimapWidgetSetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 setID = C_UIWidgetManager.GetBelowMinimapWidgetSetID()
@@ -86,7 +86,7 @@ setID = C_UIWidgetManager.GetBelowMinimapWidgetSetID()
 
 ### C_UIWidgetManager.GetBulletTextListWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetBulletTextListWidgetVisualizationInfo(widgetID)
@@ -104,7 +104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetButtonHeaderWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetButtonHeaderWidgetVisualizationInfo(widgetID)
@@ -122,7 +122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetCaptureBarWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetCaptureBarWidgetVisualizationInfo(widgetID)
@@ -140,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetCaptureZoneVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetCaptureZoneVisualizationInfo(widgetID)
@@ -158,7 +158,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetDiscreteProgressStepsVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetDiscreteProgressStepsVisualizationInfo(widgetID)
@@ -176,7 +176,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetDoubleIconAndTextWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetDoubleIconAndTextWidgetVisualizationInfo(widgetID)
@@ -194,7 +194,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetDoubleStateIconRowVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetDoubleStateIconRowVisualizationInfo(widgetID)
@@ -212,7 +212,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetDoubleStatusBarWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetDoubleStatusBarWidgetVisualizationInfo(widgetID)
@@ -230,7 +230,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetFillUpFramesWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetFillUpFramesWidgetVisualizationInfo(widgetID)
@@ -248,7 +248,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetHorizontalCurrenciesWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetHorizontalCurrenciesWidgetVisualizationInfo(widgetID)
@@ -266,7 +266,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetIconAndTextWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetIconAndTextWidgetVisualizationInfo(widgetID)
@@ -284,7 +284,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetIconTextAndBackgroundWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetIconTextAndBackgroundWidgetVisualizationInfo(widgetID)
@@ -302,7 +302,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetIconTextAndCurrenciesWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetIconTextAndCurrenciesWidgetVisualizationInfo(widgetID)
@@ -320,7 +320,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetItemDisplayVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetItemDisplayVisualizationInfo(widgetID)
@@ -338,7 +338,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetMapPinAnimationWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetMapPinAnimationWidgetVisualizationInfo(widgetID)
@@ -356,7 +356,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetObjectiveTrackerWidgetSetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 setID = C_UIWidgetManager.GetObjectiveTrackerWidgetSetID()
@@ -368,7 +368,7 @@ setID = C_UIWidgetManager.GetObjectiveTrackerWidgetSetID()
 
 ### C_UIWidgetManager.GetPowerBarWidgetSetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 setID = C_UIWidgetManager.GetPowerBarWidgetSetID()
@@ -380,7 +380,7 @@ setID = C_UIWidgetManager.GetPowerBarWidgetSetID()
 
 ### C_UIWidgetManager.GetPreyHuntProgressWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetPreyHuntProgressWidgetVisualizationInfo(widgetID)
@@ -398,7 +398,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo(widgetID)
@@ -416,7 +416,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetScenarioHeaderDelvesWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetScenarioHeaderDelvesWidgetVisualizationInfo(widgetID)
@@ -434,7 +434,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetScenarioHeaderTimerWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetScenarioHeaderTimerWidgetVisualizationInfo(widgetID)
@@ -452,7 +452,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetSpacerVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetSpacerVisualizationInfo(widgetID)
@@ -470,7 +470,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetSpellDisplayVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetSpellDisplayVisualizationInfo(widgetID)
@@ -488,7 +488,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetStackedResourceTrackerWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetStackedResourceTrackerWidgetVisualizationInfo(widgetID)
@@ -506,7 +506,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetStatusBarWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetStatusBarWidgetVisualizationInfo(widgetID)
@@ -524,7 +524,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTextColumnRowVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTextColumnRowVisualizationInfo(widgetID)
@@ -542,7 +542,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTextWithStateWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTextWithStateWidgetVisualizationInfo(widgetID)
@@ -560,7 +560,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTextWithSubtextWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTextWithSubtextWidgetVisualizationInfo(widgetID)
@@ -578,7 +578,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTextureAndTextRowVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTextureAndTextRowVisualizationInfo(widgetID)
@@ -596,7 +596,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTextureAndTextVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTextureAndTextVisualizationInfo(widgetID)
@@ -614,7 +614,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTextureWithAnimationVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTextureWithAnimationVisualizationInfo(widgetID)
@@ -632,7 +632,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetTopCenterWidgetSetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 setID = C_UIWidgetManager.GetTopCenterWidgetSetID()
@@ -644,7 +644,7 @@ setID = C_UIWidgetManager.GetTopCenterWidgetSetID()
 
 ### C_UIWidgetManager.GetTugOfWarWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetTugOfWarWidgetVisualizationInfo(widgetID)
@@ -662,7 +662,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetUnitPowerBarWidgetVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetUnitPowerBarWidgetVisualizationInfo(widgetID)
@@ -680,7 +680,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetWidgetSetInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetSetInfo = C_UIWidgetManager.GetWidgetSetInfo(widgetSetID)
@@ -698,7 +698,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.GetZoneControlVisualizationInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 widgetInfo = C_UIWidgetManager.GetZoneControlVisualizationInfo(widgetID)
@@ -716,7 +716,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.RegisterUnitForWidgetUpdates
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_UIWidgetManager.RegisterUnitForWidgetUpdates(unitToken, isGuid)
@@ -731,7 +731,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.SetProcessingUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_UIWidgetManager.SetProcessingUnit(unit?)
@@ -745,7 +745,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.SetProcessingUnitGuid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_UIWidgetManager.SetProcessingUnitGuid(unit?)
@@ -759,7 +759,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UIWidgetManager.UnregisterUnitForWidgetUpdates
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_UIWidgetManager.UnregisterUnitForWidgetUpdates(unitToken, isGuid)
@@ -774,14 +774,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [UPDATE_ALL_UI_WIDGETS](#update_all_ui_widgets) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_UI_WIDGET](#update_ui_widget) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [UPDATE_ALL_UI_WIDGETS](#update_all_ui_widgets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_UI_WIDGET](#update_ui_widget) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### UPDATE_ALL_UI_WIDGETS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -789,7 +789,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_UI_WIDGET
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -801,7 +801,7 @@ Flags: `SynchronousEvent`
 
 ### BulletTextListWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -823,7 +823,7 @@ Flags: `SynchronousEvent`
 
 ### ButtonHeaderWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -849,7 +849,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -858,7 +858,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### CaptureBarWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -887,7 +887,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### CaptureZoneVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -912,7 +912,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### DiscreteProgressStepsVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -938,7 +938,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### DoubleIconAndTextWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -964,7 +964,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### DoubleStateIconRowVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -987,7 +987,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### DoubleStatusBarWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1020,7 +1020,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### FillUpFramesWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1048,7 +1048,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 ### HorizontalCurrenciesWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1072,7 +1072,7 @@ Lua: `Enum.CaptureBarWidgetFillDirectionType`
 
 Lua: `Enum.IconAndTextShiftTextType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1083,7 +1083,7 @@ Lua: `Enum.IconAndTextShiftTextType`
 
 Lua: `Enum.IconAndTextWidgetState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1094,7 +1094,7 @@ Lua: `Enum.IconAndTextWidgetState`
 
 ### IconAndTextWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1121,7 +1121,7 @@ Lua: `Enum.IconAndTextWidgetState`
 
 Lua: `Enum.IconState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1131,7 +1131,7 @@ Lua: `Enum.IconState`
 
 ### IconTextAndBackgroundWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1152,7 +1152,7 @@ Lua: `Enum.IconState`
 
 ### IconTextAndCurrenciesWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1181,7 +1181,7 @@ Lua: `Enum.IconState`
 
 Lua: `Enum.ItemDisplayTextDisplayStyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1194,7 +1194,7 @@ Lua: `Enum.ItemDisplayTextDisplayStyle`
 
 Lua: `Enum.ItemDisplayTooltipEnabledType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1203,7 +1203,7 @@ Lua: `Enum.ItemDisplayTooltipEnabledType`
 
 ### ItemDisplayVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1227,7 +1227,7 @@ Lua: `Enum.ItemDisplayTooltipEnabledType`
 
 Lua: `Enum.MapPinAnimationType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1236,7 +1236,7 @@ Lua: `Enum.MapPinAnimationType`
 
 ### MapPinAnimationWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1259,7 +1259,7 @@ Lua: `Enum.MapPinAnimationType`
 
 Lua: `Enum.PreyHuntProgressState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1270,7 +1270,7 @@ Lua: `Enum.PreyHuntProgressState`
 
 ### PreyHuntProgressWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1293,7 +1293,7 @@ Lua: `Enum.PreyHuntProgressState`
 
 ### ScenarioHeaderCurrenciesAndBackgroundWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1315,7 +1315,7 @@ Lua: `Enum.PreyHuntProgressState`
 
 ### ScenarioHeaderDelvesWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1343,7 +1343,7 @@ Lua: `Enum.PreyHuntProgressState`
 
 ### ScenarioHeaderTimerWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1368,7 +1368,7 @@ Lua: `Enum.PreyHuntProgressState`
 
 ### SpacerVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1392,7 +1392,7 @@ Lua: `Enum.PreyHuntProgressState`
 
 Lua: `Enum.SpellDisplayIconDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1405,7 +1405,7 @@ Lua: `Enum.SpellDisplayIconDisplayType`
 
 Lua: `Enum.SpellDisplayTextShownStateType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1416,7 +1416,7 @@ Lua: `Enum.SpellDisplayTextShownStateType`
 
 Lua: `Enum.SpellDisplayTint`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1425,7 +1425,7 @@ Lua: `Enum.SpellDisplayTint`
 
 ### SpellDisplayVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1446,7 +1446,7 @@ Lua: `Enum.SpellDisplayTint`
 
 ### StackedResourceTrackerWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1470,7 +1470,7 @@ Lua: `Enum.SpellDisplayTint`
 
 Lua: `Enum.StatusBarColorTintValue`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1488,7 +1488,7 @@ Lua: `Enum.StatusBarColorTintValue`
 
 Lua: `Enum.StatusBarOverrideBarTextShownType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1501,7 +1501,7 @@ Lua: `Enum.StatusBarOverrideBarTextShownType`
 
 Lua: `Enum.StatusBarValueTextType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1515,7 +1515,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### StatusBarWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1557,7 +1557,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextColumnRowEntryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1568,7 +1568,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextColumnRowVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1594,7 +1594,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextWithStateWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1622,7 +1622,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextWithSubtextWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1656,7 +1656,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextureAndTextEntryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1665,7 +1665,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextureAndTextRowVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1690,7 +1690,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextureAndTextVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1716,7 +1716,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 ### TextureWithAnimationVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1740,7 +1740,7 @@ Lua: `Enum.StatusBarValueTextType`
 
 Lua: `Enum.TugOfWarMarkerArrowShownState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1752,7 +1752,7 @@ Lua: `Enum.TugOfWarMarkerArrowShownState`
 
 Lua: `Enum.TugOfWarStyleValue`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1761,7 +1761,7 @@ Lua: `Enum.TugOfWarStyleValue`
 
 ### TugOfWarWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1795,7 +1795,7 @@ Lua: `Enum.TugOfWarStyleValue`
 
 Lua: `Enum.UIWidgetBlendModeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1806,7 +1806,7 @@ Lua: `Enum.UIWidgetBlendModeType`
 
 Lua: `Enum.UIWidgetButtonEnabledState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1817,7 +1817,7 @@ Lua: `Enum.UIWidgetButtonEnabledState`
 
 Lua: `Enum.UIWidgetButtonIconType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1829,7 +1829,7 @@ Lua: `Enum.UIWidgetButtonIconType`
 
 ### UIWidgetCurrencyInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1848,7 +1848,7 @@ Lua: `Enum.UIWidgetButtonIconType`
 
 Lua: `Enum.UIWidgetFontType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1858,7 +1858,7 @@ Lua: `Enum.UIWidgetFontType`
 
 ### UIWidgetIconInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1870,7 +1870,7 @@ Lua: `Enum.UIWidgetFontType`
 
 ### UIWidgetInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1881,7 +1881,7 @@ Lua: `Enum.UIWidgetFontType`
 
 ### UIWidgetItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1906,7 +1906,7 @@ Lua: `Enum.UIWidgetFontType`
 
 Lua: `Enum.UIWidgetMotionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1917,7 +1917,7 @@ Lua: `Enum.UIWidgetMotionType`
 
 Lua: `Enum.UIWidgetOverrideState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1926,7 +1926,7 @@ Lua: `Enum.UIWidgetOverrideState`
 
 ### UIWidgetRewardInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1938,7 +1938,7 @@ Lua: `Enum.UIWidgetOverrideState`
 
 Lua: `Enum.UIWidgetRewardShownState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1948,7 +1948,7 @@ Lua: `Enum.UIWidgetRewardShownState`
 
 ### UIWidgetSetInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1959,7 +1959,7 @@ Lua: `Enum.UIWidgetRewardShownState`
 
 Lua: `Enum.UIWidgetSpellButtonCooldownType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1969,7 +1969,7 @@ Lua: `Enum.UIWidgetSpellButtonCooldownType`
 
 ### UIWidgetSpellButtonInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1981,7 +1981,7 @@ Lua: `Enum.UIWidgetSpellButtonCooldownType`
 
 ### UIWidgetSpellInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2004,7 +2004,7 @@ Lua: `Enum.UIWidgetSpellButtonCooldownType`
 
 ### UIWidgetStateIconInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2016,7 +2016,7 @@ Lua: `Enum.UIWidgetSpellButtonCooldownType`
 
 Lua: `Enum.UIWidgetTextFormatType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2029,7 +2029,7 @@ Lua: `Enum.UIWidgetTextFormatType`
 
 Lua: `Enum.UIWidgetTextSizeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2045,7 +2045,7 @@ Lua: `Enum.UIWidgetTextSizeType`
 
 ### UIWidgetTextTooltipPair
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2056,7 +2056,7 @@ Lua: `Enum.UIWidgetTextSizeType`
 
 Lua: `Enum.UIWidgetTextureAndTextSizeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2071,7 +2071,7 @@ Lua: `Enum.UIWidgetTextureAndTextSizeType`
 
 Lua: `Enum.UIWidgetTooltipLocation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2089,7 +2089,7 @@ Lua: `Enum.UIWidgetTooltipLocation`
 
 Lua: `Enum.UIWidgetUpdateAnimType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2099,7 +2099,7 @@ Lua: `Enum.UIWidgetUpdateAnimType`
 
 ### UnitPowerBarWidgetVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2133,7 +2133,7 @@ Lua: `Enum.UIWidgetUpdateAnimType`
 
 Lua: `Enum.WidgetAnimationType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2144,7 +2144,7 @@ Lua: `Enum.WidgetAnimationType`
 
 Lua: `Enum.WidgetCurrencyClass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2155,7 +2155,7 @@ Lua: `Enum.WidgetCurrencyClass`
 
 Lua: `Enum.WidgetEnabledState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2172,7 +2172,7 @@ Lua: `Enum.WidgetEnabledState`
 
 Lua: `Enum.WidgetGlowAnimType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2183,7 +2183,7 @@ Lua: `Enum.WidgetGlowAnimType`
 
 Lua: `Enum.WidgetIconSizeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2196,7 +2196,7 @@ Lua: `Enum.WidgetIconSizeType`
 
 Lua: `Enum.WidgetIconSourceType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2207,7 +2207,7 @@ Lua: `Enum.WidgetIconSourceType`
 
 Lua: `Enum.WidgetOpacityType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2227,7 +2227,7 @@ Lua: `Enum.WidgetOpacityType`
 
 Lua: `Enum.WidgetShowGlowState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2238,7 +2238,7 @@ Lua: `Enum.WidgetShowGlowState`
 
 Lua: `Enum.WidgetShownState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2249,7 +2249,7 @@ Lua: `Enum.WidgetShownState`
 
 Lua: `Enum.WidgetTextHorizontalAlignmentType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2261,7 +2261,7 @@ Lua: `Enum.WidgetTextHorizontalAlignmentType`
 
 Lua: `Enum.WidgetUnitPowerBarFlashMomentType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2273,7 +2273,7 @@ Lua: `Enum.WidgetUnitPowerBarFlashMomentType`
 
 Lua: `Enum.ZoneControlActiveState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2284,7 +2284,7 @@ Lua: `Enum.ZoneControlActiveState`
 
 Lua: `Enum.ZoneControlDangerFlashType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2297,7 +2297,7 @@ Lua: `Enum.ZoneControlDangerFlashType`
 
 Lua: `Enum.ZoneControlFillType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2310,7 +2310,7 @@ Lua: `Enum.ZoneControlFillType`
 
 Lua: `Enum.ZoneControlLeadingEdgeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2321,7 +2321,7 @@ Lua: `Enum.ZoneControlLeadingEdgeType`
 
 Lua: `Enum.ZoneControlMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2334,7 +2334,7 @@ Lua: `Enum.ZoneControlMode`
 
 Lua: `Enum.ZoneControlState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2343,7 +2343,7 @@ Lua: `Enum.ZoneControlState`
 
 ### ZoneControlVisualizationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2368,7 +2368,7 @@ Lua: `Enum.ZoneControlState`
 
 ### ZoneEntry
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** ColorOverrides
 - **Source file(s):** `ColorOverridesDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearColorOverrides](#c_coloroverridesclearcoloroverrides) | ✓ | · | · | · |
-| [GetColorForQuality](#c_coloroverridesgetcolorforquality) | ✓ | · | · | · |
-| [GetColorOverrideInfo](#c_coloroverridesgetcoloroverrideinfo) | ✓ | · | · | · |
-| [GetDefaultColorForQuality](#c_coloroverridesgetdefaultcolorforquality) | ✓ | · | · | · |
-| [RemoveColorOverride](#c_coloroverridesremovecoloroverride) | ✓ | · | · | · |
-| [SetColorOverride](#c_coloroverridessetcoloroverride) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearColorOverrides](#c_coloroverridesclearcoloroverrides) | ✓ | ✓ | · | · | · |
+| [GetColorForQuality](#c_coloroverridesgetcolorforquality) | ✓ | ✓ | · | · | · |
+| [GetColorOverrideInfo](#c_coloroverridesgetcoloroverrideinfo) | ✓ | ✓ | · | · | · |
+| [GetDefaultColorForQuality](#c_coloroverridesgetdefaultcolorforquality) | ✓ | ✓ | · | · | · |
+| [RemoveColorOverride](#c_coloroverridesremovecoloroverride) | ✓ | ✓ | · | · | · |
+| [SetColorOverride](#c_coloroverridessetcoloroverride) | ✓ | ✓ | · | · | · |
 
 ### C_ColorOverrides.ClearColorOverrides
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ColorOverrides.ClearColorOverrides()
@@ -28,7 +28,7 @@ C_ColorOverrides.ClearColorOverrides()
 
 ### C_ColorOverrides.GetColorForQuality
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 color = C_ColorOverrides.GetColorForQuality(quality)
@@ -46,7 +46,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorOverrides.GetColorOverrideInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 overrideInfo = C_ColorOverrides.GetColorOverrideInfo(overrideType)
@@ -64,7 +64,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorOverrides.GetDefaultColorForQuality
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 color = C_ColorOverrides.GetDefaultColorForQuality(quality)
@@ -82,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorOverrides.RemoveColorOverride
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ColorOverrides.RemoveColorOverride(overrideType)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorOverrides.SetColorOverride
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ColorOverrides.SetColorOverride(overrideType, color)
@@ -111,14 +111,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COLOR_OVERRIDES_RESET](#color_overrides_reset) | ✓ | ✓ | ✓ | ✓ |
-| [COLOR_OVERRIDE_UPDATED](#color_override_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COLOR_OVERRIDES_RESET](#color_overrides_reset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COLOR_OVERRIDE_UPDATED](#color_override_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### COLOR_OVERRIDES_RESET
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -126,7 +126,7 @@ Flags: `SynchronousEvent`
 
 ### COLOR_OVERRIDE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -138,7 +138,7 @@ Flags: `SynchronousEvent`
 
 ### ColorOverrideInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

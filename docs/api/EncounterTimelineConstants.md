@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** EncounterTimelineConstants
 - **Source file(s):** `EncounterTimelineConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### EncounterTimelineEventConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -22,7 +22,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.EncounterTimelineEventSortDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -33,7 +33,7 @@ Lua: `Enum.EncounterTimelineEventSortDirection`
 
 Lua: `Enum.EncounterTimelineEventSource`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -46,7 +46,7 @@ Lua: `Enum.EncounterTimelineEventSource`
 
 Lua: `Enum.EncounterTimelineEventState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -58,7 +58,7 @@ Lua: `Enum.EncounterTimelineEventState`
 > Enumeration of all encounter timeline event states.
 ### EncounterTimelineIconMasks
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -77,7 +77,7 @@ Lua: `Enum.EncounterTimelineEventState`
 
 Lua: `Enum.EncounterTimelineIconSet`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -92,7 +92,7 @@ Lua: `Enum.EncounterTimelineIconSet`
 
 Lua: `Enum.EncounterTimelineTrack`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -107,7 +107,7 @@ Lua: `Enum.EncounterTimelineTrack`
 
 Lua: `Enum.EncounterTimelineTrackType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -120,7 +120,7 @@ Lua: `Enum.EncounterTimelineTrackType`
 
 Lua: `Enum.EncounterTimelineViewType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

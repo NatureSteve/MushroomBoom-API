@@ -1,24 +1,24 @@
 # C_InvasionInfo
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_InvasionInfo` (functions are called as `C_InvasionInfo.Name(...)`)
 - **Blizzard system name(s):** InvasionInfo
 - **Source file(s):** `InvasionInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreInvasionsAvailable](#c_invasioninfoareinvasionsavailable) | ✓ | · | · | · |
-| [GetInvasionForUiMapID](#c_invasioninfogetinvasionforuimapid) | ✓ | · | · | · |
-| [GetInvasionInfo](#c_invasioninfogetinvasioninfo) | ✓ | · | · | · |
-| [GetInvasionTimeLeft](#c_invasioninfogetinvasiontimeleft) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreInvasionsAvailable](#c_invasioninfoareinvasionsavailable) | ✓ | ✓ | · | · | · |
+| [GetInvasionForUiMapID](#c_invasioninfogetinvasionforuimapid) | ✓ | ✓ | · | · | · |
+| [GetInvasionInfo](#c_invasioninfogetinvasioninfo) | ✓ | ✓ | · | · | · |
+| [GetInvasionTimeLeft](#c_invasioninfogetinvasiontimeleft) | ✓ | ✓ | · | · | · |
 
 ### C_InvasionInfo.AreInvasionsAvailable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areInvasionsAvailable = C_InvasionInfo.AreInvasionsAvailable()
@@ -32,7 +32,7 @@ areInvasionsAvailable = C_InvasionInfo.AreInvasionsAvailable()
 
 ### C_InvasionInfo.GetInvasionForUiMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 invasionID = C_InvasionInfo.GetInvasionForUiMapID(uiMapID)
@@ -50,7 +50,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_InvasionInfo.GetInvasionInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 invasionInfo = C_InvasionInfo.GetInvasionInfo(invasionID)
@@ -68,7 +68,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_InvasionInfo.GetInvasionTimeLeft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 timeLeftMinutes = C_InvasionInfo.GetInvasionTimeLeft(invasionID)
@@ -88,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### InvasionMapInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

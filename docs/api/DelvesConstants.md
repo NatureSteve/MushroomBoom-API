@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** DelvesConstants
 - **Source file(s):** `DelvesConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,9 +13,9 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CompanionConfigSlotTypes`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -36,9 +36,9 @@ Lua: `Enum.CompanionConfigSlotTypes`
 
 Lua: `Enum.CurioRarity`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -59,7 +59,7 @@ Lua: `Enum.CurioRarity`
 
 ### DelveAssistActionData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -71,9 +71,9 @@ Lua: `Enum.CurioRarity`
 
 ### DelvesConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -97,7 +97,7 @@ Lua: `Enum.CurioRarity`
 
 Lua: `Enum.PlayerCompanionInfoFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -105,7 +105,7 @@ Lua: `Enum.PlayerCompanionInfoFlags`
 
 ### TieredEntranceConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -118,7 +118,17 @@ Lua: `Enum.PlayerCompanionInfoFlags`
 
 Lua: `Enum.TieredEntranceTierFlag`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `IsLFG` | 1 |
+| `DisableTraitSystem` | 2 |
+
+**In Retail:**
 
 | Name | Value |
 |---|---|
@@ -128,9 +138,9 @@ Lua: `Enum.TieredEntranceTierFlag`
 
 Lua: `Enum.TieredEntranceType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -155,7 +165,7 @@ Lua: `Enum.TieredEntranceType`
 
 Lua: `Enum.WorldTierDifficulty`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

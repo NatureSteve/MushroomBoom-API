@@ -5,39 +5,39 @@
 - **Blizzard system name(s):** EquipmentSet
 - **Source file(s):** `EquipmentManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AssignSpecToEquipmentSet](#c_equipmentsetassignspectoequipmentset) | ✓ | ✓ | ✓ | ✓ |
-| [CanUseEquipmentSets](#c_equipmentsetcanuseequipmentsets) | ✓ | ✓ | ✓ | ✓ |
-| [ClearIgnoredSlotsForSave](#c_equipmentsetclearignoredslotsforsave) | ✓ | ✓ | ✓ | ✓ |
-| [CreateEquipmentSet](#c_equipmentsetcreateequipmentset) | ✓ | ✓ | ✓ | ✓ |
-| [DeleteEquipmentSet](#c_equipmentsetdeleteequipmentset) | ✓ | ✓ | ✓ | ✓ |
-| [EquipmentSetContainsLockedItems](#c_equipmentsetequipmentsetcontainslockeditems) | ✓ | ✓ | ✓ | ✓ |
-| [GetEquipmentSetAssignedSpec](#c_equipmentsetgetequipmentsetassignedspec) | ✓ | ✓ | ✓ | ✓ |
-| [GetEquipmentSetForSpec](#c_equipmentsetgetequipmentsetforspec) | ✓ | ✓ | ✓ | ✓ |
-| [GetEquipmentSetID](#c_equipmentsetgetequipmentsetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetEquipmentSetIDs](#c_equipmentsetgetequipmentsetids) | ✓ | ✓ | ✓ | ✓ |
-| [GetEquipmentSetInfo](#c_equipmentsetgetequipmentsetinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetIgnoredSlots](#c_equipmentsetgetignoredslots) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemIDs](#c_equipmentsetgetitemids) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemLocations](#c_equipmentsetgetitemlocations) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumEquipmentSets](#c_equipmentsetgetnumequipmentsets) | ✓ | ✓ | ✓ | ✓ |
-| [IgnoreSlotForSave](#c_equipmentsetignoreslotforsave) | ✓ | ✓ | ✓ | ✓ |
-| [IsSlotIgnoredForSave](#c_equipmentsetisslotignoredforsave) | ✓ | ✓ | ✓ | ✓ |
-| [ModifyEquipmentSet](#c_equipmentsetmodifyequipmentset) | ✓ | ✓ | ✓ | ✓ |
-| [PickupEquipmentSet](#c_equipmentsetpickupequipmentset) | ✓ | ✓ | ✓ | ✓ |
-| [SaveEquipmentSet](#c_equipmentsetsaveequipmentset) | ✓ | ✓ | ✓ | ✓ |
-| [UnassignEquipmentSetSpec](#c_equipmentsetunassignequipmentsetspec) | ✓ | ✓ | ✓ | ✓ |
-| [UnignoreSlotForSave](#c_equipmentsetunignoreslotforsave) | ✓ | ✓ | ✓ | ✓ |
-| [UseEquipmentSet](#c_equipmentsetuseequipmentset) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AssignSpecToEquipmentSet](#c_equipmentsetassignspectoequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanUseEquipmentSets](#c_equipmentsetcanuseequipmentsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearIgnoredSlotsForSave](#c_equipmentsetclearignoredslotsforsave) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateEquipmentSet](#c_equipmentsetcreateequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeleteEquipmentSet](#c_equipmentsetdeleteequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EquipmentSetContainsLockedItems](#c_equipmentsetequipmentsetcontainslockeditems) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEquipmentSetAssignedSpec](#c_equipmentsetgetequipmentsetassignedspec) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEquipmentSetForSpec](#c_equipmentsetgetequipmentsetforspec) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEquipmentSetID](#c_equipmentsetgetequipmentsetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEquipmentSetIDs](#c_equipmentsetgetequipmentsetids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEquipmentSetInfo](#c_equipmentsetgetequipmentsetinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIgnoredSlots](#c_equipmentsetgetignoredslots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemIDs](#c_equipmentsetgetitemids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemLocations](#c_equipmentsetgetitemlocations) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumEquipmentSets](#c_equipmentsetgetnumequipmentsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IgnoreSlotForSave](#c_equipmentsetignoreslotforsave) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSlotIgnoredForSave](#c_equipmentsetisslotignoredforsave) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ModifyEquipmentSet](#c_equipmentsetmodifyequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupEquipmentSet](#c_equipmentsetpickupequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SaveEquipmentSet](#c_equipmentsetsaveequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnassignEquipmentSetSpec](#c_equipmentsetunassignequipmentsetspec) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnignoreSlotForSave](#c_equipmentsetunignoreslotforsave) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UseEquipmentSet](#c_equipmentsetuseequipmentset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EquipmentSet.AssignSpecToEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.AssignSpecToEquipmentSet(equipmentSetID, specIndex)
@@ -52,7 +52,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.CanUseEquipmentSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUseEquipmentSets = C_EquipmentSet.CanUseEquipmentSets()
@@ -64,7 +64,7 @@ canUseEquipmentSets = C_EquipmentSet.CanUseEquipmentSets()
 
 ### C_EquipmentSet.ClearIgnoredSlotsForSave
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.ClearIgnoredSlotsForSave()
@@ -72,7 +72,7 @@ C_EquipmentSet.ClearIgnoredSlotsForSave()
 
 ### C_EquipmentSet.CreateEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.CreateEquipmentSet(equipmentSetName, icon?)
@@ -87,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.DeleteEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.DeleteEquipmentSet(equipmentSetID)
@@ -101,7 +101,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.EquipmentSetContainsLockedItems
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasLockedItems = C_EquipmentSet.EquipmentSetContainsLockedItems(equipmentSetID)
@@ -119,7 +119,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetEquipmentSetAssignedSpec
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specIndex = C_EquipmentSet.GetEquipmentSetAssignedSpec(equipmentSetID)
@@ -137,7 +137,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetEquipmentSetForSpec
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 equipmentSetID = C_EquipmentSet.GetEquipmentSetForSpec(specIndex)
@@ -155,7 +155,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetEquipmentSetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 equipmentSetID = C_EquipmentSet.GetEquipmentSetID(equipmentSetName)
@@ -173,7 +173,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetEquipmentSetIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 equipmentSetIDs = C_EquipmentSet.GetEquipmentSetIDs()
@@ -185,7 +185,7 @@ equipmentSetIDs = C_EquipmentSet.GetEquipmentSetIDs()
 
 ### C_EquipmentSet.GetEquipmentSetInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, iconFileID, setID, isEquipped, numItems, numEquipped, numInInventory, numLost, numIgnored = C_EquipmentSet.GetEquipmentSetInfo(equipmentSetID)
@@ -211,7 +211,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetIgnoredSlots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 slotIgnored = C_EquipmentSet.GetIgnoredSlots(equipmentSetID)
@@ -229,7 +229,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetItemIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemIDs = C_EquipmentSet.GetItemIDs(equipmentSetID)
@@ -247,7 +247,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetItemLocations
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 locations = C_EquipmentSet.GetItemLocations(equipmentSetID)
@@ -265,7 +265,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.GetNumEquipmentSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numEquipmentSets = C_EquipmentSet.GetNumEquipmentSets()
@@ -277,7 +277,7 @@ numEquipmentSets = C_EquipmentSet.GetNumEquipmentSets()
 
 ### C_EquipmentSet.IgnoreSlotForSave
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.IgnoreSlotForSave(slot)
@@ -291,7 +291,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.IsSlotIgnoredForSave
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSlotIgnored = C_EquipmentSet.IsSlotIgnoredForSave(slot)
@@ -309,7 +309,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.ModifyEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.ModifyEquipmentSet(equipmentSetID, newName, newIcon?)
@@ -325,7 +325,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.PickupEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.PickupEquipmentSet(equipmentSetID)
@@ -339,7 +339,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.SaveEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.SaveEquipmentSet(equipmentSetID, icon?)
@@ -354,7 +354,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.UnassignEquipmentSetSpec
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.UnassignEquipmentSetSpec(equipmentSetID)
@@ -368,7 +368,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.UnignoreSlotForSave
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EquipmentSet.UnignoreSlotForSave(slot)
@@ -382,7 +382,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EquipmentSet.UseEquipmentSet
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 setWasEquipped = C_EquipmentSet.UseEquipmentSet(equipmentSetID)
@@ -400,16 +400,16 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EQUIPMENT_SETS_CHANGED](#equipment_sets_changed) | ✓ | ✓ | ✓ | ✓ |
-| [EQUIPMENT_SWAP_FINISHED](#equipment_swap_finished) | ✓ | ✓ | ✓ | ✓ |
-| [EQUIPMENT_SWAP_PENDING](#equipment_swap_pending) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_CUSTOM_SETS_CHANGED](#transmog_custom_sets_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EQUIPMENT_SETS_CHANGED](#equipment_sets_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EQUIPMENT_SWAP_FINISHED](#equipment_swap_finished) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EQUIPMENT_SWAP_PENDING](#equipment_swap_pending) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_CUSTOM_SETS_CHANGED](#transmog_custom_sets_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### EQUIPMENT_SETS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -417,7 +417,7 @@ Flags: `SynchronousEvent`
 
 ### EQUIPMENT_SWAP_FINISHED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -428,7 +428,7 @@ Flags: `SynchronousEvent`
 
 ### EQUIPMENT_SWAP_PENDING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -436,7 +436,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_CUSTOM_SETS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

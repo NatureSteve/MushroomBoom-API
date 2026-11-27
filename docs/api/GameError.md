@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** GameError
 - **Source file(s):** `GameErrorDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetGameMessageInfo](#getgamemessageinfo) | ✓ | ✓ | ✓ | ✓ |
-| [NotWhileDeadError](#notwhiledeaderror) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetGameMessageInfo](#getgamemessageinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NotWhileDeadError](#notwhiledeaderror) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetGameMessageInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 errorName, soundKitID, voiceID = GetGameMessageInfo(gameErrorIndex)
@@ -36,7 +36,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### NotWhileDeadError
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 NotWhileDeadError()

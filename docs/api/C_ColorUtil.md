@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** ColorUtil
 - **Source file(s):** `ColorUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ConvertHSLToHSV](#c_colorutilconverthsltohsv) | ✓ | ✓ | ✓ | ✓ |
-| [ConvertHSVToHSL](#c_colorutilconverthsvtohsl) | ✓ | ✓ | ✓ | ✓ |
-| [ConvertHSVToRGB](#c_colorutilconverthsvtorgb) | ✓ | ✓ | ✓ | ✓ |
-| [ConvertRGBToHSV](#c_colorutilconvertrgbtohsv) | ✓ | ✓ | ✓ | ✓ |
-| [GenerateTextColorCode](#c_colorutilgeneratetextcolorcode) | ✓ | ✓ | ✓ | ✓ |
-| [WrapTextInColor](#c_colorutilwraptextincolor) | ✓ | ✓ | ✓ | ✓ |
-| [WrapTextInColorCode](#c_colorutilwraptextincolorcode) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ConvertHSLToHSV](#c_colorutilconverthsltohsv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConvertHSVToHSL](#c_colorutilconverthsvtohsl) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConvertHSVToRGB](#c_colorutilconverthsvtorgb) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConvertRGBToHSV](#c_colorutilconvertrgbtohsv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GenerateTextColorCode](#c_colorutilgeneratetextcolorcode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WrapTextInColor](#c_colorutilwraptextincolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WrapTextInColorCode](#c_colorutilwraptextincolorcode) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ColorUtil.ConvertHSLToHSV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hsvH, hsvS, hsvV = C_ColorUtil.ConvertHSLToHSV(hslH, hslS, hslL)
@@ -45,7 +45,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorUtil.ConvertHSVToHSL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hslH, hslS, hslL = C_ColorUtil.ConvertHSVToHSL(hsvH, hsvS, hsvV)
@@ -69,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorUtil.ConvertHSVToRGB
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rgbR, rgbG, rgbB = C_ColorUtil.ConvertHSVToRGB(hsvH, hsvS, hsvV)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorUtil.ConvertRGBToHSV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hsvH, hsvS, hsvV = C_ColorUtil.ConvertRGBToHSV(rgbR, rgbG, rgbB)
@@ -117,7 +117,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ColorUtil.GenerateTextColorCode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textColorCode = C_ColorUtil.GenerateTextColorCode(color)
@@ -137,7 +137,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ColorUtil.WrapTextInColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 coloredText = C_ColorUtil.WrapTextInColor(text, color)
@@ -158,7 +158,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ColorUtil.WrapTextInColorCode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 coloredText = C_ColorUtil.WrapTextInColorCode(text, textColorCode)

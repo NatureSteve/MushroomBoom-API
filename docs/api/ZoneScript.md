@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** ZoneScript
 - **Source file(s):** `ZoneScriptDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAreaText](#getareatext) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinimapZoneText](#getminimapzonetext) | ✓ | ✓ | ✓ | ✓ |
-| [GetRealZoneText](#getrealzonetext) | ✓ | ✓ | ✓ | ✓ |
-| [GetSubZoneText](#getsubzonetext) | ✓ | ✓ | ✓ | ✓ |
-| [GetZoneText](#getzonetext) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAreaText](#getareatext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinimapZoneText](#getminimapzonetext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRealZoneText](#getrealzonetext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSubZoneText](#getsubzonetext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetZoneText](#getzonetext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetAreaText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = GetAreaText()
@@ -31,7 +31,7 @@ text = GetAreaText()
 
 ### GetMinimapZoneText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = GetMinimapZoneText()
@@ -43,7 +43,7 @@ text = GetMinimapZoneText()
 
 ### GetRealZoneText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = GetRealZoneText(mapID?)
@@ -61,7 +61,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetSubZoneText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = GetSubZoneText()
@@ -73,7 +73,7 @@ text = GetSubZoneText()
 
 ### GetZoneText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = GetZoneText()

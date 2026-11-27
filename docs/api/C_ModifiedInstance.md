@@ -1,21 +1,21 @@
 # C_ModifiedInstance
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ModifiedInstance` (functions are called as `C_ModifiedInstance.Name(...)`)
 - **Blizzard system name(s):** UIModifiedInstance
 - **Source file(s):** `UIModifiedInstanceDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetModifiedInstanceInfoFromMapID](#c_modifiedinstancegetmodifiedinstanceinfofrommapid) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetModifiedInstanceInfoFromMapID](#c_modifiedinstancegetmodifiedinstanceinfofrommapid) | ✓ | ✓ | · | · | · |
 
 ### C_ModifiedInstance.GetModifiedInstanceInfoFromMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_ModifiedInstance.GetModifiedInstanceInfoFromMapID(mapID)
@@ -35,7 +35,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### ModifiedInstanceInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

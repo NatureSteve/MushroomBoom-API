@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** Transmogrify
 - **Source file(s):** `TransmogDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanHaveSecondaryAppearanceForSlotID](#c_transmogcanhavesecondaryappearanceforslotid) | ✓ | ✓ | ✓ | ✓ |
-| [ExtractTransmogIDList](#c_transmogextracttransmogidlist) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllSetAppearancesByID](#c_transmoggetallsetappearancesbyid) | ✓ | · | · | · |
-| [GetItemIDForSource](#c_transmoggetitemidforsource) | ✓ | ✓ | ✓ | ✓ |
-| [GetSlotForInventoryType](#c_transmoggetslotforinventorytype) | ✓ | ✓ | ✓ | ✓ |
-| [GetSlotVisualInfo](#c_transmoggetslotvisualinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsAtTransmogNPC](#c_transmogisattransmognpc) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanHaveSecondaryAppearanceForSlotID](#c_transmogcanhavesecondaryappearanceforslotid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ExtractTransmogIDList](#c_transmogextracttransmogidlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllSetAppearancesByID](#c_transmoggetallsetappearancesbyid) | ✓ | ✓ | · | · | · |
+| [GetItemIDForSource](#c_transmoggetitemidforsource) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSlotForInventoryType](#c_transmoggetslotforinventorytype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSlotVisualInfo](#c_transmoggetslotvisualinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAtTransmogNPC](#c_transmogisattransmognpc) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Transmog.CanHaveSecondaryAppearanceForSlotID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canHaveSecondaryAppearance = C_Transmog.CanHaveSecondaryAppearanceForSlotID(slotID)
@@ -39,7 +39,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Transmog.ExtractTransmogIDList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 transmogIDList = C_Transmog.ExtractTransmogIDList(input)
@@ -57,7 +57,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Transmog.GetAllSetAppearancesByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 setItems = C_Transmog.GetAllSetAppearancesByID(setID)
@@ -75,7 +75,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Transmog.GetItemIDForSource
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemID = C_Transmog.GetItemIDForSource(itemModifiedAppearanceID)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Transmog.GetSlotForInventoryType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 slot = C_Transmog.GetSlotForInventoryType(inventoryType)
@@ -111,7 +111,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Transmog.GetSlotVisualInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 slotVisualInfo = C_Transmog.GetSlotVisualInfo(transmogLocation)
@@ -129,7 +129,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Transmog.IsAtTransmogNPC
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAtNPC = C_Transmog.IsAtTransmogNPC()
@@ -141,27 +141,27 @@ isAtNPC = C_Transmog.IsAtTransmogNPC()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [TRANSMOGRIFY_CLOSE](#transmogrify_close) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOGRIFY_ITEM_UPDATE](#transmogrify_item_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOGRIFY_OPEN](#transmogrify_open) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOGRIFY_SUCCESS](#transmogrify_success) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOGRIFY_UPDATE](#transmogrify_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COLLECTION_CAMERA_UPDATE](#transmog_collection_camera_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COLLECTION_ITEM_FAVORITE_UPDATE](#transmog_collection_item_favorite_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COLLECTION_ITEM_UPDATE](#transmog_collection_item_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COLLECTION_SOURCE_ADDED](#transmog_collection_source_added) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COLLECTION_SOURCE_REMOVED](#transmog_collection_source_removed) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COLLECTION_UPDATED](#transmog_collection_updated) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_COSMETIC_COLLECTION_SOURCE_ADDED](#transmog_cosmetic_collection_source_added) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_SEARCH_UPDATED](#transmog_search_updated) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_SETS_UPDATE_FAVORITE](#transmog_sets_update_favorite) | ✓ | ✓ | ✓ | ✓ |
-| [TRANSMOG_SOURCE_COLLECTABILITY_UPDATE](#transmog_source_collectability_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [TRANSMOGRIFY_CLOSE](#transmogrify_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOGRIFY_ITEM_UPDATE](#transmogrify_item_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOGRIFY_OPEN](#transmogrify_open) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOGRIFY_SUCCESS](#transmogrify_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOGRIFY_UPDATE](#transmogrify_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COLLECTION_CAMERA_UPDATE](#transmog_collection_camera_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COLLECTION_ITEM_FAVORITE_UPDATE](#transmog_collection_item_favorite_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COLLECTION_ITEM_UPDATE](#transmog_collection_item_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COLLECTION_SOURCE_ADDED](#transmog_collection_source_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COLLECTION_SOURCE_REMOVED](#transmog_collection_source_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COLLECTION_UPDATED](#transmog_collection_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_COSMETIC_COLLECTION_SOURCE_ADDED](#transmog_cosmetic_collection_source_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_SEARCH_UPDATED](#transmog_search_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_SETS_UPDATE_FAVORITE](#transmog_sets_update_favorite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRANSMOG_SOURCE_COLLECTABILITY_UPDATE](#transmog_source_collectability_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### TRANSMOGRIFY_CLOSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -169,7 +169,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOGRIFY_ITEM_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -177,7 +177,7 @@ Flags: `UniqueEvent`
 
 ### TRANSMOGRIFY_OPEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -185,7 +185,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOGRIFY_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -195,7 +195,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOGRIFY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -206,7 +206,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_COLLECTION_CAMERA_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -214,7 +214,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_COLLECTION_ITEM_FAVORITE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -225,7 +225,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_COLLECTION_ITEM_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -233,7 +233,7 @@ Flags: `UniqueEvent`
 
 ### TRANSMOG_COLLECTION_SOURCE_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -243,7 +243,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_COLLECTION_SOURCE_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -253,7 +253,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_COLLECTION_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -266,7 +266,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### TRANSMOG_COSMETIC_COLLECTION_SOURCE_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -276,7 +276,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_SEARCH_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -287,7 +287,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_SETS_UPDATE_FAVORITE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -295,7 +295,7 @@ Flags: `SynchronousEvent`
 
 ### TRANSMOG_SOURCE_COLLECTABILITY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -308,7 +308,7 @@ Flags: `SynchronousEvent`
 
 ### TransmogApplyWarningInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -319,7 +319,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.TransmogPendingType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -330,7 +330,7 @@ Lua: `Enum.TransmogPendingType`
 
 ### TransmogSetItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -341,7 +341,7 @@ Lua: `Enum.TransmogPendingType`
 
 ### TransmogSlotInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -356,7 +356,7 @@ Lua: `Enum.TransmogPendingType`
 
 ### TransmogSlotVisualInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

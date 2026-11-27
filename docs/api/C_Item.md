@@ -5,135 +5,138 @@
 - **Blizzard system name(s):** Item
 - **Source file(s):** `ItemDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ActionBindsItem](#c_itemactionbindsitem) | ✓ | ✓ | ✓ | ✓ |
-| [BindEnchant](#c_itembindenchant) | ✓ | ✓ | ✓ | ✓ |
-| [CanBeRefunded](#c_itemcanberefunded) | ✓ | ✓ | ✓ | ✓ |
-| [CanItemTransmogAppearance](#c_itemcanitemtransmogappearance) | ✓ | ✓ | ✓ | ✓ |
-| [CanScrapItem](#c_itemcanscrapitem) | ✓ | · | · | · |
-| [CanViewItemPowers](#c_itemcanviewitempowers) | ✓ | · | · | · |
-| [ConfirmBindOnUse](#c_itemconfirmbindonuse) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmNoRefundOnUse](#c_itemconfirmnorefundonuse) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmOnUse](#c_itemconfirmonuse) | ✓ | ✓ | ✓ | ✓ |
-| [DoesItemContainSpec](#c_itemdoesitemcontainspec) | ✓ | ✓ | ✓ | ✓ |
-| [DoesItemExist](#c_itemdoesitemexist) | ✓ | ✓ | ✓ | ✓ |
-| [DoesItemExistByID](#c_itemdoesitemexistbyid) | ✓ | ✓ | ✓ | ✓ |
-| [DoesItemMatchBonusTreeReplacement](#c_itemdoesitemmatchbonustreereplacement) | ✓ | · | · | · |
-| [DoesItemMatchSpellItemCondition](#c_itemdoesitemmatchspellitemcondition) | ✓ | · | · | · |
-| [DoesItemMatchTargetEnchantingSpell](#c_itemdoesitemmatchtargetenchantingspell) | ✓ | · | · | · |
-| [DoesItemMatchTrackJump](#c_itemdoesitemmatchtrackjump) | ✓ | · | · | · |
-| [DropItemOnUnit](#c_itemdropitemonunit) | ✓ | ✓ | ✓ | ✓ |
-| [EndBoundTradeable](#c_itemendboundtradeable) | ✓ | ✓ | ✓ | ✓ |
-| [EndRefund](#c_itemendrefund) | ✓ | ✓ | ✓ | ✓ |
-| [EquipItemByName](#c_itemequipitembyname) | ✓ | ✓ | ✓ | ✓ |
-| [GetAppliedItemTransmogInfo](#c_itemgetapplieditemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetBaseItemTransmogInfo](#c_itemgetbaseitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentItemLevel](#c_itemgetcurrentitemlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentItemTransmogInfo](#c_itemgetcurrentitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDelvePreviewItemLink](#c_itemgetdelvepreviewitemlink) | ✓ | · | · | · |
-| [GetDelvePreviewItemQuality](#c_itemgetdelvepreviewitemquality) | ✓ | · | · | · |
-| [GetDetailedItemLevelInfo](#c_itemgetdetaileditemlevelinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFirstTriggeredSpellForItem](#c_itemgetfirsttriggeredspellforitem) | ✓ | · | · | · |
-| [GetItemChildInfo](#c_itemgetitemchildinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemClassInfo](#c_itemgetitemclassinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemConversionOutputIcon](#c_itemgetitemconversionoutputicon) | ✓ | · | · | · |
-| [GetItemCooldown](#c_itemgetitemcooldown) | ✓ | · | · | · |
-| [GetItemCount](#c_itemgetitemcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemCreationContext](#c_itemgetitemcreationcontext) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemFamily](#c_itemgetitemfamily) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemGUID](#c_itemgetitemguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemGem](#c_itemgetitemgem) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemGemID](#c_itemgetitemgemid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemID](#c_itemgetitemid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemIDByGUID](#c_itemgetitemidbyguid) | ✓ | · | · | · |
-| [GetItemIDForItemInfo](#c_itemgetitemidforiteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemIcon](#c_itemgetitemicon) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemIconByID](#c_itemgetitemiconbyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInfo](#c_itemgetiteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInfoInstant](#c_itemgetiteminfoinstant) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInventorySlotInfo](#c_itemgetiteminventoryslotinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInventorySlotKey](#c_itemgetiteminventoryslotkey) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInventoryType](#c_itemgetiteminventorytype) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInventoryTypeByID](#c_itemgetiteminventorytypebyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemLearnTransmogSet](#c_itemgetitemlearntransmogset) | ✓ | · | · | · |
-| [GetItemLink](#c_itemgetitemlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemLinkByGUID](#c_itemgetitemlinkbyguid) | ✓ | · | · | · |
-| [GetItemLocation](#c_itemgetitemlocation) | ✓ | · | · | · |
-| [GetItemMaxStackSize](#c_itemgetitemmaxstacksize) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemMaxStackSizeByID](#c_itemgetitemmaxstacksizebyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemName](#c_itemgetitemname) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemNameByID](#c_itemgetitemnamebyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemNumAddedSockets](#c_itemgetitemnumaddedsockets) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemNumSockets](#c_itemgetitemnumsockets) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemQuality](#c_itemgetitemquality) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemQualityByID](#c_itemgetitemqualitybyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemQualityColor](#c_itemgetitemqualitycolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemSetInfo](#c_itemgetitemsetinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemSpecInfo](#c_itemgetitemspecinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemSpell](#c_itemgetitemspell) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemStatDelta](#c_itemgetitemstatdelta) | ✓ | · | · | · |
-| [GetItemStats](#c_itemgetitemstats) | ✓ | · | · | · |
-| [GetItemSubClassInfo](#c_itemgetitemsubclassinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemUniqueness](#c_itemgetitemuniqueness) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemUniquenessByID](#c_itemgetitemuniquenessbyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemUpgradeInfo](#c_itemgetitemupgradeinfo) | ✓ | · | · | · |
-| [GetLimitedCurrencyItemInfo](#c_itemgetlimitedcurrencyiteminfo) | ✓ | · | · | · |
-| [GetSetBonusesForSpecializationByItemID](#c_itemgetsetbonusesforspecializationbyitemid) | ✓ | · | · | · |
-| [GetStackCount](#c_itemgetstackcount) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnimaItemByID](#c_itemisanimaitembyid) | ✓ | · | · | · |
-| [IsArtifactPowerItem](#c_itemisartifactpoweritem) | ✓ | ✓ | ✓ | ✓ |
-| [IsBound](#c_itemisbound) | ✓ | ✓ | ✓ | ✓ |
-| [IsBoundToAccountUntilEquip](#c_itemisboundtoaccountuntilequip) | ✓ | · | · | · |
-| [IsConsumableItem](#c_itemisconsumableitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsCorruptedItem](#c_itemiscorrupteditem) | ✓ | · | · | · |
-| [IsCosmeticItem](#c_itemiscosmeticitem) | ✓ | · | · | · |
-| [IsCurioItem](#c_itemiscurioitem) | ✓ | · | · | · |
-| [IsCurrentItem](#c_itemiscurrentitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsDecorItem](#c_itemisdecoritem) | ✓ | · | · | · |
-| [IsDressableItem](#c_itemisdressableitem) | · | ✓ | ✓ | ✓ |
-| [IsDressableItemByID](#c_itemisdressableitembyid) | ✓ | · | · | · |
-| [IsEquippableItem](#c_itemisequippableitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsEquippedItem](#c_itemisequippeditem) | ✓ | ✓ | ✓ | ✓ |
-| [IsEquippedItemType](#c_itemisequippeditemtype) | ✓ | ✓ | ✓ | ✓ |
-| [IsHarmfulItem](#c_itemisharmfulitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsHelpfulItem](#c_itemishelpfulitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsItemBindToAccount](#c_itemisitembindtoaccount) | ✓ | · | · | · |
-| [IsItemBindToAccountUntilEquip](#c_itemisitembindtoaccountuntilequip) | ✓ | · | · | · |
-| [IsItemConduit](#c_itemisitemconduit) | ✓ | · | · | · |
-| [IsItemConvertibleAndValidForPlayer](#c_itemisitemconvertibleandvalidforplayer) | ✓ | · | · | · |
-| [IsItemCorrupted](#c_itemisitemcorrupted) | ✓ | · | · | · |
-| [IsItemCorruptionRelated](#c_itemisitemcorruptionrelated) | ✓ | · | · | · |
-| [IsItemCorruptionResistant](#c_itemisitemcorruptionresistant) | ✓ | · | · | · |
-| [IsItemDataCached](#c_itemisitemdatacached) | ✓ | ✓ | ✓ | ✓ |
-| [IsItemDataCachedByID](#c_itemisitemdatacachedbyid) | ✓ | ✓ | ✓ | ✓ |
-| [IsItemGUIDInInventory](#c_itemisitemguidininventory) | ✓ | · | · | · |
-| [IsItemInRange](#c_itemisiteminrange) | ✓ | ✓ | ✓ | ✓ |
-| [IsItemKeystoneByID](#c_itemisitemkeystonebyid) | ✓ | · | · | · |
-| [IsItemSpecificToPlayerClass](#c_itemisitemspecifictoplayerclass) | ✓ | · | · | · |
-| [IsLocked](#c_itemislocked) | ✓ | ✓ | ✓ | ✓ |
-| [IsRelicItem](#c_itemisrelicitem) | ✓ | · | · | · |
-| [IsUsableItem](#c_itemisusableitem) | ✓ | ✓ | ✓ | ✓ |
-| [ItemHasRange](#c_itemitemhasrange) | ✓ | ✓ | ✓ | ✓ |
-| [LockItem](#c_itemlockitem) | ✓ | ✓ | ✓ | ✓ |
-| [LockItemByGUID](#c_itemlockitembyguid) | ✓ | ✓ | ✓ | ✓ |
-| [PickupItem](#c_itempickupitem) | ✓ | ✓ | ✓ | ✓ |
-| [ReplaceEnchant](#c_itemreplaceenchant) | ✓ | ✓ | ✓ | ✓ |
-| [ReplaceTradeEnchant](#c_itemreplacetradeenchant) | ✓ | ✓ | ✓ | ✓ |
-| [ReplaceTradeskillEnchant](#c_itemreplacetradeskillenchant) | ✓ | · | · | · |
-| [RequestLoadItemData](#c_itemrequestloaditemdata) | ✓ | ✓ | ✓ | ✓ |
-| [RequestLoadItemDataByID](#c_itemrequestloaditemdatabyid) | ✓ | ✓ | ✓ | ✓ |
-| [UnlockItem](#c_itemunlockitem) | ✓ | ✓ | ✓ | ✓ |
-| [UnlockItemByGUID](#c_itemunlockitembyguid) | ✓ | ✓ | ✓ | ✓ |
-| [UseItemByName](#c_itemuseitembyname) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ActionBindsItem](#c_itemactionbindsitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BindEnchant](#c_itembindenchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanBeRefunded](#c_itemcanberefunded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanItemTransmogAppearance](#c_itemcanitemtransmogappearance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanScrapItem](#c_itemcanscrapitem) | ✓ | ✓ | · | · | · |
+| [CanViewItemPowers](#c_itemcanviewitempowers) | ✓ | ✓ | · | · | · |
+| [ConfirmBindOnUse](#c_itemconfirmbindonuse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmDeleteItem](#c_itemconfirmdeleteitem) | ✓ | · | · | · | · |
+| [ConfirmNoRefundOnUse](#c_itemconfirmnorefundonuse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmOnUse](#c_itemconfirmonuse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeleteItem](#c_itemdeleteitem) | ✓ | · | · | · | · |
+| [DoesItemContainSpec](#c_itemdoesitemcontainspec) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesItemExist](#c_itemdoesitemexist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesItemExistByID](#c_itemdoesitemexistbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesItemMatchBonusTreeReplacement](#c_itemdoesitemmatchbonustreereplacement) | ✓ | ✓ | · | · | · |
+| [DoesItemMatchSpellItemCondition](#c_itemdoesitemmatchspellitemcondition) | ✓ | ✓ | · | · | · |
+| [DoesItemMatchTargetEnchantingSpell](#c_itemdoesitemmatchtargetenchantingspell) | ✓ | ✓ | · | · | · |
+| [DoesItemMatchTrackJump](#c_itemdoesitemmatchtrackjump) | ✓ | ✓ | · | · | · |
+| [DropItemOnUnit](#c_itemdropitemonunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EndBoundTradeable](#c_itemendboundtradeable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EndRefund](#c_itemendrefund) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EquipItemByName](#c_itemequipitembyname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAppliedItemTransmogInfo](#c_itemgetapplieditemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBaseItemTransmogInfo](#c_itemgetbaseitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentItemLevel](#c_itemgetcurrentitemlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentItemTransmogInfo](#c_itemgetcurrentitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDelvePreviewItemLink](#c_itemgetdelvepreviewitemlink) | ✓ | ✓ | · | · | · |
+| [GetDelvePreviewItemQuality](#c_itemgetdelvepreviewitemquality) | ✓ | ✓ | · | · | · |
+| [GetDetailedItemLevelInfo](#c_itemgetdetaileditemlevelinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFirstTriggeredSpellForItem](#c_itemgetfirsttriggeredspellforitem) | ✓ | ✓ | · | · | · |
+| [GetItemChildInfo](#c_itemgetitemchildinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemClassInfo](#c_itemgetitemclassinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemConversionOutputIcon](#c_itemgetitemconversionoutputicon) | ✓ | ✓ | · | · | · |
+| [GetItemCooldown](#c_itemgetitemcooldown) | ✓ | ✓ | · | · | · |
+| [GetItemCount](#c_itemgetitemcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemCreationContext](#c_itemgetitemcreationcontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemFamily](#c_itemgetitemfamily) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemGUID](#c_itemgetitemguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemGem](#c_itemgetitemgem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemGemID](#c_itemgetitemgemid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemID](#c_itemgetitemid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemIDByGUID](#c_itemgetitemidbyguid) | ✓ | ✓ | · | · | · |
+| [GetItemIDForItemInfo](#c_itemgetitemidforiteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemIcon](#c_itemgetitemicon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemIconByID](#c_itemgetitemiconbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInfo](#c_itemgetiteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInfoInstant](#c_itemgetiteminfoinstant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInventorySlotInfo](#c_itemgetiteminventoryslotinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInventorySlotKey](#c_itemgetiteminventoryslotkey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInventoryType](#c_itemgetiteminventorytype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInventoryTypeByID](#c_itemgetiteminventorytypebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemLearnTransmogSet](#c_itemgetitemlearntransmogset) | ✓ | ✓ | · | · | · |
+| [GetItemLink](#c_itemgetitemlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemLinkByGUID](#c_itemgetitemlinkbyguid) | ✓ | ✓ | · | · | · |
+| [GetItemLocation](#c_itemgetitemlocation) | ✓ | ✓ | · | · | · |
+| [GetItemMaxStackSize](#c_itemgetitemmaxstacksize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemMaxStackSizeByID](#c_itemgetitemmaxstacksizebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemName](#c_itemgetitemname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemNameByID](#c_itemgetitemnamebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemNumAddedSockets](#c_itemgetitemnumaddedsockets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemNumSockets](#c_itemgetitemnumsockets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemQuality](#c_itemgetitemquality) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemQualityByID](#c_itemgetitemqualitybyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemQualityColor](#c_itemgetitemqualitycolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemSetInfo](#c_itemgetitemsetinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemSpecInfo](#c_itemgetitemspecinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemSpell](#c_itemgetitemspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemStatDelta](#c_itemgetitemstatdelta) | ✓ | ✓ | · | · | · |
+| [GetItemStats](#c_itemgetitemstats) | ✓ | ✓ | · | · | · |
+| [GetItemSubClassInfo](#c_itemgetitemsubclassinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemUniqueness](#c_itemgetitemuniqueness) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemUniquenessByID](#c_itemgetitemuniquenessbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemUpgradeInfo](#c_itemgetitemupgradeinfo) | ✓ | ✓ | · | · | · |
+| [GetLimitedCurrencyItemInfo](#c_itemgetlimitedcurrencyiteminfo) | ✓ | ✓ | · | · | · |
+| [GetSetBonusesForSpecializationByItemID](#c_itemgetsetbonusesforspecializationbyitemid) | ✓ | ✓ | · | · | · |
+| [GetStackCount](#c_itemgetstackcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWeaponEnchantInfo](#c_itemgetweaponenchantinfo) | ✓ | · | · | · | · |
+| [IsAnimaItemByID](#c_itemisanimaitembyid) | ✓ | ✓ | · | · | · |
+| [IsArtifactPowerItem](#c_itemisartifactpoweritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBound](#c_itemisbound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBoundToAccountUntilEquip](#c_itemisboundtoaccountuntilequip) | ✓ | ✓ | · | · | · |
+| [IsConsumableItem](#c_itemisconsumableitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCorruptedItem](#c_itemiscorrupteditem) | ✓ | ✓ | · | · | · |
+| [IsCosmeticItem](#c_itemiscosmeticitem) | ✓ | ✓ | · | · | · |
+| [IsCurioItem](#c_itemiscurioitem) | ✓ | ✓ | · | · | · |
+| [IsCurrentItem](#c_itemiscurrentitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDecorItem](#c_itemisdecoritem) | ✓ | ✓ | · | · | · |
+| [IsDressableItem](#c_itemisdressableitem) | · | · | ✓ | ✓ | ✓ |
+| [IsDressableItemByID](#c_itemisdressableitembyid) | ✓ | ✓ | · | · | · |
+| [IsEquippableItem](#c_itemisequippableitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEquippedItem](#c_itemisequippeditem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEquippedItemType](#c_itemisequippeditemtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHarmfulItem](#c_itemisharmfulitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHelpfulItem](#c_itemishelpfulitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsItemBindToAccount](#c_itemisitembindtoaccount) | ✓ | ✓ | · | · | · |
+| [IsItemBindToAccountUntilEquip](#c_itemisitembindtoaccountuntilequip) | ✓ | ✓ | · | · | · |
+| [IsItemConduit](#c_itemisitemconduit) | ✓ | ✓ | · | · | · |
+| [IsItemConvertibleAndValidForPlayer](#c_itemisitemconvertibleandvalidforplayer) | ✓ | ✓ | · | · | · |
+| [IsItemCorrupted](#c_itemisitemcorrupted) | ✓ | ✓ | · | · | · |
+| [IsItemCorruptionRelated](#c_itemisitemcorruptionrelated) | ✓ | ✓ | · | · | · |
+| [IsItemCorruptionResistant](#c_itemisitemcorruptionresistant) | ✓ | ✓ | · | · | · |
+| [IsItemDataCached](#c_itemisitemdatacached) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsItemDataCachedByID](#c_itemisitemdatacachedbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsItemGUIDInInventory](#c_itemisitemguidininventory) | ✓ | ✓ | · | · | · |
+| [IsItemInRange](#c_itemisiteminrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsItemKeystoneByID](#c_itemisitemkeystonebyid) | ✓ | ✓ | · | · | · |
+| [IsItemSpecificToPlayerClass](#c_itemisitemspecifictoplayerclass) | ✓ | ✓ | · | · | · |
+| [IsLocked](#c_itemislocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRelicItem](#c_itemisrelicitem) | ✓ | ✓ | · | · | · |
+| [IsUsableItem](#c_itemisusableitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ItemHasRange](#c_itemitemhasrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LockItem](#c_itemlockitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LockItemByGUID](#c_itemlockitembyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupItem](#c_itempickupitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReplaceEnchant](#c_itemreplaceenchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReplaceTradeEnchant](#c_itemreplacetradeenchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReplaceTradeskillEnchant](#c_itemreplacetradeskillenchant) | ✓ | ✓ | · | · | · |
+| [RequestLoadItemData](#c_itemrequestloaditemdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestLoadItemDataByID](#c_itemrequestloaditemdatabyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnlockItem](#c_itemunlockitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnlockItemByGUID](#c_itemunlockitembyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UseItemByName](#c_itemuseitembyname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Item.ActionBindsItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.ActionBindsItem()
@@ -141,7 +144,7 @@ C_Item.ActionBindsItem()
 
 ### C_Item.BindEnchant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.BindEnchant()
@@ -149,7 +152,7 @@ C_Item.BindEnchant()
 
 ### C_Item.CanBeRefunded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canBeRefunded = C_Item.CanBeRefunded(itemLocation)
@@ -167,7 +170,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.CanItemTransmogAppearance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canTransmog, errorCode = C_Item.CanItemTransmogAppearance(itemLoc)
@@ -186,7 +189,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.CanScrapItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canBeScrapped = C_Item.CanScrapItem(itemLoc)
@@ -204,7 +207,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.CanViewItemPowers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isItemViewable = C_Item.CanViewItemPowers(itemLoc)
@@ -222,15 +225,29 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.ConfirmBindOnUse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.ConfirmBindOnUse()
 ```
 
+### C_Item.ConfirmDeleteItem
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_Item.ConfirmDeleteItem(itemGUID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `itemGUID` | `WOWGUID` |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
 ### C_Item.ConfirmNoRefundOnUse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.ConfirmNoRefundOnUse()
@@ -238,15 +255,29 @@ C_Item.ConfirmNoRefundOnUse()
 
 ### C_Item.ConfirmOnUse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.ConfirmOnUse()
 ```
 
+### C_Item.DeleteItem
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_Item.DeleteItem(itemGUID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `itemGUID` | `WOWGUID` |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
 ### C_Item.DoesItemContainSpec
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.DoesItemContainSpec(itemInfo, classID, specID)
@@ -266,7 +297,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DoesItemExist
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemExists = C_Item.DoesItemExist(emptiableItemLocation)
@@ -284,7 +315,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DoesItemExistByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemExists = C_Item.DoesItemExistByID(itemInfo)
@@ -302,7 +333,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DoesItemMatchBonusTreeReplacement
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matchesBonusTree = C_Item.DoesItemMatchBonusTreeReplacement(itemLoc)
@@ -320,7 +351,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DoesItemMatchSpellItemCondition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matches = C_Item.DoesItemMatchSpellItemCondition(itemLoc)
@@ -338,7 +369,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DoesItemMatchTargetEnchantingSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matchesTargetEnchantingSpell = C_Item.DoesItemMatchTargetEnchantingSpell(itemLoc)
@@ -356,7 +387,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DoesItemMatchTrackJump
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matchesTrackJump = C_Item.DoesItemMatchTrackJump(itemLoc)
@@ -374,7 +405,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.DropItemOnUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.DropItemOnUnit(unitGUID)
@@ -388,7 +419,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.EndBoundTradeable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.EndBoundTradeable(type)
@@ -402,7 +433,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.EndRefund
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.EndRefund(type)
@@ -416,7 +447,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.EquipItemByName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.EquipItemByName(itemInfo, dstSlot?)
@@ -431,7 +462,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetAppliedItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Item.GetAppliedItemTransmogInfo(itemLoc)
@@ -449,7 +480,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetBaseItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Item.GetBaseItemTransmogInfo(itemLoc)
@@ -467,7 +498,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetCurrentItemLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currentItemLevel = C_Item.GetCurrentItemLevel(itemLocation)
@@ -485,7 +516,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetCurrentItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Item.GetCurrentItemTransmogInfo(itemLoc)
@@ -503,7 +534,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetDelvePreviewItemLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemLink = C_Item.GetDelvePreviewItemLink(itemID, context)
@@ -522,7 +553,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetDelvePreviewItemQuality
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemQuality = C_Item.GetDelvePreviewItemQuality(itemID, context)
@@ -541,7 +572,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetDetailedItemLevelInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 actualItemLevel, previewLevel, sparseItemLevel = C_Item.GetDetailedItemLevelInfo(itemInfo)
@@ -561,7 +592,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetFirstTriggeredSpellForItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_Item.GetFirstTriggeredSpellForItem(itemID, itemQuality)
@@ -580,7 +611,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemChildInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.GetItemChildInfo(itemInfo, slotID?)
@@ -599,7 +630,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemClassInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.GetItemClassInfo(itemClassID)
@@ -617,7 +648,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemConversionOutputIcon
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 icon = C_Item.GetItemConversionOutputIcon(itemLoc)
@@ -635,7 +666,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemCooldown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startTimeSeconds, durationSeconds, enableCooldownTimer = C_Item.GetItemCooldown(itemInfo)
@@ -655,7 +686,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = C_Item.GetItemCount(itemInfo, includeBank, includeUses, includeReagentBank, includeAccountBank)
@@ -677,7 +708,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemCreationContext
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemID, creationContext = C_Item.GetItemCreationContext(itemInfo)
@@ -696,7 +727,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemFamily
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.GetItemFamily(itemInfo)
@@ -714,7 +745,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemGUID = C_Item.GetItemGUID(itemLocation)
@@ -732,7 +763,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemGem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gemName, gemLink = C_Item.GetItemGem(hyperlink, index)
@@ -752,7 +783,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemGemID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gemID = C_Item.GetItemGemID(itemInfo, index)
@@ -771,7 +802,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemID = C_Item.GetItemID(itemLocation)
@@ -789,7 +820,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemIDByGUID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID = C_Item.GetItemIDByGUID(itemGUID)
@@ -807,7 +838,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemIDForItemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemID = C_Item.GetItemIDForItemInfo(itemInfo)
@@ -825,7 +856,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemIcon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 icon = C_Item.GetItemIcon(itemLocation)
@@ -843,7 +874,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemIconByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 icon = C_Item.GetItemIconByID(itemInfo)
@@ -861,7 +892,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemName, itemLink, itemQuality, itemLevel, itemMinLevel, itemType, itemSubType, itemStackCount, itemEquipLoc, itemTexture, sellPrice, classID, subclassID, bindType, expansionID, setID, isCraftingReagent, itemDescription = C_Item.GetItemInfo(itemInfo)
@@ -896,7 +927,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemInfoInstant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemID, itemType, itemSubType, itemEquipLoc, icon, classID, subClassID = C_Item.GetItemInfoInstant(itemInfo)
@@ -920,7 +951,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemInventorySlotInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.GetItemInventorySlotInfo(inventorySlot)
@@ -938,7 +969,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemInventorySlotKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.GetItemInventorySlotKey(inventorySlot)
@@ -956,7 +987,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemInventoryType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inventoryType = C_Item.GetItemInventoryType(itemLocation)
@@ -974,7 +1005,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemInventoryTypeByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inventoryType = C_Item.GetItemInventoryTypeByID(itemInfo)
@@ -992,7 +1023,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemLearnTransmogSet
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 setID = C_Item.GetItemLearnTransmogSet(itemInfo)
@@ -1010,7 +1041,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemLink = C_Item.GetItemLink(itemLocation)
@@ -1028,7 +1059,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemLinkByGUID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemLink = C_Item.GetItemLinkByGUID(itemGUID)
@@ -1046,7 +1077,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemLocation = C_Item.GetItemLocation(itemGUID)
@@ -1064,7 +1095,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemMaxStackSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stackSize = C_Item.GetItemMaxStackSize(itemLocation)
@@ -1082,7 +1113,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemMaxStackSizeByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stackSize = C_Item.GetItemMaxStackSizeByID(itemInfo)
@@ -1100,7 +1131,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemName = C_Item.GetItemName(itemLocation)
@@ -1118,7 +1149,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemNameByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemName = C_Item.GetItemNameByID(itemInfo)
@@ -1136,7 +1167,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemNumAddedSockets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 socketCount = C_Item.GetItemNumAddedSockets(itemInfo)
@@ -1154,7 +1185,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemNumSockets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 socketCount = C_Item.GetItemNumSockets(itemInfo)
@@ -1172,7 +1203,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemQuality
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemQuality = C_Item.GetItemQuality(itemLocation)
@@ -1190,7 +1221,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemQualityByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemQuality = C_Item.GetItemQualityByID(itemInfo)
@@ -1208,7 +1239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemQualityColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorRGBR, colorRGBG, colorRGBB, qualityString = C_Item.GetItemQualityColor(quality)
@@ -1229,7 +1260,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemSetInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.GetItemSetInfo(setID)
@@ -1247,7 +1278,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemSpecInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specTable = C_Item.GetItemSpecInfo(itemInfo)
@@ -1265,7 +1296,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellName, spellID = C_Item.GetItemSpell(itemInfo)
@@ -1284,7 +1315,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemStatDelta
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 statTable = C_Item.GetItemStatDelta(itemLink1, itemLink2)
@@ -1303,7 +1334,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 statTable = C_Item.GetItemStats(itemLink)
@@ -1321,7 +1352,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemSubClassInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 subClassName, subClassUsesInvType = C_Item.GetItemSubClassInfo(itemClassID, itemSubClassID)
@@ -1341,7 +1372,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemUniqueness
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 limitCategory, limitMax = C_Item.GetItemUniqueness(itemInfo)
@@ -1360,7 +1391,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemUniquenessByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnique, limitCategoryName, limitCategoryCount, limitCategoryID = C_Item.GetItemUniquenessByID(itemInfo)
@@ -1381,7 +1412,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetItemUpgradeInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemUpgradeInfo = C_Item.GetItemUpgradeInfo(itemInfo)
@@ -1399,7 +1430,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetLimitedCurrencyItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, icon, quantity, maxQuantity, totalEarned = C_Item.GetLimitedCurrencyItemInfo(itemInfo)
@@ -1421,7 +1452,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetSetBonusesForSpecializationByItemID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemSetSpellIDs = C_Item.GetSetBonusesForSpecializationByItemID(specID, itemID)
@@ -1440,7 +1471,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetStackCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 stackCount = C_Item.GetStackCount(itemLocation)
@@ -1456,9 +1487,27 @@ stackCount = C_Item.GetStackCount(itemLocation)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_Item.GetWeaponEnchantInfo
+
+**Versions:** Forever `[F----]`
+
+```lua
+enchants = C_Item.GetWeaponEnchantInfo(weaponSlot)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `weaponSlot` | [`WeaponSlot`](ItemConstants.md#weaponslot) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `enchants` | [`WeaponEnchantInfo[]`](#weaponenchantinfo) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_Item.IsAnimaItemByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAnimaItem = C_Item.IsAnimaItemByID(itemInfo)
@@ -1476,7 +1525,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsArtifactPowerItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsArtifactPowerItem(itemInfo)
@@ -1494,7 +1543,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsBound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBound = C_Item.IsBound(itemLocation)
@@ -1512,7 +1561,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsBoundToAccountUntilEquip
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isBoundToAccountUntilEquip = C_Item.IsBoundToAccountUntilEquip(itemLocation)
@@ -1532,7 +1581,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsConsumableItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsConsumableItem(itemInfo)
@@ -1550,7 +1599,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsCorruptedItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Item.IsCorruptedItem(itemInfo)
@@ -1568,7 +1617,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsCosmeticItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Item.IsCosmeticItem(itemInfo)
@@ -1586,7 +1635,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsCurioItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Item.IsCurioItem(itemInfo)
@@ -1606,7 +1655,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsCurrentItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsCurrentItem(itemInfo)
@@ -1624,7 +1673,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsDecorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDecor = C_Item.IsDecorItem(itemInfo)
@@ -1644,7 +1693,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsDressableItem
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 result = C_Item.IsDressableItem(itemInfo)
@@ -1660,7 +1709,7 @@ result = C_Item.IsDressableItem(itemInfo)
 
 ### C_Item.IsDressableItemByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDressableItem = C_Item.IsDressableItemByID(itemInfo)
@@ -1678,7 +1727,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsEquippableItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsEquippableItem(itemInfo)
@@ -1696,7 +1745,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsEquippedItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsEquippedItem(itemInfo)
@@ -1714,7 +1763,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsEquippedItemType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsEquippedItemType(type)
@@ -1732,7 +1781,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsHarmfulItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsHarmfulItem(itemInfo)
@@ -1750,7 +1799,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsHelpfulItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsHelpfulItem(itemInfo)
@@ -1768,7 +1817,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemBindToAccount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isItemBindToAccount = C_Item.IsItemBindToAccount(itemInfo)
@@ -1786,7 +1835,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemBindToAccountUntilEquip
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isItemBindToAccountUntilEquip = C_Item.IsItemBindToAccountUntilEquip(itemInfo)
@@ -1806,7 +1855,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemConduit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isConduit = C_Item.IsItemConduit(itemLoc)
@@ -1824,7 +1873,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemConvertibleAndValidForPlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isItemConvertibleAndValidForPlayer = C_Item.IsItemConvertibleAndValidForPlayer(itemLoc)
@@ -1842,7 +1891,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemCorrupted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCorrupted = C_Item.IsItemCorrupted(itemLoc)
@@ -1860,7 +1909,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemCorruptionRelated
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCorruptionRelated = C_Item.IsItemCorruptionRelated(itemLoc)
@@ -1878,7 +1927,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemCorruptionResistant
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCorruptionResistant = C_Item.IsItemCorruptionResistant(itemLoc)
@@ -1896,7 +1945,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemDataCached
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCached = C_Item.IsItemDataCached(itemLocation)
@@ -1914,7 +1963,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemDataCachedByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCached = C_Item.IsItemDataCachedByID(itemInfo)
@@ -1932,7 +1981,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemGUIDInInventory
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 valid = C_Item.IsItemGUIDInInventory(itemGUID)
@@ -1950,7 +1999,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemInRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.IsItemInRange(itemInfo, targetToken)
@@ -1969,7 +2018,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemKeystoneByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isKeystone = C_Item.IsItemKeystoneByID(itemInfo)
@@ -1987,7 +2036,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsItemSpecificToPlayerClass
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isItemSpecificToPlayerClass = C_Item.IsItemSpecificToPlayerClass(itemInfo)
@@ -2005,7 +2054,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLocked = C_Item.IsLocked(itemLocation)
@@ -2023,7 +2072,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsRelicItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Item.IsRelicItem(itemInfo)
@@ -2043,7 +2092,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.IsUsableItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 usable, noMana = C_Item.IsUsableItem(itemInfo)
@@ -2062,7 +2111,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.ItemHasRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Item.ItemHasRange(itemInfo)
@@ -2080,7 +2129,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.LockItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.LockItem(itemLocation)
@@ -2094,7 +2143,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.LockItemByGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.LockItemByGUID(itemGUID)
@@ -2108,7 +2157,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.PickupItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.PickupItem(itemInfo)
@@ -2122,7 +2171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.ReplaceEnchant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.ReplaceEnchant()
@@ -2130,7 +2179,7 @@ C_Item.ReplaceEnchant()
 
 ### C_Item.ReplaceTradeEnchant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.ReplaceTradeEnchant()
@@ -2138,7 +2187,7 @@ C_Item.ReplaceTradeEnchant()
 
 ### C_Item.ReplaceTradeskillEnchant
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Item.ReplaceTradeskillEnchant()
@@ -2146,7 +2195,7 @@ C_Item.ReplaceTradeskillEnchant()
 
 ### C_Item.RequestLoadItemData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.RequestLoadItemData(itemLocation)
@@ -2160,7 +2209,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.RequestLoadItemDataByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.RequestLoadItemDataByID(itemInfo)
@@ -2174,7 +2223,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.UnlockItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.UnlockItem(itemLocation)
@@ -2188,7 +2237,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.UnlockItemByGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.UnlockItemByGUID(itemGUID)
@@ -2202,7 +2251,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.UseItemByName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Item.UseItemByName(itemInfo, target?)
@@ -2217,31 +2266,31 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACTION_WILL_BIND_ITEM](#action_will_bind_item) | ✓ | ✓ | ✓ | ✓ |
-| [BIND_ENCHANT](#bind_enchant) | ✓ | ✓ | ✓ | ✓ |
-| [CHARACTER_ITEM_FIXUP_NOTIFICATION](#character_item_fixup_notification) | ✓ | ✓ | ✓ | ✓ |
-| [CONFIRM_BEFORE_USE](#confirm_before_use) | ✓ | ✓ | ✓ | ✓ |
-| [CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM](#convert_to_bind_to_account_confirm) | ✓ | · | · | · |
-| [DELETE_ITEM_CONFIRM](#delete_item_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [END_BOUND_TRADEABLE](#end_bound_tradeable) | ✓ | ✓ | ✓ | ✓ |
-| [GET_ITEM_INFO_RECEIVED](#get_item_info_received) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_CHANGED](#item_changed) | ✓ | · | · | · |
-| [ITEM_CONVERSION_DATA_READY](#item_conversion_data_ready) | ✓ | · | · | · |
-| [ITEM_COUNT_CHANGED](#item_count_changed) | ✓ | · | · | · |
-| [ITEM_DATA_LOAD_RESULT](#item_data_load_result) | ✓ | ✓ | ✓ | ✓ |
-| [MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL](#merchant_confirm_trade_timer_removal) | ✓ | ✓ | ✓ | ✓ |
-| [REPLACE_ENCHANT](#replace_enchant) | ✓ | ✓ | ✓ | ✓ |
-| [REPLACE_TRADESKILL_ENCHANT](#replace_tradeskill_enchant) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_REPLACE_ENCHANT](#trade_replace_enchant) | ✓ | ✓ | ✓ | ✓ |
-| [USE_BIND_CONFIRM](#use_bind_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [USE_NO_REFUND_CONFIRM](#use_no_refund_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [WEAPON_ENCHANT_CHANGED](#weapon_enchant_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACTION_WILL_BIND_ITEM](#action_will_bind_item) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BIND_ENCHANT](#bind_enchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHARACTER_ITEM_FIXUP_NOTIFICATION](#character_item_fixup_notification) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONFIRM_BEFORE_USE](#confirm_before_use) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM](#convert_to_bind_to_account_confirm) | ✓ | ✓ | · | · | · |
+| [DELETE_ITEM_CONFIRM](#delete_item_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [END_BOUND_TRADEABLE](#end_bound_tradeable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GET_ITEM_INFO_RECEIVED](#get_item_info_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_CHANGED](#item_changed) | ✓ | ✓ | · | · | · |
+| [ITEM_CONVERSION_DATA_READY](#item_conversion_data_ready) | ✓ | ✓ | · | · | · |
+| [ITEM_COUNT_CHANGED](#item_count_changed) | ✓ | ✓ | · | · | · |
+| [ITEM_DATA_LOAD_RESULT](#item_data_load_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL](#merchant_confirm_trade_timer_removal) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [REPLACE_ENCHANT](#replace_enchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [REPLACE_TRADESKILL_ENCHANT](#replace_tradeskill_enchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_REPLACE_ENCHANT](#trade_replace_enchant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [USE_BIND_CONFIRM](#use_bind_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [USE_NO_REFUND_CONFIRM](#use_no_refund_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WEAPON_ENCHANT_CHANGED](#weapon_enchant_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACTION_WILL_BIND_ITEM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2249,7 +2298,7 @@ Flags: `SynchronousEvent`
 
 ### BIND_ENCHANT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2257,7 +2306,7 @@ Flags: `SynchronousEvent`
 
 ### CHARACTER_ITEM_FIXUP_NOTIFICATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2267,7 +2316,7 @@ Flags: `SynchronousEvent`
 
 ### CONFIRM_BEFORE_USE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2275,7 +2324,7 @@ Flags: `SynchronousEvent`
 
 ### CONVERT_TO_BIND_TO_ACCOUNT_CONFIRM
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2283,7 +2332,21 @@ Flags: `SynchronousEvent`
 
 ### DELETE_ITEM_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `itemName` | `cstring` |  |
+| `qualityID` | `number` |  |
+| `bonding` | `number` |  |
+| `questWarn` | `number` |  |
+| `itemGUID` | `WOWGUID?` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2296,7 +2359,7 @@ Flags: `SynchronousEvent`
 
 ### END_BOUND_TRADEABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2306,7 +2369,7 @@ Flags: `SynchronousEvent`
 
 ### GET_ITEM_INFO_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2317,7 +2380,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2328,7 +2391,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_CONVERSION_DATA_READY
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2338,7 +2401,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_COUNT_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2348,7 +2411,7 @@ Flags: `UniqueEvent`
 
 ### ITEM_DATA_LOAD_RESULT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2359,7 +2422,7 @@ Flags: `SynchronousEvent`
 
 ### MERCHANT_CONFIRM_TRADE_TIMER_REMOVAL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2369,7 +2432,7 @@ Flags: `SynchronousEvent`
 
 ### REPLACE_ENCHANT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2380,7 +2443,7 @@ Flags: `SynchronousEvent`
 
 ### REPLACE_TRADESKILL_ENCHANT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2391,7 +2454,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_REPLACE_ENCHANT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2402,7 +2465,7 @@ Flags: `SynchronousEvent`
 
 ### USE_BIND_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2410,7 +2473,7 @@ Flags: `SynchronousEvent`
 
 ### USE_NO_REFUND_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2418,7 +2481,7 @@ Flags: `SynchronousEvent`
 
 ### WEAPON_ENCHANT_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2428,7 +2491,7 @@ Flags: `UniqueEvent`
 
 ### ItemInfoResult
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2453,7 +2516,7 @@ Flags: `UniqueEvent`
 
 ### ItemUpgradeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2462,3 +2525,16 @@ Flags: `UniqueEvent`
 | `maxItemLevel` | `number` |  |
 | `trackString` | `cstring?` |  |
 | `trackStringID` | `number?` |  |
+
+### WeaponEnchantInfo
+
+*Structure* · **Versions:** Forever `[F----]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `hasEnchant` | `bool` |  |
+| `enchantType` | [`ItemEnchantType`](ItemConstants.md#itemenchanttype) |  |
+| `timeLeft` | `number` |  |
+| `charges` | `number` |  |
+| `enchantID` | `number` |  |
+| `enchantIconID` | `number` |  |

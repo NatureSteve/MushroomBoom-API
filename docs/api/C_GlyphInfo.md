@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** GlyphInfo
 - **Source file(s):** `GlyphInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetGlyphInfoByID](#c_glyphinfogetglyphinfobyid) | · | · | · | ✓ |
-| [GetGlyphLink](#c_glyphinfogetglyphlink) | · | · | · | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetGlyphInfoByID](#c_glyphinfogetglyphinfobyid) | · | · | · | · | ✓ |
+| [GetGlyphLink](#c_glyphinfogetglyphlink) | · | · | · | · | ✓ |
 
 ### C_GlyphInfo.GetGlyphInfoByID
 
-**Versions:** MoP `[---M]`
+**Versions:** MoP `[----M]`
 
 ```lua
 name, glyphType, isKnown, icon, spellID, link = C_GlyphInfo.GetGlyphInfoByID(glyphID)
@@ -39,7 +39,7 @@ Flags: `MayReturnNothing`
 
 ### C_GlyphInfo.GetGlyphLink
 
-**Versions:** MoP `[---M]`
+**Versions:** MoP `[----M]`
 
 ```lua
 link = C_GlyphInfo.GetGlyphLink(glyphIndex, glyphID)
@@ -58,18 +58,18 @@ Flags: `MayReturnNothing`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACTIVATE_GLYPH](#activate_glyph) | ✓ | ✓ | ✓ | ✓ |
-| [CANCEL_GLYPH_CAST](#cancel_glyph_cast) | ✓ | ✓ | ✓ | ✓ |
-| [GLYPH_ADDED](#glyph_added) | · | ✓ | ✓ | ✓ |
-| [GLYPH_REMOVED](#glyph_removed) | · | ✓ | ✓ | ✓ |
-| [GLYPH_UPDATED](#glyph_updated) | · | ✓ | ✓ | ✓ |
-| [USE_GLYPH](#use_glyph) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACTIVATE_GLYPH](#activate_glyph) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CANCEL_GLYPH_CAST](#cancel_glyph_cast) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GLYPH_ADDED](#glyph_added) | · | · | ✓ | ✓ | ✓ |
+| [GLYPH_REMOVED](#glyph_removed) | · | · | ✓ | ✓ | ✓ |
+| [GLYPH_UPDATED](#glyph_updated) | · | · | ✓ | ✓ | ✓ |
+| [USE_GLYPH](#use_glyph) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACTIVATE_GLYPH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -79,7 +79,7 @@ Flags: `SynchronousEvent`
 
 ### CANCEL_GLYPH_CAST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -87,7 +87,7 @@ Flags: `SynchronousEvent`
 
 ### GLYPH_ADDED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -97,7 +97,7 @@ Flags: `SynchronousEvent`
 
 ### GLYPH_REMOVED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -107,7 +107,7 @@ Flags: `SynchronousEvent`
 
 ### GLYPH_UPDATED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -117,7 +117,7 @@ Flags: `SynchronousEvent`
 
 ### USE_GLYPH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

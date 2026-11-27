@@ -1,47 +1,47 @@
 # C_ProfSpecs
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ProfSpecs` (functions are called as `C_ProfSpecs.Name(...)`)
 - **Blizzard system name(s):** ProfessionSpecUI
 - **Source file(s):** `ProfessionSpecUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanRefundPath](#c_profspecscanrefundpath) | ✓ | · | · | · |
-| [CanUnlockTab](#c_profspecscanunlocktab) | ✓ | · | · | · |
-| [GetChildrenForPath](#c_profspecsgetchildrenforpath) | ✓ | · | · | · |
-| [GetConfigIDForSkillLine](#c_profspecsgetconfigidforskillline) | ✓ | · | · | · |
-| [GetCurrencyInfoForSkillLine](#c_profspecsgetcurrencyinfoforskillline) | ✓ | · | · | · |
-| [GetDefaultSpecSkillLine](#c_profspecsgetdefaultspecskillline) | ✓ | · | · | · |
-| [GetDescriptionForPath](#c_profspecsgetdescriptionforpath) | ✓ | · | · | · |
-| [GetDescriptionForPerk](#c_profspecsgetdescriptionforperk) | ✓ | · | · | · |
-| [GetEntryIDForPerk](#c_profspecsgetentryidforperk) | ✓ | · | · | · |
-| [GetNewSpecReminderProfName](#c_profspecsgetnewspecreminderprofname) | ✓ | · | · | · |
-| [GetPerksForPath](#c_profspecsgetperksforpath) | ✓ | · | · | · |
-| [GetRootPathForTab](#c_profspecsgetrootpathfortab) | ✓ | · | · | · |
-| [GetSourceTextForPath](#c_profspecsgetsourcetextforpath) | ✓ | · | · | · |
-| [GetSpecTabIDsForSkillLine](#c_profspecsgetspectabidsforskillline) | ✓ | · | · | · |
-| [GetSpecTabInfo](#c_profspecsgetspectabinfo) | ✓ | · | · | · |
-| [GetSpendCurrencyForPath](#c_profspecsgetspendcurrencyforpath) | ✓ | · | · | · |
-| [GetSpendEntryForPath](#c_profspecsgetspendentryforpath) | ✓ | · | · | · |
-| [GetStateForPath](#c_profspecsgetstateforpath) | ✓ | · | · | · |
-| [GetStateForPerk](#c_profspecsgetstateforperk) | ✓ | · | · | · |
-| [GetStateForTab](#c_profspecsgetstatefortab) | ✓ | · | · | · |
-| [GetTabInfo](#c_profspecsgettabinfo) | ✓ | · | · | · |
-| [GetUnlockEntryForPath](#c_profspecsgetunlockentryforpath) | ✓ | · | · | · |
-| [GetUnlockRankForPerk](#c_profspecsgetunlockrankforperk) | ✓ | · | · | · |
-| [ShouldShowPointsReminder](#c_profspecsshouldshowpointsreminder) | ✓ | · | · | · |
-| [ShouldShowPointsReminderForSkillLine](#c_profspecsshouldshowpointsreminderforskillline) | ✓ | · | · | · |
-| [ShouldShowSpecTab](#c_profspecsshouldshowspectab) | ✓ | · | · | · |
-| [SkillLineHasSpecialization](#c_profspecsskilllinehasspecialization) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanRefundPath](#c_profspecscanrefundpath) | ✓ | ✓ | · | · | · |
+| [CanUnlockTab](#c_profspecscanunlocktab) | ✓ | ✓ | · | · | · |
+| [GetChildrenForPath](#c_profspecsgetchildrenforpath) | ✓ | ✓ | · | · | · |
+| [GetConfigIDForSkillLine](#c_profspecsgetconfigidforskillline) | ✓ | ✓ | · | · | · |
+| [GetCurrencyInfoForSkillLine](#c_profspecsgetcurrencyinfoforskillline) | ✓ | ✓ | · | · | · |
+| [GetDefaultSpecSkillLine](#c_profspecsgetdefaultspecskillline) | ✓ | ✓ | · | · | · |
+| [GetDescriptionForPath](#c_profspecsgetdescriptionforpath) | ✓ | ✓ | · | · | · |
+| [GetDescriptionForPerk](#c_profspecsgetdescriptionforperk) | ✓ | ✓ | · | · | · |
+| [GetEntryIDForPerk](#c_profspecsgetentryidforperk) | ✓ | ✓ | · | · | · |
+| [GetNewSpecReminderProfName](#c_profspecsgetnewspecreminderprofname) | ✓ | ✓ | · | · | · |
+| [GetPerksForPath](#c_profspecsgetperksforpath) | ✓ | ✓ | · | · | · |
+| [GetRootPathForTab](#c_profspecsgetrootpathfortab) | ✓ | ✓ | · | · | · |
+| [GetSourceTextForPath](#c_profspecsgetsourcetextforpath) | ✓ | ✓ | · | · | · |
+| [GetSpecTabIDsForSkillLine](#c_profspecsgetspectabidsforskillline) | ✓ | ✓ | · | · | · |
+| [GetSpecTabInfo](#c_profspecsgetspectabinfo) | ✓ | ✓ | · | · | · |
+| [GetSpendCurrencyForPath](#c_profspecsgetspendcurrencyforpath) | ✓ | ✓ | · | · | · |
+| [GetSpendEntryForPath](#c_profspecsgetspendentryforpath) | ✓ | ✓ | · | · | · |
+| [GetStateForPath](#c_profspecsgetstateforpath) | ✓ | ✓ | · | · | · |
+| [GetStateForPerk](#c_profspecsgetstateforperk) | ✓ | ✓ | · | · | · |
+| [GetStateForTab](#c_profspecsgetstatefortab) | ✓ | ✓ | · | · | · |
+| [GetTabInfo](#c_profspecsgettabinfo) | ✓ | ✓ | · | · | · |
+| [GetUnlockEntryForPath](#c_profspecsgetunlockentryforpath) | ✓ | ✓ | · | · | · |
+| [GetUnlockRankForPerk](#c_profspecsgetunlockrankforperk) | ✓ | ✓ | · | · | · |
+| [ShouldShowPointsReminder](#c_profspecsshouldshowpointsreminder) | ✓ | ✓ | · | · | · |
+| [ShouldShowPointsReminderForSkillLine](#c_profspecsshouldshowpointsreminderforskillline) | ✓ | ✓ | · | · | · |
+| [ShouldShowSpecTab](#c_profspecsshouldshowspectab) | ✓ | ✓ | · | · | · |
+| [SkillLineHasSpecialization](#c_profspecsskilllinehasspecialization) | ✓ | ✓ | · | · | · |
 
 ### C_ProfSpecs.CanRefundPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canRefund = C_ProfSpecs.CanRefundPath(pathID, configID)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.CanUnlockTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUnlock = C_ProfSpecs.CanUnlockTab(tabTreeID, configID)
@@ -79,7 +79,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetChildrenForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 childIDs = C_ProfSpecs.GetChildrenForPath(pathID)
@@ -97,7 +97,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetConfigIDForSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 configID = C_ProfSpecs.GetConfigIDForSkillLine(skillLineID)
@@ -115,7 +115,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetCurrencyInfoForSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_ProfSpecs.GetCurrencyInfoForSkillLine(skillLineID)
@@ -133,7 +133,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetDefaultSpecSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 defaultSpecSkillLine = C_ProfSpecs.GetDefaultSpecSkillLine()
@@ -145,7 +145,7 @@ defaultSpecSkillLine = C_ProfSpecs.GetDefaultSpecSkillLine()
 
 ### C_ProfSpecs.GetDescriptionForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_ProfSpecs.GetDescriptionForPath(pathID)
@@ -163,7 +163,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetDescriptionForPerk
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_ProfSpecs.GetDescriptionForPerk(perkID)
@@ -181,7 +181,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetEntryIDForPerk
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 entryID = C_ProfSpecs.GetEntryIDForPerk(perkID)
@@ -199,7 +199,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetNewSpecReminderProfName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 profName = C_ProfSpecs.GetNewSpecReminderProfName()
@@ -211,7 +211,7 @@ profName = C_ProfSpecs.GetNewSpecReminderProfName()
 
 ### C_ProfSpecs.GetPerksForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 perkInfos = C_ProfSpecs.GetPerksForPath(pathID)
@@ -229,7 +229,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetRootPathForTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rootPathID = C_ProfSpecs.GetRootPathForTab(tabTreeID)
@@ -247,7 +247,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetSourceTextForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sourceText = C_ProfSpecs.GetSourceTextForPath(pathID, configID)
@@ -266,7 +266,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetSpecTabIDsForSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specTabIDs = C_ProfSpecs.GetSpecTabIDsForSkillLine(skillLineID)
@@ -284,7 +284,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetSpecTabInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specTabInfo = C_ProfSpecs.GetSpecTabInfo()
@@ -296,7 +296,7 @@ specTabInfo = C_ProfSpecs.GetSpecTabInfo()
 
 ### C_ProfSpecs.GetSpendCurrencyForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyID = C_ProfSpecs.GetSpendCurrencyForPath(pathID)
@@ -314,7 +314,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetSpendEntryForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 entryID = C_ProfSpecs.GetSpendEntryForPath(pathID)
@@ -332,7 +332,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetStateForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 state = C_ProfSpecs.GetStateForPath(pathID, configID)
@@ -351,7 +351,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetStateForPerk
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 state = C_ProfSpecs.GetStateForPerk(perkID, configID)
@@ -370,7 +370,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetStateForTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tabInfo = C_ProfSpecs.GetStateForTab(tabTreeID, configID)
@@ -389,7 +389,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetTabInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tabInfo = C_ProfSpecs.GetTabInfo(tabTreeID)
@@ -407,7 +407,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetUnlockEntryForPath
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 entryID = C_ProfSpecs.GetUnlockEntryForPath(pathID)
@@ -425,7 +425,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.GetUnlockRankForPerk
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 unlockRank = C_ProfSpecs.GetUnlockRankForPerk(perkID)
@@ -443,7 +443,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.ShouldShowPointsReminder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showReminder = C_ProfSpecs.ShouldShowPointsReminder()
@@ -455,7 +455,7 @@ showReminder = C_ProfSpecs.ShouldShowPointsReminder()
 
 ### C_ProfSpecs.ShouldShowPointsReminderForSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showReminder = C_ProfSpecs.ShouldShowPointsReminderForSkillLine(skillLineID)
@@ -473,7 +473,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ProfSpecs.ShouldShowSpecTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showSpecTab = C_ProfSpecs.ShouldShowSpecTab()
@@ -485,7 +485,7 @@ showSpecTab = C_ProfSpecs.ShouldShowSpecTab()
 
 ### C_ProfSpecs.SkillLineHasSpecialization
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSpecialization = C_ProfSpecs.SkillLineHasSpecialization(skillLineID)
@@ -503,14 +503,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SKILL_LINE_SPECS_RANKS_CHANGED](#skill_line_specs_ranks_changed) | ✓ | · | · | · |
-| [SKILL_LINE_SPECS_UNLOCKED](#skill_line_specs_unlocked) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SKILL_LINE_SPECS_RANKS_CHANGED](#skill_line_specs_ranks_changed) | ✓ | ✓ | · | · | · |
+| [SKILL_LINE_SPECS_UNLOCKED](#skill_line_specs_unlocked) | ✓ | ✓ | · | · | · |
 
 ### SKILL_LINE_SPECS_RANKS_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -518,7 +518,7 @@ Flags: `UniqueEvent`
 
 ### SKILL_LINE_SPECS_UNLOCKED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

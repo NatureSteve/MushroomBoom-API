@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** Font
 - **Source file(s):** `FontDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateFontFamily](#createfontfamily) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontInfo](#getfontinfo) | ✓ | · | · | · |
-| [GetFonts](#getfonts) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateFontFamily](#createfontfamily) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontInfo](#getfontinfo) | ✓ | ✓ | · | · | · |
+| [GetFonts](#getfonts) | ✓ | ✓ | · | · | · |
 
 ### CreateFontFamily
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontFamily = CreateFontFamily(name, members)
@@ -36,7 +36,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetFontInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = GetFontInfo(fontObject)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetFonts
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 fontNames = GetFonts()
@@ -68,7 +68,7 @@ fontNames = GetFonts()
 
 ### CreateFontFamilyMemberInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -79,7 +79,7 @@ fontNames = GetFonts()
 
 ### FontScriptInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -92,7 +92,7 @@ fontNames = GetFonts()
 
 ### FontScriptShadowInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

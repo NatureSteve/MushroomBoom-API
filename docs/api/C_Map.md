@@ -5,57 +5,57 @@
 - **Blizzard system name(s):** MapUI
 - **Source file(s):** `MapDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanSetUserWaypointOnMap](#c_mapcansetuserwaypointonmap) | ✓ | · | · | · |
-| [ClearUserWaypoint](#c_mapclearuserwaypoint) | ✓ | · | · | · |
-| [CloseWorldMapInteraction](#c_mapcloseworldmapinteraction) | ✓ | · | · | · |
-| [GetAreaInfo](#c_mapgetareainfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetBestMapForUnit](#c_mapgetbestmapforunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetBountySetIDForMap](#c_mapgetbountysetidformap) | · | ✓ | ✓ | ✓ |
-| [GetBountySetMaps](#c_mapgetbountysetmaps) | ✓ | · | · | · |
-| [GetFallbackWorldMapID](#c_mapgetfallbackworldmapid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapArtBackgroundAtlas](#c_mapgetmapartbackgroundatlas) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapArtHelpTextPosition](#c_mapgetmaparthelptextposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapArtID](#c_mapgetmapartid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapArtLayerTextures](#c_mapgetmapartlayertextures) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapArtLayers](#c_mapgetmapartlayers) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapArtZoneTextPosition](#c_mapgetmapartzonetextposition) | ✓ | · | · | · |
-| [GetMapBannersForMap](#c_mapgetmapbannersformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapChildrenInfo](#c_mapgetmapchildreninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapDisplayInfo](#c_mapgetmapdisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapGroupID](#c_mapgetmapgroupid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapGroupMembersInfo](#c_mapgetmapgroupmembersinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapHighlightInfoAtPosition](#c_mapgetmaphighlightinfoatposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapHighlightPulseInfo](#c_mapgetmaphighlightpulseinfo) | ✓ | · | · | · |
-| [GetMapInfo](#c_mapgetmapinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapInfoAtPosition](#c_mapgetmapinfoatposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapLevels](#c_mapgetmaplevels) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapLinksForMap](#c_mapgetmaplinksformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapPosFromWorldPos](#c_mapgetmapposfromworldpos) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapRectOnMap](#c_mapgetmaprectonmap) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapWorldSize](#c_mapgetmapworldsize) | ✓ | · | · | · |
-| [GetPlayerMapPosition](#c_mapgetplayermapposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetUserWaypoint](#c_mapgetuserwaypoint) | ✓ | · | · | · |
-| [GetUserWaypointFromHyperlink](#c_mapgetuserwaypointfromhyperlink) | ✓ | · | · | · |
-| [GetUserWaypointHyperlink](#c_mapgetuserwaypointhyperlink) | ✓ | · | · | · |
-| [GetUserWaypointPositionForMap](#c_mapgetuserwaypointpositionformap) | ✓ | · | · | · |
-| [GetWorldPosFromMapPos](#c_mapgetworldposfrommappos) | ✓ | ✓ | ✓ | ✓ |
-| [HasUserWaypoint](#c_maphasuserwaypoint) | ✓ | · | · | · |
-| [IsCityMap](#c_mapiscitymap) | ✓ | · | · | · |
-| [IsMapValidForNavBarDropdown](#c_mapismapvalidfornavbardropdown) | ✓ | · | · | · |
-| [MapHasArt](#c_mapmaphasart) | ✓ | ✓ | ✓ | ✓ |
-| [OpenWorldMap](#c_mapopenworldmap) | ✓ | · | · | · |
-| [RequestPreloadMap](#c_maprequestpreloadmap) | ✓ | ✓ | ✓ | ✓ |
-| [SetUserWaypoint](#c_mapsetuserwaypoint) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanSetUserWaypointOnMap](#c_mapcansetuserwaypointonmap) | ✓ | ✓ | · | · | · |
+| [ClearUserWaypoint](#c_mapclearuserwaypoint) | ✓ | ✓ | · | · | · |
+| [CloseWorldMapInteraction](#c_mapcloseworldmapinteraction) | ✓ | ✓ | · | · | · |
+| [GetAreaInfo](#c_mapgetareainfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBestMapForUnit](#c_mapgetbestmapforunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBountySetIDForMap](#c_mapgetbountysetidformap) | · | · | ✓ | ✓ | ✓ |
+| [GetBountySetMaps](#c_mapgetbountysetmaps) | ✓ | ✓ | · | · | · |
+| [GetFallbackWorldMapID](#c_mapgetfallbackworldmapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapArtBackgroundAtlas](#c_mapgetmapartbackgroundatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapArtHelpTextPosition](#c_mapgetmaparthelptextposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapArtID](#c_mapgetmapartid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapArtLayerTextures](#c_mapgetmapartlayertextures) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapArtLayers](#c_mapgetmapartlayers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapArtZoneTextPosition](#c_mapgetmapartzonetextposition) | ✓ | ✓ | · | · | · |
+| [GetMapBannersForMap](#c_mapgetmapbannersformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapChildrenInfo](#c_mapgetmapchildreninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapDisplayInfo](#c_mapgetmapdisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapGroupID](#c_mapgetmapgroupid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapGroupMembersInfo](#c_mapgetmapgroupmembersinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapHighlightInfoAtPosition](#c_mapgetmaphighlightinfoatposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapHighlightPulseInfo](#c_mapgetmaphighlightpulseinfo) | ✓ | ✓ | · | · | · |
+| [GetMapInfo](#c_mapgetmapinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapInfoAtPosition](#c_mapgetmapinfoatposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapLevels](#c_mapgetmaplevels) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapLinksForMap](#c_mapgetmaplinksformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapPosFromWorldPos](#c_mapgetmapposfromworldpos) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapRectOnMap](#c_mapgetmaprectonmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapWorldSize](#c_mapgetmapworldsize) | ✓ | ✓ | · | · | · |
+| [GetPlayerMapPosition](#c_mapgetplayermapposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUserWaypoint](#c_mapgetuserwaypoint) | ✓ | ✓ | · | · | · |
+| [GetUserWaypointFromHyperlink](#c_mapgetuserwaypointfromhyperlink) | ✓ | ✓ | · | · | · |
+| [GetUserWaypointHyperlink](#c_mapgetuserwaypointhyperlink) | ✓ | ✓ | · | · | · |
+| [GetUserWaypointPositionForMap](#c_mapgetuserwaypointpositionformap) | ✓ | ✓ | · | · | · |
+| [GetWorldPosFromMapPos](#c_mapgetworldposfrommappos) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasUserWaypoint](#c_maphasuserwaypoint) | ✓ | ✓ | · | · | · |
+| [IsCityMap](#c_mapiscitymap) | ✓ | ✓ | · | · | · |
+| [IsMapValidForNavBarDropdown](#c_mapismapvalidfornavbardropdown) | ✓ | ✓ | · | · | · |
+| [MapHasArt](#c_mapmaphasart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenWorldMap](#c_mapopenworldmap) | ✓ | ✓ | · | · | · |
+| [RequestPreloadMap](#c_maprequestpreloadmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUserWaypoint](#c_mapsetuserwaypoint) | ✓ | ✓ | · | · | · |
 
 ### C_Map.CanSetUserWaypointOnMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canSet = C_Map.CanSetUserWaypointOnMap(uiMapID)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.ClearUserWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Map.ClearUserWaypoint()
@@ -81,7 +81,7 @@ C_Map.ClearUserWaypoint()
 
 ### C_Map.CloseWorldMapInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Map.CloseWorldMapInteraction()
@@ -89,7 +89,7 @@ C_Map.CloseWorldMapInteraction()
 
 ### C_Map.GetAreaInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = C_Map.GetAreaInfo(areaID)
@@ -107,7 +107,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetBestMapForUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID = C_Map.GetBestMapForUnit(unitToken)
@@ -127,7 +127,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetBountySetIDForMap
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 bountySetID = C_Map.GetBountySetIDForMap(uiMapID)
@@ -143,7 +143,7 @@ bountySetID = C_Map.GetBountySetIDForMap(uiMapID)
 
 ### C_Map.GetBountySetMaps
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 mapIDs = C_Map.GetBountySetMaps(bountySetID)
@@ -161,7 +161,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetFallbackWorldMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID = C_Map.GetFallbackWorldMapID()
@@ -173,7 +173,7 @@ uiMapID = C_Map.GetFallbackWorldMapID()
 
 ### C_Map.GetMapArtBackgroundAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 atlasName = C_Map.GetMapArtBackgroundAtlas(uiMapID)
@@ -191,7 +191,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapArtHelpTextPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 position = C_Map.GetMapArtHelpTextPosition(uiMapID)
@@ -209,7 +209,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapArtID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapArtID = C_Map.GetMapArtID(uiMapID)
@@ -227,7 +227,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapArtLayerTextures
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textures = C_Map.GetMapArtLayerTextures(uiMapID, layerIndex)
@@ -246,7 +246,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapArtLayers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layerInfo = C_Map.GetMapArtLayers(uiMapID)
@@ -264,7 +264,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapArtZoneTextPosition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 position = C_Map.GetMapArtZoneTextPosition(uiMapID)
@@ -282,7 +282,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapBannersForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapBanners = C_Map.GetMapBannersForMap(uiMapID)
@@ -300,7 +300,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapChildrenInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Map.GetMapChildrenInfo(uiMapID, mapType?, allDescendants?)
@@ -320,7 +320,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hideIcons = C_Map.GetMapDisplayInfo(uiMapID)
@@ -338,7 +338,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapGroupID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapGroupID = C_Map.GetMapGroupID(uiMapID)
@@ -356,7 +356,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapGroupMembersInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Map.GetMapGroupMembersInfo(uiMapGroupID)
@@ -374,7 +374,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapHighlightInfoAtPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fileDataID, atlasID, texturePercentageX, texturePercentageY, textureX, textureY, scrollChildX, scrollChildY = C_Map.GetMapHighlightInfoAtPosition(uiMapID, x, y)
@@ -401,7 +401,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapHighlightPulseInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 fileDataID, atlasID, texturePercentageX, texturePercentageY, textureX, textureY, scrollChildX, scrollChildY = C_Map.GetMapHighlightPulseInfo(uiMapID)
@@ -426,7 +426,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Map.GetMapInfo(uiMapID)
@@ -444,7 +444,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapInfoAtPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Map.GetMapInfoAtPosition(uiMapID, x, y, ignoreZoneMapPositionData?)
@@ -465,7 +465,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapLevels
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 playerMinLevel, playerMaxLevel, petMinLevel, petMaxLevel = C_Map.GetMapLevels(uiMapID)
@@ -486,7 +486,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapLinksForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapLinks = C_Map.GetMapLinksForMap(uiMapID)
@@ -504,7 +504,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapPosFromWorldPos
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID, mapPosition = C_Map.GetMapPosFromWorldPos(continentID, worldPosition, overrideUiMapID?)
@@ -525,7 +525,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapRectOnMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minX, maxX, minY, maxY = C_Map.GetMapRectOnMap(uiMapID, topUiMapID)
@@ -547,7 +547,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetMapWorldSize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 width, height = C_Map.GetMapWorldSize(uiMapID)
@@ -568,7 +568,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetPlayerMapPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 position = C_Map.GetPlayerMapPosition(uiMapID, unitToken)
@@ -589,7 +589,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetUserWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 point = C_Map.GetUserWaypoint()
@@ -603,7 +603,7 @@ Flags: `MayReturnNothing`
 
 ### C_Map.GetUserWaypointFromHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 point = C_Map.GetUserWaypointFromHyperlink(hyperlink)
@@ -621,7 +621,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetUserWaypointHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hyperlink = C_Map.GetUserWaypointHyperlink()
@@ -635,7 +635,7 @@ Flags: `MayReturnNothing`
 
 ### C_Map.GetUserWaypointPositionForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 mapPosition = C_Map.GetUserWaypointPositionForMap(uiMapID)
@@ -653,7 +653,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.GetWorldPosFromMapPos
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 continentID, worldPosition = C_Map.GetWorldPosFromMapPos(uiMapID, mapPosition)
@@ -673,7 +673,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.HasUserWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasUserWaypoint = C_Map.HasUserWaypoint()
@@ -685,7 +685,7 @@ hasUserWaypoint = C_Map.HasUserWaypoint()
 
 ### C_Map.IsCityMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCityMap = C_Map.IsCityMap(uiMapID)
@@ -703,7 +703,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.IsMapValidForNavBarDropdown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isValid = C_Map.IsMapValidForNavBarDropdown(uiMapID)
@@ -721,7 +721,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.MapHasArt
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasArt = C_Map.MapHasArt(uiMapID)
@@ -739,7 +739,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.OpenWorldMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Map.OpenWorldMap(uiMapID?)
@@ -753,7 +753,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.RequestPreloadMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Map.RequestPreloadMap(uiMapID)
@@ -767,7 +767,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Map.SetUserWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasSet = C_Map.SetUserWaypoint(point)
@@ -785,19 +785,19 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [NEW_WMO_CHUNK](#new_wmo_chunk) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_MAP_CHANGED](#player_map_changed) | ✓ | · | · | · |
-| [USER_WAYPOINT_UPDATED](#user_waypoint_updated) | ✓ | · | · | · |
-| [WORLD_MAP_OPEN](#world_map_open) | ✓ | · | · | · |
-| [ZONE_CHANGED](#zone_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ZONE_CHANGED_INDOORS](#zone_changed_indoors) | ✓ | ✓ | ✓ | ✓ |
-| [ZONE_CHANGED_NEW_AREA](#zone_changed_new_area) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [NEW_WMO_CHUNK](#new_wmo_chunk) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_MAP_CHANGED](#player_map_changed) | ✓ | ✓ | · | · | · |
+| [USER_WAYPOINT_UPDATED](#user_waypoint_updated) | ✓ | ✓ | · | · | · |
+| [WORLD_MAP_OPEN](#world_map_open) | ✓ | ✓ | · | · | · |
+| [ZONE_CHANGED](#zone_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZONE_CHANGED_INDOORS](#zone_changed_indoors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZONE_CHANGED_NEW_AREA](#zone_changed_new_area) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### NEW_WMO_CHUNK
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -805,7 +805,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_MAP_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -816,7 +816,7 @@ Flags: `SynchronousEvent`
 
 ### USER_WAYPOINT_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -824,7 +824,7 @@ Flags: `SynchronousEvent`
 
 ### WORLD_MAP_OPEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -834,7 +834,7 @@ Flags: `SynchronousEvent`
 
 ### ZONE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -842,7 +842,7 @@ Flags: `SynchronousEvent`
 
 ### ZONE_CHANGED_INDOORS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -850,7 +850,7 @@ Flags: `SynchronousEvent`
 
 ### ZONE_CHANGED_NEW_AREA
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -860,9 +860,9 @@ Flags: `SynchronousEvent`
 
 ### MapBannerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -881,7 +881,7 @@ Flags: `SynchronousEvent`
 
 ### MapLinkInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -893,9 +893,9 @@ Flags: `SynchronousEvent`
 
 ### UiMapDetails
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -916,7 +916,7 @@ Flags: `SynchronousEvent`
 
 ### UiMapGroupMemberInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -926,7 +926,7 @@ Flags: `SynchronousEvent`
 
 ### UiMapHighlightInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -941,7 +941,7 @@ Flags: `SynchronousEvent`
 
 ### UiMapLayerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

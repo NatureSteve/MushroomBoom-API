@@ -1,30 +1,30 @@
 # C_PerksActivities
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_PerksActivities` (functions are called as `C_PerksActivities.Name(...)`)
 - **Blizzard system name(s):** PerksActivities
 - **Source file(s):** `PerksActivitiesDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddTrackedPerksActivity](#c_perksactivitiesaddtrackedperksactivity) | ✓ | · | · | · |
-| [ClearPerksActivitiesPendingCompletion](#c_perksactivitiesclearperksactivitiespendingcompletion) | ✓ | · | · | · |
-| [GetAllPerksActivityTags](#c_perksactivitiesgetallperksactivitytags) | ✓ | · | · | · |
-| [GetPerksActivitiesInfo](#c_perksactivitiesgetperksactivitiesinfo) | ✓ | · | · | · |
-| [GetPerksActivitiesPendingCompletion](#c_perksactivitiesgetperksactivitiespendingcompletion) | ✓ | · | · | · |
-| [GetPerksActivityChatLink](#c_perksactivitiesgetperksactivitychatlink) | ✓ | · | · | · |
-| [GetPerksActivityInfo](#c_perksactivitiesgetperksactivityinfo) | ✓ | · | · | · |
-| [GetPerksUIThemePrefix](#c_perksactivitiesgetperksuithemeprefix) | ✓ | · | · | · |
-| [GetTrackedPerksActivities](#c_perksactivitiesgettrackedperksactivities) | ✓ | · | · | · |
-| [RemoveTrackedPerksActivity](#c_perksactivitiesremovetrackedperksactivity) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddTrackedPerksActivity](#c_perksactivitiesaddtrackedperksactivity) | ✓ | ✓ | · | · | · |
+| [ClearPerksActivitiesPendingCompletion](#c_perksactivitiesclearperksactivitiespendingcompletion) | ✓ | ✓ | · | · | · |
+| [GetAllPerksActivityTags](#c_perksactivitiesgetallperksactivitytags) | ✓ | ✓ | · | · | · |
+| [GetPerksActivitiesInfo](#c_perksactivitiesgetperksactivitiesinfo) | ✓ | ✓ | · | · | · |
+| [GetPerksActivitiesPendingCompletion](#c_perksactivitiesgetperksactivitiespendingcompletion) | ✓ | ✓ | · | · | · |
+| [GetPerksActivityChatLink](#c_perksactivitiesgetperksactivitychatlink) | ✓ | ✓ | · | · | · |
+| [GetPerksActivityInfo](#c_perksactivitiesgetperksactivityinfo) | ✓ | ✓ | · | · | · |
+| [GetPerksUIThemePrefix](#c_perksactivitiesgetperksuithemeprefix) | ✓ | ✓ | · | · | · |
+| [GetTrackedPerksActivities](#c_perksactivitiesgettrackedperksactivities) | ✓ | ✓ | · | · | · |
+| [RemoveTrackedPerksActivity](#c_perksactivitiesremovetrackedperksactivity) | ✓ | ✓ | · | · | · |
 
 ### C_PerksActivities.AddTrackedPerksActivity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksActivities.AddTrackedPerksActivity(perksActivityID)
@@ -38,7 +38,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksActivities.ClearPerksActivitiesPendingCompletion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksActivities.ClearPerksActivitiesPendingCompletion()
@@ -46,7 +46,7 @@ C_PerksActivities.ClearPerksActivitiesPendingCompletion()
 
 ### C_PerksActivities.GetAllPerksActivityTags
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tags = C_PerksActivities.GetAllPerksActivityTags()
@@ -58,7 +58,7 @@ tags = C_PerksActivities.GetAllPerksActivityTags()
 
 ### C_PerksActivities.GetPerksActivitiesInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PerksActivities.GetPerksActivitiesInfo()
@@ -70,7 +70,7 @@ info = C_PerksActivities.GetPerksActivitiesInfo()
 
 ### C_PerksActivities.GetPerksActivitiesPendingCompletion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pending = C_PerksActivities.GetPerksActivitiesPendingCompletion()
@@ -82,7 +82,7 @@ pending = C_PerksActivities.GetPerksActivitiesPendingCompletion()
 
 ### C_PerksActivities.GetPerksActivityChatLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 link = C_PerksActivities.GetPerksActivityChatLink(perksActivityID)
@@ -100,7 +100,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksActivities.GetPerksActivityInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PerksActivities.GetPerksActivityInfo(perksActivityID)
@@ -118,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksActivities.GetPerksUIThemePrefix
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 kitPrefix = C_PerksActivities.GetPerksUIThemePrefix()
@@ -130,7 +130,7 @@ kitPrefix = C_PerksActivities.GetPerksUIThemePrefix()
 
 ### C_PerksActivities.GetTrackedPerksActivities
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trackedPerksActivities = C_PerksActivities.GetTrackedPerksActivities()
@@ -142,7 +142,7 @@ trackedPerksActivities = C_PerksActivities.GetTrackedPerksActivities()
 
 ### C_PerksActivities.RemoveTrackedPerksActivity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksActivities.RemoveTrackedPerksActivity(perksActivityID)
@@ -156,16 +156,16 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PERKS_ACTIVITIES_TRACKED_LIST_CHANGED](#perks_activities_tracked_list_changed) | ✓ | · | · | · |
-| [PERKS_ACTIVITIES_TRACKED_UPDATED](#perks_activities_tracked_updated) | ✓ | · | · | · |
-| [PERKS_ACTIVITIES_UPDATED](#perks_activities_updated) | ✓ | · | · | · |
-| [PERKS_ACTIVITY_COMPLETED](#perks_activity_completed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PERKS_ACTIVITIES_TRACKED_LIST_CHANGED](#perks_activities_tracked_list_changed) | ✓ | ✓ | · | · | · |
+| [PERKS_ACTIVITIES_TRACKED_UPDATED](#perks_activities_tracked_updated) | ✓ | ✓ | · | · | · |
+| [PERKS_ACTIVITIES_UPDATED](#perks_activities_updated) | ✓ | ✓ | · | · | · |
+| [PERKS_ACTIVITY_COMPLETED](#perks_activity_completed) | ✓ | ✓ | · | · | · |
 
 ### PERKS_ACTIVITIES_TRACKED_LIST_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -176,7 +176,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_ACTIVITIES_TRACKED_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -184,7 +184,7 @@ Flags: `UniqueEvent`
 
 ### PERKS_ACTIVITIES_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -192,7 +192,7 @@ Flags: `UniqueEvent`
 
 ### PERKS_ACTIVITY_COMPLETED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -204,7 +204,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivitiesInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -216,7 +216,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivitiesPending
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -224,7 +224,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivitiesTracked
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -232,7 +232,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivityCondition
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -242,7 +242,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivityInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -266,7 +266,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivityTags
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -274,7 +274,7 @@ Flags: `SynchronousEvent`
 
 ### PerksActivityThresholdInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

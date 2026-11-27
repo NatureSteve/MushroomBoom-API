@@ -1,56 +1,56 @@
 # C_CraftingOrders
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_CraftingOrders` (functions are called as `C_CraftingOrders.Name(...)`)
 - **Blizzard system name(s):** CraftingOrderUI
 - **Source file(s):** `CraftingOrderUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreOrderNotesDisabled](#c_craftingordersareordernotesdisabled) | ✓ | · | · | · |
-| [CalculateCraftingOrderPostingFee](#c_craftingorderscalculatecraftingorderpostingfee) | ✓ | · | · | · |
-| [CanOrderSkillAbility](#c_craftingorderscanorderskillability) | ✓ | · | · | · |
-| [CancelOrder](#c_craftingorderscancelorder) | ✓ | · | · | · |
-| [ClaimOrder](#c_craftingordersclaimorder) | ✓ | · | · | · |
-| [CloseCrafterCraftingOrders](#c_craftingordersclosecraftercraftingorders) | ✓ | · | · | · |
-| [CloseCustomerCraftingOrders](#c_craftingordersclosecustomercraftingorders) | ✓ | · | · | · |
-| [FulfillOrder](#c_craftingordersfulfillorder) | ✓ | · | · | · |
-| [GetClaimedOrder](#c_craftingordersgetclaimedorder) | ✓ | · | · | · |
-| [GetCrafterBuckets](#c_craftingordersgetcrafterbuckets) | ✓ | · | · | · |
-| [GetCrafterOrders](#c_craftingordersgetcrafterorders) | ✓ | · | · | · |
-| [GetCraftingOrderTime](#c_craftingordersgetcraftingordertime) | ✓ | · | · | · |
-| [GetCustomerCategories](#c_craftingordersgetcustomercategories) | ✓ | · | · | · |
-| [GetCustomerOptions](#c_craftingordersgetcustomeroptions) | ✓ | · | · | · |
-| [GetCustomerOrders](#c_craftingordersgetcustomerorders) | ✓ | · | · | · |
-| [GetDefaultOrdersSkillLine](#c_craftingordersgetdefaultordersskillline) | ✓ | · | · | · |
-| [GetMyOrders](#c_craftingordersgetmyorders) | ✓ | · | · | · |
-| [GetNumFavoriteCustomerOptions](#c_craftingordersgetnumfavoritecustomeroptions) | ✓ | · | · | · |
-| [GetOrderClaimInfo](#c_craftingordersgetorderclaiminfo) | ✓ | · | · | · |
-| [GetPersonalOrdersInfo](#c_craftingordersgetpersonalordersinfo) | ✓ | · | · | · |
-| [HasFavoriteCustomerOptions](#c_craftingordershasfavoritecustomeroptions) | ✓ | · | · | · |
-| [IsCustomerOptionFavorited](#c_craftingordersiscustomeroptionfavorited) | ✓ | · | · | · |
-| [ListMyOrders](#c_craftingorderslistmyorders) | ✓ | · | · | · |
-| [OpenCrafterCraftingOrders](#c_craftingordersopencraftercraftingorders) | ✓ | · | · | · |
-| [OpenCustomerCraftingOrders](#c_craftingordersopencustomercraftingorders) | ✓ | · | · | · |
-| [OrderCanBeRecrafted](#c_craftingordersordercanberecrafted) | ✓ | · | · | · |
-| [ParseCustomerOptions](#c_craftingordersparsecustomeroptions) | ✓ | · | · | · |
-| [PlaceNewOrder](#c_craftingordersplaceneworder) | ✓ | · | · | · |
-| [RejectOrder](#c_craftingordersrejectorder) | ✓ | · | · | · |
-| [ReleaseOrder](#c_craftingordersreleaseorder) | ✓ | · | · | · |
-| [RequestCrafterOrders](#c_craftingordersrequestcrafterorders) | ✓ | · | · | · |
-| [RequestCustomerOrders](#c_craftingordersrequestcustomerorders) | ✓ | · | · | · |
-| [SetCustomerOptionFavorited](#c_craftingorderssetcustomeroptionfavorited) | ✓ | · | · | · |
-| [ShouldShowCraftingOrderTab](#c_craftingordersshouldshowcraftingordertab) | ✓ | · | · | · |
-| [SkillLineHasOrders](#c_craftingordersskilllinehasorders) | ✓ | · | · | · |
-| [UpdateIgnoreList](#c_craftingordersupdateignorelist) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreOrderNotesDisabled](#c_craftingordersareordernotesdisabled) | ✓ | ✓ | · | · | · |
+| [CalculateCraftingOrderPostingFee](#c_craftingorderscalculatecraftingorderpostingfee) | ✓ | ✓ | · | · | · |
+| [CanOrderSkillAbility](#c_craftingorderscanorderskillability) | ✓ | ✓ | · | · | · |
+| [CancelOrder](#c_craftingorderscancelorder) | ✓ | ✓ | · | · | · |
+| [ClaimOrder](#c_craftingordersclaimorder) | ✓ | ✓ | · | · | · |
+| [CloseCrafterCraftingOrders](#c_craftingordersclosecraftercraftingorders) | ✓ | ✓ | · | · | · |
+| [CloseCustomerCraftingOrders](#c_craftingordersclosecustomercraftingorders) | ✓ | ✓ | · | · | · |
+| [FulfillOrder](#c_craftingordersfulfillorder) | ✓ | ✓ | · | · | · |
+| [GetClaimedOrder](#c_craftingordersgetclaimedorder) | ✓ | ✓ | · | · | · |
+| [GetCrafterBuckets](#c_craftingordersgetcrafterbuckets) | ✓ | ✓ | · | · | · |
+| [GetCrafterOrders](#c_craftingordersgetcrafterorders) | ✓ | ✓ | · | · | · |
+| [GetCraftingOrderTime](#c_craftingordersgetcraftingordertime) | ✓ | ✓ | · | · | · |
+| [GetCustomerCategories](#c_craftingordersgetcustomercategories) | ✓ | ✓ | · | · | · |
+| [GetCustomerOptions](#c_craftingordersgetcustomeroptions) | ✓ | ✓ | · | · | · |
+| [GetCustomerOrders](#c_craftingordersgetcustomerorders) | ✓ | ✓ | · | · | · |
+| [GetDefaultOrdersSkillLine](#c_craftingordersgetdefaultordersskillline) | ✓ | ✓ | · | · | · |
+| [GetMyOrders](#c_craftingordersgetmyorders) | ✓ | ✓ | · | · | · |
+| [GetNumFavoriteCustomerOptions](#c_craftingordersgetnumfavoritecustomeroptions) | ✓ | ✓ | · | · | · |
+| [GetOrderClaimInfo](#c_craftingordersgetorderclaiminfo) | ✓ | ✓ | · | · | · |
+| [GetPersonalOrdersInfo](#c_craftingordersgetpersonalordersinfo) | ✓ | ✓ | · | · | · |
+| [HasFavoriteCustomerOptions](#c_craftingordershasfavoritecustomeroptions) | ✓ | ✓ | · | · | · |
+| [IsCustomerOptionFavorited](#c_craftingordersiscustomeroptionfavorited) | ✓ | ✓ | · | · | · |
+| [ListMyOrders](#c_craftingorderslistmyorders) | ✓ | ✓ | · | · | · |
+| [OpenCrafterCraftingOrders](#c_craftingordersopencraftercraftingorders) | ✓ | ✓ | · | · | · |
+| [OpenCustomerCraftingOrders](#c_craftingordersopencustomercraftingorders) | ✓ | ✓ | · | · | · |
+| [OrderCanBeRecrafted](#c_craftingordersordercanberecrafted) | ✓ | ✓ | · | · | · |
+| [ParseCustomerOptions](#c_craftingordersparsecustomeroptions) | ✓ | ✓ | · | · | · |
+| [PlaceNewOrder](#c_craftingordersplaceneworder) | ✓ | ✓ | · | · | · |
+| [RejectOrder](#c_craftingordersrejectorder) | ✓ | ✓ | · | · | · |
+| [ReleaseOrder](#c_craftingordersreleaseorder) | ✓ | ✓ | · | · | · |
+| [RequestCrafterOrders](#c_craftingordersrequestcrafterorders) | ✓ | ✓ | · | · | · |
+| [RequestCustomerOrders](#c_craftingordersrequestcustomerorders) | ✓ | ✓ | · | · | · |
+| [SetCustomerOptionFavorited](#c_craftingorderssetcustomeroptionfavorited) | ✓ | ✓ | · | · | · |
+| [ShouldShowCraftingOrderTab](#c_craftingordersshouldshowcraftingordertab) | ✓ | ✓ | · | · | · |
+| [SkillLineHasOrders](#c_craftingordersskilllinehasorders) | ✓ | ✓ | · | · | · |
+| [UpdateIgnoreList](#c_craftingordersupdateignorelist) | ✓ | ✓ | · | · | · |
 
 ### C_CraftingOrders.AreOrderNotesDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areNotesDisabled = C_CraftingOrders.AreOrderNotesDisabled()
@@ -62,7 +62,7 @@ areNotesDisabled = C_CraftingOrders.AreOrderNotesDisabled()
 
 ### C_CraftingOrders.CalculateCraftingOrderPostingFee
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 deposit = C_CraftingOrders.CalculateCraftingOrderPostingFee(skillLineAbilityID, orderType, orderDuration)
@@ -82,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.CanOrderSkillAbility
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canOrder = C_CraftingOrders.CanOrderSkillAbility(skillLineAbilityID)
@@ -100,7 +100,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.CancelOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.CancelOrder(orderID)
@@ -114,7 +114,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.ClaimOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.ClaimOrder(orderID, profession)
@@ -129,7 +129,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.CloseCrafterCraftingOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.CloseCrafterCraftingOrders()
@@ -137,7 +137,7 @@ C_CraftingOrders.CloseCrafterCraftingOrders()
 
 ### C_CraftingOrders.CloseCustomerCraftingOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.CloseCustomerCraftingOrders()
@@ -145,7 +145,7 @@ C_CraftingOrders.CloseCustomerCraftingOrders()
 
 ### C_CraftingOrders.FulfillOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.FulfillOrder(orderID, crafterNote, profession)
@@ -161,7 +161,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.GetClaimedOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 order = C_CraftingOrders.GetClaimedOrder()
@@ -173,7 +173,7 @@ order = C_CraftingOrders.GetClaimedOrder()
 
 ### C_CraftingOrders.GetCrafterBuckets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 buckets = C_CraftingOrders.GetCrafterBuckets()
@@ -185,7 +185,7 @@ buckets = C_CraftingOrders.GetCrafterBuckets()
 
 ### C_CraftingOrders.GetCrafterOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 orders = C_CraftingOrders.GetCrafterOrders()
@@ -197,7 +197,7 @@ orders = C_CraftingOrders.GetCrafterOrders()
 
 ### C_CraftingOrders.GetCraftingOrderTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = C_CraftingOrders.GetCraftingOrderTime()
@@ -209,7 +209,7 @@ time = C_CraftingOrders.GetCraftingOrderTime()
 
 ### C_CraftingOrders.GetCustomerCategories
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 categories = C_CraftingOrders.GetCustomerCategories()
@@ -221,7 +221,7 @@ categories = C_CraftingOrders.GetCustomerCategories()
 
 ### C_CraftingOrders.GetCustomerOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 results = C_CraftingOrders.GetCustomerOptions(params)
@@ -239,7 +239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.GetCustomerOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 customerOrders = C_CraftingOrders.GetCustomerOrders()
@@ -251,7 +251,7 @@ customerOrders = C_CraftingOrders.GetCustomerOrders()
 
 ### C_CraftingOrders.GetDefaultOrdersSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineID = C_CraftingOrders.GetDefaultOrdersSkillLine()
@@ -263,7 +263,7 @@ skillLineID = C_CraftingOrders.GetDefaultOrdersSkillLine()
 
 ### C_CraftingOrders.GetMyOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 myOrders = C_CraftingOrders.GetMyOrders()
@@ -275,7 +275,7 @@ myOrders = C_CraftingOrders.GetMyOrders()
 
 ### C_CraftingOrders.GetNumFavoriteCustomerOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numFavorites = C_CraftingOrders.GetNumFavoriteCustomerOptions()
@@ -287,7 +287,7 @@ numFavorites = C_CraftingOrders.GetNumFavoriteCustomerOptions()
 
 ### C_CraftingOrders.GetOrderClaimInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 claimInfo = C_CraftingOrders.GetOrderClaimInfo(profession)
@@ -305,7 +305,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.GetPersonalOrdersInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 infos = C_CraftingOrders.GetPersonalOrdersInfo()
@@ -317,7 +317,7 @@ infos = C_CraftingOrders.GetPersonalOrdersInfo()
 
 ### C_CraftingOrders.HasFavoriteCustomerOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasFavorites = C_CraftingOrders.HasFavoriteCustomerOptions()
@@ -329,7 +329,7 @@ hasFavorites = C_CraftingOrders.HasFavoriteCustomerOptions()
 
 ### C_CraftingOrders.IsCustomerOptionFavorited
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 favorited = C_CraftingOrders.IsCustomerOptionFavorited(recipeID)
@@ -347,7 +347,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.ListMyOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.ListMyOrders(request)
@@ -361,7 +361,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.OpenCrafterCraftingOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.OpenCrafterCraftingOrders()
@@ -369,7 +369,7 @@ C_CraftingOrders.OpenCrafterCraftingOrders()
 
 ### C_CraftingOrders.OpenCustomerCraftingOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.OpenCustomerCraftingOrders()
@@ -377,7 +377,7 @@ C_CraftingOrders.OpenCustomerCraftingOrders()
 
 ### C_CraftingOrders.OrderCanBeRecrafted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recraftable = C_CraftingOrders.OrderCanBeRecrafted(orderID)
@@ -395,7 +395,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.ParseCustomerOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.ParseCustomerOptions()
@@ -403,7 +403,7 @@ C_CraftingOrders.ParseCustomerOptions()
 
 ### C_CraftingOrders.PlaceNewOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.PlaceNewOrder(orderInfo)
@@ -417,7 +417,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.RejectOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.RejectOrder(orderID, crafterNote, profession)
@@ -433,7 +433,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.ReleaseOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.ReleaseOrder(orderID, profession)
@@ -448,7 +448,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.RequestCrafterOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.RequestCrafterOrders(request)
@@ -462,7 +462,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.RequestCustomerOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.RequestCustomerOrders(request)
@@ -476,7 +476,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.SetCustomerOptionFavorited
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.SetCustomerOptionFavorited(recipeID, favorited)
@@ -491,7 +491,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.ShouldShowCraftingOrderTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showTab = C_CraftingOrders.ShouldShowCraftingOrderTab()
@@ -503,7 +503,7 @@ showTab = C_CraftingOrders.ShouldShowCraftingOrderTab()
 
 ### C_CraftingOrders.SkillLineHasOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasOrders = C_CraftingOrders.SkillLineHasOrders(skillLineID)
@@ -521,7 +521,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CraftingOrders.UpdateIgnoreList
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CraftingOrders.UpdateIgnoreList()
@@ -529,36 +529,36 @@ C_CraftingOrders.UpdateIgnoreList()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CRAFTINGORDERS_CAN_REQUEST](#craftingorders_can_request) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CLAIMED_ORDER_ADDED](#craftingorders_claimed_order_added) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CLAIMED_ORDER_REMOVED](#craftingorders_claimed_order_removed) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CLAIMED_ORDER_UPDATED](#craftingorders_claimed_order_updated) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CLAIM_ORDER_RESPONSE](#craftingorders_claim_order_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CRAFT_ORDER_RESPONSE](#craftingorders_craft_order_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED](#craftingorders_customer_favorites_changed) | ✓ | · | · | · |
-| [CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED](#craftingorders_customer_options_parsed) | ✓ | · | · | · |
-| [CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG](#craftingorders_display_crafter_fulfilled_msg) | ✓ | · | · | · |
-| [CRAFTINGORDERS_FULFILL_ORDER_RESPONSE](#craftingorders_fulfill_order_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_HIDE_CRAFTER](#craftingorders_hide_crafter) | ✓ | · | · | · |
-| [CRAFTINGORDERS_HIDE_CUSTOMER](#craftingorders_hide_customer) | ✓ | · | · | · |
-| [CRAFTINGORDERS_ORDER_CANCEL_RESPONSE](#craftingorders_order_cancel_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE](#craftingorders_order_placement_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_REJECT_ORDER_RESPONSE](#craftingorders_reject_order_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_RELEASE_ORDER_RESPONSE](#craftingorders_release_order_response) | ✓ | · | · | · |
-| [CRAFTINGORDERS_SHOW_CRAFTER](#craftingorders_show_crafter) | ✓ | · | · | · |
-| [CRAFTINGORDERS_SHOW_CUSTOMER](#craftingorders_show_customer) | ✓ | · | · | · |
-| [CRAFTINGORDERS_UNEXPECTED_ERROR](#craftingorders_unexpected_error) | ✓ | · | · | · |
-| [CRAFTINGORDERS_UPDATE_CUSTOMER_NAME](#craftingorders_update_customer_name) | ✓ | · | · | · |
-| [CRAFTINGORDERS_UPDATE_ORDER_COUNT](#craftingorders_update_order_count) | ✓ | · | · | · |
-| [CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS](#craftingorders_update_personal_order_counts) | ✓ | · | · | · |
-| [CRAFTINGORDERS_UPDATE_REWARDS](#craftingorders_update_rewards) | ✓ | · | · | · |
-| [CRAFTING_HOUSE_DISABLED](#crafting_house_disabled) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CRAFTINGORDERS_CAN_REQUEST](#craftingorders_can_request) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CLAIMED_ORDER_ADDED](#craftingorders_claimed_order_added) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CLAIMED_ORDER_REMOVED](#craftingorders_claimed_order_removed) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CLAIMED_ORDER_UPDATED](#craftingorders_claimed_order_updated) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CLAIM_ORDER_RESPONSE](#craftingorders_claim_order_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CRAFT_ORDER_RESPONSE](#craftingorders_craft_order_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED](#craftingorders_customer_favorites_changed) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED](#craftingorders_customer_options_parsed) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG](#craftingorders_display_crafter_fulfilled_msg) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_FULFILL_ORDER_RESPONSE](#craftingorders_fulfill_order_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_HIDE_CRAFTER](#craftingorders_hide_crafter) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_HIDE_CUSTOMER](#craftingorders_hide_customer) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_ORDER_CANCEL_RESPONSE](#craftingorders_order_cancel_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE](#craftingorders_order_placement_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_REJECT_ORDER_RESPONSE](#craftingorders_reject_order_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_RELEASE_ORDER_RESPONSE](#craftingorders_release_order_response) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_SHOW_CRAFTER](#craftingorders_show_crafter) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_SHOW_CUSTOMER](#craftingorders_show_customer) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_UNEXPECTED_ERROR](#craftingorders_unexpected_error) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_UPDATE_CUSTOMER_NAME](#craftingorders_update_customer_name) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_UPDATE_ORDER_COUNT](#craftingorders_update_order_count) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS](#craftingorders_update_personal_order_counts) | ✓ | ✓ | · | · | · |
+| [CRAFTINGORDERS_UPDATE_REWARDS](#craftingorders_update_rewards) | ✓ | ✓ | · | · | · |
+| [CRAFTING_HOUSE_DISABLED](#crafting_house_disabled) | ✓ | ✓ | · | · | · |
 
 ### CRAFTINGORDERS_CAN_REQUEST
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -566,7 +566,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CLAIMED_ORDER_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -574,7 +574,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CLAIMED_ORDER_REMOVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -582,7 +582,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CLAIMED_ORDER_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -592,7 +592,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CLAIM_ORDER_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -603,7 +603,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CRAFT_ORDER_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -614,7 +614,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CUSTOMER_FAVORITES_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -622,7 +622,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_CUSTOMER_OPTIONS_PARSED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -630,7 +630,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_DISPLAY_CRAFTER_FULFILLED_MSG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -644,7 +644,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_FULFILL_ORDER_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -655,7 +655,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_HIDE_CRAFTER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -663,7 +663,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_HIDE_CUSTOMER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -671,7 +671,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_ORDER_CANCEL_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -681,7 +681,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_ORDER_PLACEMENT_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -691,7 +691,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_REJECT_ORDER_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -702,7 +702,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_RELEASE_ORDER_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -713,7 +713,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_SHOW_CRAFTER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -721,7 +721,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_SHOW_CUSTOMER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -729,7 +729,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_UNEXPECTED_ERROR
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -737,7 +737,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_UPDATE_CUSTOMER_NAME
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -748,7 +748,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_UPDATE_ORDER_COUNT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -759,7 +759,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_UPDATE_PERSONAL_ORDER_COUNTS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -767,7 +767,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTINGORDERS_UPDATE_REWARDS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -778,7 +778,7 @@ Flags: `SynchronousEvent`
 
 ### CRAFTING_HOUSE_DISABLED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -788,7 +788,7 @@ Flags: `SynchronousEvent`
 
 ### CraftingOrderRequestInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -805,7 +805,7 @@ Flags: `SynchronousEvent`
 
 ### CraftingOrderRequestMyOrdersInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

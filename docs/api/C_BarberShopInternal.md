@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** BarberShop
 - **Source file(s):** `BarberShopInternalDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SetQAMode](#c_barbershopinternalsetqamode) | ◦ | ◦ | ◦ | ◦ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SetQAMode](#c_barbershopinternalsetqamode) | ◦ | ◦ | ◦ | ◦ | ◦ |
 
 ### C_BarberShopInternal.SetQAMode
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 C_BarberShopInternal.SetQAMode(qaModeEnabled)

@@ -2,84 +2,88 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `DamageColor_OpenColorPicker` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1556` (Retail) |
-| `DeathKnniggetThrobFunction` | · | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Classic/PlayerFrame.lua:632` (Era) |
-| `DeathRecap_LoadUI` | ✓ | ✓ | ✓ | ✓ | `Blizzard_DeathRecap/Blizzard_DeathRecap_Bootstrap.lua:2` (Retail) |
-| `DebugTools_LoadUI` | ✓ | · | · | · | `Blizzard_DebugTools/Blizzard_DebugTools_Bootstrap.lua:2` (Retail) |
-| `DebugTutorials` | ✓ | · | · | · | `Blizzard_BoostTutorial/Blizzard_TutorialLogic.lua:3123` (Retail) |
-| `DefaultCompactMiniFrameSetup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Shared/CompactUnitFrame.lua:2008` (Retail) |
-| `DefaultCompactUnitFrameSetup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Shared/CompactUnitFrame.lua:1875` (Retail) |
-| `DefaultWidgetLayout` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIWidgets/Blizzard_UIWidgetManager.lua:99` (Retail) |
-| `DefineGameSettingsMacOpenInputMonitoringDialog` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Shared/Mac.lua:43` (Retail) |
-| `DefineGameSettingsMacOpenUniversalAccessDialog` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Shared/Mac.lua:19` (Retail) |
-| `DeltaLerp` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:61` (Retail) |
-| `DestinyFrame_OnEvent` | ✓ | · | · | ✓ | `Blizzard_FrameXML/DestinyFrame.lua:1` (Retail) |
-| `DestinyFrame_UpdateRecruitInfo` | ✓ | · | · | ✓ | `Blizzard_FrameXML/DestinyFrame.lua:23` (Retail) |
-| `DeveloperConsole_GetLastCommand` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Console/Blizzard_Console.lua:560` (Retail) |
-| `DeveloperConsole_RepeatLastCommand` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Console/Blizzard_Console.lua:574` (Retail) |
-| `DevTools_AddMessageHandler` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:80` (Retail) |
-| `DevTools_CreateDumpContext` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:424` (Retail) |
-| `DevTools_Dump` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:440` (Retail) |
-| `DevTools_DumpCommand` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:444` (Retail) |
-| `DevTools_RunDump` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:401` (Retail) |
-| `DifficultyUtil.DoesCurrentRaidDifficultyMatch` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:26` (Retail) |
-| `DifficultyUtil.GetCreatureDifficultyColor` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:28` (Retail) |
-| `DifficultyUtil.GetDifficultyColor` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:1` (Retail) |
-| `DifficultyUtil.GetDifficultyName` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:1` (Retail) |
-| `DifficultyUtil.GetMaxPlayers` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:98` (Retail) |
-| `DifficultyUtil.GetNextPrimaryRaidDifficultyID` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:8` (Retail) |
-| `DifficultyUtil.GetQuestDifficultyColor` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:16` (Retail) |
-| `DifficultyUtil.GetRelativeDifficultyColor` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:32` (Retail) |
-| `DifficultyUtil.GetScalingQuestDifficultyColor` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:47` (Retail) |
-| `DifficultyUtil.GetWorldTierDifficultyName` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:106` (Retail) |
-| `DifficultyUtil.InStoryRaid` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:17` (Retail) |
-| `DifficultyUtil.IsDungeonDifficultyEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:78` (Retail) |
-| `DifficultyUtil.IsPrimaryRaid` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:4` (Retail) |
-| `DifficultyUtil.IsRaidDifficultyEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:54` (Retail) |
-| `DigsiteCompleteToastFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:651` (Retail) |
-| `Disable_BagButtons` | · | ✓ | ✓ | ✓ | `Blizzard_MainMenuBarBagButtons/Classic/MainMenuBarBagButtons.lua:153` (Era) |
-| `DisplayDungeonScoreLink` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ItemRef.lua:228` (Retail) |
-| `DisplayInterfaceActionBlockedMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua:2` (Retail) |
-| `DisplayPvpRatingLink` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ItemRef.lua:165` (Retail) |
-| `DisplayUnitPopupTooltip` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitPopupShared/UnitPopupSharedButtonMixins.lua:2` (Retail) |
-| `DisplayUniversalAccessDialogIfRequiredForVoiceChatKeybind` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Settings_Shared/Blizzard_Keybindings.lua:205` (Retail) |
-| `DoesActivePlayerHaveMentorStatus` | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua:172` (Retail) |
-| `DoesAncestryInclude` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:192` (Retail) |
-| `DoesAncestryIncludeAny` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:205` (Retail) |
-| `DoesFollowerMatchCurrentGarrisonType` | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonBaseUtils.lua:431` (Retail) |
-| `DoesInstanceTypeMatchBattlefieldMapSettings` | · | ✓ | ✓ | ✓ | `Blizzard_WorldMap/Cata/Blizzard_WorldMap.lua:656` (Era) |
-| `DragonridingUtil.CanSpendDragonridingGlyphs` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/DragonridingUtil.lua:14` (Retail) |
-| `DragonridingUtil.IsDragonridingTreeOpen` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/DragonridingUtil.lua:6` (Retail) |
-| `DragonridingUtil.IsDragonridingUnlocked` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/DragonridingUtil.lua:2` (Retail) |
-| `DrawLine` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/MixinUtil.lua:8` (Retail) |
-| `DrawOneHopLines` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:223` (Retail) |
-| `DressUpBattlePet` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:195` (Retail) |
-| `DressUpBattlePetLink` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:169` (Retail) |
-| `DressUpCollectionAppearance` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:107` (Retail) |
-| `DressUpFrame_OnDressModel` | · | ✓ | ✓ | ✓ | `Blizzard_CharacterFrame/Classic/DressUpFrames.lua:160` (Era) |
-| `DressUpFrame_Show` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:334` (Retail) |
-| `DressUpItemLink` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:6` (Retail) |
-| `DressUpItemLocation` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:22` (Retail) |
-| `DressUpItemTransmogInfo` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:374` (Retail) |
-| `DressUpItemTransmogInfoList` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:387` (Retail) |
-| `DressUpLink` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:1` (Retail) |
-| `DressUpMount` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:247` (Retail) |
-| `DressUpMountLink` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:222` (Retail) |
-| `DressUpSources` | · | ✓ | ✓ | ✓ | `Blizzard_CharacterFrame/Classic/DressUpFrames.lua:182` (Era) |
-| `DressUpTexturePath` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:292` (Retail) |
-| `DressUpTransmogLink` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:33` (Retail) |
-| `DressUpTransmogSet` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:162` (Retail) |
-| `DressUpVisual` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:85` (Retail) |
-| `DressUpVisualLink` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:88` (Retail) |
-| `DungeonCompletionAlertFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:53` (Retail) |
-| `DungeonCompletionAlertFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:158` (Retail) |
-| `DungeonCompletionAlertFrameReward_OnEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:211` (Retail) |
-| `DungeonCompletionAlertFrameReward_OnLeave` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:236` (Retail) |
-| `DungeonCompletionAlertFrameReward_SetReward` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:153` (Retail) |
-| `DungeonCompletionAlertFrameReward_SetRewardItem` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:148` (Retail) |
-| `DungeonCompletionAlertFrameReward_SetRewardMoney` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:134` (Retail) |
-| `DungeonCompletionAlertFrameReward_SetRewardXP` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:141` (Retail) |
-| `DungeonScoreLinkAddDungeonsToTable` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ItemRef.lua:154` (Retail) |
-| `DynamicResizeButton_Resize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/Button/UIPanelButtonTemplates.lua:1` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `DamageColor_OpenColorPicker` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1570` (Forever) |
+| `DeathKnniggetThrobFunction` | · | · | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Classic/PlayerFrame.lua:632` (Era) |
+| `DeathRecap_LoadUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_DeathRecap/Mainline/Blizzard_DeathRecap_Bootstrap.lua:2` (Forever) |
+| `DebugTools_LoadUI` | ✓ | ✓ | · | · | · | `Blizzard_DebugTools/Blizzard_DebugTools_Bootstrap.lua:2` (Forever) |
+| `DebugTutorials` | ✓ | ✓ | · | · | · | `Blizzard_BoostTutorial/Blizzard_TutorialLogic.lua:3123` (Forever) |
+| `DefaultCompactMiniFrameSetup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Shared/CompactUnitFrame.lua:1996` (Forever) |
+| `DefaultCompactUnitFrameSetup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Shared/CompactUnitFrame.lua:1863` (Forever) |
+| `DefaultWidgetLayout` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIWidgets/Blizzard_UIWidgetManager.lua:99` (Forever) |
+| `DefineGameSettingsMacOpenInputMonitoringDialog` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Shared/Mac.lua:43` (Forever) |
+| `DefineGameSettingsMacOpenUniversalAccessDialog` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Shared/Mac.lua:19` (Forever) |
+| `DeltaLerp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:61` (Forever) |
+| `DestinyFrame_OnEvent` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/DestinyFrame.lua:1` (Forever) |
+| `DestinyFrame_UpdateRecruitInfo` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/DestinyFrame.lua:23` (Forever) |
+| `DeveloperConsole_GetLastCommand` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Console/Blizzard_Console.lua:560` (Forever) |
+| `DeveloperConsole_RepeatLastCommand` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Console/Blizzard_Console.lua:574` (Forever) |
+| `DevTools_AddMessageHandler` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:80` (Forever) |
+| `DevTools_CreateDumpContext` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:424` (Forever) |
+| `DevTools_Dump` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:440` (Forever) |
+| `DevTools_DumpCommand` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:444` (Forever) |
+| `DevTools_RunDump` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Dump.lua:401` (Forever) |
+| `DifficultyUtil.DoesCurrentRaidDifficultyMatch` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:26` (Forever) |
+| `DifficultyUtil.GetCreatureDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:28` (Forever) |
+| `DifficultyUtil.GetDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:1` (Forever) |
+| `DifficultyUtil.GetDifficultyName` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:1` (Forever) |
+| `DifficultyUtil.GetMaxPlayers` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:102` (Forever) |
+| `DifficultyUtil.GetNextPrimaryRaidDifficultyID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:8` (Forever) |
+| `DifficultyUtil.GetQuestDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:16` (Forever) |
+| `DifficultyUtil.GetRelativeDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:32` (Forever) |
+| `DifficultyUtil.GetScalingQuestDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:47` (Forever) |
+| `DifficultyUtil.GetWorldTierDifficultyName` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:110` (Forever) |
+| `DifficultyUtil.HasAnyUserSelectableDifficulties` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/DifficultyUtilOverrides.lua:1` (Forever) |
+| `DifficultyUtil.InStoryRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:17` (Forever) |
+| `DifficultyUtil.IsDungeonDifficultyEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:78` (Forever) |
+| `DifficultyUtil.IsPrimaryRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:4` (Forever) |
+| `DifficultyUtil.IsRaidDifficultyEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:54` (Forever) |
+| `DigsiteCompleteToastFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:651` (Forever) |
+| `Disable_BagButtons` | · | · | ✓ | ✓ | ✓ | `Blizzard_MainMenuBarBagButtons/Classic/MainMenuBarBagButtons.lua:153` (Era) |
+| `DisplayDungeonScoreLink` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ItemRef.lua:230` (Forever) |
+| `DisplayInterfaceActionBlockedMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua:2` (Forever) |
+| `DisplayPvpRatingLink` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ItemRef.lua:167` (Forever) |
+| `DisplayUnitPopupTooltip` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitPopupShared/UnitPopupSharedButtonMixins.lua:2` (Forever) |
+| `DisplayUniversalAccessDialogIfRequiredForVoiceChatKeybind` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Settings_Shared/Blizzard_Keybindings.lua:205` (Forever) |
+| `DoesActivePlayerHaveMentorStatus` | ✓ | ✓ | · | · | · | `Blizzard_ChatFrameBase/Mainline/ChatFrameUtilOverrides.lua:172` (Forever) |
+| `DoesAncestryInclude` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:192` (Forever) |
+| `DoesAncestryIncludeAny` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:205` (Forever) |
+| `DoesFollowerMatchCurrentGarrisonType` | ✓ | ✓ | · | · | · | `Blizzard_GarrisonBase/GarrisonBaseUtils.lua:431` (Forever) |
+| `DoesInstanceTypeMatchBattlefieldMapSettings` | · | · | ✓ | ✓ | ✓ | `Blizzard_WorldMap/Cata/Blizzard_WorldMap.lua:656` (Era) |
+| `DragonridingUtil.CanSpendDragonridingGlyphs` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/DragonridingUtil.lua:14` (Forever) |
+| `DragonridingUtil.IsDragonridingTreeOpen` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/DragonridingUtil.lua:6` (Forever) |
+| `DragonridingUtil.IsDragonridingUnlocked` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/DragonridingUtil.lua:2` (Forever) |
+| `DrawLine` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/MixinUtil.lua:8` (Forever) |
+| `DrawOneHopLines` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:223` (Forever) |
+| `DressUpBattlePet` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:198` (Forever) |
+| `DressUpBattlePetLink` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:172` (Forever) |
+| `DressUpCollectionAppearance` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:110` (Forever) |
+| `DressUpFrame_OnDressModel` | · | · | ✓ | ✓ | ✓ | `Blizzard_CharacterFrame/Classic/DressUpFrames.lua:160` (Era) |
+| `DressUpFrame_Show` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:346` (Forever) |
+| `DressUpFrames_UsesClassBackgrounds` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Camelot/DressUpFramesOverrides.lua:1` (Forever) |
+| `DressUpItemLink` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:9` (Forever) |
+| `DressUpItemLocation` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:25` (Forever) |
+| `DressUpItemTransmogInfo` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:386` (Forever) |
+| `DressUpItemTransmogInfoList` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:399` (Forever) |
+| `DressUpLink` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:5` (Forever) |
+| `DressUpMount` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:250` (Forever) |
+| `DressUpMountLink` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:225` (Forever) |
+| `DressUpSources` | · | · | ✓ | ✓ | ✓ | `Blizzard_CharacterFrame/Classic/DressUpFrames.lua:182` (Era) |
+| `DressUpTexturePath` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:295` (Forever) |
+| `DressUpTransmogLink` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:36` (Forever) |
+| `DressUpTransmogSet` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:165` (Forever) |
+| `DressUpVisual` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:88` (Forever) |
+| `DressUpVisualLink` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:91` (Forever) |
+| `DumpGamepadBindingsToClipboard` | ✓ | · | · | · | · | `Blizzard_GamepadSharedUtility/InputBindingStack/InputBindingManager.lua:273` (Forever) |
+| `DumpGamepadBindingsToWindow` | ✓ | · | · | · | · | `Blizzard_GamepadSharedUtility/InputBindingStack/InputBindingManager.lua:278` (Forever) |
+| `DungeonCompletionAlertFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:63` (Forever) |
+| `DungeonCompletionAlertFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:168` (Forever) |
+| `DungeonCompletionAlertFrameReward_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:221` (Forever) |
+| `DungeonCompletionAlertFrameReward_OnLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:246` (Forever) |
+| `DungeonCompletionAlertFrameReward_SetReward` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:163` (Forever) |
+| `DungeonCompletionAlertFrameReward_SetRewardItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:158` (Forever) |
+| `DungeonCompletionAlertFrameReward_SetRewardMoney` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:144` (Forever) |
+| `DungeonCompletionAlertFrameReward_SetRewardXP` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:151` (Forever) |
+| `DungeonScoreLinkAddDungeonsToTable` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ItemRef.lua:156` (Forever) |
+| `DynamicResizeButton_Resize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/Button/UIPanelButtonTemplates.lua:1` (Forever) |

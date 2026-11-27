@@ -1,23 +1,23 @@
 # C_Roleset
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Roleset` (functions are called as `C_Roleset.Name(...)`)
 - **Blizzard system name(s):** RolesetSystem
 - **Source file(s):** `RolesetSystemDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ApplyRolesetFilters](#c_rolesetapplyrolesetfilters) | ✓ | · | · | · |
-| [GetActiveAllowedRolesets](#c_rolesetgetactiveallowedrolesets) | ✓ | · | · | · |
-| [GetActiveBlockedRolesets](#c_rolesetgetactiveblockedrolesets) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ApplyRolesetFilters](#c_rolesetapplyrolesetfilters) | ✓ | ✓ | · | · | · |
+| [GetActiveAllowedRolesets](#c_rolesetgetactiveallowedrolesets) | ✓ | ✓ | · | · | · |
+| [GetActiveBlockedRolesets](#c_rolesetgetactiveblockedrolesets) | ✓ | ✓ | · | · | · |
 
 ### C_Roleset.ApplyRolesetFilters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Roleset.ApplyRolesetFilters(blockedRolesets, allowedRolesets)
@@ -34,7 +34,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Roleset.GetActiveAllowedRolesets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allowedRolesets = C_Roleset.GetActiveAllowedRolesets()
@@ -48,7 +48,7 @@ allowedRolesets = C_Roleset.GetActiveAllowedRolesets()
 
 ### C_Roleset.GetActiveBlockedRolesets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 blockedRolesets = C_Roleset.GetActiveBlockedRolesets()

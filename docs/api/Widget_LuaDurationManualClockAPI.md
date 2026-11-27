@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** LuaDurationManualClockAPI
 - **Source file(s):** `LuaDurationManualClockAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AdvanceTime](#objadvancetime) | ✓ | ✓ | ✓ | ✓ |
-| [ResetTime](#objresettime) | ✓ | ✓ | ✓ | ✓ |
-| [RewindTime](#objrewindtime) | ✓ | ✓ | ✓ | ✓ |
-| [SetTime](#objsettime) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AdvanceTime](#objadvancetime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetTime](#objresettime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RewindTime](#objrewindtime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTime](#objsettime) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AdvanceTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:AdvanceTime(delta)
@@ -48,7 +48,7 @@ obj:AdvanceTime(delta)
 
 ### ResetTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetTime()
@@ -58,9 +58,9 @@ obj:ResetTime()
 
 ### RewindTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:RewindTime(delta)
@@ -88,7 +88,7 @@ obj:RewindTime(delta)
 
 ### SetTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTime(time)

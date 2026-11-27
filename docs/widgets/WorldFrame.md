@@ -3,5 +3,5 @@
 - **Present in:** TBC
 - **Inherits:** [Frame](Frame.md)
 
-| Method | Retail | Era | TBC | MoP | Signature |
-|---|---|---|---|---|---|
+| Method | Forever | Retail | Era | TBC | MoP | Signature |
+|---|---|---|---|---|---|---|

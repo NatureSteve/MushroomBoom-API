@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** Locale
 - **Source file(s):** `LocaleDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAvailableLocaleInfo](#getavailablelocaleinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableLocales](#getavailablelocales) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentRegion](#getcurrentregion) | ✓ | ✓ | ✓ | ✓ |
-| [GetLocale](#getlocale) | ✓ | ✓ | ✓ | ✓ |
-| [GetOSLocale](#getoslocale) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAvailableLocaleInfo](#getavailablelocaleinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableLocales](#getavailablelocales) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentRegion](#getcurrentregion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLocale](#getlocale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOSLocale](#getoslocale) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetAvailableLocaleInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 localeInfos = GetAvailableLocaleInfo(ignoreLocaleRestrictions)
@@ -37,7 +37,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetAvailableLocales
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 localeName = GetAvailableLocales(ignoreLocaleRestrictions)
@@ -55,7 +55,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetCurrentRegion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 region = GetCurrentRegion()
@@ -67,7 +67,7 @@ region = GetCurrentRegion()
 
 ### GetLocale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 localeName = GetLocale()
@@ -79,7 +79,7 @@ localeName = GetLocale()
 
 ### GetOSLocale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 localeName = GetOSLocale()
@@ -93,7 +93,7 @@ localeName = GetOSLocale()
 
 ### LocaleInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** ReportSystemConstants
 - **Source file(s):** `ReportSystemConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.ReportEvidenceType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,9 +25,9 @@ Lua: `Enum.ReportEvidenceType`
 
 Lua: `Enum.ReportMajorCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -52,9 +52,9 @@ Lua: `Enum.ReportMajorCategory`
 
 Lua: `Enum.ReportMinorCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -109,7 +109,7 @@ Lua: `Enum.ReportMinorCategory`
 
 Lua: `Enum.ReportSubComplaintTypes`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -120,7 +120,7 @@ Lua: `Enum.ReportSubComplaintTypes`
 
 Lua: `Enum.ReportThrottleType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -132,9 +132,9 @@ Lua: `Enum.ReportThrottleType`
 
 Lua: `Enum.ReportType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -191,7 +191,7 @@ Lua: `Enum.ReportType`
 
 Lua: `Enum.ScreenshotSource`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -203,7 +203,7 @@ Lua: `Enum.ScreenshotSource`
 
 Lua: `Enum.SendReportResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

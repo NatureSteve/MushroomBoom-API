@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** MacOptions
 - **Source file(s):** `MacOptionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreOSShortcutsDisabled](#c_macoptionsareosshortcutsdisabled) | ◦ | ◦ | ◦ | ◦ |
-| [GetGameBundleName](#c_macoptionsgetgamebundlename) | ◦ | ◦ | ◦ | ◦ |
-| [HasNewStyleInputMonitoring](#c_macoptionshasnewstyleinputmonitoring) | ◦ | ◦ | ◦ | ◦ |
-| [IsInputMonitoringEnabled](#c_macoptionsisinputmonitoringenabled) | ◦ | ◦ | ◦ | ◦ |
-| [IsMicrophoneEnabled](#c_macoptionsismicrophoneenabled) | ◦ | ◦ | ◦ | ◦ |
-| [IsUniversalAccessEnabled](#c_macoptionsisuniversalaccessenabled) | ◦ | ◦ | ◦ | ◦ |
-| [OpenInputMonitoring](#c_macoptionsopeninputmonitoring) | ◦ | ◦ | ◦ | ◦ |
-| [OpenMicrophoneRequestDialogue](#c_macoptionsopenmicrophonerequestdialogue) | ◦ | ◦ | ◦ | ◦ |
-| [OpenUniversalAccess](#c_macoptionsopenuniversalaccess) | ◦ | ◦ | ◦ | ◦ |
-| [SetOSShortcutsDisabled](#c_macoptionssetosshortcutsdisabled) | ◦ | ◦ | ◦ | ◦ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreOSShortcutsDisabled](#c_macoptionsareosshortcutsdisabled) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [GetGameBundleName](#c_macoptionsgetgamebundlename) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [HasNewStyleInputMonitoring](#c_macoptionshasnewstyleinputmonitoring) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [IsInputMonitoringEnabled](#c_macoptionsisinputmonitoringenabled) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [IsMicrophoneEnabled](#c_macoptionsismicrophoneenabled) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [IsUniversalAccessEnabled](#c_macoptionsisuniversalaccessenabled) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [OpenInputMonitoring](#c_macoptionsopeninputmonitoring) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [OpenMicrophoneRequestDialogue](#c_macoptionsopenmicrophonerequestdialogue) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [OpenUniversalAccess](#c_macoptionsopenuniversalaccess) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [SetOSShortcutsDisabled](#c_macoptionssetosshortcutsdisabled) | ◦ | ◦ | ◦ | ◦ | ◦ |
 
 ### C_MacOptions.AreOSShortcutsDisabled
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 osShortcutsDisabledCVar, osShortcutsDisabled = C_MacOptions.AreOSShortcutsDisabled()
@@ -37,7 +37,7 @@ osShortcutsDisabledCVar, osShortcutsDisabled = C_MacOptions.AreOSShortcutsDisabl
 
 ### C_MacOptions.GetGameBundleName
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 result = C_MacOptions.GetGameBundleName()
@@ -49,7 +49,7 @@ result = C_MacOptions.GetGameBundleName()
 
 ### C_MacOptions.HasNewStyleInputMonitoring
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 result = C_MacOptions.HasNewStyleInputMonitoring()
@@ -61,7 +61,7 @@ result = C_MacOptions.HasNewStyleInputMonitoring()
 
 ### C_MacOptions.IsInputMonitoringEnabled
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 result = C_MacOptions.IsInputMonitoringEnabled()
@@ -73,7 +73,7 @@ result = C_MacOptions.IsInputMonitoringEnabled()
 
 ### C_MacOptions.IsMicrophoneEnabled
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 result = C_MacOptions.IsMicrophoneEnabled()
@@ -85,7 +85,7 @@ result = C_MacOptions.IsMicrophoneEnabled()
 
 ### C_MacOptions.IsUniversalAccessEnabled
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 result = C_MacOptions.IsUniversalAccessEnabled()
@@ -97,7 +97,7 @@ result = C_MacOptions.IsUniversalAccessEnabled()
 
 ### C_MacOptions.OpenInputMonitoring
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 C_MacOptions.OpenInputMonitoring()
@@ -105,7 +105,7 @@ C_MacOptions.OpenInputMonitoring()
 
 ### C_MacOptions.OpenMicrophoneRequestDialogue
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 C_MacOptions.OpenMicrophoneRequestDialogue()
@@ -113,7 +113,7 @@ C_MacOptions.OpenMicrophoneRequestDialogue()
 
 ### C_MacOptions.OpenUniversalAccess
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 C_MacOptions.OpenUniversalAccess()
@@ -121,7 +121,7 @@ C_MacOptions.OpenUniversalAccess()
 
 ### C_MacOptions.SetOSShortcutsDisabled
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 C_MacOptions.SetOSShortcutsDisabled(disable)

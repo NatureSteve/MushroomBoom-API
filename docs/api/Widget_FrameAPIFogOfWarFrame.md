@@ -5,28 +5,28 @@
 - **Blizzard system name(s):** FrameAPIFogOfWarFrame
 - **Source file(s):** `FrameAPIFogOfWarFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFogOfWarBackgroundAtlas](#objgetfogofwarbackgroundatlas) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogOfWarBackgroundTexture](#objgetfogofwarbackgroundtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogOfWarMaskAtlas](#objgetfogofwarmaskatlas) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogOfWarMaskTexture](#objgetfogofwarmasktexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaskScalar](#objgetmaskscalar) | ✓ | ✓ | ✓ | ✓ |
-| [GetUiMapID](#objgetuimapid) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogOfWarBackgroundAtlas](#objsetfogofwarbackgroundatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogOfWarBackgroundTexture](#objsetfogofwarbackgroundtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogOfWarMaskAtlas](#objsetfogofwarmaskatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogOfWarMaskTexture](#objsetfogofwarmasktexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaskScalar](#objsetmaskscalar) | ✓ | ✓ | ✓ | ✓ |
-| [SetUiMapID](#objsetuimapid) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFogOfWarBackgroundAtlas](#objgetfogofwarbackgroundatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogOfWarBackgroundTexture](#objgetfogofwarbackgroundtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogOfWarMaskAtlas](#objgetfogofwarmaskatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogOfWarMaskTexture](#objgetfogofwarmasktexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaskScalar](#objgetmaskscalar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUiMapID](#objgetuimapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogOfWarBackgroundAtlas](#objsetfogofwarbackgroundatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogOfWarBackgroundTexture](#objsetfogofwarbackgroundtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogOfWarMaskAtlas](#objsetfogofwarmaskatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogOfWarMaskTexture](#objsetfogofwarmasktexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaskScalar](#objsetmaskscalar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUiMapID](#objsetuimapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetFogOfWarBackgroundAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 atlas = obj:GetFogOfWarBackgroundAtlas()
@@ -38,7 +38,7 @@ atlas = obj:GetFogOfWarBackgroundAtlas()
 
 ### GetFogOfWarBackgroundTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 asset = obj:GetFogOfWarBackgroundTexture()
@@ -50,7 +50,7 @@ asset = obj:GetFogOfWarBackgroundTexture()
 
 ### GetFogOfWarMaskAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 atlas = obj:GetFogOfWarMaskAtlas()
@@ -62,7 +62,7 @@ atlas = obj:GetFogOfWarMaskAtlas()
 
 ### GetFogOfWarMaskTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 asset = obj:GetFogOfWarMaskTexture()
@@ -74,7 +74,7 @@ asset = obj:GetFogOfWarMaskTexture()
 
 ### GetMaskScalar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scalar = obj:GetMaskScalar()
@@ -86,7 +86,7 @@ scalar = obj:GetMaskScalar()
 
 ### GetUiMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID = obj:GetUiMapID()
@@ -98,7 +98,7 @@ uiMapID = obj:GetUiMapID()
 
 ### SetFogOfWarBackgroundAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogOfWarBackgroundAtlas(atlas)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogOfWarBackgroundTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogOfWarBackgroundTexture(asset, horizontalTile, verticalTile)
@@ -128,7 +128,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogOfWarMaskAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogOfWarMaskAtlas(atlas)
@@ -142,7 +142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogOfWarMaskTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogOfWarMaskTexture(asset)
@@ -156,7 +156,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaskScalar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaskScalar(scalar)
@@ -170,7 +170,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUiMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUiMapID(uiMapID)

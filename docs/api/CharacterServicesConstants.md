@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** CharacterServicesConstants
 - **Source file(s):** `CharacterServicesConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CharacterServiceInfoFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -24,7 +24,25 @@ Lua: `Enum.CharacterServiceInfoFlag`
 
 Lua: `Enum.NoRPEReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `HasRPE` | 0 |
+| `LowLevel` | 1 |
+| `Timerunner` | 2 |
+| `IneligibleMap` | 3 |
+| `RecentlyActive` | 4 |
+| `RecentlyBoosted` | 5 |
+| `UpgradeInProgress` | 6 |
+| `FactionOrRaceChange` | 7 |
+| `BNetToken` | 8 |
+| `PlayerLocked` | 9 |
+| `RPEDisabled` | 10 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

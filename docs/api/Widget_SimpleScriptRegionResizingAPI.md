@@ -5,29 +5,29 @@
 - **Blizzard system name(s):** SimpleScriptRegionResizingAPI
 - **Source file(s):** `SimpleScriptRegionResizingAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AdjustPointsOffset](#objadjustpointsoffset) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAllPoints](#objclearallpoints) | ✓ | ✓ | ✓ | ✓ |
-| [ClearPoint](#objclearpoint) | ✓ | ✓ | ✓ | ✓ |
-| [ClearPointsOffset](#objclearpointsoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumPoints](#objgetnumpoints) | ✓ | ✓ | ✓ | ✓ |
-| [GetPoint](#objgetpoint) | ✓ | ✓ | ✓ | ✓ |
-| [GetPointByName](#objgetpointbyname) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllPoints](#objsetallpoints) | ✓ | ✓ | ✓ | ✓ |
-| [SetHeight](#objsetheight) | ✓ | ✓ | ✓ | ✓ |
-| [SetPoint](#objsetpoint) | ✓ | ✓ | ✓ | ✓ |
-| [SetPointsOffset](#objsetpointsoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetSize](#objsetsize) | ✓ | ✓ | ✓ | ✓ |
-| [SetWidth](#objsetwidth) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AdjustPointsOffset](#objadjustpointsoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAllPoints](#objclearallpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearPoint](#objclearpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearPointsOffset](#objclearpointsoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumPoints](#objgetnumpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPoint](#objgetpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPointByName](#objgetpointbyname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllPoints](#objsetallpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHeight](#objsetheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPoint](#objsetpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPointsOffset](#objsetpointsoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSize](#objsetsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetWidth](#objsetwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AdjustPointsOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AdjustPointsOffset(x, y)
@@ -42,7 +42,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### ClearAllPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearAllPoints()
@@ -54,7 +54,7 @@ Flags: `IsProtectedFunction`
 
 ### ClearPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearPoint(point)
@@ -68,7 +68,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### ClearPointsOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearPointsOffset()
@@ -78,7 +78,7 @@ Flags: `IsProtectedFunction`
 
 ### GetNumPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numPoints = obj:GetNumPoints()
@@ -90,7 +90,7 @@ numPoints = obj:GetNumPoints()
 
 ### GetPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point, relativeTo, relativePoint, offsetX, offsetY = obj:GetPoint(anchorIndex, resolveCollapsed)
@@ -113,7 +113,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`, `ConstSecretAccessor`, `
 
 ### GetPointByName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point, relativeTo, relativePoint, offsetX, offsetY = obj:GetPointByName(point, resolveCollapsed)
@@ -136,7 +136,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`, `ConstSecretAccessor`, `
 
 ### SetAllPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAllPoints(relativeTo, doResize)
@@ -151,7 +151,7 @@ Flags: `IsProtectedFunction`, `CheckAllowInheritForbiddenLayoutAspects`, `Secret
 
 ### SetHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHeight(height)
@@ -165,7 +165,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPoint(point, relativeTo, relativePoint, offsetX, offsetY)
@@ -183,7 +183,7 @@ Flags: `IsProtectedFunction`, `CheckAllowInheritForbiddenLayoutAspects`, `Secret
 
 ### SetPointsOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPointsOffset(x, y)
@@ -198,7 +198,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSize(x, y)
@@ -213,7 +213,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetWidth(width)

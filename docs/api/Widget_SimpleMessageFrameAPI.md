@@ -5,49 +5,49 @@
 - **Blizzard system name(s):** SimpleMessageFrameAPI
 - **Source file(s):** `SimpleMessageFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddMessage](#objaddmessage) | ✓ | ✓ | ✓ | ✓ |
-| [Clear](#objclear) | ✓ | ✓ | ✓ | ✓ |
-| [GetFadeDuration](#objgetfadeduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetFadePower](#objgetfadepower) | ✓ | ✓ | ✓ | ✓ |
-| [GetFading](#objgetfading) | ✓ | ✓ | ✓ | ✓ |
-| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontStringByID](#objgetfontstringbyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [GetInsertMode](#objgetinsertmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetTimeVisible](#objgettimevisible) | ✓ | ✓ | ✓ | ✓ |
-| [HasMessageByID](#objhasmessagebyid) | ✓ | ✓ | ✓ | ✓ |
-| [ResetMessageFadeByID](#objresetmessagefadebyid) | ✓ | ✓ | ✓ | ✓ |
-| [SetFadeDuration](#objsetfadeduration) | ✓ | ✓ | ✓ | ✓ |
-| [SetFadePower](#objsetfadepower) | ✓ | ✓ | ✓ | ✓ |
-| [SetFading](#objsetfading) | ✓ | ✓ | ✓ | ✓ |
-| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ |
-| [SetInsertMode](#objsetinsertmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ |
-| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetTimeVisible](#objsettimevisible) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddMessage](#objaddmessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Clear](#objclear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFadeDuration](#objgetfadeduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFadePower](#objgetfadepower) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFading](#objgetfading) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFont](#objgetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontObject](#objgetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontStringByID](#objgetfontstringbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIndentedWordWrap](#objgetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInsertMode](#objgetinsertmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyH](#objgetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJustifyV](#objgetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowColor](#objgetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowOffset](#objgetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpacing](#objgetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextColor](#objgettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTimeVisible](#objgettimevisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasMessageByID](#objhasmessagebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetMessageFadeByID](#objresetmessagefadebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFadeDuration](#objsetfadeduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFadePower](#objsetfadepower) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFading](#objsetfading) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFont](#objsetfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontObject](#objsetfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIndentedWordWrap](#objsetindentedwordwrap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetInsertMode](#objsetinsertmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyH](#objsetjustifyh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJustifyV](#objsetjustifyv) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowColor](#objsetshadowcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowOffset](#objsetshadowoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpacing](#objsetspacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextColor](#objsettextcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTimeVisible](#objsettimevisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddMessage(text, colorR, colorG, colorB, a?, messageID?)
@@ -66,7 +66,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Clear
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Clear()
@@ -74,7 +74,7 @@ obj:Clear()
 
 ### GetFadeDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fadeDurationSeconds = obj:GetFadeDuration()
@@ -86,7 +86,7 @@ fadeDurationSeconds = obj:GetFadeDuration()
 
 ### GetFadePower
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fadePower = obj:GetFadePower()
@@ -98,7 +98,7 @@ fadePower = obj:GetFadePower()
 
 ### GetFading
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFading = obj:GetFading()
@@ -110,7 +110,7 @@ isFading = obj:GetFading()
 
 ### GetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontFile, height, flags = obj:GetFont()
@@ -124,7 +124,7 @@ fontFile, height, flags = obj:GetFont()
 
 ### GetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetFontObject()
@@ -136,7 +136,7 @@ font = obj:GetFontObject()
 
 ### GetFontStringByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontString = obj:GetFontStringByID(messageID)
@@ -154,7 +154,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 wordWrap = obj:GetIndentedWordWrap()
@@ -166,7 +166,7 @@ wordWrap = obj:GetIndentedWordWrap()
 
 ### GetInsertMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mode = obj:GetInsertMode()
@@ -178,7 +178,7 @@ mode = obj:GetInsertMode()
 
 ### GetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyH = obj:GetJustifyH()
@@ -190,7 +190,7 @@ justifyH = obj:GetJustifyH()
 
 ### GetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 justifyV = obj:GetJustifyV()
@@ -202,7 +202,7 @@ justifyV = obj:GetJustifyV()
 
 ### GetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetShadowColor()
@@ -217,7 +217,7 @@ colorR, colorG, colorB, colorA = obj:GetShadowColor()
 
 ### GetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetShadowOffset()
@@ -230,7 +230,7 @@ offsetX, offsetY = obj:GetShadowOffset()
 
 ### GetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spacing = obj:GetSpacing()
@@ -242,7 +242,7 @@ spacing = obj:GetSpacing()
 
 ### GetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetTextColor()
@@ -257,7 +257,7 @@ colorR, colorG, colorB, colorA = obj:GetTextColor()
 
 ### GetTimeVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 timeVisibleSeconds = obj:GetTimeVisible()
@@ -269,7 +269,7 @@ timeVisibleSeconds = obj:GetTimeVisible()
 
 ### HasMessageByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasMessage = obj:HasMessageByID(messageID)
@@ -287,7 +287,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ResetMessageFadeByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetMessageFadeByID(messageID)
@@ -301,7 +301,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFadeDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFadeDuration(fadeDurationSeconds)
@@ -315,7 +315,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFadePower
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFadePower(fadePower)
@@ -329,7 +329,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFading
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFading(fading)
@@ -343,7 +343,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFont(fontFile, height, flags)
@@ -359,7 +359,7 @@ Flags: `RequiresValidFontAsset`, `RequiresValidFontHeight`, `SecretArguments=All
 
 ### SetFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontObject(font)
@@ -373,7 +373,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIndentedWordWrap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIndentedWordWrap(wordWrap)
@@ -387,7 +387,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetInsertMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetInsertMode(mode)
@@ -401,7 +401,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyH(justifyH)
@@ -415,7 +415,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJustifyV
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJustifyV(justifyV)
@@ -429,7 +429,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowColor(colorR, colorG, colorB, a?)
@@ -446,7 +446,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowOffset(offsetX, offsetY)
@@ -461,7 +461,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpacing(spacing)
@@ -475,7 +475,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTextColor(colorR, colorG, colorB, a?)
@@ -492,7 +492,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTimeVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTimeVisible(timeVisibleSeconds)

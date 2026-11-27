@@ -1,44 +1,44 @@
 # C_PerksProgram
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_PerksProgram` (functions are called as `C_PerksProgram.Name(...)`)
 - **Blizzard system name(s):** PerksProgram
 - **Source file(s):** `PerksProgramDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearFrozenPerksVendorItem](#c_perksprogramclearfrozenperksvendoritem) | ✓ | · | · | · |
-| [CloseInteraction](#c_perksprogramcloseinteraction) | ✓ | · | · | · |
-| [GetAvailableCategoryIDs](#c_perksprogramgetavailablecategoryids) | ✓ | · | · | · |
-| [GetAvailableVendorItemIDs](#c_perksprogramgetavailablevendoritemids) | ✓ | · | · | · |
-| [GetCategoryInfo](#c_perksprogramgetcategoryinfo) | ✓ | · | · | · |
-| [GetCurrencyAmount](#c_perksprogramgetcurrencyamount) | ✓ | · | · | · |
-| [GetDraggedPerksVendorItem](#c_perksprogramgetdraggedperksvendoritem) | ✓ | · | · | · |
-| [GetFrozenPerksVendorItemInfo](#c_perksprogramgetfrozenperksvendoriteminfo) | ✓ | · | · | · |
-| [GetPendingChestRewards](#c_perksprogramgetpendingchestrewards) | ✓ | · | · | · |
-| [GetPerksProgramItemDisplayInfo](#c_perksprogramgetperksprogramitemdisplayinfo) | ✓ | · | · | · |
-| [GetTimeRemaining](#c_perksprogramgettimeremaining) | ✓ | · | · | · |
-| [GetVendorItemInfo](#c_perksprogramgetvendoriteminfo) | ✓ | · | · | · |
-| [GetVendorItemInfoRefundTimeLeft](#c_perksprogramgetvendoriteminforefundtimeleft) | ✓ | · | · | · |
-| [IsAttackAnimToggleEnabled](#c_perksprogramisattackanimtoggleenabled) | ✓ | · | · | · |
-| [IsFrozenPerksVendorItem](#c_perksprogramisfrozenperksvendoritem) | ✓ | · | · | · |
-| [IsMountSpecialAnimToggleEnabled](#c_perksprogramismountspecialanimtoggleenabled) | ✓ | · | · | · |
-| [ItemSelectedTelemetry](#c_perksprogramitemselectedtelemetry) | ✓ | · | · | · |
-| [PickupPerksVendorItem](#c_perksprogrampickupperksvendoritem) | ✓ | · | · | · |
-| [RequestCartCheckout](#c_perksprogramrequestcartcheckout) | ✓ | · | · | · |
-| [RequestPendingChestRewards](#c_perksprogramrequestpendingchestrewards) | ✓ | · | · | · |
-| [RequestPurchase](#c_perksprogramrequestpurchase) | ✓ | · | · | · |
-| [RequestRefund](#c_perksprogramrequestrefund) | ✓ | · | · | · |
-| [ResetHeldItemDragAndDrop](#c_perksprogramresethelditemdraganddrop) | ✓ | · | · | · |
-| [SetFrozenPerksVendorItem](#c_perksprogramsetfrozenperksvendoritem) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearFrozenPerksVendorItem](#c_perksprogramclearfrozenperksvendoritem) | ✓ | ✓ | · | · | · |
+| [CloseInteraction](#c_perksprogramcloseinteraction) | ✓ | ✓ | · | · | · |
+| [GetAvailableCategoryIDs](#c_perksprogramgetavailablecategoryids) | ✓ | ✓ | · | · | · |
+| [GetAvailableVendorItemIDs](#c_perksprogramgetavailablevendoritemids) | ✓ | ✓ | · | · | · |
+| [GetCategoryInfo](#c_perksprogramgetcategoryinfo) | ✓ | ✓ | · | · | · |
+| [GetCurrencyAmount](#c_perksprogramgetcurrencyamount) | ✓ | ✓ | · | · | · |
+| [GetDraggedPerksVendorItem](#c_perksprogramgetdraggedperksvendoritem) | ✓ | ✓ | · | · | · |
+| [GetFrozenPerksVendorItemInfo](#c_perksprogramgetfrozenperksvendoriteminfo) | ✓ | ✓ | · | · | · |
+| [GetPendingChestRewards](#c_perksprogramgetpendingchestrewards) | ✓ | ✓ | · | · | · |
+| [GetPerksProgramItemDisplayInfo](#c_perksprogramgetperksprogramitemdisplayinfo) | ✓ | ✓ | · | · | · |
+| [GetTimeRemaining](#c_perksprogramgettimeremaining) | ✓ | ✓ | · | · | · |
+| [GetVendorItemInfo](#c_perksprogramgetvendoriteminfo) | ✓ | ✓ | · | · | · |
+| [GetVendorItemInfoRefundTimeLeft](#c_perksprogramgetvendoriteminforefundtimeleft) | ✓ | ✓ | · | · | · |
+| [IsAttackAnimToggleEnabled](#c_perksprogramisattackanimtoggleenabled) | ✓ | ✓ | · | · | · |
+| [IsFrozenPerksVendorItem](#c_perksprogramisfrozenperksvendoritem) | ✓ | ✓ | · | · | · |
+| [IsMountSpecialAnimToggleEnabled](#c_perksprogramismountspecialanimtoggleenabled) | ✓ | ✓ | · | · | · |
+| [ItemSelectedTelemetry](#c_perksprogramitemselectedtelemetry) | ✓ | ✓ | · | · | · |
+| [PickupPerksVendorItem](#c_perksprogrampickupperksvendoritem) | ✓ | ✓ | · | · | · |
+| [RequestCartCheckout](#c_perksprogramrequestcartcheckout) | ✓ | ✓ | · | · | · |
+| [RequestPendingChestRewards](#c_perksprogramrequestpendingchestrewards) | ✓ | ✓ | · | · | · |
+| [RequestPurchase](#c_perksprogramrequestpurchase) | ✓ | ✓ | · | · | · |
+| [RequestRefund](#c_perksprogramrequestrefund) | ✓ | ✓ | · | · | · |
+| [ResetHeldItemDragAndDrop](#c_perksprogramresethelditemdraganddrop) | ✓ | ✓ | · | · | · |
+| [SetFrozenPerksVendorItem](#c_perksprogramsetfrozenperksvendoritem) | ✓ | ✓ | · | · | · |
 
 ### C_PerksProgram.ClearFrozenPerksVendorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.ClearFrozenPerksVendorItem()
@@ -46,7 +46,7 @@ C_PerksProgram.ClearFrozenPerksVendorItem()
 
 ### C_PerksProgram.CloseInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.CloseInteraction()
@@ -54,7 +54,7 @@ C_PerksProgram.CloseInteraction()
 
 ### C_PerksProgram.GetAvailableCategoryIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 categoryIDs = C_PerksProgram.GetAvailableCategoryIDs()
@@ -66,7 +66,7 @@ categoryIDs = C_PerksProgram.GetAvailableCategoryIDs()
 
 ### C_PerksProgram.GetAvailableVendorItemIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vendorItemIDs = C_PerksProgram.GetAvailableVendorItemIDs()
@@ -78,7 +78,7 @@ vendorItemIDs = C_PerksProgram.GetAvailableVendorItemIDs()
 
 ### C_PerksProgram.GetCategoryInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 categoryInfo = C_PerksProgram.GetCategoryInfo(categoryID)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.GetCurrencyAmount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyAmount = C_PerksProgram.GetCurrencyAmount()
@@ -108,7 +108,7 @@ currencyAmount = C_PerksProgram.GetCurrencyAmount()
 
 ### C_PerksProgram.GetDraggedPerksVendorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 perksVendorItemID = C_PerksProgram.GetDraggedPerksVendorItem()
@@ -120,7 +120,7 @@ perksVendorItemID = C_PerksProgram.GetDraggedPerksVendorItem()
 
 ### C_PerksProgram.GetFrozenPerksVendorItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vendorItemInfo = C_PerksProgram.GetFrozenPerksVendorItemInfo()
@@ -134,7 +134,7 @@ Flags: `MayReturnNothing`
 
 ### C_PerksProgram.GetPendingChestRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pendingRewards = C_PerksProgram.GetPendingChestRewards()
@@ -146,7 +146,7 @@ pendingRewards = C_PerksProgram.GetPendingChestRewards()
 
 ### C_PerksProgram.GetPerksProgramItemDisplayInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 item = C_PerksProgram.GetPerksProgramItemDisplayInfo(id)
@@ -164,7 +164,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.GetTimeRemaining
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 timeRemaining = C_PerksProgram.GetTimeRemaining(vendorItemID)
@@ -182,7 +182,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.GetVendorItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vendorItemInfo = C_PerksProgram.GetVendorItemInfo(vendorItemID)
@@ -200,7 +200,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.GetVendorItemInfoRefundTimeLeft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 refundTimeRemaining = C_PerksProgram.GetVendorItemInfoRefundTimeLeft(vendorItemID)
@@ -218,7 +218,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.IsAttackAnimToggleEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAttackAnimToggleEnabled = C_PerksProgram.IsAttackAnimToggleEnabled()
@@ -230,7 +230,7 @@ isAttackAnimToggleEnabled = C_PerksProgram.IsAttackAnimToggleEnabled()
 
 ### C_PerksProgram.IsFrozenPerksVendorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFrozen = C_PerksProgram.IsFrozenPerksVendorItem(perksVendorItemID)
@@ -248,7 +248,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.IsMountSpecialAnimToggleEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMountSpecialAnimToggleEnabled = C_PerksProgram.IsMountSpecialAnimToggleEnabled()
@@ -260,7 +260,7 @@ isMountSpecialAnimToggleEnabled = C_PerksProgram.IsMountSpecialAnimToggleEnabled
 
 ### C_PerksProgram.ItemSelectedTelemetry
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.ItemSelectedTelemetry(perksVendorItemID)
@@ -274,7 +274,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.PickupPerksVendorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.PickupPerksVendorItem(perksVendorItemID)
@@ -288,7 +288,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.RequestCartCheckout
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.RequestCartCheckout(perksVendorItemIDs)
@@ -302,7 +302,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.RequestPendingChestRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.RequestPendingChestRewards()
@@ -310,7 +310,7 @@ C_PerksProgram.RequestPendingChestRewards()
 
 ### C_PerksProgram.RequestPurchase
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.RequestPurchase(perksVendorItemID)
@@ -324,7 +324,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.RequestRefund
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.RequestRefund(perksVendorItemID)
@@ -338,7 +338,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PerksProgram.ResetHeldItemDragAndDrop
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.ResetHeldItemDragAndDrop()
@@ -346,7 +346,7 @@ C_PerksProgram.ResetHeldItemDragAndDrop()
 
 ### C_PerksProgram.SetFrozenPerksVendorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PerksProgram.SetFrozenPerksVendorItem()
@@ -354,27 +354,27 @@ C_PerksProgram.SetFrozenPerksVendorItem()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CHEST_REWARDS_UPDATED_FROM_SERVER](#chest_rewards_updated_from_server) | ✓ | · | · | · |
-| [PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM](#perks_program_add_pending_shop_item) | ✓ | · | · | · |
-| [PERKS_PROGRAM_CLOSE](#perks_program_close) | ✓ | · | · | · |
-| [PERKS_PROGRAM_CURRENCY_AWARDED](#perks_program_currency_awarded) | ✓ | · | · | · |
-| [PERKS_PROGRAM_CURRENCY_REFRESH](#perks_program_currency_refresh) | ✓ | · | · | · |
-| [PERKS_PROGRAM_DATA_REFRESH](#perks_program_data_refresh) | ✓ | · | · | · |
-| [PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH](#perks_program_data_specific_item_refresh) | ✓ | · | · | · |
-| [PERKS_PROGRAM_DISABLED](#perks_program_disabled) | ✓ | · | · | · |
-| [PERKS_PROGRAM_OPEN](#perks_program_open) | ✓ | · | · | · |
-| [PERKS_PROGRAM_PURCHASE_CART_SUCCESS](#perks_program_purchase_cart_success) | ✓ | · | · | · |
-| [PERKS_PROGRAM_PURCHASE_SUCCESS](#perks_program_purchase_success) | ✓ | · | · | · |
-| [PERKS_PROGRAM_REFUND_SUCCESS](#perks_program_refund_success) | ✓ | · | · | · |
-| [PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM](#perks_program_remove_pending_shop_item) | ✓ | · | · | · |
-| [PERKS_PROGRAM_RESULT_ERROR](#perks_program_result_error) | ✓ | · | · | · |
-| [PERKS_PROGRAM_SET_FROZEN_ITEM](#perks_program_set_frozen_item) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CHEST_REWARDS_UPDATED_FROM_SERVER](#chest_rewards_updated_from_server) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM](#perks_program_add_pending_shop_item) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_CLOSE](#perks_program_close) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_CURRENCY_AWARDED](#perks_program_currency_awarded) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_CURRENCY_REFRESH](#perks_program_currency_refresh) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_DATA_REFRESH](#perks_program_data_refresh) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH](#perks_program_data_specific_item_refresh) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_DISABLED](#perks_program_disabled) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_OPEN](#perks_program_open) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_PURCHASE_CART_SUCCESS](#perks_program_purchase_cart_success) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_PURCHASE_SUCCESS](#perks_program_purchase_success) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_REFUND_SUCCESS](#perks_program_refund_success) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM](#perks_program_remove_pending_shop_item) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_RESULT_ERROR](#perks_program_result_error) | ✓ | ✓ | · | · | · |
+| [PERKS_PROGRAM_SET_FROZEN_ITEM](#perks_program_set_frozen_item) | ✓ | ✓ | · | · | · |
 
 ### CHEST_REWARDS_UPDATED_FROM_SERVER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -382,7 +382,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_ADD_PENDING_SHOP_ITEM
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -392,7 +392,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -400,7 +400,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_CURRENCY_AWARDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -410,7 +410,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_CURRENCY_REFRESH
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -421,7 +421,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_DATA_REFRESH
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -429,7 +429,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_DATA_SPECIFIC_ITEM_REFRESH
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -439,7 +439,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_DISABLED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -447,7 +447,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_OPEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -455,7 +455,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_PURCHASE_CART_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -465,7 +465,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_PURCHASE_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -475,7 +475,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_REFUND_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -485,7 +485,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_REMOVE_PENDING_SHOP_ITEM
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -495,7 +495,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_RESULT_ERROR
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -503,7 +503,7 @@ Flags: `SynchronousEvent`
 
 ### PERKS_PROGRAM_SET_FROZEN_ITEM
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -515,7 +515,7 @@ Flags: `SynchronousEvent`
 
 ### PerksProgramItemDisplayInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -526,7 +526,7 @@ Flags: `SynchronousEvent`
 
 ### PerksProgramPendingChestRewards
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -539,7 +539,7 @@ Flags: `SynchronousEvent`
 
 ### PerksVendorCategoryInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -549,7 +549,7 @@ Flags: `SynchronousEvent`
 
 ### PerksVendorItemInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -580,7 +580,7 @@ Flags: `SynchronousEvent`
 
 ### PerksVendorItemUIGroupInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -590,7 +590,7 @@ Flags: `SynchronousEvent`
 
 ### PerksVendorSubItemInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

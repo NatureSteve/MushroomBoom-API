@@ -1,29 +1,29 @@
 # C_ClickBindings
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ClickBindings` (functions are called as `C_ClickBindings.Name(...)`)
 - **Blizzard system name(s):** ClickBindings
 - **Source file(s):** `ClickBindingsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanSpellBeClickBound](#c_clickbindingscanspellbeclickbound) | ✓ | · | · | · |
-| [ExecuteBinding](#c_clickbindingsexecutebinding) | ✓ | · | · | · |
-| [GetBindingType](#c_clickbindingsgetbindingtype) | ✓ | · | · | · |
-| [GetEffectiveInteractionButton](#c_clickbindingsgeteffectiveinteractionbutton) | ✓ | · | · | · |
-| [GetProfileInfo](#c_clickbindingsgetprofileinfo) | ✓ | · | · | · |
-| [GetTutorialShown](#c_clickbindingsgettutorialshown) | ✓ | · | · | · |
-| [ResetCurrentProfile](#c_clickbindingsresetcurrentprofile) | ✓ | · | · | · |
-| [SetProfileByInfo](#c_clickbindingssetprofilebyinfo) | ✓ | · | · | · |
-| [SetTutorialShown](#c_clickbindingssettutorialshown) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanSpellBeClickBound](#c_clickbindingscanspellbeclickbound) | ✓ | ✓ | · | · | · |
+| [ExecuteBinding](#c_clickbindingsexecutebinding) | ✓ | ✓ | · | · | · |
+| [GetBindingType](#c_clickbindingsgetbindingtype) | ✓ | ✓ | · | · | · |
+| [GetEffectiveInteractionButton](#c_clickbindingsgeteffectiveinteractionbutton) | ✓ | ✓ | · | · | · |
+| [GetProfileInfo](#c_clickbindingsgetprofileinfo) | ✓ | ✓ | · | · | · |
+| [GetTutorialShown](#c_clickbindingsgettutorialshown) | ✓ | ✓ | · | · | · |
+| [ResetCurrentProfile](#c_clickbindingsresetcurrentprofile) | ✓ | ✓ | · | · | · |
+| [SetProfileByInfo](#c_clickbindingssetprofilebyinfo) | ✓ | ✓ | · | · | · |
+| [SetTutorialShown](#c_clickbindingssettutorialshown) | ✓ | ✓ | · | · | · |
 
 ### C_ClickBindings.CanSpellBeClickBound
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canBeBound = C_ClickBindings.CanSpellBeClickBound(spellID)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ClickBindings.ExecuteBinding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClickBindings.ExecuteBinding(targetToken, button, modifiers)
@@ -57,7 +57,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClickBindings.GetBindingType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 type = C_ClickBindings.GetBindingType(button, modifiers)
@@ -76,7 +76,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClickBindings.GetEffectiveInteractionButton
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 effectiveButton = C_ClickBindings.GetEffectiveInteractionButton(button, modifiers)
@@ -95,7 +95,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClickBindings.GetProfileInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 infoVec = C_ClickBindings.GetProfileInfo()
@@ -107,7 +107,7 @@ infoVec = C_ClickBindings.GetProfileInfo()
 
 ### C_ClickBindings.GetTutorialShown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tutorialShown = C_ClickBindings.GetTutorialShown()
@@ -119,7 +119,7 @@ tutorialShown = C_ClickBindings.GetTutorialShown()
 
 ### C_ClickBindings.ResetCurrentProfile
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClickBindings.ResetCurrentProfile()
@@ -129,7 +129,7 @@ Flags: `HasRestrictions`
 
 ### C_ClickBindings.SetProfileByInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClickBindings.SetProfileByInfo(infoVec)
@@ -143,7 +143,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClickBindings.SetTutorialShown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClickBindings.SetTutorialShown()
@@ -151,13 +151,13 @@ C_ClickBindings.SetTutorialShown()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN](#clickbindings_set_highlights_shown) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN](#clickbindings_set_highlights_shown) | ✓ | ✓ | · | · | · |
 
 ### CLICKBINDINGS_SET_HIGHLIGHTS_SHOWN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

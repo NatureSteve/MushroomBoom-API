@@ -5,52 +5,52 @@
 - **Blizzard system name(s):** EncounterTimeline
 - **Source file(s):** `EncounterTimelineDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddEditModeEvents](#c_encountertimelineaddeditmodeevents) | ✓ | ✓ | ✓ | ✓ |
-| [AddScriptEvent](#c_encountertimelineaddscriptevent) | ✓ | ✓ | ✓ | ✓ |
-| [CancelAllScriptEvents](#c_encountertimelinecancelallscriptevents) | ✓ | ✓ | ✓ | ✓ |
-| [CancelEditModeEvents](#c_encountertimelinecanceleditmodeevents) | ✓ | ✓ | ✓ | ✓ |
-| [CancelScriptEvent](#c_encountertimelinecancelscriptevent) | ✓ | ✓ | ✓ | ✓ |
-| [FinishScriptEvent](#c_encountertimelinefinishscriptevent) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentTime](#c_encountertimelinegetcurrenttime) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventColor](#c_encountertimelinegeteventcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventCountBySource](#c_encountertimelinegeteventcountbysource) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventHighlightTime](#c_encountertimelinegeteventhighlighttime) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventInfo](#c_encountertimelinegeteventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventList](#c_encountertimelinegeteventlist) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventState](#c_encountertimelinegeteventstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventTimeElapsed](#c_encountertimelinegeteventtimeelapsed) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventTimeRemaining](#c_encountertimelinegeteventtimeremaining) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventTimer](#c_encountertimelinegeteventtimer) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventTrack](#c_encountertimelinegeteventtrack) | ✓ | ✓ | ✓ | ✓ |
-| [GetSortedEventList](#c_encountertimelinegetsortedeventlist) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackInfo](#c_encountertimelinegettrackinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackList](#c_encountertimelinegettracklist) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackMaxEventDuration](#c_encountertimelinegettrackmaxeventduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackType](#c_encountertimelinegettracktype) | ✓ | ✓ | ✓ | ✓ |
-| [GetViewType](#c_encountertimelinegetviewtype) | ✓ | ✓ | ✓ | ✓ |
-| [HasActiveEvents](#c_encountertimelinehasactiveevents) | ✓ | ✓ | ✓ | ✓ |
-| [HasAnyEvents](#c_encountertimelinehasanyevents) | ✓ | ✓ | ✓ | ✓ |
-| [HasPausedEvents](#c_encountertimelinehaspausedevents) | ✓ | ✓ | ✓ | ✓ |
-| [HasVisibleEvents](#c_encountertimelinehasvisibleevents) | ✓ | ✓ | ✓ | ✓ |
-| [IsEventBlocked](#c_encountertimelineiseventblocked) | ✓ | ✓ | ✓ | ✓ |
-| [IsFeatureAvailable](#c_encountertimelineisfeatureavailable) | ✓ | ✓ | ✓ | ✓ |
-| [IsFeatureEnabled](#c_encountertimelineisfeatureenabled) | ✓ | ✓ | ✓ | ✓ |
-| [PauseScriptEvent](#c_encountertimelinepausescriptevent) | ✓ | ✓ | ✓ | ✓ |
-| [ResumeScriptEvent](#c_encountertimelineresumescriptevent) | ✓ | ✓ | ✓ | ✓ |
-| [SetEventIconTextures](#c_encountertimelineseteventicontextures) | ✓ | ✓ | ✓ | ✓ |
-| [SetViewType](#c_encountertimelinesetviewtype) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddEditModeEvents](#c_encountertimelineaddeditmodeevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddScriptEvent](#c_encountertimelineaddscriptevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelAllScriptEvents](#c_encountertimelinecancelallscriptevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelEditModeEvents](#c_encountertimelinecanceleditmodeevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelScriptEvent](#c_encountertimelinecancelscriptevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FinishScriptEvent](#c_encountertimelinefinishscriptevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentTime](#c_encountertimelinegetcurrenttime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventColor](#c_encountertimelinegeteventcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventCountBySource](#c_encountertimelinegeteventcountbysource) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventHighlightTime](#c_encountertimelinegeteventhighlighttime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventInfo](#c_encountertimelinegeteventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventList](#c_encountertimelinegeteventlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventState](#c_encountertimelinegeteventstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventTimeElapsed](#c_encountertimelinegeteventtimeelapsed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventTimeRemaining](#c_encountertimelinegeteventtimeremaining) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventTimer](#c_encountertimelinegeteventtimer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventTrack](#c_encountertimelinegeteventtrack) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSortedEventList](#c_encountertimelinegetsortedeventlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackInfo](#c_encountertimelinegettrackinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackList](#c_encountertimelinegettracklist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackMaxEventDuration](#c_encountertimelinegettrackmaxeventduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackType](#c_encountertimelinegettracktype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetViewType](#c_encountertimelinegetviewtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasActiveEvents](#c_encountertimelinehasactiveevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAnyEvents](#c_encountertimelinehasanyevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPausedEvents](#c_encountertimelinehaspausedevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasVisibleEvents](#c_encountertimelinehasvisibleevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEventBlocked](#c_encountertimelineiseventblocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFeatureAvailable](#c_encountertimelineisfeatureavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFeatureEnabled](#c_encountertimelineisfeatureenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PauseScriptEvent](#c_encountertimelinepausescriptevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResumeScriptEvent](#c_encountertimelineresumescriptevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEventIconTextures](#c_encountertimelineseteventicontextures) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetViewType](#c_encountertimelinesetviewtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EncounterTimeline.AddEditModeEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 loopTimerDuration = C_EncounterTimeline.AddEditModeEvents()
@@ -76,7 +76,7 @@ loopTimerDuration = C_EncounterTimeline.AddEditModeEvents()
 
 ### C_EncounterTimeline.AddScriptEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 eventID = C_EncounterTimeline.AddScriptEvent(eventInfo)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.CancelAllScriptEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.CancelAllScriptEvents()
@@ -106,7 +106,7 @@ C_EncounterTimeline.CancelAllScriptEvents()
 
 ### C_EncounterTimeline.CancelEditModeEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.CancelEditModeEvents()
@@ -116,7 +116,7 @@ C_EncounterTimeline.CancelEditModeEvents()
 
 ### C_EncounterTimeline.CancelScriptEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.CancelScriptEvent(eventID)
@@ -132,7 +132,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.FinishScriptEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.FinishScriptEvent(eventID)
@@ -148,9 +148,9 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.GetCurrentTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 currentTime = C_EncounterTimeline.GetCurrentTime()
@@ -176,7 +176,7 @@ currentTime = C_EncounterTimeline.GetCurrentTime()
 
 ### C_EncounterTimeline.GetEventColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = C_EncounterTimeline.GetEventColor(eventID, overrideTrigger?)
@@ -197,7 +197,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretWhenEncounterEvent`, `SecretArgument
 
 ### C_EncounterTimeline.GetEventCountBySource
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = C_EncounterTimeline.GetEventCountBySource(source)
@@ -217,9 +217,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterTimeline.GetEventHighlightTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 highlightTime = C_EncounterTimeline.GetEventHighlightTime()
@@ -245,7 +245,7 @@ highlightTime = C_EncounterTimeline.GetEventHighlightTime()
 
 ### C_EncounterTimeline.GetEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_EncounterTimeline.GetEventInfo(eventID)
@@ -265,7 +265,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretWhenEncounterEvent`, `SecretArgument
 
 ### C_EncounterTimeline.GetEventList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 events = C_EncounterTimeline.GetEventList()
@@ -279,7 +279,7 @@ events = C_EncounterTimeline.GetEventList()
 
 ### C_EncounterTimeline.GetEventState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 state = C_EncounterTimeline.GetEventState(eventID)
@@ -299,9 +299,9 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.GetEventTimeElapsed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 timeElapsed = C_EncounterTimeline.GetEventTimeElapsed(eventID)
@@ -339,9 +339,9 @@ Flags: `RequiresValidTimelineEvent`
 
 ### C_EncounterTimeline.GetEventTimeRemaining
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 timeRemaining = C_EncounterTimeline.GetEventTimeRemaining(eventID)
@@ -379,7 +379,7 @@ Flags: `RequiresValidTimelineEvent`
 
 ### C_EncounterTimeline.GetEventTimer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_EncounterTimeline.GetEventTimer(eventID)
@@ -399,7 +399,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.GetEventTrack
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 track, trackSortIndex = C_EncounterTimeline.GetEventTrack(eventID)
@@ -420,9 +420,9 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.GetSortedEventList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 events = C_EncounterTimeline.GetSortedEventList(maxEventCount?, maxEventDuration?, excludeTerminalStates, excludeHiddenEvents)
@@ -464,7 +464,7 @@ events = C_EncounterTimeline.GetSortedEventList(maxEventCount?, maxEventDuration
 
 ### C_EncounterTimeline.GetTrackInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 trackInfo = C_EncounterTimeline.GetTrackInfo(track)
@@ -484,7 +484,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.GetTrackList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tracks = C_EncounterTimeline.GetTrackList()
@@ -498,9 +498,9 @@ tracks = C_EncounterTimeline.GetTrackList()
 
 ### C_EncounterTimeline.GetTrackMaxEventDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 maxEventDuration = C_EncounterTimeline.GetTrackMaxEventDuration(track)
@@ -536,7 +536,7 @@ maxEventDuration = C_EncounterTimeline.GetTrackMaxEventDuration(track)
 
 ### C_EncounterTimeline.GetTrackType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 trackType = C_EncounterTimeline.GetTrackType(track)
@@ -556,7 +556,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.GetViewType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 viewType = C_EncounterTimeline.GetViewType()
@@ -570,7 +570,7 @@ viewType = C_EncounterTimeline.GetViewType()
 
 ### C_EncounterTimeline.HasActiveEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasActiveEvents = C_EncounterTimeline.HasActiveEvents()
@@ -584,7 +584,7 @@ hasActiveEvents = C_EncounterTimeline.HasActiveEvents()
 
 ### C_EncounterTimeline.HasAnyEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAnyEvents = C_EncounterTimeline.HasAnyEvents()
@@ -598,7 +598,7 @@ hasAnyEvents = C_EncounterTimeline.HasAnyEvents()
 
 ### C_EncounterTimeline.HasPausedEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasPausedEvents = C_EncounterTimeline.HasPausedEvents()
@@ -612,7 +612,7 @@ hasPausedEvents = C_EncounterTimeline.HasPausedEvents()
 
 ### C_EncounterTimeline.HasVisibleEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasVisibleEvents = C_EncounterTimeline.HasVisibleEvents()
@@ -626,7 +626,7 @@ hasVisibleEvents = C_EncounterTimeline.HasVisibleEvents()
 
 ### C_EncounterTimeline.IsEventBlocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 blocked = C_EncounterTimeline.IsEventBlocked(eventID)
@@ -646,7 +646,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.IsFeatureAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailable = C_EncounterTimeline.IsFeatureAvailable()
@@ -660,7 +660,7 @@ isAvailable = C_EncounterTimeline.IsFeatureAvailable()
 
 ### C_EncounterTimeline.IsFeatureEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailableAndEnabled = C_EncounterTimeline.IsFeatureEnabled()
@@ -674,7 +674,7 @@ isAvailableAndEnabled = C_EncounterTimeline.IsFeatureEnabled()
 
 ### C_EncounterTimeline.PauseScriptEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.PauseScriptEvent(eventID)
@@ -690,7 +690,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.ResumeScriptEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.ResumeScriptEvent(eventID)
@@ -706,7 +706,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=NotAllowed`
 
 ### C_EncounterTimeline.SetEventIconTextures
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.SetEventIconTextures(eventID, includeIcons, textures)
@@ -724,7 +724,7 @@ Flags: `RequiresValidTimelineEvent`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterTimeline.SetViewType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterTimeline.SetViewType(viewType)
@@ -740,23 +740,23 @@ Flags: `SecretArguments=NotAllowed`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ENCOUNTER_TIMELINE_EVENT_ADDED](#encounter_timeline_event_added) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED](#encounter_timeline_event_block_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED](#encounter_timeline_event_color_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT](#encounter_timeline_event_highlight) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_EVENT_REMOVED](#encounter_timeline_event_removed) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED](#encounter_timeline_event_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED](#encounter_timeline_event_track_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_LAYOUT_UPDATED](#encounter_timeline_layout_updated) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_STATE_UPDATED](#encounter_timeline_state_updated) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_VIEW_ACTIVATED](#encounter_timeline_view_activated) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_TIMELINE_VIEW_DEACTIVATED](#encounter_timeline_view_deactivated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ENCOUNTER_TIMELINE_EVENT_ADDED](#encounter_timeline_event_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED](#encounter_timeline_event_block_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED](#encounter_timeline_event_color_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT](#encounter_timeline_event_highlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_EVENT_REMOVED](#encounter_timeline_event_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED](#encounter_timeline_event_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED](#encounter_timeline_event_track_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_LAYOUT_UPDATED](#encounter_timeline_layout_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_STATE_UPDATED](#encounter_timeline_state_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_VIEW_ACTIVATED](#encounter_timeline_view_activated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_TIMELINE_VIEW_DEACTIVATED](#encounter_timeline_view_deactivated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ENCOUNTER_TIMELINE_EVENT_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -767,7 +767,7 @@ Flags: `SynchronousEvent`, `SecretWhenEncounterEvent`
 
 ### ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -778,7 +778,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -789,7 +789,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_EVENT_HIGHLIGHT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -800,7 +800,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_EVENT_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -811,7 +811,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_EVENT_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -822,7 +822,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_EVENT_TRACK_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -833,7 +833,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_LAYOUT_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -842,7 +842,7 @@ Flags: `SynchronousEvent`
 
 ### ENCOUNTER_TIMELINE_STATE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -851,7 +851,7 @@ Flags: `UniqueEvent`
 
 ### ENCOUNTER_TIMELINE_VIEW_ACTIVATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -862,7 +862,7 @@ Flags: `SynchronousEvent`
 
 ### ENCOUNTER_TIMELINE_VIEW_DEACTIVATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -875,9 +875,9 @@ Flags: `SynchronousEvent`
 
 ### EncounterTimelineEventFilter
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -897,9 +897,9 @@ Flags: `SynchronousEvent`
 
 ### EncounterTimelineEventInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -931,9 +931,9 @@ Flags: `SynchronousEvent`
 
 ### EncounterTimelineScriptEventRequest
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -961,9 +961,9 @@ Flags: `SynchronousEvent`
 
 ### EncounterTimelineTrackInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -993,7 +993,7 @@ Flags: `SynchronousEvent`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresValidTimelineEvent` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
-| `SecretWhenEncounterEvent` | Secret |  | ✓ | · | · | · |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresValidTimelineEvent` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `SecretWhenEncounterEvent` | Secret |  | ✓ | ✓ | · | · | · |

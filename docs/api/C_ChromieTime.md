@@ -1,24 +1,24 @@
 # C_ChromieTime
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ChromieTime` (functions are called as `C_ChromieTime.Name(...)`)
 - **Blizzard system name(s):** ChromieTimeInfo
 - **Source file(s):** `ChromieTimeUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseUI](#c_chromietimecloseui) | ✓ | · | · | · |
-| [GetChromieTimeExpansionOption](#c_chromietimegetchromietimeexpansionoption) | ✓ | · | · | · |
-| [GetChromieTimeExpansionOptions](#c_chromietimegetchromietimeexpansionoptions) | ✓ | · | · | · |
-| [SelectChromieTimeOption](#c_chromietimeselectchromietimeoption) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseUI](#c_chromietimecloseui) | ✓ | ✓ | · | · | · |
+| [GetChromieTimeExpansionOption](#c_chromietimegetchromietimeexpansionoption) | ✓ | ✓ | · | · | · |
+| [GetChromieTimeExpansionOptions](#c_chromietimegetchromietimeexpansionoptions) | ✓ | ✓ | · | · | · |
+| [SelectChromieTimeOption](#c_chromietimeselectchromietimeoption) | ✓ | ✓ | · | · | · |
 
 ### C_ChromieTime.CloseUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ChromieTime.CloseUI()
@@ -26,7 +26,7 @@ C_ChromieTime.CloseUI()
 
 ### C_ChromieTime.GetChromieTimeExpansionOption
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_ChromieTime.GetChromieTimeExpansionOption(expansionRecID)
@@ -44,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ChromieTime.GetChromieTimeExpansionOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 expansionOptions = C_ChromieTime.GetChromieTimeExpansionOptions()
@@ -56,7 +56,7 @@ expansionOptions = C_ChromieTime.GetChromieTimeExpansionOptions()
 
 ### C_ChromieTime.SelectChromieTimeOption
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ChromieTime.SelectChromieTimeOption(chromieTimeExpansionInfoId)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ChromieTimeExpansionInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

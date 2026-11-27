@@ -1,11 +1,11 @@
 # SimpleFrameScriptObjectConstants
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** SimpleFrameScriptObjectConstants
 - **Source file(s):** `SimpleFrameScriptObjectConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.OnUpdateMode`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -27,7 +27,7 @@ Lua: `Enum.OnUpdateMode`
 
 Lua: `Enum.ScriptBindingType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -39,7 +39,7 @@ Lua: `Enum.ScriptBindingType`
 
 Lua: `Enum.ScriptObjectAccessRestriction`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -49,7 +49,7 @@ Lua: `Enum.ScriptObjectAccessRestriction`
 
 Lua: `Enum.ScriptObjectMetatable`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -60,7 +60,7 @@ Lua: `Enum.ScriptObjectMetatable`
 
 Lua: `Enum.ScriptObjectPartition`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -71,7 +71,7 @@ Lua: `Enum.ScriptObjectPartition`
 
 Lua: `Enum.ScriptObjectPropagationPath`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -82,7 +82,7 @@ Lua: `Enum.ScriptObjectPropagationPath`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresAssignableScript` | Precondition | Error | ✓ | · | · | · |
-| `RequiresSupportedScript` | Precondition | ReturnNothing | ✓ | · | · | · |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresAssignableScript` | Precondition | Error | ✓ | ✓ | · | · | · |
+| `RequiresSupportedScript` | Precondition | ReturnNothing | ✓ | ✓ | · | · | · |

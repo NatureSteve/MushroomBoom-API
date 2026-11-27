@@ -1,51 +1,51 @@
 # C_ClassTalents
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ClassTalents` (functions are called as `C_ClassTalents.Name(...)`)
 - **Blizzard system name(s):** ClassTalents
 - **Source file(s):** `ClassTalentsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanChangeTalents](#c_classtalentscanchangetalents) | ✓ | · | · | · |
-| [CanCreateNewConfig](#c_classtalentscancreatenewconfig) | ✓ | · | · | · |
-| [CanEditTalents](#c_classtalentscanedittalents) | ✓ | · | · | · |
-| [CommitConfig](#c_classtalentscommitconfig) | ✓ | · | · | · |
-| [DeleteConfig](#c_classtalentsdeleteconfig) | ✓ | · | · | · |
-| [GetActiveConfigID](#c_classtalentsgetactiveconfigid) | ✓ | · | · | · |
-| [GetActiveHeroTalentSpec](#c_classtalentsgetactiveherotalentspec) | ✓ | · | · | · |
-| [GetConfigIDsBySpecID](#c_classtalentsgetconfigidsbyspecid) | ✓ | · | · | · |
-| [GetHasStarterBuild](#c_classtalentsgethasstarterbuild) | ✓ | · | · | · |
-| [GetHeroTalentSpecsForClassSpec](#c_classtalentsgetherotalentspecsforclassspec) | ✓ | · | · | · |
-| [GetLastSelectedSavedConfigID](#c_classtalentsgetlastselectedsavedconfigid) | ✓ | · | · | · |
-| [GetNextStarterBuildPurchase](#c_classtalentsgetnextstarterbuildpurchase) | ✓ | · | · | · |
-| [GetStarterBuildActive](#c_classtalentsgetstarterbuildactive) | ✓ | · | · | · |
-| [GetTraitTreeForSpec](#c_classtalentsgettraittreeforspec) | ✓ | · | · | · |
-| [HasUnspentHeroTalentPoints](#c_classtalentshasunspentherotalentpoints) | ✓ | · | · | · |
-| [HasUnspentTalentPoints](#c_classtalentshasunspenttalentpoints) | ✓ | · | · | · |
-| [ImportLoadout](#c_classtalentsimportloadout) | ✓ | · | · | · |
-| [InitializeViewLoadout](#c_classtalentsinitializeviewloadout) | ✓ | · | · | · |
-| [IsConfigPopulated](#c_classtalentsisconfigpopulated) | ✓ | · | · | · |
-| [LoadConfig](#c_classtalentsloadconfig) | ✓ | · | · | · |
-| [RenameConfig](#c_classtalentsrenameconfig) | ✓ | · | · | · |
-| [RequestNewConfig](#c_classtalentsrequestnewconfig) | ✓ | · | · | · |
-| [SaveConfig](#c_classtalentssaveconfig) | ✓ | · | · | · |
-| [SetStarterBuildActive](#c_classtalentssetstarterbuildactive) | ✓ | · | · | · |
-| [SetUsesSharedActionBars](#c_classtalentssetusessharedactionbars) | ✓ | · | · | · |
-| [SwitchToLoadoutByIndex](#c_classtalentsswitchtoloadoutbyindex) | ✓ | · | · | · |
-| [SwitchToLoadoutByName](#c_classtalentsswitchtoloadoutbyname) | ✓ | · | · | · |
-| [SwitchToSpecializationByIndex](#c_classtalentsswitchtospecializationbyindex) | ✓ | · | · | · |
-| [SwitchToSpecializationByName](#c_classtalentsswitchtospecializationbyname) | ✓ | · | · | · |
-| [UpdateLastSelectedSavedConfigID](#c_classtalentsupdatelastselectedsavedconfigid) | ✓ | · | · | · |
-| [ViewLoadout](#c_classtalentsviewloadout) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanChangeTalents](#c_classtalentscanchangetalents) | ✓ | ✓ | · | · | · |
+| [CanCreateNewConfig](#c_classtalentscancreatenewconfig) | ✓ | ✓ | · | · | · |
+| [CanEditTalents](#c_classtalentscanedittalents) | ✓ | ✓ | · | · | · |
+| [CommitConfig](#c_classtalentscommitconfig) | ✓ | ✓ | · | · | · |
+| [DeleteConfig](#c_classtalentsdeleteconfig) | ✓ | ✓ | · | · | · |
+| [GetActiveConfigID](#c_classtalentsgetactiveconfigid) | ✓ | ✓ | · | · | · |
+| [GetActiveHeroTalentSpec](#c_classtalentsgetactiveherotalentspec) | ✓ | ✓ | · | · | · |
+| [GetConfigIDsBySpecID](#c_classtalentsgetconfigidsbyspecid) | ✓ | ✓ | · | · | · |
+| [GetHasStarterBuild](#c_classtalentsgethasstarterbuild) | ✓ | ✓ | · | · | · |
+| [GetHeroTalentSpecsForClassSpec](#c_classtalentsgetherotalentspecsforclassspec) | ✓ | ✓ | · | · | · |
+| [GetLastSelectedSavedConfigID](#c_classtalentsgetlastselectedsavedconfigid) | ✓ | ✓ | · | · | · |
+| [GetNextStarterBuildPurchase](#c_classtalentsgetnextstarterbuildpurchase) | ✓ | ✓ | · | · | · |
+| [GetStarterBuildActive](#c_classtalentsgetstarterbuildactive) | ✓ | ✓ | · | · | · |
+| [GetTraitTreeForSpec](#c_classtalentsgettraittreeforspec) | ✓ | ✓ | · | · | · |
+| [HasUnspentHeroTalentPoints](#c_classtalentshasunspentherotalentpoints) | ✓ | ✓ | · | · | · |
+| [HasUnspentTalentPoints](#c_classtalentshasunspenttalentpoints) | ✓ | ✓ | · | · | · |
+| [ImportLoadout](#c_classtalentsimportloadout) | ✓ | ✓ | · | · | · |
+| [InitializeViewLoadout](#c_classtalentsinitializeviewloadout) | ✓ | ✓ | · | · | · |
+| [IsConfigPopulated](#c_classtalentsisconfigpopulated) | ✓ | ✓ | · | · | · |
+| [LoadConfig](#c_classtalentsloadconfig) | ✓ | ✓ | · | · | · |
+| [RenameConfig](#c_classtalentsrenameconfig) | ✓ | ✓ | · | · | · |
+| [RequestNewConfig](#c_classtalentsrequestnewconfig) | ✓ | ✓ | · | · | · |
+| [SaveConfig](#c_classtalentssaveconfig) | ✓ | ✓ | · | · | · |
+| [SetStarterBuildActive](#c_classtalentssetstarterbuildactive) | ✓ | ✓ | · | · | · |
+| [SetUsesSharedActionBars](#c_classtalentssetusessharedactionbars) | ✓ | ✓ | · | · | · |
+| [SwitchToLoadoutByIndex](#c_classtalentsswitchtoloadoutbyindex) | ✓ | ✓ | · | · | · |
+| [SwitchToLoadoutByName](#c_classtalentsswitchtoloadoutbyname) | ✓ | ✓ | · | · | · |
+| [SwitchToSpecializationByIndex](#c_classtalentsswitchtospecializationbyindex) | ✓ | ✓ | · | · | · |
+| [SwitchToSpecializationByName](#c_classtalentsswitchtospecializationbyname) | ✓ | ✓ | · | · | · |
+| [UpdateLastSelectedSavedConfigID](#c_classtalentsupdatelastselectedsavedconfigid) | ✓ | ✓ | · | · | · |
+| [ViewLoadout](#c_classtalentsviewloadout) | ✓ | ✓ | · | · | · |
 
 ### C_ClassTalents.CanChangeTalents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canChange, canAdd, changeError = C_ClassTalents.CanChangeTalents()
@@ -61,7 +61,7 @@ canChange, canAdd, changeError = C_ClassTalents.CanChangeTalents()
 
 ### C_ClassTalents.CanCreateNewConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canCreate = C_ClassTalents.CanCreateNewConfig()
@@ -73,7 +73,7 @@ canCreate = C_ClassTalents.CanCreateNewConfig()
 
 ### C_ClassTalents.CanEditTalents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canEdit, changeError = C_ClassTalents.CanEditTalents()
@@ -88,7 +88,7 @@ canEdit, changeError = C_ClassTalents.CanEditTalents()
 
 ### C_ClassTalents.CommitConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ClassTalents.CommitConfig(savedConfigID?)
@@ -106,7 +106,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.DeleteConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ClassTalents.DeleteConfig(configID)
@@ -124,7 +124,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.GetActiveConfigID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activeConfigID = C_ClassTalents.GetActiveConfigID()
@@ -136,7 +136,7 @@ activeConfigID = C_ClassTalents.GetActiveConfigID()
 
 ### C_ClassTalents.GetActiveHeroTalentSpec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 heroSpecID = C_ClassTalents.GetActiveHeroTalentSpec()
@@ -150,7 +150,7 @@ heroSpecID = C_ClassTalents.GetActiveHeroTalentSpec()
 
 ### C_ClassTalents.GetConfigIDsBySpecID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 configIDs = C_ClassTalents.GetConfigIDsBySpecID(specID?)
@@ -168,7 +168,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.GetHasStarterBuild
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasStarterBuild = C_ClassTalents.GetHasStarterBuild()
@@ -180,7 +180,7 @@ hasStarterBuild = C_ClassTalents.GetHasStarterBuild()
 
 ### C_ClassTalents.GetHeroTalentSpecsForClassSpec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 subTreeIDs, requiredPlayerLevel = C_ClassTalents.GetHeroTalentSpecsForClassSpec(configID?, classSpecID?)
@@ -202,7 +202,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.GetLastSelectedSavedConfigID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 configID = C_ClassTalents.GetLastSelectedSavedConfigID(specID)
@@ -220,7 +220,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.GetNextStarterBuildPurchase
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID, entryID = C_ClassTalents.GetNextStarterBuildPurchase()
@@ -233,7 +233,7 @@ nodeID, entryID = C_ClassTalents.GetNextStarterBuildPurchase()
 
 ### C_ClassTalents.GetStarterBuildActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isActive = C_ClassTalents.GetStarterBuildActive()
@@ -245,7 +245,7 @@ isActive = C_ClassTalents.GetStarterBuildActive()
 
 ### C_ClassTalents.GetTraitTreeForSpec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 treeID = C_ClassTalents.GetTraitTreeForSpec(specID)
@@ -263,7 +263,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.HasUnspentHeroTalentPoints
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasUnspentPoints, numHeroPoints = C_ClassTalents.HasUnspentHeroTalentPoints()
@@ -278,7 +278,7 @@ hasUnspentPoints, numHeroPoints = C_ClassTalents.HasUnspentHeroTalentPoints()
 
 ### C_ClassTalents.HasUnspentTalentPoints
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasUnspentPoints, numClassPoints, numSpecPoints = C_ClassTalents.HasUnspentTalentPoints()
@@ -294,7 +294,7 @@ hasUnspentPoints, numClassPoints, numSpecPoints = C_ClassTalents.HasUnspentTalen
 
 ### C_ClassTalents.ImportLoadout
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success, importError = C_ClassTalents.ImportLoadout(configID, entries, name, importString?)
@@ -316,7 +316,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.InitializeViewLoadout
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.InitializeViewLoadout(specID, level)
@@ -331,7 +331,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.IsConfigPopulated
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPopulated = C_ClassTalents.IsConfigPopulated(configID)
@@ -351,7 +351,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.LoadConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, changeError, newLearnedNodeIDs = C_ClassTalents.LoadConfig(configID, autoApply)
@@ -372,7 +372,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.RenameConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ClassTalents.RenameConfig(configID, name)
@@ -391,7 +391,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.RequestNewConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ClassTalents.RequestNewConfig(name)
@@ -409,7 +409,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SaveConfig
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ClassTalents.SaveConfig(configID)
@@ -427,7 +427,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SetStarterBuildActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_ClassTalents.SetStarterBuildActive(active)
@@ -445,7 +445,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SetUsesSharedActionBars
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.SetUsesSharedActionBars(configID, usesShared)
@@ -460,7 +460,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SwitchToLoadoutByIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.SwitchToLoadoutByIndex(loadoutIndex)
@@ -476,7 +476,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SwitchToLoadoutByName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.SwitchToLoadoutByName(loadoutName)
@@ -492,7 +492,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SwitchToSpecializationByIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.SwitchToSpecializationByIndex(specIndex)
@@ -508,7 +508,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.SwitchToSpecializationByName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.SwitchToSpecializationByName(specName)
@@ -524,7 +524,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.UpdateLastSelectedSavedConfigID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ClassTalents.UpdateLastSelectedSavedConfigID(specID, configID?)
@@ -539,7 +539,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ClassTalents.ViewLoadout
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_ClassTalents.ViewLoadout(entries, importString?)
@@ -558,20 +558,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACTIVE_COMBAT_CONFIG_CHANGED](#active_combat_config_changed) | ✓ | · | · | · |
-| [CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX](#class_talents_switch_to_loadout_by_index) | ✓ | · | · | · |
-| [CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME](#class_talents_switch_to_loadout_by_name) | ✓ | · | · | · |
-| [CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX](#class_talents_switch_to_specialization_by_index) | ✓ | · | · | · |
-| [CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME](#class_talents_switch_to_specialization_by_name) | ✓ | · | · | · |
-| [SELECTED_LOADOUT_CHANGED](#selected_loadout_changed) | ✓ | · | · | · |
-| [SPECIALIZATION_CHANGE_CAST_FAILED](#specialization_change_cast_failed) | ✓ | · | · | · |
-| [STARTER_BUILD_ACTIVATION_FAILED](#starter_build_activation_failed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACTIVE_COMBAT_CONFIG_CHANGED](#active_combat_config_changed) | ✓ | ✓ | · | · | · |
+| [CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX](#class_talents_switch_to_loadout_by_index) | ✓ | ✓ | · | · | · |
+| [CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME](#class_talents_switch_to_loadout_by_name) | ✓ | ✓ | · | · | · |
+| [CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX](#class_talents_switch_to_specialization_by_index) | ✓ | ✓ | · | · | · |
+| [CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME](#class_talents_switch_to_specialization_by_name) | ✓ | ✓ | · | · | · |
+| [SELECTED_LOADOUT_CHANGED](#selected_loadout_changed) | ✓ | ✓ | · | · | · |
+| [SPECIALIZATION_CHANGE_CAST_FAILED](#specialization_change_cast_failed) | ✓ | ✓ | · | · | · |
+| [STARTER_BUILD_ACTIVATION_FAILED](#starter_build_activation_failed) | ✓ | ✓ | · | · | · |
 
 ### ACTIVE_COMBAT_CONFIG_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -581,7 +581,7 @@ Flags: `SynchronousEvent`
 
 ### CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -591,7 +591,7 @@ Flags: `CallbackEvent`
 
 ### CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -601,7 +601,7 @@ Flags: `CallbackEvent`
 
 ### CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -611,7 +611,7 @@ Flags: `CallbackEvent`
 
 ### CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -621,7 +621,7 @@ Flags: `CallbackEvent`
 
 ### SELECTED_LOADOUT_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -629,7 +629,7 @@ Flags: `SynchronousEvent`
 
 ### SPECIALIZATION_CHANGE_CAST_FAILED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -637,7 +637,7 @@ Flags: `SynchronousEvent`
 
 ### STARTER_BUILD_ACTIVATION_FAILED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -647,7 +647,7 @@ Flags: `SynchronousEvent`
 
 ### ImportLoadoutEntryInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -660,7 +660,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.LoadConfigResult`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

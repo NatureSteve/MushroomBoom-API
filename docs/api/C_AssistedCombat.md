@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** AssistedCombat
 - **Source file(s):** `AssistedCombatDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActionSpell](#c_assistedcombatgetactionspell) | ✓ | ✓ | ✓ | ✓ |
-| [GetNextCastSpell](#c_assistedcombatgetnextcastspell) | ✓ | ✓ | ✓ | ✓ |
-| [GetRotationSpells](#c_assistedcombatgetrotationspells) | ✓ | ✓ | ✓ | ✓ |
-| [IsAvailable](#c_assistedcombatisavailable) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActionSpell](#c_assistedcombatgetactionspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNextCastSpell](#c_assistedcombatgetnextcastspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRotationSpells](#c_assistedcombatgetrotationspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAvailable](#c_assistedcombatisavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AssistedCombat.GetActionSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID = C_AssistedCombat.GetActionSpell()
@@ -30,7 +30,7 @@ spellID = C_AssistedCombat.GetActionSpell()
 
 ### C_AssistedCombat.GetNextCastSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID = C_AssistedCombat.GetNextCastSpell(checkForVisibleButton)
@@ -48,7 +48,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AssistedCombat.GetRotationSpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellIDs = C_AssistedCombat.GetRotationSpells()
@@ -60,7 +60,7 @@ spellIDs = C_AssistedCombat.GetRotationSpells()
 
 ### C_AssistedCombat.IsAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailable, failureReason = C_AssistedCombat.IsAvailable()
@@ -73,13 +73,13 @@ isAvailable, failureReason = C_AssistedCombat.IsAvailable()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ASSISTED_COMBAT_ACTION_SPELL_CAST](#assisted_combat_action_spell_cast) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ASSISTED_COMBAT_ACTION_SPELL_CAST](#assisted_combat_action_spell_cast) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ASSISTED_COMBAT_ACTION_SPELL_CAST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

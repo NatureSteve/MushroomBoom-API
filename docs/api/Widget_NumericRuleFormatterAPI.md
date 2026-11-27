@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** NumericRuleFormatterAPI
 - **Source file(s):** `NumericRuleFormatterAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddBreakpoint](#objaddbreakpoint) | ✓ | ✓ | ✓ | ✓ |
-| [ClearBreakpoints](#objclearbreakpoints) | ✓ | ✓ | ✓ | ✓ |
-| [Copy](#objcopy) | ✓ | ✓ | ✓ | ✓ |
-| [GetBreakpoints](#objgetbreakpoints) | ✓ | ✓ | ✓ | ✓ |
-| [SetBreakpoints](#objsetbreakpoints) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddBreakpoint](#objaddbreakpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearBreakpoints](#objclearbreakpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Copy](#objcopy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBreakpoints](#objgetbreakpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBreakpoints](#objsetbreakpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddBreakpoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddBreakpoint(breakpoint)
@@ -35,7 +35,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ClearBreakpoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearBreakpoints()
@@ -45,7 +45,7 @@ obj:ClearBreakpoints()
 
 ### Copy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 copy = obj:Copy()
@@ -61,7 +61,7 @@ Flags: `ReturnsNeverSecret`
 
 ### GetBreakpoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 breakpoints = obj:GetBreakpoints()
@@ -75,7 +75,7 @@ breakpoints = obj:GetBreakpoints()
 
 ### SetBreakpoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBreakpoints(breakpoints)

@@ -5,43 +5,43 @@
 - **Blizzard system name(s):** SecretUtil
 - **Source file(s):** `SecretPredicateAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanCompareUnitTokens](#c_secretscancompareunittokens) | ✓ | ✓ | ✓ | ✓ |
-| [GetPowerTypeSecrecy](#c_secretsgetpowertypesecrecy) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellAuraSecrecy](#c_secretsgetspellaurasecrecy) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellCastSecrecy](#c_secretsgetspellcastsecrecy) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellCooldownSecrecy](#c_secretsgetspellcooldownsecrecy) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretRestrictions](#c_secretshassecretrestrictions) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldActionCooldownBeSecret](#c_secretsshouldactioncooldownbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldAurasBeSecret](#c_secretsshouldaurasbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldCooldownsBeSecret](#c_secretsshouldcooldownsbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldSpellAuraBeSecret](#c_secretsshouldspellaurabesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldSpellBookItemCooldownBeSecret](#c_secretsshouldspellbookitemcooldownbesecret) | ✓ | · | · | · |
-| [ShouldSpellCooldownBeSecret](#c_secretsshouldspellcooldownbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldTotemSlotBeSecret](#c_secretsshouldtotemslotbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldTotemSpellBeSecret](#c_secretsshouldtotemspellbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitAuraIndexBeSecret](#c_secretsshouldunitauraindexbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitAuraInstanceBeSecret](#c_secretsshouldunitaurainstancebesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitAuraSlotBeSecret](#c_secretsshouldunitauraslotbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitComparisonBeSecret](#c_secretsshouldunitcomparisonbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitHealthMaxBeSecret](#c_secretsshouldunithealthmaxbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitIdentityBeSecret](#c_secretsshouldunitidentitybesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitPowerBeSecret](#c_secretsshouldunitpowerbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitPowerMaxBeSecret](#c_secretsshouldunitpowermaxbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitSpellCastBeSecret](#c_secretsshouldunitspellcastbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitSpellCastingBeSecret](#c_secretsshouldunitspellcastingbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitStatsBeSecret](#c_secretsshouldunitstatsbesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitThreatStateBeSecret](#c_secretsshouldunitthreatstatebesecret) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldUnitThreatValuesBeSecret](#c_secretsshouldunitthreatvaluesbesecret) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanCompareUnitTokens](#c_secretscancompareunittokens) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPowerTypeSecrecy](#c_secretsgetpowertypesecrecy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellAuraSecrecy](#c_secretsgetspellaurasecrecy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellCastSecrecy](#c_secretsgetspellcastsecrecy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellCooldownSecrecy](#c_secretsgetspellcooldownsecrecy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretRestrictions](#c_secretshassecretrestrictions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldActionCooldownBeSecret](#c_secretsshouldactioncooldownbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldAurasBeSecret](#c_secretsshouldaurasbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldCooldownsBeSecret](#c_secretsshouldcooldownsbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldSpellAuraBeSecret](#c_secretsshouldspellaurabesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldSpellBookItemCooldownBeSecret](#c_secretsshouldspellbookitemcooldownbesecret) | ✓ | ✓ | · | · | · |
+| [ShouldSpellCooldownBeSecret](#c_secretsshouldspellcooldownbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldTotemSlotBeSecret](#c_secretsshouldtotemslotbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldTotemSpellBeSecret](#c_secretsshouldtotemspellbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitAuraIndexBeSecret](#c_secretsshouldunitauraindexbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitAuraInstanceBeSecret](#c_secretsshouldunitaurainstancebesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitAuraSlotBeSecret](#c_secretsshouldunitauraslotbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitComparisonBeSecret](#c_secretsshouldunitcomparisonbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitHealthMaxBeSecret](#c_secretsshouldunithealthmaxbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitIdentityBeSecret](#c_secretsshouldunitidentitybesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitPowerBeSecret](#c_secretsshouldunitpowerbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitPowerMaxBeSecret](#c_secretsshouldunitpowermaxbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitSpellCastBeSecret](#c_secretsshouldunitspellcastbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitSpellCastingBeSecret](#c_secretsshouldunitspellcastingbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitStatsBeSecret](#c_secretsshouldunitstatsbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitThreatStateBeSecret](#c_secretsshouldunitthreatstatebesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldUnitThreatValuesBeSecret](#c_secretsshouldunitthreatvaluesbesecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Secrets.CanCompareUnitTokens
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitComparisonPermitted = C_Secrets.CanCompareUnitTokens(unit1, unit2)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.GetPowerTypeSecrecy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 secrecy = C_Secrets.GetPowerTypeSecrecy(powerType)
@@ -82,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.GetSpellAuraSecrecy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 secrecy = C_Secrets.GetSpellAuraSecrecy(spellIdentifier)
@@ -102,7 +102,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.GetSpellCastSecrecy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 secrecy = C_Secrets.GetSpellCastSecrecy(spellIdentifier)
@@ -122,7 +122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.GetSpellCooldownSecrecy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 secrecy = C_Secrets.GetSpellCooldownSecrecy(spellIdentifier)
@@ -142,7 +142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.HasSecretRestrictions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretRestrictions = C_Secrets.HasSecretRestrictions()
@@ -156,7 +156,7 @@ hasSecretRestrictions = C_Secrets.HasSecretRestrictions()
 
 ### C_Secrets.ShouldActionCooldownBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCooldownSecret = C_Secrets.ShouldActionCooldownBeSecret(actionID)
@@ -176,7 +176,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldAurasBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretAuras = C_Secrets.ShouldAurasBeSecret()
@@ -190,7 +190,7 @@ hasSecretAuras = C_Secrets.ShouldAurasBeSecret()
 
 ### C_Secrets.ShouldCooldownsBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretCooldowns = C_Secrets.ShouldCooldownsBeSecret()
@@ -204,7 +204,7 @@ hasSecretCooldowns = C_Secrets.ShouldCooldownsBeSecret()
 
 ### C_Secrets.ShouldSpellAuraBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAuraSecret = C_Secrets.ShouldSpellAuraBeSecret(spellIdentifier)
@@ -224,7 +224,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldSpellBookItemCooldownBeSecret
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCooldownSecret = C_Secrets.ShouldSpellBookItemCooldownBeSecret(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -245,7 +245,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldSpellCooldownBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCooldownSecret = C_Secrets.ShouldSpellCooldownBeSecret(spellIdentifier)
@@ -265,7 +265,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldTotemSlotBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTotemSecret = C_Secrets.ShouldTotemSlotBeSecret(slot)
@@ -285,7 +285,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldTotemSpellBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTotemSecret = C_Secrets.ShouldTotemSpellBeSecret(spellID)
@@ -305,7 +305,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitAuraIndexBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAuraSecret = C_Secrets.ShouldUnitAuraIndexBeSecret(unit, index, filter?)
@@ -327,7 +327,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitAuraInstanceBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAuraSecret = C_Secrets.ShouldUnitAuraInstanceBeSecret(unit, auraInstanceID)
@@ -348,7 +348,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitAuraSlotBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAuraSecret = C_Secrets.ShouldUnitAuraSlotBeSecret(unit, slot)
@@ -369,7 +369,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitComparisonBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitComparisonSecret = C_Secrets.ShouldUnitComparisonBeSecret(unit1, unit2)
@@ -390,7 +390,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitHealthMaxBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitHealthMaxSecret = C_Secrets.ShouldUnitHealthMaxBeSecret(unit)
@@ -410,7 +410,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitIdentityBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitIdentitySecret = C_Secrets.ShouldUnitIdentityBeSecret(unit)
@@ -430,7 +430,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitPowerBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitPowerSecret = C_Secrets.ShouldUnitPowerBeSecret(unit, powerType?)
@@ -451,7 +451,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitPowerMaxBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitPowerMaxSecret = C_Secrets.ShouldUnitPowerMaxBeSecret(unit, powerType?)
@@ -472,7 +472,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitSpellCastBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSpellCastSecret = C_Secrets.ShouldUnitSpellCastBeSecret(unit, spellIdentifier)
@@ -493,7 +493,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitSpellCastingBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSpellCastingSecret = C_Secrets.ShouldUnitSpellCastingBeSecret(unit)
@@ -513,7 +513,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitStatsBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretStats = C_Secrets.ShouldUnitStatsBeSecret()
@@ -527,7 +527,7 @@ hasSecretStats = C_Secrets.ShouldUnitStatsBeSecret()
 
 ### C_Secrets.ShouldUnitThreatStateBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitThreatSecret = C_Secrets.ShouldUnitThreatStateBeSecret(unit, mobUnit?)
@@ -548,7 +548,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Secrets.ShouldUnitThreatValuesBeSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnitThreatSecret = C_Secrets.ShouldUnitThreatValuesBeSecret(unit, mobUnit)

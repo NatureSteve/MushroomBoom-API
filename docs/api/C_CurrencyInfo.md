@@ -5,59 +5,59 @@
 - **Blizzard system name(s):** CurrencySystem
 - **Source file(s):** `CurrencyInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanTransferCurrency](#c_currencyinfocantransfercurrency) | ✓ | · | · | · |
-| [DoesCurrentFilterRequireAccountCurrencyData](#c_currencyinfodoescurrentfilterrequireaccountcurrencydata) | ✓ | · | · | · |
-| [DoesWarModeBonusApply](#c_currencyinfodoeswarmodebonusapply) | ✓ | · | · | · |
-| [ExpandCurrencyList](#c_currencyinfoexpandcurrencylist) | ✓ | · | · | · |
-| [FetchCurrencyDataFromAccountCharacters](#c_currencyinfofetchcurrencydatafromaccountcharacters) | ✓ | · | · | · |
-| [FetchCurrencyTransferTransactions](#c_currencyinfofetchcurrencytransfertransactions) | ✓ | · | · | · |
-| [GetAzeriteCurrencyID](#c_currencyinfogetazeritecurrencyid) | ✓ | · | · | · |
-| [GetBackpackCurrencyInfo](#c_currencyinfogetbackpackcurrencyinfo) | ✓ | · | · | · |
-| [GetBasicCurrencyInfo](#c_currencyinfogetbasiccurrencyinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCoinIcon](#c_currencyinfogetcoinicon) | ✓ | ✓ | ✓ | ✓ |
-| [GetCoinText](#c_currencyinfogetcointext) | ✓ | ✓ | ✓ | ✓ |
-| [GetCoinTextureString](#c_currencyinfogetcointexturestring) | ✓ | ✓ | ✓ | ✓ |
-| [GetCostToTransferCurrency](#c_currencyinfogetcosttotransfercurrency) | ✓ | · | · | · |
-| [GetCurrencyContainerInfo](#c_currencyinfogetcurrencycontainerinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyDescription](#c_currencyinfogetcurrencydescription) | ✓ | · | · | · |
-| [GetCurrencyFilter](#c_currencyinfogetcurrencyfilter) | ✓ | · | · | · |
-| [GetCurrencyIDFromLink](#c_currencyinfogetcurrencyidfromlink) | ✓ | · | · | · |
-| [GetCurrencyInfo](#c_currencyinfogetcurrencyinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyInfoFromLink](#c_currencyinfogetcurrencyinfofromlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyLink](#c_currencyinfogetcurrencylink) | ✓ | · | · | · |
-| [GetCurrencyListInfo](#c_currencyinfogetcurrencylistinfo) | ✓ | · | · | · |
-| [GetCurrencyListLink](#c_currencyinfogetcurrencylistlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyListSize](#c_currencyinfogetcurrencylistsize) | ✓ | · | · | · |
-| [GetDragonIslesSuppliesCurrencyID](#c_currencyinfogetdragonislessuppliescurrencyid) | ✓ | · | · | · |
-| [GetFactionGrantedByCurrency](#c_currencyinfogetfactiongrantedbycurrency) | ✓ | · | · | · |
-| [GetMaxTransferableAmountFromQuantity](#c_currencyinfogetmaxtransferableamountfromquantity) | ✓ | · | · | · |
-| [GetPlayerCurrencyCategoryInfo](#c_currencyinfogetplayercurrencycategoryinfo) | ✓ | · | · | · |
-| [GetWarResourcesCurrencyID](#c_currencyinfogetwarresourcescurrencyid) | ✓ | · | · | · |
-| [IsAccountCharacterCurrencyDataReady](#c_currencyinfoisaccountcharactercurrencydataready) | ✓ | · | · | · |
-| [IsAccountTransferableCurrency](#c_currencyinfoisaccounttransferablecurrency) | ✓ | · | · | · |
-| [IsAccountWideCurrency](#c_currencyinfoisaccountwidecurrency) | ✓ | · | · | · |
-| [IsCurrencyContainer](#c_currencyinfoiscurrencycontainer) | ✓ | ✓ | ✓ | ✓ |
-| [IsCurrencyTransferInProgress](#c_currencyinfoiscurrencytransferinprogress) | ✓ | · | · | · |
-| [IsCurrencyTransferTransactionDataReady](#c_currencyinfoiscurrencytransfertransactiondataready) | ✓ | · | · | · |
-| [PickupCurrency](#c_currencyinfopickupcurrency) | ✓ | · | · | · |
-| [PlayerHasMaxQuantity](#c_currencyinfoplayerhasmaxquantity) | ✓ | · | · | · |
-| [PlayerHasMaxWeeklyQuantity](#c_currencyinfoplayerhasmaxweeklyquantity) | ✓ | · | · | · |
-| [RequestCurrencyDataForAccountCharacters](#c_currencyinforequestcurrencydataforaccountcharacters) | ✓ | · | · | · |
-| [RequestCurrencyFromAccountCharacter](#c_currencyinforequestcurrencyfromaccountcharacter) | ✓ | · | · | · |
-| [SetCurrencyBackpack](#c_currencyinfosetcurrencybackpack) | ✓ | · | · | · |
-| [SetCurrencyBackpackByID](#c_currencyinfosetcurrencybackpackbyid) | ✓ | · | · | · |
-| [SetCurrencyFilter](#c_currencyinfosetcurrencyfilter) | ✓ | · | · | · |
-| [SetCurrencyUnused](#c_currencyinfosetcurrencyunused) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanTransferCurrency](#c_currencyinfocantransfercurrency) | ✓ | ✓ | · | · | · |
+| [DoesCurrentFilterRequireAccountCurrencyData](#c_currencyinfodoescurrentfilterrequireaccountcurrencydata) | ✓ | ✓ | · | · | · |
+| [DoesWarModeBonusApply](#c_currencyinfodoeswarmodebonusapply) | ✓ | ✓ | · | · | · |
+| [ExpandCurrencyList](#c_currencyinfoexpandcurrencylist) | ✓ | ✓ | · | · | · |
+| [FetchCurrencyDataFromAccountCharacters](#c_currencyinfofetchcurrencydatafromaccountcharacters) | ✓ | ✓ | · | · | · |
+| [FetchCurrencyTransferTransactions](#c_currencyinfofetchcurrencytransfertransactions) | ✓ | ✓ | · | · | · |
+| [GetAzeriteCurrencyID](#c_currencyinfogetazeritecurrencyid) | ✓ | ✓ | · | · | · |
+| [GetBackpackCurrencyInfo](#c_currencyinfogetbackpackcurrencyinfo) | ✓ | ✓ | · | · | · |
+| [GetBasicCurrencyInfo](#c_currencyinfogetbasiccurrencyinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCoinIcon](#c_currencyinfogetcoinicon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCoinText](#c_currencyinfogetcointext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCoinTextureString](#c_currencyinfogetcointexturestring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCostToTransferCurrency](#c_currencyinfogetcosttotransfercurrency) | ✓ | ✓ | · | · | · |
+| [GetCurrencyContainerInfo](#c_currencyinfogetcurrencycontainerinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyDescription](#c_currencyinfogetcurrencydescription) | ✓ | ✓ | · | · | · |
+| [GetCurrencyFilter](#c_currencyinfogetcurrencyfilter) | ✓ | ✓ | · | · | · |
+| [GetCurrencyIDFromLink](#c_currencyinfogetcurrencyidfromlink) | ✓ | ✓ | · | · | · |
+| [GetCurrencyInfo](#c_currencyinfogetcurrencyinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyInfoFromLink](#c_currencyinfogetcurrencyinfofromlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyLink](#c_currencyinfogetcurrencylink) | ✓ | ✓ | · | · | · |
+| [GetCurrencyListInfo](#c_currencyinfogetcurrencylistinfo) | ✓ | ✓ | · | · | · |
+| [GetCurrencyListLink](#c_currencyinfogetcurrencylistlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyListSize](#c_currencyinfogetcurrencylistsize) | ✓ | ✓ | · | · | · |
+| [GetDragonIslesSuppliesCurrencyID](#c_currencyinfogetdragonislessuppliescurrencyid) | ✓ | ✓ | · | · | · |
+| [GetFactionGrantedByCurrency](#c_currencyinfogetfactiongrantedbycurrency) | ✓ | ✓ | · | · | · |
+| [GetMaxTransferableAmountFromQuantity](#c_currencyinfogetmaxtransferableamountfromquantity) | ✓ | ✓ | · | · | · |
+| [GetPlayerCurrencyCategoryInfo](#c_currencyinfogetplayercurrencycategoryinfo) | ✓ | ✓ | · | · | · |
+| [GetWarResourcesCurrencyID](#c_currencyinfogetwarresourcescurrencyid) | ✓ | ✓ | · | · | · |
+| [IsAccountCharacterCurrencyDataReady](#c_currencyinfoisaccountcharactercurrencydataready) | ✓ | ✓ | · | · | · |
+| [IsAccountTransferableCurrency](#c_currencyinfoisaccounttransferablecurrency) | ✓ | ✓ | · | · | · |
+| [IsAccountWideCurrency](#c_currencyinfoisaccountwidecurrency) | ✓ | ✓ | · | · | · |
+| [IsCurrencyContainer](#c_currencyinfoiscurrencycontainer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCurrencyTransferInProgress](#c_currencyinfoiscurrencytransferinprogress) | ✓ | ✓ | · | · | · |
+| [IsCurrencyTransferTransactionDataReady](#c_currencyinfoiscurrencytransfertransactiondataready) | ✓ | ✓ | · | · | · |
+| [PickupCurrency](#c_currencyinfopickupcurrency) | ✓ | ✓ | · | · | · |
+| [PlayerHasMaxQuantity](#c_currencyinfoplayerhasmaxquantity) | ✓ | ✓ | · | · | · |
+| [PlayerHasMaxWeeklyQuantity](#c_currencyinfoplayerhasmaxweeklyquantity) | ✓ | ✓ | · | · | · |
+| [RequestCurrencyDataForAccountCharacters](#c_currencyinforequestcurrencydataforaccountcharacters) | ✓ | ✓ | · | · | · |
+| [RequestCurrencyFromAccountCharacter](#c_currencyinforequestcurrencyfromaccountcharacter) | ✓ | ✓ | · | · | · |
+| [SetCurrencyBackpack](#c_currencyinfosetcurrencybackpack) | ✓ | ✓ | · | · | · |
+| [SetCurrencyBackpackByID](#c_currencyinfosetcurrencybackpackbyid) | ✓ | ✓ | · | · | · |
+| [SetCurrencyFilter](#c_currencyinfosetcurrencyfilter) | ✓ | ✓ | · | · | · |
+| [SetCurrencyUnused](#c_currencyinfosetcurrencyunused) | ✓ | ✓ | · | · | · |
 
 ### C_CurrencyInfo.CanTransferCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canTransferCurrency, failureReason = C_CurrencyInfo.CanTransferCurrency(currencyID)
@@ -76,7 +76,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.DoesCurrentFilterRequireAccountCurrencyData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 doesCurrentFilterRequireAccountCurrencyData = C_CurrencyInfo.DoesCurrentFilterRequireAccountCurrencyData()
@@ -88,7 +88,7 @@ doesCurrentFilterRequireAccountCurrencyData = C_CurrencyInfo.DoesCurrentFilterRe
 
 ### C_CurrencyInfo.DoesWarModeBonusApply
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warModeApplies, limitOncePerTooltip = C_CurrencyInfo.DoesWarModeBonusApply(currencyID)
@@ -107,7 +107,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.ExpandCurrencyList
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.ExpandCurrencyList(index, expand)
@@ -122,7 +122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.FetchCurrencyDataFromAccountCharacters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 accountCurrencyData = C_CurrencyInfo.FetchCurrencyDataFromAccountCharacters(currencyID)
@@ -140,7 +140,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.FetchCurrencyTransferTransactions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyTransferTransactions = C_CurrencyInfo.FetchCurrencyTransferTransactions()
@@ -152,7 +152,7 @@ currencyTransferTransactions = C_CurrencyInfo.FetchCurrencyTransferTransactions(
 
 ### C_CurrencyInfo.GetAzeriteCurrencyID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 azeriteCurrencyID = C_CurrencyInfo.GetAzeriteCurrencyID()
@@ -164,7 +164,7 @@ azeriteCurrencyID = C_CurrencyInfo.GetAzeriteCurrencyID()
 
 ### C_CurrencyInfo.GetBackpackCurrencyInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_CurrencyInfo.GetBackpackCurrencyInfo(index)
@@ -182,7 +182,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetBasicCurrencyInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_CurrencyInfo.GetBasicCurrencyInfo(currencyType, quantity?)
@@ -201,7 +201,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCoinIcon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_CurrencyInfo.GetCoinIcon(amount)
@@ -219,7 +219,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCoinText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_CurrencyInfo.GetCoinText(amount, separator)
@@ -238,7 +238,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCoinTextureString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_CurrencyInfo.GetCoinTextureString(amount, fontHeight)
@@ -257,7 +257,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCostToTransferCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalQuantityConsumed = C_CurrencyInfo.GetCostToTransferCurrency(currencyID, quantity)
@@ -276,7 +276,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyContainerInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_CurrencyInfo.GetCurrencyContainerInfo(currencyType, quantity)
@@ -295,7 +295,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyDescription
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_CurrencyInfo.GetCurrencyDescription(type)
@@ -313,7 +313,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyFilter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 filterType = C_CurrencyInfo.GetCurrencyFilter()
@@ -325,7 +325,7 @@ filterType = C_CurrencyInfo.GetCurrencyFilter()
 
 ### C_CurrencyInfo.GetCurrencyIDFromLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyID = C_CurrencyInfo.GetCurrencyIDFromLink(currencyLink)
@@ -343,7 +343,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_CurrencyInfo.GetCurrencyInfo(type)
@@ -361,7 +361,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyInfoFromLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_CurrencyInfo.GetCurrencyInfoFromLink(link)
@@ -379,7 +379,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 link = C_CurrencyInfo.GetCurrencyLink(type, amount?)
@@ -398,7 +398,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyListInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_CurrencyInfo.GetCurrencyListInfo(index)
@@ -416,7 +416,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyListLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 link = C_CurrencyInfo.GetCurrencyListLink(index)
@@ -434,7 +434,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetCurrencyListSize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyListSize = C_CurrencyInfo.GetCurrencyListSize()
@@ -446,7 +446,7 @@ currencyListSize = C_CurrencyInfo.GetCurrencyListSize()
 
 ### C_CurrencyInfo.GetDragonIslesSuppliesCurrencyID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 dragonIslesSuppliesCurrencyID = C_CurrencyInfo.GetDragonIslesSuppliesCurrencyID()
@@ -458,7 +458,7 @@ dragonIslesSuppliesCurrencyID = C_CurrencyInfo.GetDragonIslesSuppliesCurrencyID(
 
 ### C_CurrencyInfo.GetFactionGrantedByCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 factionID = C_CurrencyInfo.GetFactionGrantedByCurrency(currencyID)
@@ -478,7 +478,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetMaxTransferableAmountFromQuantity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxTransferableAmount = C_CurrencyInfo.GetMaxTransferableAmountFromQuantity(currencyID, requestedQuantity)
@@ -497,7 +497,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetPlayerCurrencyCategoryInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_CurrencyInfo.GetPlayerCurrencyCategoryInfo(categoryID, includeAccountWide)
@@ -516,7 +516,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.GetWarResourcesCurrencyID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warResourceCurrencyID = C_CurrencyInfo.GetWarResourcesCurrencyID()
@@ -528,7 +528,7 @@ warResourceCurrencyID = C_CurrencyInfo.GetWarResourcesCurrencyID()
 
 ### C_CurrencyInfo.IsAccountCharacterCurrencyDataReady
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isReady = C_CurrencyInfo.IsAccountCharacterCurrencyDataReady()
@@ -540,7 +540,7 @@ isReady = C_CurrencyInfo.IsAccountCharacterCurrencyDataReady()
 
 ### C_CurrencyInfo.IsAccountTransferableCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAccountTransferableCurrency = C_CurrencyInfo.IsAccountTransferableCurrency(currencyID)
@@ -558,7 +558,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.IsAccountWideCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAccountWideCurrency = C_CurrencyInfo.IsAccountWideCurrency(currencyID)
@@ -576,7 +576,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.IsCurrencyContainer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCurrencyContainer = C_CurrencyInfo.IsCurrencyContainer(currencyID, quantity)
@@ -595,7 +595,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.IsCurrencyTransferInProgress
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyTransferInProgress = C_CurrencyInfo.IsCurrencyTransferInProgress()
@@ -607,7 +607,7 @@ currencyTransferInProgress = C_CurrencyInfo.IsCurrencyTransferInProgress()
 
 ### C_CurrencyInfo.IsCurrencyTransferTransactionDataReady
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isReady = C_CurrencyInfo.IsCurrencyTransferTransactionDataReady()
@@ -619,7 +619,7 @@ isReady = C_CurrencyInfo.IsCurrencyTransferTransactionDataReady()
 
 ### C_CurrencyInfo.PickupCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.PickupCurrency(type)
@@ -633,7 +633,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.PlayerHasMaxQuantity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasMaxQuantity = C_CurrencyInfo.PlayerHasMaxQuantity(currencyID)
@@ -651,7 +651,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.PlayerHasMaxWeeklyQuantity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasMaxWeeklyQuantity = C_CurrencyInfo.PlayerHasMaxWeeklyQuantity(currencyID)
@@ -669,7 +669,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.RequestCurrencyDataForAccountCharacters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.RequestCurrencyDataForAccountCharacters()
@@ -677,7 +677,7 @@ C_CurrencyInfo.RequestCurrencyDataForAccountCharacters()
 
 ### C_CurrencyInfo.RequestCurrencyFromAccountCharacter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.RequestCurrencyFromAccountCharacter(sourceCharacterGUID, currencyID, quantity)
@@ -693,7 +693,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.SetCurrencyBackpack
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.SetCurrencyBackpack(index, backpack)
@@ -708,7 +708,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.SetCurrencyBackpackByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.SetCurrencyBackpackByID(currencyType, backpack)
@@ -723,7 +723,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.SetCurrencyFilter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.SetCurrencyFilter(filterType)
@@ -737,7 +737,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CurrencyInfo.SetCurrencyUnused
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CurrencyInfo.SetCurrencyUnused(index, unused)
@@ -752,20 +752,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED](#account_character_currency_data_received) | ✓ | ✓ | ✓ | ✓ |
-| [ACCOUNT_MONEY](#account_money) | ✓ | · | · | · |
-| [CURRENCY_DISPLAY_UPDATE](#currency_display_update) | ✓ | ✓ | ✓ | ✓ |
-| [CURRENCY_TRANSFER_FAILED](#currency_transfer_failed) | ✓ | · | · | · |
-| [CURRENCY_TRANSFER_INITIATED](#currency_transfer_initiated) | ✓ | · | · | · |
-| [CURRENCY_TRANSFER_LOG_UPDATE](#currency_transfer_log_update) | ✓ | · | · | · |
-| [CURRENCY_TRANSFER_SUCCESS](#currency_transfer_success) | ✓ | · | · | · |
-| [PLAYER_MONEY](#player_money) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED](#account_character_currency_data_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACCOUNT_MONEY](#account_money) | ✓ | ✓ | · | · | · |
+| [CURRENCY_DISPLAY_UPDATE](#currency_display_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CURRENCY_TRANSFER_FAILED](#currency_transfer_failed) | ✓ | ✓ | · | · | · |
+| [CURRENCY_TRANSFER_INITIATED](#currency_transfer_initiated) | ✓ | ✓ | · | · | · |
+| [CURRENCY_TRANSFER_LOG_UPDATE](#currency_transfer_log_update) | ✓ | ✓ | · | · | · |
+| [CURRENCY_TRANSFER_SUCCESS](#currency_transfer_success) | ✓ | ✓ | · | · | · |
+| [PLAYER_MONEY](#player_money) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACCOUNT_CHARACTER_CURRENCY_DATA_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -773,7 +773,7 @@ Flags: `SynchronousEvent`
 
 ### ACCOUNT_MONEY
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -781,7 +781,7 @@ Flags: `SynchronousEvent`
 
 ### CURRENCY_DISPLAY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -795,7 +795,7 @@ Flags: `SynchronousEvent`
 
 ### CURRENCY_TRANSFER_FAILED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -805,7 +805,7 @@ Flags: `SynchronousEvent`
 
 ### CURRENCY_TRANSFER_INITIATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -813,7 +813,7 @@ Flags: `SynchronousEvent`
 
 ### CURRENCY_TRANSFER_LOG_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -821,7 +821,7 @@ Flags: `SynchronousEvent`
 
 ### CURRENCY_TRANSFER_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -829,7 +829,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_MONEY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -839,7 +839,7 @@ Flags: `SynchronousEvent`
 
 ### BackpackCurrencyInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -850,7 +850,7 @@ Flags: `SynchronousEvent`
 
 ### CharacterCurrencyData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -862,7 +862,7 @@ Flags: `SynchronousEvent`
 
 ### CurrencyDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -875,7 +875,7 @@ Flags: `SynchronousEvent`
 
 ### CurrencyInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -907,7 +907,7 @@ Flags: `SynchronousEvent`
 
 ### CurrencyTransferTransaction
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -924,7 +924,7 @@ Flags: `SynchronousEvent`
 
 ### PlayerCurrencyCategoryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

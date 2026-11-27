@@ -5,52 +5,52 @@
 - **Blizzard system name(s):** SimpleAnimAPI
 - **Source file(s):** `SimpleAnimAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetDuration](#objgetduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetElapsed](#objgetelapsed) | ✓ | ✓ | ✓ | ✓ |
-| [GetEndDelay](#objgetenddelay) | ✓ | ✓ | ✓ | ✓ |
-| [GetOrder](#objgetorder) | ✓ | ✓ | ✓ | ✓ |
-| [GetProgress](#objgetprogress) | ✓ | ✓ | ✓ | ✓ |
-| [GetRegionParent](#objgetregionparent) | ✓ | ✓ | ✓ | ✓ |
-| [GetScript](#objgetscript) | ✓ | ✓ | ✓ | ✓ |
-| [GetSmoothProgress](#objgetsmoothprogress) | ✓ | ✓ | ✓ | ✓ |
-| [GetSmoothing](#objgetsmoothing) | ✓ | ✓ | ✓ | ✓ |
-| [GetStartDelay](#objgetstartdelay) | ✓ | ✓ | ✓ | ✓ |
-| [GetTarget](#objgettarget) | ✓ | ✓ | ✓ | ✓ |
-| [HasScript](#objhasscript) | ✓ | ✓ | ✓ | ✓ |
-| [HookScript](#objhookscript) | ✓ | ✓ | ✓ | ✓ |
-| [IsDelaying](#objisdelaying) | ✓ | ✓ | ✓ | ✓ |
-| [IsDone](#objisdone) | ✓ | ✓ | ✓ | ✓ |
-| [IsPaused](#objispaused) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlaying](#objisplaying) | ✓ | ✓ | ✓ | ✓ |
-| [IsStopped](#objisstopped) | ✓ | ✓ | ✓ | ✓ |
-| [Pause](#objpause) | ✓ | ✓ | ✓ | ✓ |
-| [Play](#objplay) | ✓ | ✓ | ✓ | ✓ |
-| [Restart](#objrestart) | ✓ | ✓ | ✓ | ✓ |
-| [SetChildKey](#objsetchildkey) | ✓ | ✓ | ✓ | ✓ |
-| [SetDuration](#objsetduration) | ✓ | ✓ | ✓ | ✓ |
-| [SetEndDelay](#objsetenddelay) | ✓ | ✓ | ✓ | ✓ |
-| [SetOrder](#objsetorder) | ✓ | ✓ | ✓ | ✓ |
-| [SetParent](#objsetparent) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlaying](#objsetplaying) | ✓ | ✓ | ✓ | ✓ |
-| [SetScript](#objsetscript) | ✓ | ✓ | ✓ | ✓ |
-| [SetSmoothProgress](#objsetsmoothprogress) | ✓ | ✓ | ✓ | ✓ |
-| [SetSmoothing](#objsetsmoothing) | ✓ | ✓ | ✓ | ✓ |
-| [SetStartDelay](#objsetstartdelay) | ✓ | ✓ | ✓ | ✓ |
-| [SetTarget](#objsettarget) | ✓ | ✓ | ✓ | ✓ |
-| [SetTargetKey](#objsettargetkey) | ✓ | ✓ | ✓ | ✓ |
-| [SetTargetName](#objsettargetname) | ✓ | ✓ | ✓ | ✓ |
-| [SetTargetParent](#objsettargetparent) | ✓ | ✓ | ✓ | ✓ |
-| [Stop](#objstop) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetDuration](#objgetduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetElapsed](#objgetelapsed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEndDelay](#objgetenddelay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOrder](#objgetorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProgress](#objgetprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRegionParent](#objgetregionparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScript](#objgetscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSmoothProgress](#objgetsmoothprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSmoothing](#objgetsmoothing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStartDelay](#objgetstartdelay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTarget](#objgettarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasScript](#objhasscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HookScript](#objhookscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDelaying](#objisdelaying) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDone](#objisdone) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPaused](#objispaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlaying](#objisplaying) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsStopped](#objisstopped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Pause](#objpause) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Play](#objplay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Restart](#objrestart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetChildKey](#objsetchildkey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDuration](#objsetduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEndDelay](#objsetenddelay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOrder](#objsetorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetParent](#objsetparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlaying](#objsetplaying) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScript](#objsetscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSmoothProgress](#objsetsmoothprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSmoothing](#objsetsmoothing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetStartDelay](#objsetstartdelay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTarget](#objsettarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTargetKey](#objsettargetkey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTargetName](#objsettargetname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTargetParent](#objsettargetparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Stop](#objstop) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 durationSec = obj:GetDuration()
@@ -62,7 +62,7 @@ durationSec = obj:GetDuration()
 
 ### GetElapsed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 elapsedSec = obj:GetElapsed()
@@ -76,7 +76,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### GetEndDelay
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 delaySec = obj:GetEndDelay()
@@ -88,7 +88,7 @@ delaySec = obj:GetEndDelay()
 
 ### GetOrder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 order = obj:GetOrder()
@@ -100,7 +100,7 @@ order = obj:GetOrder()
 
 ### GetProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 progress = obj:GetProgress()
@@ -114,7 +114,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### GetRegionParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 region = obj:GetRegionParent()
@@ -126,9 +126,9 @@ region = obj:GetRegionParent()
 
 ### GetScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 script = obj:GetScript(scriptTypeName, bindingType)
@@ -162,7 +162,7 @@ script = obj:GetScript(scriptTypeName, bindingType?)
 
 ### GetSmoothProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 progress = obj:GetSmoothProgress()
@@ -176,7 +176,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### GetSmoothing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 weights = obj:GetSmoothing()
@@ -188,7 +188,7 @@ weights = obj:GetSmoothing()
 
 ### GetStartDelay
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 delaySec = obj:GetStartDelay()
@@ -200,7 +200,7 @@ delaySec = obj:GetStartDelay()
 
 ### GetTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 target = obj:GetTarget()
@@ -212,7 +212,7 @@ target = obj:GetTarget()
 
 ### HasScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasScript = obj:HasScript(scriptName)
@@ -230,9 +230,9 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectType']`, `ConstSecretAc
 
 ### HookScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success = obj:HookScript(scriptTypeName, script, bindingType)
@@ -264,7 +264,7 @@ obj:HookScript(scriptTypeName, script, bindingType?)
 
 ### IsDelaying
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDelaying = obj:IsDelaying()
@@ -278,7 +278,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsDone
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDone = obj:IsDone()
@@ -292,7 +292,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPaused = obj:IsPaused()
@@ -306,7 +306,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsPlaying
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPlaying = obj:IsPlaying()
@@ -320,7 +320,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsStopped
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isStopped = obj:IsStopped()
@@ -334,7 +334,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### Pause
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Pause()
@@ -342,7 +342,7 @@ obj:Pause()
 
 ### Play
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Play()
@@ -350,7 +350,7 @@ obj:Play()
 
 ### Restart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Restart()
@@ -358,7 +358,7 @@ obj:Restart()
 
 ### SetChildKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetChildKey(childKey)
@@ -376,7 +376,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### SetDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDuration(durationSec, recomputeGroupDuration)
@@ -391,7 +391,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetEndDelay
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEndDelay(delaySec, recomputeGroupDuration)
@@ -406,7 +406,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetOrder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOrder(newOrder)
@@ -420,7 +420,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetParent(parent, order?)
@@ -435,7 +435,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`, `Checks
 
 ### SetPlaying
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPlaying(play)
@@ -449,9 +449,9 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetScript(scriptTypeName, script?)
@@ -477,7 +477,7 @@ obj:SetScript(scriptTypeName, script?)
 
 ### SetSmoothProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSmoothProgress(durationSec)
@@ -491,7 +491,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetSmoothing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSmoothing(weights)
@@ -505,7 +505,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetStartDelay
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetStartDelay(delaySec, recomputeGroupDuration)
@@ -520,7 +520,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetTarget(target)
@@ -538,7 +538,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### SetTargetKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetTargetKey(key)
@@ -556,7 +556,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### SetTargetName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetTargetName(name)
@@ -574,7 +574,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### SetTargetParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetTargetParent()
@@ -588,7 +588,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### Stop
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Stop()

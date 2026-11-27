@@ -5,142 +5,142 @@
 - **Blizzard system name(s):** PvpInfo
 - **Source file(s):** `PvpInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ArePvpTalentsUnlocked](#c_pvparepvptalentsunlocked) | ✓ | · | · | · |
-| [AreTrainingGroundsEnabled](#c_pvparetraininggroundsenabled) | ✓ | · | · | · |
-| [CanDisplayDeaths](#c_pvpcandisplaydeaths) | ✓ | · | · | · |
-| [CanDisplayHonorableKills](#c_pvpcandisplayhonorablekills) | ✓ | · | · | · |
-| [CanPlayerUseRatedPVPUI](#c_pvpcanplayeruseratedpvpui) | ✓ | · | · | · |
-| [CanPlayerUseTrainingGroundsUI](#c_pvpcanplayerusetraininggroundsui) | ✓ | · | · | · |
-| [CanSurrenderArena](#c_pvpcansurrenderarena) | ✓ | ✓ | ✓ | · |
-| [CanToggleWarMode](#c_pvpcantogglewarmode) | ✓ | · | · | · |
-| [CanToggleWarModeInArea](#c_pvpcantogglewarmodeinarea) | ✓ | · | · | · |
-| [ClearLocklistMap](#c_pvpclearlocklistmap) | · | ✓ | ✓ | ✓ |
-| [DoesMatchOutcomeAffectRating](#c_pvpdoesmatchoutcomeaffectrating) | ✓ | · | · | · |
-| [GetActiveBrawlInfo](#c_pvpgetactivebrawlinfo) | ✓ | · | · | · |
-| [GetActiveMatchBracket](#c_pvpgetactivematchbracket) | ✓ | · | · | · |
-| [GetActiveMatchDuration](#c_pvpgetactivematchduration) | ✓ | · | · | · |
-| [GetActiveMatchState](#c_pvpgetactivematchstate) | ✓ | · | · | · |
-| [GetActiveMatchWinner](#c_pvpgetactivematchwinner) | ✓ | · | · | · |
-| [GetArenaCrowdControlDuration](#c_pvpgetarenacrowdcontrolduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetArenaCrowdControlInfo](#c_pvpgetarenacrowdcontrolinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetArenaOpponentSpec](#c_pvpgetarenaopponentspec) | ◦ | · | · | · |
-| [GetArenaRewards](#c_pvpgetarenarewards) | ✓ | ✓ | ✓ | ✓ |
-| [GetArenaSkirmishRewards](#c_pvpgetarenaskirmishrewards) | ✓ | · | · | · |
-| [GetAssignedSpecForBattlefieldQueue](#c_pvpgetassignedspecforbattlefieldqueue) | ✓ | · | · | · |
-| [GetAvailableBrawlInfo](#c_pvpgetavailablebrawlinfo) | ✓ | · | · | · |
-| [GetBattlefieldFlagPosition](#c_pvpgetbattlefieldflagposition) | ✓ | · | · | · |
-| [GetBattlefieldVehicleInfo](#c_pvpgetbattlefieldvehicleinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetBattlefieldVehicles](#c_pvpgetbattlefieldvehicles) | ✓ | ✓ | ✓ | ✓ |
-| [GetBattlegroundInfo](#c_pvpgetbattlegroundinfo) | ✓ | · | · | · |
-| [GetBrawlRewards](#c_pvpgetbrawlrewards) | ✓ | · | · | · |
-| [GetBrawlSoloRBGMinItemLevel](#c_pvpgetbrawlsolorbgminitemlevel) | ✓ | · | · | · |
-| [GetCustomVictoryStatID](#c_pvpgetcustomvictorystatid) | ✓ | · | · | · |
-| [GetGlobalPvpScalingInfoForSpecID](#c_pvpgetglobalpvpscalinginfoforspecid) | ✓ | · | · | · |
-| [GetHolidayBGInfo](#c_pvpgetholidaybginfo) | · | ✓ | ✓ | ✓ |
-| [GetHolidayBGLossRewards](#c_pvpgetholidaybglossrewards) | · | ✓ | ✓ | ✓ |
-| [GetHolidayBGRewards](#c_pvpgetholidaybgrewards) | · | ✓ | ✓ | ✓ |
-| [GetHonorRewardInfo](#c_pvpgethonorrewardinfo) | ✓ | · | · | · |
-| [GetLevelUpBattlegrounds](#c_pvpgetlevelupbattlegrounds) | ✓ | · | · | · |
-| [GetLocklistMap](#c_pvpgetlocklistmap) | · | ✓ | ✓ | ✓ |
-| [GetLocklistMapName](#c_pvpgetlocklistmapname) | · | ✓ | ✓ | ✓ |
-| [GetMatchPVPStatColumn](#c_pvpgetmatchpvpstatcolumn) | ✓ | · | · | · |
-| [GetMatchPVPStatColumns](#c_pvpgetmatchpvpstatcolumns) | ✓ | · | · | · |
-| [GetNextHonorLevelForReward](#c_pvpgetnexthonorlevelforreward) | ✓ | · | · | · |
-| [GetOutdoorPvPWaitTime](#c_pvpgetoutdoorpvpwaittime) | ✓ | ✓ | ✓ | ✓ |
-| [GetPVPActiveMatchPersonalRatedInfo](#c_pvpgetpvpactivematchpersonalratedinfo) | ✓ | · | · | · |
-| [GetPVPActiveRatedMatchDeserterPenalty](#c_pvpgetpvpactiveratedmatchdeserterpenalty) | ✓ | · | · | · |
-| [GetPVPSeasonRewardAchievementID](#c_pvpgetpvpseasonrewardachievementid) | ✓ | · | · | · |
-| [GetPersonalRatedBGBlitzSpecStats](#c_pvpgetpersonalratedbgblitzspecstats) | ✓ | · | · | · |
-| [GetPersonalRatedSoloShuffleSpecStats](#c_pvpgetpersonalratedsoloshufflespecstats) | ✓ | · | · | · |
-| [GetPostMatchCurrencyRewards](#c_pvpgetpostmatchcurrencyrewards) | ✓ | · | · | · |
-| [GetPostMatchItemRewards](#c_pvpgetpostmatchitemrewards) | ✓ | · | · | · |
-| [GetPvpTalentsUnlockedLevel](#c_pvpgetpvptalentsunlockedlevel) | ✓ | · | · | · |
-| [GetPvpTierID](#c_pvpgetpvptierid) | ✓ | · | · | · |
-| [GetPvpTierInfo](#c_pvpgetpvptierinfo) | ✓ | · | · | · |
-| [GetRandomBGInfo](#c_pvpgetrandombginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetRandomBGLossRewards](#c_pvpgetrandombglossrewards) | · | ✓ | ✓ | ✓ |
-| [GetRandomBGRewards](#c_pvpgetrandombgrewards) | ✓ | ✓ | ✓ | ✓ |
-| [GetRandomEpicBGInfo](#c_pvpgetrandomepicbginfo) | ✓ | · | · | · |
-| [GetRandomEpicBGRewards](#c_pvpgetrandomepicbgrewards) | ✓ | · | · | · |
-| [GetRandomTrainingGroundArenaRewards](#c_pvpgetrandomtraininggroundarenarewards) | ✓ | · | · | · |
-| [GetRandomTrainingGroundBGRewards](#c_pvpgetrandomtraininggroundbgrewards) | ✓ | · | · | · |
-| [GetRatedBGRewards](#c_pvpgetratedbgrewards) | ✓ | ✓ | ✓ | ✓ |
-| [GetRatedSoloRBGMinItemLevel](#c_pvpgetratedsolorbgminitemlevel) | ✓ | · | · | · |
-| [GetRatedSoloRBGRewards](#c_pvpgetratedsolorbgrewards) | ✓ | · | · | · |
-| [GetRatedSoloShuffleMinItemLevel](#c_pvpgetratedsoloshuffleminitemlevel) | ✓ | · | · | · |
-| [GetRatedSoloShuffleRewards](#c_pvpgetratedsoloshufflerewards) | ✓ | · | · | · |
-| [GetRewardItemLevelsByTierEnum](#c_pvpgetrewarditemlevelsbytierenum) | ✓ | · | · | · |
-| [GetScoreInfo](#c_pvpgetscoreinfo) | ✓ | · | · | · |
-| [GetScoreInfoByPlayerGuid](#c_pvpgetscoreinfobyplayerguid) | ✓ | · | · | · |
-| [GetSeasonBestInfo](#c_pvpgetseasonbestinfo) | ✓ | · | · | · |
-| [GetSelectedBattlefieldIndex](#c_pvpgetselectedbattlefieldindex) | · | ✓ | ✓ | ✓ |
-| [GetSkirmishInfo](#c_pvpgetskirmishinfo) | ✓ | · | · | · |
-| [GetSpecialEventBrawlInfo](#c_pvpgetspecialeventbrawlinfo) | ✓ | · | · | · |
-| [GetTeamInfo](#c_pvpgetteaminfo) | ✓ | · | · | · |
-| [GetTrainingGrounds](#c_pvpgettraininggrounds) | ✓ | · | · | · |
-| [GetUIDisplaySeason](#c_pvpgetuidisplayseason) | ✓ | · | · | · |
-| [GetWarModeRewardBonus](#c_pvpgetwarmoderewardbonus) | ✓ | · | · | · |
-| [GetWarModeRewardBonusDefault](#c_pvpgetwarmoderewardbonusdefault) | ✓ | · | · | · |
-| [GetWeeklyChestInfo](#c_pvpgetweeklychestinfo) | ✓ | · | · | · |
-| [GetWorldPVPAreaInfo](#c_pvpgetworldpvpareainfo) | · | ✓ | ✓ | ✓ |
-| [GetWorldPvPWaitTime](#c_pvpgetworldpvpwaittime) | · | ✓ | ✓ | ✓ |
-| [GetZonePVPInfo](#c_pvpgetzonepvpinfo) | ✓ | ✓ | ✓ | ✓ |
-| [HasArenaSkirmishWinToday](#c_pvphasarenaskirmishwintoday) | ✓ | · | · | · |
-| [HasMatchStarted](#c_pvphasmatchstarted) | ✓ | · | · | · |
-| [HasRandomTrainingGroundArenaWinToday](#c_pvphasrandomtraininggroundarenawintoday) | ✓ | · | · | · |
-| [HasRandomTrainingGroundBGWinToday](#c_pvphasrandomtraininggroundbgwintoday) | ✓ | · | · | · |
-| [IsActiveBattlefield](#c_pvpisactivebattlefield) | ✓ | · | · | · |
-| [IsActiveMatchRegistered](#c_pvpisactivematchregistered) | ✓ | · | · | · |
-| [IsArena](#c_pvpisarena) | ✓ | · | · | · |
-| [IsBattleground](#c_pvpisbattleground) | ✓ | · | · | · |
-| [IsBattlegroundEnlistmentBonusActive](#c_pvpisbattlegroundenlistmentbonusactive) | ✓ | · | · | · |
-| [IsBrawlSoloRBG](#c_pvpisbrawlsolorbg) | ✓ | ✓ | ✓ | ✓ |
-| [IsBrawlSoloShuffle](#c_pvpisbrawlsoloshuffle) | ✓ | ✓ | ✓ | ✓ |
-| [IsInBrawl](#c_pvpisinbrawl) | ✓ | ✓ | ✓ | ✓ |
-| [IsInRatedMatchWithDeserterPenalty](#c_pvpisinratedmatchwithdeserterpenalty) | ✓ | · | · | · |
-| [IsMatchActive](#c_pvpismatchactive) | ✓ | · | · | · |
-| [IsMatchComplete](#c_pvpismatchcomplete) | ✓ | · | · | · |
-| [IsMatchConsideredArena](#c_pvpismatchconsideredarena) | ✓ | · | · | · |
-| [IsMatchFactional](#c_pvpismatchfactional) | ✓ | · | · | · |
-| [IsPVPMap](#c_pvpispvpmap) | ✓ | ✓ | ✓ | ✓ |
-| [IsRatedArena](#c_pvpisratedarena) | ✓ | · | · | · |
-| [IsRatedBattleground](#c_pvpisratedbattleground) | ✓ | · | · | · |
-| [IsRatedMap](#c_pvpisratedmap) | ✓ | ✓ | ✓ | ✓ |
-| [IsRatedSoloRBG](#c_pvpisratedsolorbg) | ✓ | ✓ | ✓ | ✓ |
-| [IsRatedSoloShuffle](#c_pvpisratedsoloshuffle) | ✓ | ✓ | ✓ | ✓ |
-| [IsSoloRBG](#c_pvpissolorbg) | ✓ | ✓ | ✓ | ✓ |
-| [IsSoloShuffle](#c_pvpissoloshuffle) | ✓ | ✓ | ✓ | ✓ |
-| [IsSubZonePVPPOI](#c_pvpissubzonepvppoi) | ✓ | ✓ | ✓ | ✓ |
-| [IsTrainingGroundsArena](#c_pvpistraininggroundsarena) | ✓ | · | · | · |
-| [IsTrainingGroundsBG](#c_pvpistraininggroundsbg) | ✓ | · | · | · |
-| [IsWarModeActive](#c_pvpiswarmodeactive) | ✓ | · | · | · |
-| [IsWarModeDesired](#c_pvpiswarmodedesired) | ✓ | ✓ | ✓ | ✓ |
-| [IsWarModeFeatureEnabled](#c_pvpiswarmodefeatureenabled) | ✓ | · | · | · |
-| [JoinBattlefield](#c_pvpjoinbattlefield) | ✓ | ✓ | ✓ | ✓ |
-| [JoinBrawl](#c_pvpjoinbrawl) | ✓ | · | · | · |
-| [JoinRandomTrainingGroundArena](#c_pvpjoinrandomtraininggroundarena) | ✓ | · | · | · |
-| [JoinRandomTrainingGroundBG](#c_pvpjoinrandomtraininggroundbg) | ✓ | · | · | · |
-| [JoinRatedBGBlitz](#c_pvpjoinratedbgblitz) | ✓ | · | · | · |
-| [JoinTrainingGround](#c_pvpjointrainingground) | ✓ | · | · | · |
-| [RequestCrowdControlSpell](#c_pvprequestcrowdcontrolspell) | ✓ | ✓ | ✓ | ✓ |
-| [SetLocklistMap](#c_pvpsetlocklistmap) | · | ✓ | ✓ | ✓ |
-| [SetPVP](#c_pvpsetpvp) | ✓ | ✓ | ✓ | ✓ |
-| [SetSelectedBattlefieldByIndex](#c_pvpsetselectedbattlefieldbyindex) | · | ✓ | ✓ | ✓ |
-| [SetWarModeDesired](#c_pvpsetwarmodedesired) | ✓ | · | · | · |
-| [StartSoloRBGWarGameByName](#c_pvpstartsolorbgwargamebyname) | ✓ | · | · | · |
-| [StartSpectatorSoloRBGWarGame](#c_pvpstartspectatorsolorbgwargame) | ✓ | · | · | · |
-| [TogglePVP](#c_pvptogglepvp) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleWarMode](#c_pvptogglewarmode) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ArePvpTalentsUnlocked](#c_pvparepvptalentsunlocked) | ✓ | ✓ | · | · | · |
+| [AreTrainingGroundsEnabled](#c_pvparetraininggroundsenabled) | ✓ | ✓ | · | · | · |
+| [CanDisplayDeaths](#c_pvpcandisplaydeaths) | ✓ | ✓ | · | · | · |
+| [CanDisplayHonorableKills](#c_pvpcandisplayhonorablekills) | ✓ | ✓ | · | · | · |
+| [CanPlayerUseRatedPVPUI](#c_pvpcanplayeruseratedpvpui) | ✓ | ✓ | · | · | · |
+| [CanPlayerUseTrainingGroundsUI](#c_pvpcanplayerusetraininggroundsui) | ✓ | ✓ | · | · | · |
+| [CanSurrenderArena](#c_pvpcansurrenderarena) | ✓ | ✓ | ✓ | ✓ | · |
+| [CanToggleWarMode](#c_pvpcantogglewarmode) | ✓ | ✓ | · | · | · |
+| [CanToggleWarModeInArea](#c_pvpcantogglewarmodeinarea) | ✓ | ✓ | · | · | · |
+| [ClearLocklistMap](#c_pvpclearlocklistmap) | · | · | ✓ | ✓ | ✓ |
+| [DoesMatchOutcomeAffectRating](#c_pvpdoesmatchoutcomeaffectrating) | ✓ | ✓ | · | · | · |
+| [GetActiveBrawlInfo](#c_pvpgetactivebrawlinfo) | ✓ | ✓ | · | · | · |
+| [GetActiveMatchBracket](#c_pvpgetactivematchbracket) | ✓ | ✓ | · | · | · |
+| [GetActiveMatchDuration](#c_pvpgetactivematchduration) | ✓ | ✓ | · | · | · |
+| [GetActiveMatchState](#c_pvpgetactivematchstate) | ✓ | ✓ | · | · | · |
+| [GetActiveMatchWinner](#c_pvpgetactivematchwinner) | ✓ | ✓ | · | · | · |
+| [GetArenaCrowdControlDuration](#c_pvpgetarenacrowdcontrolduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetArenaCrowdControlInfo](#c_pvpgetarenacrowdcontrolinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetArenaOpponentSpec](#c_pvpgetarenaopponentspec) | ◦ | ◦ | · | · | · |
+| [GetArenaRewards](#c_pvpgetarenarewards) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetArenaSkirmishRewards](#c_pvpgetarenaskirmishrewards) | ✓ | ✓ | · | · | · |
+| [GetAssignedSpecForBattlefieldQueue](#c_pvpgetassignedspecforbattlefieldqueue) | ✓ | ✓ | · | · | · |
+| [GetAvailableBrawlInfo](#c_pvpgetavailablebrawlinfo) | ✓ | ✓ | · | · | · |
+| [GetBattlefieldFlagPosition](#c_pvpgetbattlefieldflagposition) | ✓ | ✓ | · | · | · |
+| [GetBattlefieldVehicleInfo](#c_pvpgetbattlefieldvehicleinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBattlefieldVehicles](#c_pvpgetbattlefieldvehicles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBattlegroundInfo](#c_pvpgetbattlegroundinfo) | ✓ | ✓ | · | · | · |
+| [GetBrawlRewards](#c_pvpgetbrawlrewards) | ✓ | ✓ | · | · | · |
+| [GetBrawlSoloRBGMinItemLevel](#c_pvpgetbrawlsolorbgminitemlevel) | ✓ | ✓ | · | · | · |
+| [GetCustomVictoryStatID](#c_pvpgetcustomvictorystatid) | ✓ | ✓ | · | · | · |
+| [GetGlobalPvpScalingInfoForSpecID](#c_pvpgetglobalpvpscalinginfoforspecid) | ✓ | ✓ | · | · | · |
+| [GetHolidayBGInfo](#c_pvpgetholidaybginfo) | · | · | ✓ | ✓ | ✓ |
+| [GetHolidayBGLossRewards](#c_pvpgetholidaybglossrewards) | · | · | ✓ | ✓ | ✓ |
+| [GetHolidayBGRewards](#c_pvpgetholidaybgrewards) | · | · | ✓ | ✓ | ✓ |
+| [GetHonorRewardInfo](#c_pvpgethonorrewardinfo) | ✓ | ✓ | · | · | · |
+| [GetLevelUpBattlegrounds](#c_pvpgetlevelupbattlegrounds) | ✓ | ✓ | · | · | · |
+| [GetLocklistMap](#c_pvpgetlocklistmap) | · | · | ✓ | ✓ | ✓ |
+| [GetLocklistMapName](#c_pvpgetlocklistmapname) | · | · | ✓ | ✓ | ✓ |
+| [GetMatchPVPStatColumn](#c_pvpgetmatchpvpstatcolumn) | ✓ | ✓ | · | · | · |
+| [GetMatchPVPStatColumns](#c_pvpgetmatchpvpstatcolumns) | ✓ | ✓ | · | · | · |
+| [GetNextHonorLevelForReward](#c_pvpgetnexthonorlevelforreward) | ✓ | ✓ | · | · | · |
+| [GetOutdoorPvPWaitTime](#c_pvpgetoutdoorpvpwaittime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPVPActiveMatchPersonalRatedInfo](#c_pvpgetpvpactivematchpersonalratedinfo) | ✓ | ✓ | · | · | · |
+| [GetPVPActiveRatedMatchDeserterPenalty](#c_pvpgetpvpactiveratedmatchdeserterpenalty) | ✓ | ✓ | · | · | · |
+| [GetPVPSeasonRewardAchievementID](#c_pvpgetpvpseasonrewardachievementid) | ✓ | ✓ | · | · | · |
+| [GetPersonalRatedBGBlitzSpecStats](#c_pvpgetpersonalratedbgblitzspecstats) | ✓ | ✓ | · | · | · |
+| [GetPersonalRatedSoloShuffleSpecStats](#c_pvpgetpersonalratedsoloshufflespecstats) | ✓ | ✓ | · | · | · |
+| [GetPostMatchCurrencyRewards](#c_pvpgetpostmatchcurrencyrewards) | ✓ | ✓ | · | · | · |
+| [GetPostMatchItemRewards](#c_pvpgetpostmatchitemrewards) | ✓ | ✓ | · | · | · |
+| [GetPvpTalentsUnlockedLevel](#c_pvpgetpvptalentsunlockedlevel) | ✓ | ✓ | · | · | · |
+| [GetPvpTierID](#c_pvpgetpvptierid) | ✓ | ✓ | · | · | · |
+| [GetPvpTierInfo](#c_pvpgetpvptierinfo) | ✓ | ✓ | · | · | · |
+| [GetRandomBGInfo](#c_pvpgetrandombginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRandomBGLossRewards](#c_pvpgetrandombglossrewards) | · | · | ✓ | ✓ | ✓ |
+| [GetRandomBGRewards](#c_pvpgetrandombgrewards) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRandomEpicBGInfo](#c_pvpgetrandomepicbginfo) | ✓ | ✓ | · | · | · |
+| [GetRandomEpicBGRewards](#c_pvpgetrandomepicbgrewards) | ✓ | ✓ | · | · | · |
+| [GetRandomTrainingGroundArenaRewards](#c_pvpgetrandomtraininggroundarenarewards) | ✓ | ✓ | · | · | · |
+| [GetRandomTrainingGroundBGRewards](#c_pvpgetrandomtraininggroundbgrewards) | ✓ | ✓ | · | · | · |
+| [GetRatedBGRewards](#c_pvpgetratedbgrewards) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRatedSoloRBGMinItemLevel](#c_pvpgetratedsolorbgminitemlevel) | ✓ | ✓ | · | · | · |
+| [GetRatedSoloRBGRewards](#c_pvpgetratedsolorbgrewards) | ✓ | ✓ | · | · | · |
+| [GetRatedSoloShuffleMinItemLevel](#c_pvpgetratedsoloshuffleminitemlevel) | ✓ | ✓ | · | · | · |
+| [GetRatedSoloShuffleRewards](#c_pvpgetratedsoloshufflerewards) | ✓ | ✓ | · | · | · |
+| [GetRewardItemLevelsByTierEnum](#c_pvpgetrewarditemlevelsbytierenum) | ✓ | ✓ | · | · | · |
+| [GetScoreInfo](#c_pvpgetscoreinfo) | ✓ | ✓ | · | · | · |
+| [GetScoreInfoByPlayerGuid](#c_pvpgetscoreinfobyplayerguid) | ✓ | ✓ | · | · | · |
+| [GetSeasonBestInfo](#c_pvpgetseasonbestinfo) | ✓ | ✓ | · | · | · |
+| [GetSelectedBattlefieldIndex](#c_pvpgetselectedbattlefieldindex) | · | · | ✓ | ✓ | ✓ |
+| [GetSkirmishInfo](#c_pvpgetskirmishinfo) | ✓ | ✓ | · | · | · |
+| [GetSpecialEventBrawlInfo](#c_pvpgetspecialeventbrawlinfo) | ✓ | ✓ | · | · | · |
+| [GetTeamInfo](#c_pvpgetteaminfo) | ✓ | ✓ | · | · | · |
+| [GetTrainingGrounds](#c_pvpgettraininggrounds) | ✓ | ✓ | · | · | · |
+| [GetUIDisplaySeason](#c_pvpgetuidisplayseason) | ✓ | ✓ | · | · | · |
+| [GetWarModeRewardBonus](#c_pvpgetwarmoderewardbonus) | ✓ | ✓ | · | · | · |
+| [GetWarModeRewardBonusDefault](#c_pvpgetwarmoderewardbonusdefault) | ✓ | ✓ | · | · | · |
+| [GetWeeklyChestInfo](#c_pvpgetweeklychestinfo) | ✓ | ✓ | · | · | · |
+| [GetWorldPVPAreaInfo](#c_pvpgetworldpvpareainfo) | · | · | ✓ | ✓ | ✓ |
+| [GetWorldPvPWaitTime](#c_pvpgetworldpvpwaittime) | · | · | ✓ | ✓ | ✓ |
+| [GetZonePVPInfo](#c_pvpgetzonepvpinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasArenaSkirmishWinToday](#c_pvphasarenaskirmishwintoday) | ✓ | ✓ | · | · | · |
+| [HasMatchStarted](#c_pvphasmatchstarted) | ✓ | ✓ | · | · | · |
+| [HasRandomTrainingGroundArenaWinToday](#c_pvphasrandomtraininggroundarenawintoday) | ✓ | ✓ | · | · | · |
+| [HasRandomTrainingGroundBGWinToday](#c_pvphasrandomtraininggroundbgwintoday) | ✓ | ✓ | · | · | · |
+| [IsActiveBattlefield](#c_pvpisactivebattlefield) | ✓ | ✓ | · | · | · |
+| [IsActiveMatchRegistered](#c_pvpisactivematchregistered) | ✓ | ✓ | · | · | · |
+| [IsArena](#c_pvpisarena) | ✓ | ✓ | · | · | · |
+| [IsBattleground](#c_pvpisbattleground) | ✓ | ✓ | · | · | · |
+| [IsBattlegroundEnlistmentBonusActive](#c_pvpisbattlegroundenlistmentbonusactive) | ✓ | ✓ | · | · | · |
+| [IsBrawlSoloRBG](#c_pvpisbrawlsolorbg) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBrawlSoloShuffle](#c_pvpisbrawlsoloshuffle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInBrawl](#c_pvpisinbrawl) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInRatedMatchWithDeserterPenalty](#c_pvpisinratedmatchwithdeserterpenalty) | ✓ | ✓ | · | · | · |
+| [IsMatchActive](#c_pvpismatchactive) | ✓ | ✓ | · | · | · |
+| [IsMatchComplete](#c_pvpismatchcomplete) | ✓ | ✓ | · | · | · |
+| [IsMatchConsideredArena](#c_pvpismatchconsideredarena) | ✓ | ✓ | · | · | · |
+| [IsMatchFactional](#c_pvpismatchfactional) | ✓ | ✓ | · | · | · |
+| [IsPVPMap](#c_pvpispvpmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRatedArena](#c_pvpisratedarena) | ✓ | ✓ | · | · | · |
+| [IsRatedBattleground](#c_pvpisratedbattleground) | ✓ | ✓ | · | · | · |
+| [IsRatedMap](#c_pvpisratedmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRatedSoloRBG](#c_pvpisratedsolorbg) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRatedSoloShuffle](#c_pvpisratedsoloshuffle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSoloRBG](#c_pvpissolorbg) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSoloShuffle](#c_pvpissoloshuffle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSubZonePVPPOI](#c_pvpissubzonepvppoi) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTrainingGroundsArena](#c_pvpistraininggroundsarena) | ✓ | ✓ | · | · | · |
+| [IsTrainingGroundsBG](#c_pvpistraininggroundsbg) | ✓ | ✓ | · | · | · |
+| [IsWarModeActive](#c_pvpiswarmodeactive) | ✓ | ✓ | · | · | · |
+| [IsWarModeDesired](#c_pvpiswarmodedesired) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsWarModeFeatureEnabled](#c_pvpiswarmodefeatureenabled) | ✓ | ✓ | · | · | · |
+| [JoinBattlefield](#c_pvpjoinbattlefield) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [JoinBrawl](#c_pvpjoinbrawl) | ✓ | ✓ | · | · | · |
+| [JoinRandomTrainingGroundArena](#c_pvpjoinrandomtraininggroundarena) | ✓ | ✓ | · | · | · |
+| [JoinRandomTrainingGroundBG](#c_pvpjoinrandomtraininggroundbg) | ✓ | ✓ | · | · | · |
+| [JoinRatedBGBlitz](#c_pvpjoinratedbgblitz) | ✓ | ✓ | · | · | · |
+| [JoinTrainingGround](#c_pvpjointrainingground) | ✓ | ✓ | · | · | · |
+| [RequestCrowdControlSpell](#c_pvprequestcrowdcontrolspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLocklistMap](#c_pvpsetlocklistmap) | · | · | ✓ | ✓ | ✓ |
+| [SetPVP](#c_pvpsetpvp) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSelectedBattlefieldByIndex](#c_pvpsetselectedbattlefieldbyindex) | · | · | ✓ | ✓ | ✓ |
+| [SetWarModeDesired](#c_pvpsetwarmodedesired) | ✓ | ✓ | · | · | · |
+| [StartSoloRBGWarGameByName](#c_pvpstartsolorbgwargamebyname) | ✓ | ✓ | · | · | · |
+| [StartSpectatorSoloRBGWarGame](#c_pvpstartspectatorsolorbgwargame) | ✓ | ✓ | · | · | · |
+| [TogglePVP](#c_pvptogglepvp) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleWarMode](#c_pvptogglewarmode) | ✓ | ✓ | · | · | · |
 
 ### C_PvP.ArePvpTalentsUnlocked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 arePvpTalentsUnlocked = C_PvP.ArePvpTalentsUnlocked()
@@ -152,7 +152,7 @@ arePvpTalentsUnlocked = C_PvP.ArePvpTalentsUnlocked()
 
 ### C_PvP.AreTrainingGroundsEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areTrainingGroundsEnabled = C_PvP.AreTrainingGroundsEnabled()
@@ -164,7 +164,7 @@ areTrainingGroundsEnabled = C_PvP.AreTrainingGroundsEnabled()
 
 ### C_PvP.CanDisplayDeaths
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canDisplay = C_PvP.CanDisplayDeaths()
@@ -176,7 +176,7 @@ canDisplay = C_PvP.CanDisplayDeaths()
 
 ### C_PvP.CanDisplayHonorableKills
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canDisplay = C_PvP.CanDisplayHonorableKills()
@@ -188,7 +188,7 @@ canDisplay = C_PvP.CanDisplayHonorableKills()
 
 ### C_PvP.CanPlayerUseRatedPVPUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUse, failureReason = C_PvP.CanPlayerUseRatedPVPUI()
@@ -201,7 +201,7 @@ canUse, failureReason = C_PvP.CanPlayerUseRatedPVPUI()
 
 ### C_PvP.CanPlayerUseTrainingGroundsUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUseTrainingGroundsUI, failureReason = C_PvP.CanPlayerUseTrainingGroundsUI()
@@ -214,7 +214,7 @@ canUseTrainingGroundsUI, failureReason = C_PvP.CanPlayerUseTrainingGroundsUI()
 
 ### C_PvP.CanSurrenderArena
 
-**Versions:** Retail, Era, TBC `[RET-]`
+**Versions:** Forever, Retail, Era, TBC `[FRET-]`
 
 ```lua
 CanSurrenderArena = C_PvP.CanSurrenderArena()
@@ -226,7 +226,7 @@ CanSurrenderArena = C_PvP.CanSurrenderArena()
 
 ### C_PvP.CanToggleWarMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canTogglePvP = C_PvP.CanToggleWarMode(toggle)
@@ -244,7 +244,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.CanToggleWarModeInArea
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canTogglePvPInArea = C_PvP.CanToggleWarModeInArea()
@@ -256,7 +256,7 @@ canTogglePvPInArea = C_PvP.CanToggleWarModeInArea()
 
 ### C_PvP.ClearLocklistMap
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_PvP.ClearLocklistMap(mapID)
@@ -268,7 +268,7 @@ C_PvP.ClearLocklistMap(mapID)
 
 ### C_PvP.DoesMatchOutcomeAffectRating
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 doesAffect = C_PvP.DoesMatchOutcomeAffectRating()
@@ -280,7 +280,7 @@ doesAffect = C_PvP.DoesMatchOutcomeAffectRating()
 
 ### C_PvP.GetActiveBrawlInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 brawlInfo = C_PvP.GetActiveBrawlInfo()
@@ -292,7 +292,7 @@ brawlInfo = C_PvP.GetActiveBrawlInfo()
 
 ### C_PvP.GetActiveMatchBracket
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bracket = C_PvP.GetActiveMatchBracket()
@@ -304,7 +304,7 @@ bracket = C_PvP.GetActiveMatchBracket()
 
 ### C_PvP.GetActiveMatchDuration
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 seconds = C_PvP.GetActiveMatchDuration()
@@ -316,7 +316,7 @@ seconds = C_PvP.GetActiveMatchDuration()
 
 ### C_PvP.GetActiveMatchState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 state = C_PvP.GetActiveMatchState()
@@ -328,7 +328,7 @@ state = C_PvP.GetActiveMatchState()
 
 ### C_PvP.GetActiveMatchWinner
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 winner = C_PvP.GetActiveMatchWinner()
@@ -340,7 +340,7 @@ winner = C_PvP.GetActiveMatchWinner()
 
 ### C_PvP.GetArenaCrowdControlDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_PvP.GetArenaCrowdControlDuration(playerToken)
@@ -358,9 +358,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetArenaCrowdControlInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 spellID, startTime, duration = C_PvP.GetArenaCrowdControlInfo(playerToken)
@@ -399,7 +399,7 @@ Flags: `MayReturnNothing`
 
 ### C_PvP.GetArenaOpponentSpec
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 specializationID, gender = C_PvP.GetArenaOpponentSpec(index)
@@ -418,7 +418,7 @@ Flags: `MayReturnNothing`, `Namespace=`, `SecretReturns`, `SecretArguments=Allow
 
 ### C_PvP.GetArenaRewards
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetArenaRewards(teamSize)
@@ -440,7 +440,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetArenaSkirmishRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetArenaSkirmishRewards()
@@ -456,7 +456,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetAr
 
 ### C_PvP.GetAssignedSpecForBattlefieldQueue
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specializationID = C_PvP.GetAssignedSpecForBattlefieldQueue(queueID)
@@ -474,7 +474,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetAvailableBrawlInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 brawlInfo = C_PvP.GetAvailableBrawlInfo()
@@ -488,7 +488,7 @@ brawlInfo = C_PvP.GetAvailableBrawlInfo()
 
 ### C_PvP.GetBattlefieldFlagPosition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiPosx, uiPosy, flagTexture = C_PvP.GetBattlefieldFlagPosition(flagIndex, uiMapId)
@@ -509,7 +509,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetBattlefieldVehicleInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_PvP.GetBattlefieldVehicleInfo(vehicleIndex, uiMapID)
@@ -528,7 +528,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetBattlefieldVehicles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 vehicles = C_PvP.GetBattlefieldVehicles(uiMapID)
@@ -546,7 +546,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetBattlegroundInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 battlegroundInfo = C_PvP.GetBattlegroundInfo(battlegroundIndex)
@@ -564,7 +564,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetBrawlRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus, hasWon = C_PvP.GetBrawlRewards(brawlType)
@@ -587,7 +587,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetBrawlSoloRBGMinItemLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 minItemLevel = C_PvP.GetBrawlSoloRBGMinItemLevel()
@@ -599,7 +599,7 @@ minItemLevel = C_PvP.GetBrawlSoloRBGMinItemLevel()
 
 ### C_PvP.GetCustomVictoryStatID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 statID = C_PvP.GetCustomVictoryStatID()
@@ -611,7 +611,7 @@ statID = C_PvP.GetCustomVictoryStatID()
 
 ### C_PvP.GetGlobalPvpScalingInfoForSpecID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pvpScalingData = C_PvP.GetGlobalPvpScalingInfoForSpecID(specializationID)
@@ -629,7 +629,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetHolidayBGInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 info = C_PvP.GetHolidayBGInfo()
@@ -641,7 +641,7 @@ info = C_PvP.GetHolidayBGInfo()
 
 ### C_PvP.GetHolidayBGLossRewards
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetHolidayBGLossRewards()
@@ -657,7 +657,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetHo
 
 ### C_PvP.GetHolidayBGRewards
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetHolidayBGRewards()
@@ -673,7 +673,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetHo
 
 ### C_PvP.GetHonorRewardInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetHonorRewardInfo(honorLevel)
@@ -691,7 +691,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetLevelUpBattlegrounds
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 battlefields = C_PvP.GetLevelUpBattlegrounds(level)
@@ -709,7 +709,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetLocklistMap
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 mapID = C_PvP.GetLocklistMap(index)
@@ -725,7 +725,7 @@ mapID = C_PvP.GetLocklistMap(index)
 
 ### C_PvP.GetLocklistMapName
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 mapName = C_PvP.GetLocklistMapName(index)
@@ -741,7 +741,7 @@ mapName = C_PvP.GetLocklistMapName(index)
 
 ### C_PvP.GetMatchPVPStatColumn
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetMatchPVPStatColumn(pvpStatID)
@@ -759,7 +759,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetMatchPVPStatColumns
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 columns = C_PvP.GetMatchPVPStatColumns()
@@ -771,7 +771,7 @@ columns = C_PvP.GetMatchPVPStatColumns()
 
 ### C_PvP.GetNextHonorLevelForReward
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nextHonorLevelWithReward = C_PvP.GetNextHonorLevelForReward(honorLevel)
@@ -789,7 +789,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetOutdoorPvPWaitTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 pvpWaitTime = C_PvP.GetOutdoorPvPWaitTime(uiMapID)
@@ -807,7 +807,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetPVPActiveMatchPersonalRatedInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetPVPActiveMatchPersonalRatedInfo()
@@ -819,7 +819,7 @@ info = C_PvP.GetPVPActiveMatchPersonalRatedInfo()
 
 ### C_PvP.GetPVPActiveRatedMatchDeserterPenalty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 deserterPenalty = C_PvP.GetPVPActiveRatedMatchDeserterPenalty()
@@ -831,7 +831,7 @@ deserterPenalty = C_PvP.GetPVPActiveRatedMatchDeserterPenalty()
 
 ### C_PvP.GetPVPSeasonRewardAchievementID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 achievementID = C_PvP.GetPVPSeasonRewardAchievementID()
@@ -845,7 +845,7 @@ Flags: `MayReturnNothing`
 
 ### C_PvP.GetPersonalRatedBGBlitzSpecStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specStats = C_PvP.GetPersonalRatedBGBlitzSpecStats()
@@ -857,7 +857,7 @@ specStats = C_PvP.GetPersonalRatedBGBlitzSpecStats()
 
 ### C_PvP.GetPersonalRatedSoloShuffleSpecStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specStats = C_PvP.GetPersonalRatedSoloShuffleSpecStats()
@@ -869,7 +869,7 @@ specStats = C_PvP.GetPersonalRatedSoloShuffleSpecStats()
 
 ### C_PvP.GetPostMatchCurrencyRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rewards = C_PvP.GetPostMatchCurrencyRewards()
@@ -881,7 +881,7 @@ rewards = C_PvP.GetPostMatchCurrencyRewards()
 
 ### C_PvP.GetPostMatchItemRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rewards = C_PvP.GetPostMatchItemRewards()
@@ -893,7 +893,7 @@ rewards = C_PvP.GetPostMatchItemRewards()
 
 ### C_PvP.GetPvpTalentsUnlockedLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 unlockLevel = C_PvP.GetPvpTalentsUnlockedLevel()
@@ -905,7 +905,7 @@ unlockLevel = C_PvP.GetPvpTalentsUnlockedLevel()
 
 ### C_PvP.GetPvpTierID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 id = C_PvP.GetPvpTierID(tierEnum, bracketEnum)
@@ -924,7 +924,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetPvpTierInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pvpTierInfo = C_PvP.GetPvpTierInfo(tierID)
@@ -942,7 +942,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetRandomBGInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_PvP.GetRandomBGInfo()
@@ -954,7 +954,7 @@ info = C_PvP.GetRandomBGInfo()
 
 ### C_PvP.GetRandomBGLossRewards
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRandomBGLossRewards()
@@ -970,7 +970,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRandomBGRewards
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRandomBGRewards()
@@ -986,7 +986,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRandomEpicBGInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetRandomEpicBGInfo()
@@ -998,7 +998,7 @@ info = C_PvP.GetRandomEpicBGInfo()
 
 ### C_PvP.GetRandomEpicBGRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRandomEpicBGRewards()
@@ -1014,7 +1014,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRandomTrainingGroundArenaRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRandomTrainingGroundArenaRewards()
@@ -1030,7 +1030,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRandomTrainingGroundBGRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRandomTrainingGroundBGRewards()
@@ -1046,7 +1046,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRatedBGRewards
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRatedBGRewards()
@@ -1062,7 +1062,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRatedSoloRBGMinItemLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 minItemLevel = C_PvP.GetRatedSoloRBGMinItemLevel()
@@ -1074,7 +1074,7 @@ minItemLevel = C_PvP.GetRatedSoloRBGMinItemLevel()
 
 ### C_PvP.GetRatedSoloRBGRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRatedSoloRBGRewards()
@@ -1090,7 +1090,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRatedSoloShuffleMinItemLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 minItemLevel = C_PvP.GetRatedSoloShuffleMinItemLevel()
@@ -1102,7 +1102,7 @@ minItemLevel = C_PvP.GetRatedSoloShuffleMinItemLevel()
 
 ### C_PvP.GetRatedSoloShuffleRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRatedSoloShuffleRewards()
@@ -1118,7 +1118,7 @@ honor, experience, itemRewards, currencyRewards, roleShortageBonus = C_PvP.GetRa
 
 ### C_PvP.GetRewardItemLevelsByTierEnum
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activityItemLevel, weeklyItemLevel = C_PvP.GetRewardItemLevelsByTierEnum(pvpTierEnum)
@@ -1137,7 +1137,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetScoreInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetScoreInfo(offsetIndex)
@@ -1155,7 +1155,7 @@ Flags: `SecretInActivePvPMatch`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetScoreInfoByPlayerGuid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetScoreInfoByPlayerGuid(guid)
@@ -1173,7 +1173,7 @@ Flags: `SecretInActivePvPMatch`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetSeasonBestInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tierID, nextTierID = C_PvP.GetSeasonBestInfo()
@@ -1186,7 +1186,7 @@ tierID, nextTierID = C_PvP.GetSeasonBestInfo()
 
 ### C_PvP.GetSelectedBattlefieldIndex
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 index = C_PvP.GetSelectedBattlefieldIndex()
@@ -1198,7 +1198,7 @@ index = C_PvP.GetSelectedBattlefieldIndex()
 
 ### C_PvP.GetSkirmishInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 battlemasterListInfo = C_PvP.GetSkirmishInfo(pvpBracket)
@@ -1216,7 +1216,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetSpecialEventBrawlInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 brawlInfo = C_PvP.GetSpecialEventBrawlInfo()
@@ -1228,7 +1228,7 @@ brawlInfo = C_PvP.GetSpecialEventBrawlInfo()
 
 ### C_PvP.GetTeamInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PvP.GetTeamInfo(factionIndex)
@@ -1246,7 +1246,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.GetTrainingGrounds
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trainingGrounds = C_PvP.GetTrainingGrounds()
@@ -1258,7 +1258,7 @@ trainingGrounds = C_PvP.GetTrainingGrounds()
 
 ### C_PvP.GetUIDisplaySeason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiDisplaySeason = C_PvP.GetUIDisplaySeason()
@@ -1270,7 +1270,7 @@ uiDisplaySeason = C_PvP.GetUIDisplaySeason()
 
 ### C_PvP.GetWarModeRewardBonus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rewardBonus = C_PvP.GetWarModeRewardBonus()
@@ -1282,7 +1282,7 @@ rewardBonus = C_PvP.GetWarModeRewardBonus()
 
 ### C_PvP.GetWarModeRewardBonusDefault
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 defaultBonus = C_PvP.GetWarModeRewardBonusDefault()
@@ -1294,7 +1294,7 @@ defaultBonus = C_PvP.GetWarModeRewardBonusDefault()
 
 ### C_PvP.GetWeeklyChestInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rewardAchieved, lastWeekRewardAchieved, lastWeekRewardClaimed, pvpTierMaxFromWins = C_PvP.GetWeeklyChestInfo()
@@ -1309,7 +1309,7 @@ rewardAchieved, lastWeekRewardAchieved, lastWeekRewardClaimed, pvpTierMaxFromWin
 
 ### C_PvP.GetWorldPVPAreaInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 info = C_PvP.GetWorldPVPAreaInfo(index)
@@ -1325,7 +1325,7 @@ info = C_PvP.GetWorldPVPAreaInfo(index)
 
 ### C_PvP.GetWorldPvPWaitTime
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 pvpWaitTime = C_PvP.GetWorldPvPWaitTime(index)
@@ -1341,7 +1341,7 @@ pvpWaitTime = C_PvP.GetWorldPvPWaitTime(index)
 
 ### C_PvP.GetZonePVPInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 pvpType, isSubZonePvP, factionName = C_PvP.GetZonePVPInfo()
@@ -1357,7 +1357,7 @@ Flags: `MayReturnNothing`
 
 ### C_PvP.HasArenaSkirmishWinToday
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasArenaSkirmishWinToday = C_PvP.HasArenaSkirmishWinToday()
@@ -1369,7 +1369,7 @@ hasArenaSkirmishWinToday = C_PvP.HasArenaSkirmishWinToday()
 
 ### C_PvP.HasMatchStarted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasStarted = C_PvP.HasMatchStarted()
@@ -1383,7 +1383,7 @@ hasStarted = C_PvP.HasMatchStarted()
 
 ### C_PvP.HasRandomTrainingGroundArenaWinToday
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasRandomTrainingGroundArenaWinToday = C_PvP.HasRandomTrainingGroundArenaWinToday()
@@ -1395,7 +1395,7 @@ hasRandomTrainingGroundArenaWinToday = C_PvP.HasRandomTrainingGroundArenaWinToda
 
 ### C_PvP.HasRandomTrainingGroundBGWinToday
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasRandomTrainingGroundBGWinToday = C_PvP.HasRandomTrainingGroundBGWinToday()
@@ -1407,7 +1407,7 @@ hasRandomTrainingGroundBGWinToday = C_PvP.HasRandomTrainingGroundBGWinToday()
 
 ### C_PvP.IsActiveBattlefield
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isActiveBattlefield = C_PvP.IsActiveBattlefield()
@@ -1419,7 +1419,7 @@ isActiveBattlefield = C_PvP.IsActiveBattlefield()
 
 ### C_PvP.IsActiveMatchRegistered
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 registered = C_PvP.IsActiveMatchRegistered()
@@ -1431,7 +1431,7 @@ registered = C_PvP.IsActiveMatchRegistered()
 
 ### C_PvP.IsArena
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isArena = C_PvP.IsArena()
@@ -1443,7 +1443,7 @@ isArena = C_PvP.IsArena()
 
 ### C_PvP.IsBattleground
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isBattleground = C_PvP.IsBattleground()
@@ -1455,7 +1455,7 @@ isBattleground = C_PvP.IsBattleground()
 
 ### C_PvP.IsBattlegroundEnlistmentBonusActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 battlegroundActive, brawlActive = C_PvP.IsBattlegroundEnlistmentBonusActive()
@@ -1468,7 +1468,7 @@ battlegroundActive, brawlActive = C_PvP.IsBattlegroundEnlistmentBonusActive()
 
 ### C_PvP.IsBrawlSoloRBG
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBrawlSoloRBG = C_PvP.IsBrawlSoloRBG()
@@ -1480,7 +1480,7 @@ isBrawlSoloRBG = C_PvP.IsBrawlSoloRBG()
 
 ### C_PvP.IsBrawlSoloShuffle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBrawlSoloShuffle = C_PvP.IsBrawlSoloShuffle()
@@ -1492,7 +1492,7 @@ isBrawlSoloShuffle = C_PvP.IsBrawlSoloShuffle()
 
 ### C_PvP.IsInBrawl
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInBrawl = C_PvP.IsInBrawl()
@@ -1504,7 +1504,7 @@ isInBrawl = C_PvP.IsInBrawl()
 
 ### C_PvP.IsInRatedMatchWithDeserterPenalty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isInRatedMatchWithDeserterPenalty = C_PvP.IsInRatedMatchWithDeserterPenalty()
@@ -1516,7 +1516,7 @@ isInRatedMatchWithDeserterPenalty = C_PvP.IsInRatedMatchWithDeserterPenalty()
 
 ### C_PvP.IsMatchActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isActive = C_PvP.IsMatchActive()
@@ -1528,7 +1528,7 @@ isActive = C_PvP.IsMatchActive()
 
 ### C_PvP.IsMatchComplete
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isComplete = C_PvP.IsMatchComplete()
@@ -1540,7 +1540,7 @@ isComplete = C_PvP.IsMatchComplete()
 
 ### C_PvP.IsMatchConsideredArena
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 asArena = C_PvP.IsMatchConsideredArena()
@@ -1552,7 +1552,7 @@ asArena = C_PvP.IsMatchConsideredArena()
 
 ### C_PvP.IsMatchFactional
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFactional = C_PvP.IsMatchFactional()
@@ -1564,7 +1564,7 @@ isFactional = C_PvP.IsMatchFactional()
 
 ### C_PvP.IsPVPMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPVPMap = C_PvP.IsPVPMap()
@@ -1576,7 +1576,7 @@ isPVPMap = C_PvP.IsPVPMap()
 
 ### C_PvP.IsRatedArena
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRatedArena = C_PvP.IsRatedArena()
@@ -1588,7 +1588,7 @@ isRatedArena = C_PvP.IsRatedArena()
 
 ### C_PvP.IsRatedBattleground
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRatedBattleground = C_PvP.IsRatedBattleground()
@@ -1600,7 +1600,7 @@ isRatedBattleground = C_PvP.IsRatedBattleground()
 
 ### C_PvP.IsRatedMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRatedMap = C_PvP.IsRatedMap()
@@ -1612,7 +1612,7 @@ isRatedMap = C_PvP.IsRatedMap()
 
 ### C_PvP.IsRatedSoloRBG
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRatedSoloRBG = C_PvP.IsRatedSoloRBG()
@@ -1624,7 +1624,7 @@ isRatedSoloRBG = C_PvP.IsRatedSoloRBG()
 
 ### C_PvP.IsRatedSoloShuffle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRatedSoloShuffle = C_PvP.IsRatedSoloShuffle()
@@ -1636,7 +1636,7 @@ isRatedSoloShuffle = C_PvP.IsRatedSoloShuffle()
 
 ### C_PvP.IsSoloRBG
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSoloRBG = C_PvP.IsSoloRBG()
@@ -1648,7 +1648,7 @@ isSoloRBG = C_PvP.IsSoloRBG()
 
 ### C_PvP.IsSoloShuffle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSoloShuffle = C_PvP.IsSoloShuffle()
@@ -1660,7 +1660,7 @@ isSoloShuffle = C_PvP.IsSoloShuffle()
 
 ### C_PvP.IsSubZonePVPPOI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_PvP.IsSubZonePVPPOI()
@@ -1672,7 +1672,7 @@ result = C_PvP.IsSubZonePVPPOI()
 
 ### C_PvP.IsTrainingGroundsArena
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTrainingGroundsArena = C_PvP.IsTrainingGroundsArena(lfgDungeonsID)
@@ -1690,7 +1690,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.IsTrainingGroundsBG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTrainingGroundsBG = C_PvP.IsTrainingGroundsBG(lfgDungeonsID)
@@ -1708,7 +1708,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.IsWarModeActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warModeActive = C_PvP.IsWarModeActive()
@@ -1720,7 +1720,7 @@ warModeActive = C_PvP.IsWarModeActive()
 
 ### C_PvP.IsWarModeDesired
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 warModeDesired = C_PvP.IsWarModeDesired()
@@ -1732,7 +1732,7 @@ warModeDesired = C_PvP.IsWarModeDesired()
 
 ### C_PvP.IsWarModeFeatureEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warModeEnabled = C_PvP.IsWarModeFeatureEnabled()
@@ -1744,9 +1744,9 @@ warModeEnabled = C_PvP.IsWarModeFeatureEnabled()
 
 ### C_PvP.JoinBattlefield
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_PvP.JoinBattlefield(battlemasterListId)
@@ -1774,7 +1774,7 @@ Flags: `HasRestrictions`
 
 ### C_PvP.JoinBrawl
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.JoinBrawl(isSpecialBrawl)
@@ -1788,7 +1788,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.JoinRandomTrainingGroundArena
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.JoinRandomTrainingGroundArena()
@@ -1796,7 +1796,7 @@ C_PvP.JoinRandomTrainingGroundArena()
 
 ### C_PvP.JoinRandomTrainingGroundBG
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.JoinRandomTrainingGroundBG()
@@ -1804,7 +1804,7 @@ C_PvP.JoinRandomTrainingGroundBG()
 
 ### C_PvP.JoinRatedBGBlitz
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.JoinRatedBGBlitz()
@@ -1812,7 +1812,7 @@ C_PvP.JoinRatedBGBlitz()
 
 ### C_PvP.JoinTrainingGround
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.JoinTrainingGround(trainingGroundID)
@@ -1826,7 +1826,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.RequestCrowdControlSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PvP.RequestCrowdControlSpell(playerToken)
@@ -1840,7 +1840,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.SetLocklistMap
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_PvP.SetLocklistMap(mapID)
@@ -1852,7 +1852,7 @@ C_PvP.SetLocklistMap(mapID)
 
 ### C_PvP.SetPVP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PvP.SetPVP(enablePVP)
@@ -1866,7 +1866,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.SetSelectedBattlefieldByIndex
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_PvP.SetSelectedBattlefieldByIndex(index)
@@ -1878,7 +1878,7 @@ C_PvP.SetSelectedBattlefieldByIndex(index)
 
 ### C_PvP.SetWarModeDesired
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.SetWarModeDesired(warModeDesired)
@@ -1892,7 +1892,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.StartSoloRBGWarGameByName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_PvP.StartSoloRBGWarGameByName(args)
@@ -1910,7 +1910,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.StartSpectatorSoloRBGWarGame
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = C_PvP.StartSpectatorSoloRBGWarGame(opaqueID1, opaqueID2, specifiedMap, tournamentRules)
@@ -1931,7 +1931,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PvP.TogglePVP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PvP.TogglePVP()
@@ -1941,7 +1941,7 @@ Flags: `HasRestrictions`
 
 ### C_PvP.ToggleWarMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PvP.ToggleWarMode()
@@ -1951,60 +1951,61 @@ Flags: `HasRestrictions`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ARENA_OPPONENT_UPDATE](#arena_opponent_update) | ✓ | ✓ | ✓ | ✓ |
-| [ARENA_PREP_OPPONENT_SPECIALIZATIONS](#arena_prep_opponent_specializations) | ✓ | ✓ | ✓ | ✓ |
-| [ARENA_REGISTRAR_CLOSED](#arena_registrar_closed) | · | ✓ | ✓ | ✓ |
-| [ARENA_REGISTRAR_SHOW](#arena_registrar_show) | · | ✓ | ✓ | ✓ |
-| [ARENA_REGISTRAR_UPDATE](#arena_registrar_update) | · | ✓ | ✓ | ✓ |
-| [ARENA_SEASON_WORLD_STATE](#arena_season_world_state) | ✓ | ✓ | ✓ | ✓ |
-| [ARENA_TEAM_INVITE_REQUEST](#arena_team_invite_request) | · | ✓ | ✓ | ✓ |
-| [ARENA_TEAM_ROSTER_UPDATE](#arena_team_roster_update) | · | ✓ | ✓ | ✓ |
-| [ARENA_TEAM_UPDATE](#arena_team_update) | · | ✓ | ✓ | ✓ |
-| [BATTLEFIELDS_CLOSED](#battlefields_closed) | ✓ | ✓ | ✓ | ✓ |
-| [BATTLEFIELDS_SHOW](#battlefields_show) | ✓ | ✓ | ✓ | ✓ |
-| [BATTLEFIELD_AUTO_QUEUE](#battlefield_auto_queue) | ✓ | ✓ | ✓ | ✓ |
-| [BATTLEFIELD_AUTO_QUEUE_EJECT](#battlefield_auto_queue_eject) | ✓ | ✓ | ✓ | ✓ |
-| [BATTLEFIELD_QUEUE_TIMEOUT](#battlefield_queue_timeout) | ✓ | ✓ | ✓ | ✓ |
-| [BATTLEGROUND_OBJECTIVES_UPDATE](#battleground_objectives_update) | ✓ | ✓ | ✓ | ✓ |
-| [BATTLEGROUND_POINTS_UPDATE](#battleground_points_update) | ✓ | ✓ | ✓ | ✓ |
-| [GDF_SIM_COMPLETE](#gdf_sim_complete) | ✓ | ✓ | ✓ | ✓ |
-| [HONOR_LEVEL_UPDATE](#honor_level_update) | ✓ | · | · | · |
-| [NOTIFY_PVP_AFK_RESULT](#notify_pvp_afk_result) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_ENTERING_BATTLEGROUND](#player_entering_battleground) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_JOINED_PVP_MATCH](#player_joined_pvp_match) | ✓ | · | · | · |
-| [POST_MATCH_CURRENCY_REWARD_UPDATE](#post_match_currency_reward_update) | ✓ | · | · | · |
-| [POST_MATCH_ITEM_REWARD_UPDATE](#post_match_item_reward_update) | ✓ | · | · | · |
-| [PVPQUEUE_ANYWHERE_SHOW](#pvpqueue_anywhere_show) | ✓ | ✓ | ✓ | ✓ |
-| [PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE](#pvpqueue_anywhere_update_available) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_BRAWL_INFO_UPDATED](#pvp_brawl_info_updated) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_MATCH_ACTIVE](#pvp_match_active) | ✓ | · | · | · |
-| [PVP_MATCH_COMPLETE](#pvp_match_complete) | ✓ | · | · | · |
-| [PVP_MATCH_INACTIVE](#pvp_match_inactive) | ✓ | · | · | · |
-| [PVP_MATCH_STATE_CHANGED](#pvp_match_state_changed) | ✓ | · | · | · |
-| [PVP_RATED_STATS_UPDATE](#pvp_rated_stats_update) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_REWARDS_UPDATE](#pvp_rewards_update) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_ROLE_POPUP_HIDE](#pvp_role_popup_hide) | ✓ | · | · | · |
-| [PVP_ROLE_POPUP_SHOW](#pvp_role_popup_show) | ✓ | · | · | · |
-| [PVP_ROLE_UPDATE](#pvp_role_update) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_SPECIAL_EVENT_INFO_UPDATED](#pvp_special_event_info_updated) | ✓ | · | · | · |
-| [PVP_TYPES_ENABLED](#pvp_types_enabled) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_VEHICLE_INFO_UPDATED](#pvp_vehicle_info_updated) | ✓ | ✓ | ✓ | ✓ |
-| [PVP_WORLDSTATE_UPDATE](#pvp_worldstate_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRAINING_GROUNDS_ENABLED_STATUS_UPDATED](#training_grounds_enabled_status_updated) | ✓ | · | · | · |
-| [UPDATE_ACTIVE_BATTLEFIELD](#update_active_battlefield) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BATTLEFIELD_SCORE](#update_battlefield_score) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BATTLEFIELD_STATUS](#update_battlefield_status) | ✓ | ✓ | ✓ | ✓ |
-| [WARGAME_INVITE_SENT](#wargame_invite_sent) | ✓ | ✓ | ✓ | ✓ |
-| [WARGAME_REQUESTED](#wargame_requested) | ✓ | ✓ | ✓ | ✓ |
-| [WARGAME_REQUEST_RESPONSE](#wargame_request_response) | ✓ | ✓ | ✓ | ✓ |
-| [WAR_MODE_STATUS_UPDATE](#war_mode_status_update) | ✓ | · | · | · |
-| [WORLD_PVP_QUEUE](#world_pvp_queue) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ARENA_OPPONENT_UPDATE](#arena_opponent_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ARENA_PREP_OPPONENT_SPECIALIZATIONS](#arena_prep_opponent_specializations) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ARENA_REGISTRAR_CLOSED](#arena_registrar_closed) | · | · | ✓ | ✓ | ✓ |
+| [ARENA_REGISTRAR_SHOW](#arena_registrar_show) | · | · | ✓ | ✓ | ✓ |
+| [ARENA_REGISTRAR_UPDATE](#arena_registrar_update) | · | · | ✓ | ✓ | ✓ |
+| [ARENA_SEASON_WORLD_STATE](#arena_season_world_state) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ARENA_TEAM_INVITE_REQUEST](#arena_team_invite_request) | · | · | ✓ | ✓ | ✓ |
+| [ARENA_TEAM_ROSTER_UPDATE](#arena_team_roster_update) | · | · | ✓ | ✓ | ✓ |
+| [ARENA_TEAM_UPDATE](#arena_team_update) | · | · | ✓ | ✓ | ✓ |
+| [BATTLEFIELDS_CLOSED](#battlefields_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BATTLEFIELDS_SHOW](#battlefields_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BATTLEFIELD_AUTO_QUEUE](#battlefield_auto_queue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BATTLEFIELD_AUTO_QUEUE_EJECT](#battlefield_auto_queue_eject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BATTLEFIELD_QUEUE_TIMEOUT](#battlefield_queue_timeout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BATTLEGROUND_OBJECTIVES_UPDATE](#battleground_objectives_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BATTLEGROUND_POINTS_UPDATE](#battleground_points_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GDF_SIM_COMPLETE](#gdf_sim_complete) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HONOR_LEVEL_UPDATE](#honor_level_update) | ✓ | ✓ | · | · | · |
+| [NOTIFY_PVP_AFK_RESULT](#notify_pvp_afk_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_ENTERING_BATTLEGROUND](#player_entering_battleground) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_JOINED_PVP_MATCH](#player_joined_pvp_match) | ✓ | ✓ | · | · | · |
+| [PLAYER_PVP_FLAG_CHANGED](#player_pvp_flag_changed) | ✓ | · | · | · | · |
+| [POST_MATCH_CURRENCY_REWARD_UPDATE](#post_match_currency_reward_update) | ✓ | ✓ | · | · | · |
+| [POST_MATCH_ITEM_REWARD_UPDATE](#post_match_item_reward_update) | ✓ | ✓ | · | · | · |
+| [PVPQUEUE_ANYWHERE_SHOW](#pvpqueue_anywhere_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE](#pvpqueue_anywhere_update_available) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_BRAWL_INFO_UPDATED](#pvp_brawl_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_MATCH_ACTIVE](#pvp_match_active) | ✓ | ✓ | · | · | · |
+| [PVP_MATCH_COMPLETE](#pvp_match_complete) | ✓ | ✓ | · | · | · |
+| [PVP_MATCH_INACTIVE](#pvp_match_inactive) | ✓ | ✓ | · | · | · |
+| [PVP_MATCH_STATE_CHANGED](#pvp_match_state_changed) | ✓ | ✓ | · | · | · |
+| [PVP_RATED_STATS_UPDATE](#pvp_rated_stats_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_REWARDS_UPDATE](#pvp_rewards_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_ROLE_POPUP_HIDE](#pvp_role_popup_hide) | ✓ | ✓ | · | · | · |
+| [PVP_ROLE_POPUP_SHOW](#pvp_role_popup_show) | ✓ | ✓ | · | · | · |
+| [PVP_ROLE_UPDATE](#pvp_role_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_SPECIAL_EVENT_INFO_UPDATED](#pvp_special_event_info_updated) | ✓ | ✓ | · | · | · |
+| [PVP_TYPES_ENABLED](#pvp_types_enabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_VEHICLE_INFO_UPDATED](#pvp_vehicle_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PVP_WORLDSTATE_UPDATE](#pvp_worldstate_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRAINING_GROUNDS_ENABLED_STATUS_UPDATED](#training_grounds_enabled_status_updated) | ✓ | ✓ | · | · | · |
+| [UPDATE_ACTIVE_BATTLEFIELD](#update_active_battlefield) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BATTLEFIELD_SCORE](#update_battlefield_score) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BATTLEFIELD_STATUS](#update_battlefield_status) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WARGAME_INVITE_SENT](#wargame_invite_sent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WARGAME_REQUESTED](#wargame_requested) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WARGAME_REQUEST_RESPONSE](#wargame_request_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WAR_MODE_STATUS_UPDATE](#war_mode_status_update) | ✓ | ✓ | · | · | · |
+| [WORLD_PVP_QUEUE](#world_pvp_queue) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ARENA_OPPONENT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2015,7 +2016,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_PREP_OPPONENT_SPECIALIZATIONS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2023,7 +2024,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_REGISTRAR_CLOSED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -2031,7 +2032,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_REGISTRAR_SHOW
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -2039,7 +2040,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_REGISTRAR_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -2047,7 +2048,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_SEASON_WORLD_STATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2055,7 +2056,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_TEAM_INVITE_REQUEST
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2066,7 +2067,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_TEAM_ROSTER_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2076,7 +2077,7 @@ Flags: `SynchronousEvent`
 
 ### ARENA_TEAM_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -2084,7 +2085,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEFIELDS_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2092,7 +2093,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEFIELDS_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2103,7 +2104,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEFIELD_AUTO_QUEUE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2111,7 +2112,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEFIELD_AUTO_QUEUE_EJECT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2119,7 +2120,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEFIELD_QUEUE_TIMEOUT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2127,7 +2128,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEGROUND_OBJECTIVES_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2135,7 +2136,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLEGROUND_POINTS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2143,7 +2144,7 @@ Flags: `SynchronousEvent`
 
 ### GDF_SIM_COMPLETE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2151,7 +2152,7 @@ Flags: `SynchronousEvent`
 
 ### HONOR_LEVEL_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2161,7 +2162,7 @@ Flags: `SynchronousEvent`
 
 ### NOTIFY_PVP_AFK_RESULT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2173,7 +2174,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_ENTERING_BATTLEGROUND
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2181,15 +2182,25 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_JOINED_PVP_MATCH
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
 Flags: `SynchronousEvent`
 
+### PLAYER_PVP_FLAG_CHANGED
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `isPvpFlagged` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
 ### POST_MATCH_CURRENCY_REWARD_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2199,7 +2210,7 @@ Flags: `SynchronousEvent`
 
 ### POST_MATCH_ITEM_REWARD_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2207,7 +2218,7 @@ Flags: `SynchronousEvent`
 
 ### PVPQUEUE_ANYWHERE_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2215,7 +2226,7 @@ Flags: `SynchronousEvent`
 
 ### PVPQUEUE_ANYWHERE_UPDATE_AVAILABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2223,7 +2234,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_BRAWL_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2231,7 +2242,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_MATCH_ACTIVE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2239,7 +2250,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_MATCH_COMPLETE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2250,7 +2261,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_MATCH_INACTIVE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2258,7 +2269,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_MATCH_STATE_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2266,7 +2277,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_RATED_STATS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2274,7 +2285,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_REWARDS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2282,7 +2293,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_ROLE_POPUP_HIDE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2292,7 +2303,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_ROLE_POPUP_SHOW
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2302,7 +2313,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_ROLE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2310,7 +2321,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_SPECIAL_EVENT_INFO_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2318,7 +2329,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_TYPES_ENABLED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2332,7 +2343,7 @@ Flags: `SynchronousEvent`
 
 ### PVP_VEHICLE_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2340,7 +2351,7 @@ Flags: `UniqueEvent`
 
 ### PVP_WORLDSTATE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2348,7 +2359,7 @@ Flags: `SynchronousEvent`
 
 ### TRAINING_GROUNDS_ENABLED_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -2356,7 +2367,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_ACTIVE_BATTLEFIELD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2364,7 +2375,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BATTLEFIELD_SCORE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2372,7 +2383,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BATTLEFIELD_STATUS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2382,7 +2393,7 @@ Flags: `SynchronousEvent`
 
 ### WARGAME_INVITE_SENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2390,7 +2401,7 @@ Flags: `SynchronousEvent`
 
 ### WARGAME_REQUESTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2403,7 +2414,7 @@ Flags: `SynchronousEvent`
 
 ### WARGAME_REQUEST_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2415,7 +2426,7 @@ Flags: `SynchronousEvent`
 
 ### WAR_MODE_STATUS_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2425,7 +2436,7 @@ Flags: `SynchronousEvent`
 
 ### WORLD_PVP_QUEUE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2435,7 +2446,7 @@ Flags: `SynchronousEvent`
 
 ### BattlefieldCurrencyReward
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2444,7 +2455,7 @@ Flags: `SynchronousEvent`
 
 ### BattlefieldItemReward
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2455,9 +2466,9 @@ Flags: `SynchronousEvent`
 
 ### BattlefieldRewards
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2478,7 +2489,7 @@ Flags: `SynchronousEvent`
 
 ### BattlefieldVehicleInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2496,7 +2507,7 @@ Flags: `SynchronousEvent`
 
 ### BattlegroundInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2517,7 +2528,7 @@ Flags: `SynchronousEvent`
 
 ### BattlemasterListInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2533,7 +2544,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.BrawlType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2546,7 +2557,7 @@ Lua: `Enum.BrawlType`
 
 ### HonorRewardInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2556,7 +2567,7 @@ Lua: `Enum.BrawlType`
 
 ### LevelUpBattlegroundInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2567,7 +2578,7 @@ Lua: `Enum.BrawlType`
 
 ### MatchPVPStatColumn
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2580,7 +2591,7 @@ Lua: `Enum.BrawlType`
 
 ### PVPPersonalRatedInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2602,7 +2613,7 @@ Lua: `Enum.BrawlType`
 
 ### PVPPostMatchCurrencyReward
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2611,7 +2622,7 @@ Lua: `Enum.BrawlType`
 
 ### PVPPostMatchItemReward
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2624,7 +2635,36 @@ Lua: `Enum.BrawlType`
 
 ### PVPScoreInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `string` | NeverSecret |
+| `guid` | `WOWGUID` |  |
+| `killingBlows` | `number` |  |
+| `honorableKills` | `number` |  |
+| `deaths` | `number` |  |
+| `honorGained` | `number` |  |
+| `faction` | `number` | NeverSecret |
+| `raceName` | `string` | NeverSecret |
+| `gender` | `number` | NeverSecret |
+| `className` | `string` | NeverSecret |
+| `classToken` | `string` | NeverSecret |
+| `damageDone` | `number` |  |
+| `healingDone` | `number` |  |
+| `rating` | `number` |  |
+| `ratingChange` | `number` |  |
+| `prematchMMR` | `number` |  |
+| `mmrChange` | `number` |  |
+| `postmatchMMR` | `number` |  |
+| `talentSpec` | `string` |  |
+| `honorLevel` | `number` | NeverSecret |
+| `roleAssigned` | `number` |  |
+| `stats` | [`PVPStatInfo[]`](#pvpstatinfo) |  |
+
+**In Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2652,7 +2692,7 @@ Lua: `Enum.BrawlType`
 
 ### PVPStatInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2665,7 +2705,7 @@ Lua: `Enum.BrawlType`
 
 ### PVPTeamInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2679,7 +2719,7 @@ Lua: `Enum.BrawlType`
 
 Lua: `Enum.PvPMatchState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2692,9 +2732,9 @@ Lua: `Enum.PvPMatchState`
 
 ### PvpBrawlInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2738,7 +2778,7 @@ Lua: `Enum.PvPMatchState`
 
 ### PvpReadyCheckInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2749,7 +2789,7 @@ Lua: `Enum.PvPMatchState`
 
 ### PvpRoleQueueInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2760,7 +2800,7 @@ Lua: `Enum.PvPMatchState`
 
 ### PvpScalingData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2771,7 +2811,7 @@ Lua: `Enum.PvPMatchState`
 
 ### PvpTierInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2785,7 +2825,7 @@ Lua: `Enum.PvPMatchState`
 
 ### RandomBGInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2799,7 +2839,7 @@ Lua: `Enum.PvPMatchState`
 
 ### RatedBGBlitzSpecStats
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2810,7 +2850,7 @@ Lua: `Enum.PvPMatchState`
 
 ### RatedMatchDeserterPenalty
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2820,7 +2860,7 @@ Lua: `Enum.PvPMatchState`
 
 ### RatedSoloShuffleSpecStats
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2831,7 +2871,7 @@ Lua: `Enum.PvPMatchState`
 
 ### RoleShortageReward
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2841,7 +2881,7 @@ Lua: `Enum.PvPMatchState`
 
 ### WorldPVPBattlegroundInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

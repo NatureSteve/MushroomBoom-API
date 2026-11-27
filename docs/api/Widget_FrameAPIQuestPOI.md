@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** FrameAPIQuestPOI
 - **Source file(s):** `FrameAPIQuestPOIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetNumTooltips](#objgetnumtooltips) | ✓ | ✓ | ✓ | ✓ |
-| [GetTooltipIndex](#objgettooltipindex) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateMouseOverTooltip](#objupdatemouseovertooltip) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetNumTooltips](#objgetnumtooltips) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTooltipIndex](#objgettooltipindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateMouseOverTooltip](#objupdatemouseovertooltip) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetNumTooltips
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numObjectives = obj:GetNumTooltips()
@@ -29,7 +29,7 @@ numObjectives = obj:GetNumTooltips()
 
 ### GetTooltipIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 objectiveIndex = obj:GetTooltipIndex(index)
@@ -47,7 +47,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UpdateMouseOverTooltip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 questID, numObjectives = obj:UpdateMouseOverTooltip(x, y)

@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** EncounterInfo
 - **Source file(s):** `EncounterInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BOSS_KILL](#boss_kill) | ✓ | ✓ | ✓ | ✓ |
-| [DISABLE_LOW_LEVEL_RAID](#disable_low_level_raid) | ✓ | ✓ | ✓ | ✓ |
-| [ENABLE_LOW_LEVEL_RAID](#enable_low_level_raid) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_END](#encounter_end) | ✓ | ✓ | ✓ | ✓ |
-| [ENCOUNTER_START](#encounter_start) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_LOCK_START](#instance_lock_start) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_LOCK_STOP](#instance_lock_stop) | ✓ | ✓ | ✓ | ✓ |
-| [INSTANCE_LOCK_WARNING](#instance_lock_warning) | ✓ | ✓ | ✓ | ✓ |
-| [RAID_TARGET_UPDATE](#raid_target_update) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_INSTANCE_INFO](#update_instance_info) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BOSS_KILL](#boss_kill) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DISABLE_LOW_LEVEL_RAID](#disable_low_level_raid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENABLE_LOW_LEVEL_RAID](#enable_low_level_raid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_END](#encounter_end) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCOUNTER_START](#encounter_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_LOCK_START](#instance_lock_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_LOCK_STOP](#instance_lock_stop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INSTANCE_LOCK_WARNING](#instance_lock_warning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAID_TARGET_UPDATE](#raid_target_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_INSTANCE_INFO](#update_instance_info) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BOSS_KILL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -35,7 +35,7 @@ Flags: `SynchronousEvent`
 
 ### DISABLE_LOW_LEVEL_RAID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -43,7 +43,7 @@ Flags: `SynchronousEvent`
 
 ### ENABLE_LOW_LEVEL_RAID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -51,7 +51,7 @@ Flags: `SynchronousEvent`
 
 ### ENCOUNTER_END
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -66,7 +66,7 @@ Flags: `SynchronousEvent`
 
 ### ENCOUNTER_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -79,7 +79,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_LOCK_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -87,7 +87,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_LOCK_STOP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -95,7 +95,7 @@ Flags: `SynchronousEvent`
 
 ### INSTANCE_LOCK_WARNING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -103,7 +103,7 @@ Flags: `SynchronousEvent`
 
 ### RAID_TARGET_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -111,7 +111,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_INSTANCE_INFO
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -121,7 +121,7 @@ Flags: `SynchronousEvent`
 
 ### EncounterUnitStatus
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** DebugToggle
 - **Source file(s):** `DebugToggleDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsCollisionEnabled](#iscollisionenabled) | ◦ | ◦ | ◦ | ◦ |
-| [ToggleAnimKitDisplay](#toggleanimkitdisplay) | ◦ | ◦ | ◦ | ◦ |
-| [ToggleCollision](#togglecollision) | ◦ | ◦ | ◦ | ◦ |
-| [ToggleCollisionDisplay](#togglecollisiondisplay) | ◦ | ◦ | ◦ | ◦ |
-| [ToggleDebugAIDisplay](#toggledebugaidisplay) | ◦ | ◦ | ◦ | ◦ |
-| [ToggleGravity](#togglegravity) | ◦ | ◦ | ◦ | ◦ |
-| [TogglePlayerBounds](#toggleplayerbounds) | ◦ | ◦ | ◦ | ◦ |
-| [TogglePortals](#toggleportals) | ◦ | ◦ | ◦ | ◦ |
-| [ToggleTris](#toggletris) | ◦ | ◦ | ◦ | ◦ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsCollisionEnabled](#iscollisionenabled) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [ToggleAnimKitDisplay](#toggleanimkitdisplay) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [ToggleCollision](#togglecollision) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [ToggleCollisionDisplay](#togglecollisiondisplay) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [ToggleDebugAIDisplay](#toggledebugaidisplay) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [ToggleGravity](#togglegravity) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [TogglePlayerBounds](#toggleplayerbounds) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [TogglePortals](#toggleportals) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [ToggleTris](#toggletris) | ◦ | ◦ | ◦ | ◦ | ◦ |
 
 ### IsCollisionEnabled
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 result = IsCollisionEnabled()
@@ -35,7 +35,7 @@ result = IsCollisionEnabled()
 
 ### ToggleAnimKitDisplay
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 ToggleAnimKitDisplay()
@@ -43,7 +43,7 @@ ToggleAnimKitDisplay()
 
 ### ToggleCollision
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 ToggleCollision()
@@ -51,7 +51,7 @@ ToggleCollision()
 
 ### ToggleCollisionDisplay
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 ToggleCollisionDisplay()
@@ -59,7 +59,7 @@ ToggleCollisionDisplay()
 
 ### ToggleDebugAIDisplay
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 ToggleDebugAIDisplay()
@@ -67,7 +67,7 @@ ToggleDebugAIDisplay()
 
 ### ToggleGravity
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 ToggleGravity()
@@ -75,7 +75,7 @@ ToggleGravity()
 
 ### TogglePlayerBounds
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 TogglePlayerBounds()
@@ -83,7 +83,7 @@ TogglePlayerBounds()
 
 ### TogglePortals
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 TogglePortals()
@@ -91,7 +91,7 @@ TogglePortals()
 
 ### ToggleTris
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 ToggleTris()

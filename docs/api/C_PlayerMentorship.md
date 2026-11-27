@@ -1,25 +1,25 @@
 # C_PlayerMentorship
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_PlayerMentorship` (functions are called as `C_PlayerMentorship.Name(...)`)
 - **Blizzard system name(s):** PlayerMentorship
 - **Source file(s):** `PlayerMentorshipDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetMentorLevelRequirement](#c_playermentorshipgetmentorlevelrequirement) | ✓ | · | · | · |
-| [GetMentorRequirements](#c_playermentorshipgetmentorrequirements) | ✓ | · | · | · |
-| [GetMentorshipStatus](#c_playermentorshipgetmentorshipstatus) | ✓ | · | · | · |
-| [IsActivePlayerConsideredNewcomer](#c_playermentorshipisactiveplayerconsiderednewcomer) | ✓ | · | · | · |
-| [IsMentorRestricted](#c_playermentorshipismentorrestricted) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetMentorLevelRequirement](#c_playermentorshipgetmentorlevelrequirement) | ✓ | ✓ | · | · | · |
+| [GetMentorRequirements](#c_playermentorshipgetmentorrequirements) | ✓ | ✓ | · | · | · |
+| [GetMentorshipStatus](#c_playermentorshipgetmentorshipstatus) | ✓ | ✓ | · | · | · |
+| [IsActivePlayerConsideredNewcomer](#c_playermentorshipisactiveplayerconsiderednewcomer) | ✓ | ✓ | · | · | · |
+| [IsMentorRestricted](#c_playermentorshipismentorrestricted) | ✓ | ✓ | · | · | · |
 
 ### C_PlayerMentorship.GetMentorLevelRequirement
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 level = C_PlayerMentorship.GetMentorLevelRequirement()
@@ -31,7 +31,7 @@ level = C_PlayerMentorship.GetMentorLevelRequirement()
 
 ### C_PlayerMentorship.GetMentorRequirements
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 achievementIDs, optionalAchievementIDs, optionalCompleteAtLeastCount = C_PlayerMentorship.GetMentorRequirements()
@@ -45,7 +45,7 @@ achievementIDs, optionalAchievementIDs, optionalCompleteAtLeastCount = C_PlayerM
 
 ### C_PlayerMentorship.GetMentorshipStatus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 status = C_PlayerMentorship.GetMentorshipStatus(playerLocation)
@@ -63,7 +63,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerMentorship.IsActivePlayerConsideredNewcomer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isConsideredNewcomer = C_PlayerMentorship.IsActivePlayerConsideredNewcomer()
@@ -75,7 +75,7 @@ isConsideredNewcomer = C_PlayerMentorship.IsActivePlayerConsideredNewcomer()
 
 ### C_PlayerMentorship.IsMentorRestricted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRestricted = C_PlayerMentorship.IsMentorRestricted()
@@ -87,14 +87,14 @@ isRestricted = C_PlayerMentorship.IsMentorRestricted()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MENTORSHIP_STATUS_CHANGED](#mentorship_status_changed) | ✓ | · | · | · |
-| [NEWCOMER_GRADUATION](#newcomer_graduation) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MENTORSHIP_STATUS_CHANGED](#mentorship_status_changed) | ✓ | ✓ | · | · | · |
+| [NEWCOMER_GRADUATION](#newcomer_graduation) | ✓ | ✓ | · | · | · |
 
 ### MENTORSHIP_STATUS_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -102,7 +102,7 @@ Flags: `SynchronousEvent`
 
 ### NEWCOMER_GRADUATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

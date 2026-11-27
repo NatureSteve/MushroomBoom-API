@@ -5,19 +5,20 @@
 - **Blizzard system name(s):** Tutorial
 - **Source file(s):** `TutorialDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AbandonTutorialArea](#c_tutorialabandontutorialarea) | ✓ | · | · | · |
-| [GetCombatEventInfo](#c_tutorialgetcombateventinfo) | ✓ | · | · | · |
-| [ReturnToTutorialArea](#c_tutorialreturntotutorialarea) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AbandonTutorialArea](#c_tutorialabandontutorialarea) | ✓ | ✓ | · | · | · |
+| [GetCombatEventInfo](#c_tutorialgetcombateventinfo) | ✓ | ✓ | · | · | · |
+| [ReturnToTutorialArea](#c_tutorialreturntotutorialarea) | ✓ | ✓ | · | · | · |
+| [SendTutorialStartButtonTelem](#c_tutorialsendtutorialstartbuttontelem) | ✓ | · | · | · | · |
 
 ### C_Tutorial.AbandonTutorialArea
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Tutorial.AbandonTutorialArea()
@@ -25,7 +26,7 @@ C_Tutorial.AbandonTutorialArea()
 
 ### C_Tutorial.GetCombatEventInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Tutorial.GetCombatEventInfo()
@@ -35,26 +36,40 @@ Flags: `RequireNPERestricted`
 
 ### C_Tutorial.ReturnToTutorialArea
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Tutorial.ReturnToTutorialArea()
 ```
 
+### C_Tutorial.SendTutorialStartButtonTelem
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_Tutorial.SendTutorialStartButtonTelem(skipTutorial)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `skipTutorial` | `bool` |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LEAVING_TUTORIAL_AREA](#leaving_tutorial_area) | ✓ | · | · | · |
-| [NPE_TUTORIAL_UPDATE](#npe_tutorial_update) | ✓ | · | · | · |
-| [TUTORIAL_COMBAT_EVENT](#tutorial_combat_event) | ✓ | · | · | · |
-| [TUTORIAL_HIGHLIGHT_SPELL](#tutorial_highlight_spell) | ✓ | · | · | · |
-| [TUTORIAL_TRIGGER](#tutorial_trigger) | ✓ | ✓ | ✓ | ✓ |
-| [TUTORIAL_UNHIGHLIGHT_SPELL](#tutorial_unhighlight_spell) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LEAVING_TUTORIAL_AREA](#leaving_tutorial_area) | ✓ | ✓ | · | · | · |
+| [NPE_TUTORIAL_UPDATE](#npe_tutorial_update) | ✓ | ✓ | · | · | · |
+| [TUTORIAL_COMBAT_EVENT](#tutorial_combat_event) | ✓ | ✓ | · | · | · |
+| [TUTORIAL_HIGHLIGHT_SPELL](#tutorial_highlight_spell) | ✓ | ✓ | · | · | · |
+| [TUTORIAL_TRIGGER](#tutorial_trigger) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TUTORIAL_UNHIGHLIGHT_SPELL](#tutorial_unhighlight_spell) | ✓ | ✓ | · | · | · |
 
 ### LEAVING_TUTORIAL_AREA
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -62,7 +77,7 @@ Flags: `SynchronousEvent`
 
 ### NPE_TUTORIAL_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -70,7 +85,7 @@ Flags: `SynchronousEvent`
 
 ### TUTORIAL_COMBAT_EVENT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -78,7 +93,7 @@ Flags: `SynchronousEvent`, `RequireNPERestricted`
 
 ### TUTORIAL_HIGHLIGHT_SPELL
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -89,7 +104,7 @@ Flags: `SynchronousEvent`
 
 ### TUTORIAL_TRIGGER
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -100,7 +115,7 @@ Flags: `SynchronousEvent`
 
 ### TUTORIAL_UNHIGHLIGHT_SPELL
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -112,9 +127,9 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.FrameTutorialAccount`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -228,6 +243,6 @@ Lua: `Enum.FrameTutorialAccount`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequireNPERestricted` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequireNPERestricted` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** CooldownViewerConstants
 - **Source file(s):** `CooldownViewerConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CooldownSetLinkedSpellFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -23,9 +23,9 @@ Lua: `Enum.CooldownSetLinkedSpellFlags`
 
 Lua: `Enum.CooldownSetSpellFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -44,7 +44,7 @@ Lua: `Enum.CooldownSetSpellFlags`
 
 Lua: `Enum.CooldownViewerAddAlertStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -57,7 +57,7 @@ Lua: `Enum.CooldownViewerAddAlertStatus`
 
 Lua: `Enum.CooldownViewerAlertEventType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -72,7 +72,7 @@ Lua: `Enum.CooldownViewerAlertEventType`
 
 Lua: `Enum.CooldownViewerAlertType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -83,9 +83,9 @@ Lua: `Enum.CooldownViewerAlertType`
 
 Lua: `Enum.CooldownViewerCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -112,7 +112,7 @@ Lua: `Enum.CooldownViewerCategory`
 
 Lua: `Enum.CooldownViewerSound`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -213,9 +213,9 @@ Lua: `Enum.CooldownViewerSound`
 
 ### CooldownViewerUIConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -237,7 +237,7 @@ Lua: `Enum.CooldownViewerSound`
 
 Lua: `Enum.GroupBuffItemFlags`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -245,7 +245,7 @@ Lua: `Enum.GroupBuffItemFlags`
 
 ### GroupBuffUIConstants
 
-*Constants* · **Versions:** Retail `[R---]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|

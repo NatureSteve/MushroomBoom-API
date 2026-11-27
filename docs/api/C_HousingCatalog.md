@@ -5,50 +5,50 @@
 - **Blizzard system name(s):** HousingCatalogUI
 - **Source file(s):** `HousingCatalogUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateCatalogSearcher](#c_housingcatalogcreatecatalogsearcher) | ✓ | ✓ | ✓ | ✓ |
-| [DeletePreviewCartDecor](#c_housingcatalogdeletepreviewcartdecor) | ✓ | ✓ | ✓ | ✓ |
-| [DestroyEntry](#c_housingcatalogdestroyentry) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllFilterTagGroups](#c_housingcataloggetallfiltertaggroups) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllVariantInfosForEntry](#c_housingcataloggetallvariantinfosforentry) | ✓ | ✓ | ✓ | ✓ |
-| [GetBundleInfo](#c_housingcataloggetbundleinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCartSizeLimit](#c_housingcataloggetcartsizelimit) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogCategoryAndSubcategoryNames](#c_housingcataloggetcatalogcategoryandsubcategorynames) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogCategoryInfo](#c_housingcataloggetcatalogcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogEntryInfo](#c_housingcataloggetcatalogentryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogEntryInfoByItem](#c_housingcataloggetcatalogentryinfobyitem) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogEntryInfoByRecordID](#c_housingcataloggetcatalogentryinfobyrecordid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogEntryRefundTimeStampByRecordID](#c_housingcataloggetcatalogentryrefundtimestampbyrecordid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogEntryVariantInfo](#c_housingcataloggetcatalogentryvariantinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogSubcategoryInfo](#c_housingcataloggetcatalogsubcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDecorMaxOwnedCount](#c_housingcataloggetdecormaxownedcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetDecorTotalOwnedCount](#c_housingcataloggetdecortotalownedcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetDestroyableInstanceCount](#c_housingcataloggetdestroyableinstancecount) | ✓ | ✓ | ✓ | ✓ |
-| [GetFeaturedBundles](#c_housingcataloggetfeaturedbundles) | ✓ | ✓ | ✓ | ✓ |
-| [GetFeaturedSmallProducts](#c_housingcataloggetfeaturedsmallproducts) | ✓ | ✓ | ✓ | ✓ |
-| [GetMarketInfoForDecor](#c_housingcataloggetmarketinfofordecor) | ✓ | ✓ | ✓ | ✓ |
-| [HasFeaturedEntries](#c_housingcataloghasfeaturedentries) | ✓ | ✓ | ✓ | ✓ |
-| [HousingMarketActionAddToCart](#c_housingcataloghousingmarketactionaddtocart) | ✓ | ✓ | ✓ | ✓ |
-| [HousingMarketActionClearCart](#c_housingcataloghousingmarketactionclearcart) | ✓ | ✓ | ✓ | ✓ |
-| [HousingMarketActionRemoveFromCart](#c_housingcataloghousingmarketactionremovefromcart) | ✓ | ✓ | ✓ | ✓ |
-| [HousingMarketActionViewBundle](#c_housingcataloghousingmarketactionviewbundle) | ✓ | ✓ | ✓ | ✓ |
-| [HousingMarketActionViewInStore](#c_housingcataloghousingmarketactionviewinstore) | ✓ | ✓ | ✓ | ✓ |
-| [IsPreviewCartItemShown](#c_housingcatalogispreviewcartitemshown) | ✓ | ✓ | ✓ | ✓ |
-| [PromotePreviewDecor](#c_housingcatalogpromotepreviewdecor) | ✓ | ✓ | ✓ | ✓ |
-| [RequestHousingMarketInfoRefresh](#c_housingcatalogrequesthousingmarketinforefresh) | ✓ | ✓ | ✓ | ✓ |
-| [RequestHousingMarketRefundInfo](#c_housingcatalogrequesthousingmarketrefundinfo) | ✓ | ✓ | ✓ | ✓ |
-| [SearchCatalogCategories](#c_housingcatalogsearchcatalogcategories) | ✓ | ✓ | ✓ | ✓ |
-| [SearchCatalogSubcategories](#c_housingcatalogsearchcatalogsubcategories) | ✓ | ✓ | ✓ | ✓ |
-| [SetPreviewCartItemShown](#c_housingcatalogsetpreviewcartitemshown) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateCatalogSearcher](#c_housingcatalogcreatecatalogsearcher) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeletePreviewCartDecor](#c_housingcatalogdeletepreviewcartdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DestroyEntry](#c_housingcatalogdestroyentry) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllFilterTagGroups](#c_housingcataloggetallfiltertaggroups) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllVariantInfosForEntry](#c_housingcataloggetallvariantinfosforentry) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBundleInfo](#c_housingcataloggetbundleinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCartSizeLimit](#c_housingcataloggetcartsizelimit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogCategoryAndSubcategoryNames](#c_housingcataloggetcatalogcategoryandsubcategorynames) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogCategoryInfo](#c_housingcataloggetcatalogcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogEntryInfo](#c_housingcataloggetcatalogentryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogEntryInfoByItem](#c_housingcataloggetcatalogentryinfobyitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogEntryInfoByRecordID](#c_housingcataloggetcatalogentryinfobyrecordid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogEntryRefundTimeStampByRecordID](#c_housingcataloggetcatalogentryrefundtimestampbyrecordid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogEntryVariantInfo](#c_housingcataloggetcatalogentryvariantinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogSubcategoryInfo](#c_housingcataloggetcatalogsubcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDecorMaxOwnedCount](#c_housingcataloggetdecormaxownedcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDecorTotalOwnedCount](#c_housingcataloggetdecortotalownedcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDestroyableInstanceCount](#c_housingcataloggetdestroyableinstancecount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFeaturedBundles](#c_housingcataloggetfeaturedbundles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFeaturedSmallProducts](#c_housingcataloggetfeaturedsmallproducts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMarketInfoForDecor](#c_housingcataloggetmarketinfofordecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasFeaturedEntries](#c_housingcataloghasfeaturedentries) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HousingMarketActionAddToCart](#c_housingcataloghousingmarketactionaddtocart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HousingMarketActionClearCart](#c_housingcataloghousingmarketactionclearcart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HousingMarketActionRemoveFromCart](#c_housingcataloghousingmarketactionremovefromcart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HousingMarketActionViewBundle](#c_housingcataloghousingmarketactionviewbundle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HousingMarketActionViewInStore](#c_housingcataloghousingmarketactionviewinstore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPreviewCartItemShown](#c_housingcatalogispreviewcartitemshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PromotePreviewDecor](#c_housingcatalogpromotepreviewdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestHousingMarketInfoRefresh](#c_housingcatalogrequesthousingmarketinforefresh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestHousingMarketRefundInfo](#c_housingcatalogrequesthousingmarketrefundinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SearchCatalogCategories](#c_housingcatalogsearchcatalogcategories) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SearchCatalogSubcategories](#c_housingcatalogsearchcatalogsubcategories) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPreviewCartItemShown](#c_housingcatalogsetpreviewcartitemshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingCatalog.CreateCatalogSearcher
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 searcher = C_HousingCatalog.CreateCatalogSearcher()
@@ -62,7 +62,7 @@ searcher = C_HousingCatalog.CreateCatalogSearcher()
 
 ### C_HousingCatalog.DeletePreviewCartDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.DeletePreviewCartDecor(decorGUID)
@@ -76,7 +76,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.DestroyEntry
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.DestroyEntry(entryVariantID, destroyAll)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetAllFilterTagGroups
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 filterTagGroups = C_HousingCatalog.GetAllFilterTagGroups()
@@ -105,7 +105,7 @@ filterTagGroups = C_HousingCatalog.GetAllFilterTagGroups()
 
 ### C_HousingCatalog.GetAllVariantInfosForEntry
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 variantInfos = C_HousingCatalog.GetAllVariantInfosForEntry(entryID)
@@ -125,7 +125,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetBundleInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bundleInfo = C_HousingCatalog.GetBundleInfo(bundleCatalogShopProductID)
@@ -143,7 +143,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCartSizeLimit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cartSizeLimit = C_HousingCatalog.GetCartSizeLimit()
@@ -155,7 +155,7 @@ cartSizeLimit = C_HousingCatalog.GetCartSizeLimit()
 
 ### C_HousingCatalog.GetCatalogCategoryAndSubcategoryNames
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryName, subcategoryName = C_HousingCatalog.GetCatalogCategoryAndSubcategoryNames(subcategoryID)
@@ -176,7 +176,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogCategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCatalog.GetCatalogCategoryInfo(categoryID)
@@ -194,7 +194,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogEntryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCatalog.GetCatalogEntryInfo(entryID)
@@ -212,7 +212,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogEntryInfoByItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCatalog.GetCatalogEntryInfoByItem(itemInfo)
@@ -230,7 +230,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogEntryInfoByRecordID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCatalog.GetCatalogEntryInfoByRecordID(entryType, recordID)
@@ -249,7 +249,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogEntryRefundTimeStampByRecordID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 refundTimeStamp = C_HousingCatalog.GetCatalogEntryRefundTimeStampByRecordID(entryType, recordID)
@@ -268,7 +268,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogEntryVariantInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCatalog.GetCatalogEntryVariantInfo(entryVariantID)
@@ -286,7 +286,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetCatalogSubcategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingCatalog.GetCatalogSubcategoryInfo(subcategoryID)
@@ -304,7 +304,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetDecorMaxOwnedCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxOwnedCount = C_HousingCatalog.GetDecorMaxOwnedCount()
@@ -318,7 +318,7 @@ maxOwnedCount = C_HousingCatalog.GetDecorMaxOwnedCount()
 
 ### C_HousingCatalog.GetDecorTotalOwnedCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalOwnedCount, exemptDecorCount = C_HousingCatalog.GetDecorTotalOwnedCount()
@@ -331,7 +331,7 @@ totalOwnedCount, exemptDecorCount = C_HousingCatalog.GetDecorTotalOwnedCount()
 
 ### C_HousingCatalog.GetDestroyableInstanceCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 destroyableInstanceCount = C_HousingCatalog.GetDestroyableInstanceCount(entryVariantID)
@@ -351,7 +351,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.GetFeaturedBundles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bundleInfos = C_HousingCatalog.GetFeaturedBundles()
@@ -363,7 +363,7 @@ bundleInfos = C_HousingCatalog.GetFeaturedBundles()
 
 ### C_HousingCatalog.GetFeaturedSmallProducts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 infos = C_HousingCatalog.GetFeaturedSmallProducts()
@@ -375,7 +375,7 @@ infos = C_HousingCatalog.GetFeaturedSmallProducts()
 
 ### C_HousingCatalog.GetMarketInfoForDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 marketInfo = C_HousingCatalog.GetMarketInfoForDecor(decorID)
@@ -395,7 +395,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.HasFeaturedEntries
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasEntries = C_HousingCatalog.HasFeaturedEntries()
@@ -407,7 +407,7 @@ hasEntries = C_HousingCatalog.HasFeaturedEntries()
 
 ### C_HousingCatalog.HousingMarketActionAddToCart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.HousingMarketActionAddToCart(productID, withPreview)
@@ -422,7 +422,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.HousingMarketActionClearCart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.HousingMarketActionClearCart()
@@ -432,7 +432,7 @@ Flags: `HasRestrictions`
 
 ### C_HousingCatalog.HousingMarketActionRemoveFromCart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.HousingMarketActionRemoveFromCart(productID)
@@ -446,7 +446,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.HousingMarketActionViewBundle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.HousingMarketActionViewBundle(productID)
@@ -460,7 +460,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.HousingMarketActionViewInStore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.HousingMarketActionViewInStore(productID)
@@ -474,7 +474,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.IsPreviewCartItemShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isShown = C_HousingCatalog.IsPreviewCartItemShown(decorGUID)
@@ -492,7 +492,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.PromotePreviewDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_HousingCatalog.PromotePreviewDecor(decorID, previewDecorGUID)
@@ -511,7 +511,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.RequestHousingMarketInfoRefresh
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.RequestHousingMarketInfoRefresh()
@@ -519,7 +519,7 @@ C_HousingCatalog.RequestHousingMarketInfoRefresh()
 
 ### C_HousingCatalog.RequestHousingMarketRefundInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.RequestHousingMarketRefundInfo()
@@ -527,7 +527,7 @@ C_HousingCatalog.RequestHousingMarketRefundInfo()
 
 ### C_HousingCatalog.SearchCatalogCategories
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryIDs = C_HousingCatalog.SearchCatalogCategories(searchParams)
@@ -545,7 +545,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.SearchCatalogSubcategories
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 subcategoryIDs = C_HousingCatalog.SearchCatalogSubcategories(searchParams)
@@ -563,7 +563,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingCatalog.SetPreviewCartItemShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingCatalog.SetPreviewCartItemShown(decorGUID, shown)
@@ -578,20 +578,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_CATALOG_CATEGORY_UPDATED](#housing_catalog_category_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_CATALOG_SUBCATEGORY_UPDATED](#housing_catalog_subcategory_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_ADD_TO_PREVIEW_LIST](#housing_decor_add_to_preview_list) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD](#housing_decor_preview_list_remove_from_world) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PREVIEW_LIST_UPDATED](#housing_decor_preview_list_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_REFUND_LIST_UPDATED](#housing_refund_list_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_STORAGE_ENTRY_UPDATED](#housing_storage_entry_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_STORAGE_UPDATED](#housing_storage_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_CATALOG_CATEGORY_UPDATED](#housing_catalog_category_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_CATALOG_SUBCATEGORY_UPDATED](#housing_catalog_subcategory_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_ADD_TO_PREVIEW_LIST](#housing_decor_add_to_preview_list) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD](#housing_decor_preview_list_remove_from_world) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PREVIEW_LIST_UPDATED](#housing_decor_preview_list_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_REFUND_LIST_UPDATED](#housing_refund_list_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_STORAGE_ENTRY_UPDATED](#housing_storage_entry_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_STORAGE_UPDATED](#housing_storage_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSING_CATALOG_CATEGORY_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -601,7 +601,7 @@ Flags: `UniqueEvent`
 
 ### HOUSING_CATALOG_SUBCATEGORY_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -611,7 +611,7 @@ Flags: `UniqueEvent`
 
 ### HOUSING_DECOR_ADD_TO_PREVIEW_LIST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -621,7 +621,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PREVIEW_LIST_REMOVE_FROM_WORLD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -631,7 +631,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PREVIEW_LIST_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -639,7 +639,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_REFUND_LIST_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -647,7 +647,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_STORAGE_ENTRY_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -657,7 +657,7 @@ Flags: `UniqueEvent`
 
 ### HOUSING_STORAGE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -667,7 +667,7 @@ Flags: `UniqueEvent`
 
 ### HousingBundleDecorEntryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -676,7 +676,7 @@ Flags: `UniqueEvent`
 
 ### HousingBundleInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -689,7 +689,7 @@ Flags: `UniqueEvent`
 
 ### HousingCatalogCategoryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -702,7 +702,7 @@ Flags: `UniqueEvent`
 
 ### HousingCatalogEntryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -735,7 +735,7 @@ Flags: `UniqueEvent`
 > Base information about an object in the Catalog; For info for a specific owned stack of this object, see HousingCatalogEntryVariantInfo
 ### HousingCatalogEntryVariantInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -746,7 +746,7 @@ Flags: `UniqueEvent`
 > Represents a single stack of instances of an object in the Catalog, that are all of a specific variation; For example, a stack of undyed chairs, or blue-dyed tables
 ### HousingCatalogSubcategoryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -759,7 +759,7 @@ Flags: `UniqueEvent`
 
 ### HousingCategorySearchInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -769,7 +769,7 @@ Flags: `UniqueEvent`
 
 ### HousingFeaturedSmallProductInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -781,7 +781,7 @@ Flags: `UniqueEvent`
 
 ### HousingMarketInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -791,7 +791,7 @@ Flags: `UniqueEvent`
 
 ### HousingPreviewItemData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

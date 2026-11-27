@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** CombatAudioAlertShared
 - **Source file(s):** `CombatAudioAlertSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CombatAudioAlertCastState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,9 +25,9 @@ Lua: `Enum.CombatAudioAlertCastState`
 
 Lua: `Enum.CombatAudioAlertCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -60,7 +60,7 @@ Lua: `Enum.CombatAudioAlertCategory`
 
 Lua: `Enum.CombatAudioAlertDebuffSelfAlertValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -71,7 +71,7 @@ Lua: `Enum.CombatAudioAlertDebuffSelfAlertValues`
 
 Lua: `Enum.CombatAudioAlertPartyPercentValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -91,7 +91,7 @@ Lua: `Enum.CombatAudioAlertPartyPercentValues`
 
 Lua: `Enum.CombatAudioAlertPercentValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -106,7 +106,7 @@ Lua: `Enum.CombatAudioAlertPercentValues`
 
 Lua: `Enum.CombatAudioAlertPlayerCastFormatValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -120,7 +120,7 @@ Lua: `Enum.CombatAudioAlertPlayerCastFormatValues`
 
 Lua: `Enum.CombatAudioAlertPlayerDebuffFormatValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -131,7 +131,7 @@ Lua: `Enum.CombatAudioAlertPlayerDebuffFormatValues`
 
 Lua: `Enum.CombatAudioAlertPlayerHealthFormatValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -146,7 +146,7 @@ Lua: `Enum.CombatAudioAlertPlayerHealthFormatValues`
 
 Lua: `Enum.CombatAudioAlertPlayerResourceFormatValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -161,7 +161,7 @@ Lua: `Enum.CombatAudioAlertPlayerResourceFormatValues`
 
 Lua: `Enum.CombatAudioAlertPulsePercentValues`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -180,7 +180,7 @@ Lua: `Enum.CombatAudioAlertPulsePercentValues`
 
 Lua: `Enum.CombatAudioAlertSayIfTargetedType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -193,7 +193,7 @@ Lua: `Enum.CombatAudioAlertSayIfTargetedType`
 
 Lua: `Enum.CombatAudioAlertSpecSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -211,7 +211,7 @@ Lua: `Enum.CombatAudioAlertSpecSetting`
 
 Lua: `Enum.CombatAudioAlertTargetCastFormatValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -227,7 +227,7 @@ Lua: `Enum.CombatAudioAlertTargetCastFormatValues`
 
 Lua: `Enum.CombatAudioAlertTargetDeathBehavior`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -238,7 +238,7 @@ Lua: `Enum.CombatAudioAlertTargetDeathBehavior`
 
 Lua: `Enum.CombatAudioAlertTargetHealthFormatValues`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -256,7 +256,7 @@ Lua: `Enum.CombatAudioAlertTargetHealthFormatValues`
 
 Lua: `Enum.CombatAudioAlertThrottle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -276,7 +276,7 @@ Lua: `Enum.CombatAudioAlertThrottle`
 
 Lua: `Enum.CombatAudioAlertType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -287,7 +287,7 @@ Lua: `Enum.CombatAudioAlertType`
 
 Lua: `Enum.CombatAudioAlertUnit`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

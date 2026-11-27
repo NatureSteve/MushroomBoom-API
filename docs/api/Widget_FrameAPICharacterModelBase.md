@@ -5,40 +5,40 @@
 - **Blizzard system name(s):** FrameAPICharacterModelBase
 - **Source file(s):** `FrameAPICharacterModelBaseDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ApplySpellVisualKit](#objapplyspellvisualkit) | ✓ | ✓ | ✓ | ✓ |
-| [CanSetUnit](#objcansetunit) | ✓ | ✓ | ✓ | ✓ |
-| [FreezeAnimation](#objfreezeanimation) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisplayInfo](#objgetdisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDoBlend](#objgetdoblend) | ✓ | ✓ | ✓ | ✓ |
-| [GetKeepModelOnHide](#objgetkeepmodelonhide) | ✓ | ✓ | ✓ | ✓ |
-| [HasAnimation](#objhasanimation) | ✓ | ✓ | ✓ | ✓ |
-| [PlayAnimKit](#objplayanimkit) | ✓ | ✓ | ✓ | ✓ |
-| [RefreshCamera](#objrefreshcamera) | ✓ | ✓ | ✓ | ✓ |
-| [RefreshUnit](#objrefreshunit) | ✓ | ✓ | ✓ | ✓ |
-| [SetAnimation](#objsetanimation) | ✓ | ✓ | ✓ | ✓ |
-| [SetBarberShopAlternateForm](#objsetbarbershopalternateform) | ✓ | ✓ | ✓ | ✓ |
-| [SetCamDistanceScale](#objsetcamdistancescale) | ✓ | ✓ | ✓ | ✓ |
-| [SetCreature](#objsetcreature) | ✓ | ✓ | ✓ | ✓ |
-| [SetDisplayInfo](#objsetdisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [SetDoBlend](#objsetdoblend) | ✓ | ✓ | ✓ | ✓ |
-| [SetItem](#objsetitem) | ✓ | ✓ | ✓ | ✓ |
-| [SetItemAppearance](#objsetitemappearance) | ✓ | ✓ | ✓ | ✓ |
-| [SetKeepModelOnHide](#objsetkeepmodelonhide) | ✓ | ✓ | ✓ | ✓ |
-| [SetPortraitZoom](#objsetportraitzoom) | ✓ | ✓ | ✓ | ✓ |
-| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [SetUnit](#objsetunit) | ✓ | ✓ | ✓ | ✓ |
-| [StopAnimKit](#objstopanimkit) | ✓ | ✓ | ✓ | ✓ |
-| [ZeroCachedCenterXY](#objzerocachedcenterxy) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ApplySpellVisualKit](#objapplyspellvisualkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanSetUnit](#objcansetunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FreezeAnimation](#objfreezeanimation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisplayInfo](#objgetdisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDoBlend](#objgetdoblend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetKeepModelOnHide](#objgetkeepmodelonhide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAnimation](#objhasanimation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayAnimKit](#objplayanimkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefreshCamera](#objrefreshcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefreshUnit](#objrefreshunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAnimation](#objsetanimation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBarberShopAlternateForm](#objsetbarbershopalternateform) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCamDistanceScale](#objsetcamdistancescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCreature](#objsetcreature) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDisplayInfo](#objsetdisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDoBlend](#objsetdoblend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetItem](#objsetitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetItemAppearance](#objsetitemappearance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetKeepModelOnHide](#objsetkeepmodelonhide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPortraitZoom](#objsetportraitzoom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUnit](#objsetunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopAnimKit](#objstopanimkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZeroCachedCenterXY](#objzerocachedcenterxy) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ApplySpellVisualKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ApplySpellVisualKit(spellVisualKitID, oneShot)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CanSetUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:CanSetUnit(unit)
@@ -67,7 +67,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### FreezeAnimation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:FreezeAnimation(anim, variation, frame)
@@ -83,7 +83,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displayID = obj:GetDisplayInfo()
@@ -95,7 +95,7 @@ displayID = obj:GetDisplayInfo()
 
 ### GetDoBlend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 doBlend = obj:GetDoBlend()
@@ -107,7 +107,7 @@ doBlend = obj:GetDoBlend()
 
 ### GetKeepModelOnHide
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 keepModelOnHide = obj:GetKeepModelOnHide()
@@ -119,7 +119,7 @@ keepModelOnHide = obj:GetKeepModelOnHide()
 
 ### HasAnimation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAnimation = obj:HasAnimation(anim)
@@ -137,7 +137,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### PlayAnimKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:PlayAnimKit(animKit, loop)
@@ -152,7 +152,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### RefreshCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RefreshCamera()
@@ -160,7 +160,7 @@ obj:RefreshCamera()
 
 ### RefreshUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RefreshUnit()
@@ -168,7 +168,7 @@ obj:RefreshUnit()
 
 ### SetAnimation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAnimation(anim, variation?)
@@ -183,7 +183,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetBarberShopAlternateForm
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBarberShopAlternateForm()
@@ -191,7 +191,7 @@ obj:SetBarberShopAlternateForm()
 
 ### SetCamDistanceScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCamDistanceScale(scale)
@@ -205,7 +205,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCreature
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCreature(creatureID, displayID)
@@ -220,7 +220,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDisplayInfo(displayID, mountDisplayID?)
@@ -235,7 +235,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDoBlend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDoBlend(doBlend)
@@ -249,7 +249,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetItem(itemID, appearanceModID?, itemVisualID?)
@@ -265,7 +265,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetItemAppearance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetItemAppearance(itemAppearanceID, itemVisualID?, itemSubclass?)
@@ -281,7 +281,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetKeepModelOnHide
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetKeepModelOnHide(keepModelOnHide)
@@ -295,7 +295,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPortraitZoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPortraitZoom(zoom)
@@ -309,7 +309,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRotation(radians, animate)
@@ -324,9 +324,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success = obj:SetUnit(unit, blend, useNativeForm?)
@@ -361,7 +361,7 @@ success = obj:SetUnit(unit, blend)
 
 ### StopAnimKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopAnimKit()
@@ -369,7 +369,7 @@ obj:StopAnimKit()
 
 ### ZeroCachedCenterXY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ZeroCachedCenterXY()

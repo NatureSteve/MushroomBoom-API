@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** Movie
 - **Source file(s):** `MovieDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelPreloadingMovie](#cancelpreloadingmovie) | ✓ | · | · | · |
-| [GetMovieDownloadProgress](#getmoviedownloadprogress) | ✓ | · | · | · |
-| [IsMovieLocal](#ismovielocal) | ✓ | · | · | · |
-| [IsMoviePlayable](#ismovieplayable) | ✓ | · | · | · |
-| [IsMovieReadable](#ismoviereadable) | ✓ | · | · | · |
-| [PreloadMovie](#preloadmovie) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelPreloadingMovie](#cancelpreloadingmovie) | ✓ | ✓ | · | · | · |
+| [GetMovieDownloadProgress](#getmoviedownloadprogress) | ✓ | ✓ | · | · | · |
+| [IsMovieLocal](#ismovielocal) | ✓ | ✓ | · | · | · |
+| [IsMoviePlayable](#ismovieplayable) | ✓ | ✓ | · | · | · |
+| [IsMovieReadable](#ismoviereadable) | ✓ | ✓ | · | · | · |
+| [PreloadMovie](#preloadmovie) | ✓ | ✓ | · | · | · |
 
 ### CancelPreloadingMovie
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 CancelPreloadingMovie(movieId)
@@ -34,7 +34,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetMovieDownloadProgress
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 inProgress, downloaded, total = GetMovieDownloadProgress(movieId)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsMovieLocal
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isLocal = IsMovieLocal(movieId)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsMoviePlayable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPlayable = IsMoviePlayable(movieId)
@@ -90,7 +90,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsMovieReadable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 readable = IsMovieReadable(movieId)
@@ -108,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### PreloadMovie
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 PreloadMovie(movieId)

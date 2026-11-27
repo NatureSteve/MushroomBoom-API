@@ -5,36 +5,36 @@
 - **Blizzard system name(s):** GossipInfo
 - **Source file(s):** `GossipInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseGossip](#c_gossipinfoclosegossip) | ✓ | ✓ | ✓ | ✓ |
-| [ForceGossip](#c_gossipinfoforcegossip) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveQuests](#c_gossipinfogetactivequests) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableQuests](#c_gossipinfogetavailablequests) | ✓ | ✓ | ✓ | ✓ |
-| [GetCompletedOptionDescriptionString](#c_gossipinfogetcompletedoptiondescriptionstring) | ✓ | ✓ | ✓ | ✓ |
-| [GetCustomGossipDescriptionString](#c_gossipinfogetcustomgossipdescriptionstring) | ✓ | ✓ | ✓ | ✓ |
-| [GetFriendshipReputation](#c_gossipinfogetfriendshipreputation) | ✓ | ✓ | ✓ | ✓ |
-| [GetFriendshipReputationRanks](#c_gossipinfogetfriendshipreputationranks) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumActiveQuests](#c_gossipinfogetnumactivequests) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumAvailableQuests](#c_gossipinfogetnumavailablequests) | ✓ | ✓ | ✓ | ✓ |
-| [GetOptionUIWidgetSetsAndTypesByOptionID](#c_gossipinfogetoptionuiwidgetsetsandtypesbyoptionid) | ✓ | · | · | · |
-| [GetOptions](#c_gossipinfogetoptions) | ✓ | ✓ | ✓ | ✓ |
-| [GetPoiForUiMapID](#c_gossipinfogetpoiforuimapid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPoiInfo](#c_gossipinfogetpoiinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetText](#c_gossipinfogettext) | ✓ | ✓ | ✓ | ✓ |
-| [RefreshOptions](#c_gossipinforefreshoptions) | ✓ | · | · | · |
-| [SelectActiveQuest](#c_gossipinfoselectactivequest) | ✓ | ✓ | ✓ | ✓ |
-| [SelectAvailableQuest](#c_gossipinfoselectavailablequest) | ✓ | ✓ | ✓ | ✓ |
-| [SelectOption](#c_gossipinfoselectoption) | ✓ | ✓ | ✓ | ✓ |
-| [SelectOptionByIndex](#c_gossipinfoselectoptionbyindex) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseGossip](#c_gossipinfoclosegossip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ForceGossip](#c_gossipinfoforcegossip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveQuests](#c_gossipinfogetactivequests) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableQuests](#c_gossipinfogetavailablequests) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCompletedOptionDescriptionString](#c_gossipinfogetcompletedoptiondescriptionstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCustomGossipDescriptionString](#c_gossipinfogetcustomgossipdescriptionstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFriendshipReputation](#c_gossipinfogetfriendshipreputation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFriendshipReputationRanks](#c_gossipinfogetfriendshipreputationranks) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumActiveQuests](#c_gossipinfogetnumactivequests) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumAvailableQuests](#c_gossipinfogetnumavailablequests) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOptionUIWidgetSetsAndTypesByOptionID](#c_gossipinfogetoptionuiwidgetsetsandtypesbyoptionid) | ✓ | ✓ | · | · | · |
+| [GetOptions](#c_gossipinfogetoptions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPoiForUiMapID](#c_gossipinfogetpoiforuimapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPoiInfo](#c_gossipinfogetpoiinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetText](#c_gossipinfogettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefreshOptions](#c_gossipinforefreshoptions) | ✓ | ✓ | · | · | · |
+| [SelectActiveQuest](#c_gossipinfoselectactivequest) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectAvailableQuest](#c_gossipinfoselectavailablequest) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectOption](#c_gossipinfoselectoption) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SelectOptionByIndex](#c_gossipinfoselectoptionbyindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_GossipInfo.CloseGossip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GossipInfo.CloseGossip()
@@ -42,7 +42,7 @@ C_GossipInfo.CloseGossip()
 
 ### C_GossipInfo.ForceGossip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 forceGossip = C_GossipInfo.ForceGossip()
@@ -54,7 +54,7 @@ forceGossip = C_GossipInfo.ForceGossip()
 
 ### C_GossipInfo.GetActiveQuests
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_GossipInfo.GetActiveQuests()
@@ -66,7 +66,7 @@ info = C_GossipInfo.GetActiveQuests()
 
 ### C_GossipInfo.GetAvailableQuests
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_GossipInfo.GetAvailableQuests()
@@ -78,7 +78,7 @@ info = C_GossipInfo.GetAvailableQuests()
 
 ### C_GossipInfo.GetCompletedOptionDescriptionString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 description = C_GossipInfo.GetCompletedOptionDescriptionString()
@@ -90,7 +90,7 @@ description = C_GossipInfo.GetCompletedOptionDescriptionString()
 
 ### C_GossipInfo.GetCustomGossipDescriptionString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 description = C_GossipInfo.GetCustomGossipDescriptionString()
@@ -102,7 +102,7 @@ description = C_GossipInfo.GetCustomGossipDescriptionString()
 
 ### C_GossipInfo.GetFriendshipReputation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 reputationInfo = C_GossipInfo.GetFriendshipReputation(friendshipFactionID)
@@ -120,7 +120,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.GetFriendshipReputationRanks
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rankInfo = C_GossipInfo.GetFriendshipReputationRanks(friendshipFactionID)
@@ -138,7 +138,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.GetNumActiveQuests
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numQuests = C_GossipInfo.GetNumActiveQuests()
@@ -150,7 +150,7 @@ numQuests = C_GossipInfo.GetNumActiveQuests()
 
 ### C_GossipInfo.GetNumAvailableQuests
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numQuests = C_GossipInfo.GetNumAvailableQuests()
@@ -162,7 +162,7 @@ numQuests = C_GossipInfo.GetNumAvailableQuests()
 
 ### C_GossipInfo.GetOptionUIWidgetSetsAndTypesByOptionID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 gossipOptionUIWidgetSetsAndTypes = C_GossipInfo.GetOptionUIWidgetSetsAndTypesByOptionID(gossipOptionID)
@@ -180,7 +180,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.GetOptions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_GossipInfo.GetOptions()
@@ -192,7 +192,7 @@ info = C_GossipInfo.GetOptions()
 
 ### C_GossipInfo.GetPoiForUiMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gossipPoiID = C_GossipInfo.GetPoiForUiMapID(uiMapID)
@@ -210,7 +210,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.GetPoiInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gossipPoiInfo = C_GossipInfo.GetPoiInfo(uiMapID, gossipPoiID)
@@ -229,7 +229,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.GetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gossipText = C_GossipInfo.GetText()
@@ -241,7 +241,7 @@ gossipText = C_GossipInfo.GetText()
 
 ### C_GossipInfo.RefreshOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GossipInfo.RefreshOptions()
@@ -249,7 +249,7 @@ C_GossipInfo.RefreshOptions()
 
 ### C_GossipInfo.SelectActiveQuest
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GossipInfo.SelectActiveQuest(optionID)
@@ -263,7 +263,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.SelectAvailableQuest
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GossipInfo.SelectAvailableQuest(optionID)
@@ -277,7 +277,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.SelectOption
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GossipInfo.SelectOption(optionID, text?, confirmed?)
@@ -293,7 +293,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GossipInfo.SelectOptionByIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_GossipInfo.SelectOptionByIndex(optionID, text?, confirmed?)
@@ -309,19 +309,19 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DYNAMIC_GOSSIP_POI_UPDATED](#dynamic_gossip_poi_updated) | ✓ | ✓ | ✓ | ✓ |
-| [GOSSIP_CLOSED](#gossip_closed) | ✓ | ✓ | ✓ | ✓ |
-| [GOSSIP_CONFIRM](#gossip_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [GOSSIP_CONFIRM_CANCEL](#gossip_confirm_cancel) | ✓ | ✓ | ✓ | ✓ |
-| [GOSSIP_ENTER_CODE](#gossip_enter_code) | ✓ | ✓ | ✓ | ✓ |
-| [GOSSIP_OPTIONS_REFRESHED](#gossip_options_refreshed) | ✓ | · | · | · |
-| [GOSSIP_SHOW](#gossip_show) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DYNAMIC_GOSSIP_POI_UPDATED](#dynamic_gossip_poi_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GOSSIP_CLOSED](#gossip_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GOSSIP_CONFIRM](#gossip_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GOSSIP_CONFIRM_CANCEL](#gossip_confirm_cancel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GOSSIP_ENTER_CODE](#gossip_enter_code) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GOSSIP_OPTIONS_REFRESHED](#gossip_options_refreshed) | ✓ | ✓ | · | · | · |
+| [GOSSIP_SHOW](#gossip_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### DYNAMIC_GOSSIP_POI_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -329,7 +329,7 @@ Flags: `UniqueEvent`
 
 ### GOSSIP_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -339,7 +339,7 @@ Flags: `SynchronousEvent`
 
 ### GOSSIP_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -351,7 +351,7 @@ Flags: `SynchronousEvent`
 
 ### GOSSIP_CONFIRM_CANCEL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -359,7 +359,7 @@ Flags: `SynchronousEvent`
 
 ### GOSSIP_ENTER_CODE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -369,7 +369,7 @@ Flags: `SynchronousEvent`
 
 ### GOSSIP_OPTIONS_REFRESHED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -377,7 +377,7 @@ Flags: `SynchronousEvent`
 
 ### GOSSIP_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -389,9 +389,9 @@ Flags: `SynchronousEvent`
 
 ### FriendshipReputationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -423,7 +423,7 @@ Flags: `SynchronousEvent`
 
 ### FriendshipReputationRankInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -432,7 +432,7 @@ Flags: `SynchronousEvent`
 
 ### GossipOptionRewardInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -445,7 +445,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.GossipOptionRewardType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -456,7 +456,7 @@ Lua: `Enum.GossipOptionRewardType`
 
 Lua: `Enum.GossipOptionStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -467,9 +467,9 @@ Lua: `Enum.GossipOptionStatus`
 
 ### GossipOptionUIInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -502,7 +502,7 @@ Lua: `Enum.GossipOptionStatus`
 
 ### GossipOptionUIWidgetSetAndType
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -513,7 +513,7 @@ Lua: `Enum.GossipOptionStatus`
 
 Lua: `Enum.GossipOptionUIWidgetSetTypes`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -522,7 +522,7 @@ Lua: `Enum.GossipOptionUIWidgetSetTypes`
 
 ### GossipPoiInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -533,7 +533,7 @@ Lua: `Enum.GossipOptionUIWidgetSetTypes`
 
 ### GossipQuestUIInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

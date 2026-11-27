@@ -5,65 +5,65 @@
 - **Blizzard system name(s):** Container
 - **Source file(s):** `ContainerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CalculateTotalNumberOfFreeBagSlots](#c_containercalculatetotalnumberoffreebagslots) | ✓ | ✓ | ✓ | ✓ |
-| [ContainerIDToInventoryID](#c_containercontaineridtoinventoryid) | ✓ | ✓ | ✓ | ✓ |
-| [ContainerRefundItemPurchase](#c_containercontainerrefunditempurchase) | ✓ | ✓ | ✓ | ✓ |
-| [GetBackpackAutosortDisabled](#c_containergetbackpackautosortdisabled) | ✓ | · | · | · |
-| [GetBackpackSellJunkDisabled](#c_containergetbackpackselljunkdisabled) | ✓ | · | · | · |
-| [GetBagName](#c_containergetbagname) | ✓ | ✓ | ✓ | ✓ |
-| [GetBagSlotFlag](#c_containergetbagslotflag) | ✓ | ✓ | ✓ | ✓ |
-| [GetBankAutosortDisabled](#c_containergetbankautosortdisabled) | ✓ | · | · | · |
-| [GetContainerFreeSlots](#c_containergetcontainerfreeslots) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemCooldown](#c_containergetcontaineritemcooldown) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemDurability](#c_containergetcontaineritemdurability) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemEquipmentSetInfo](#c_containergetcontaineritemequipmentsetinfo) | ✓ | · | · | · |
-| [GetContainerItemGems](#c_containergetcontaineritemgems) | · | ✓ | ✓ | ✓ |
-| [GetContainerItemID](#c_containergetcontaineritemid) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemInfo](#c_containergetcontaineriteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemLink](#c_containergetcontaineritemlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemPurchaseCurrency](#c_containergetcontaineritempurchasecurrency) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemPurchaseInfo](#c_containergetcontaineritempurchaseinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemPurchaseItem](#c_containergetcontaineritempurchaseitem) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerItemQuestInfo](#c_containergetcontaineritemquestinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerNumFreeSlots](#c_containergetcontainernumfreeslots) | ✓ | ✓ | ✓ | ✓ |
-| [GetContainerNumSlots](#c_containergetcontainernumslots) | ✓ | ✓ | ✓ | ✓ |
-| [GetInsertItemsLeftToRight](#c_containergetinsertitemslefttoright) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemCooldown](#c_containergetitemcooldown) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxArenaCurrency](#c_containergetmaxarenacurrency) | ✓ | · | · | · |
-| [GetSortBagsRightToLeft](#c_containergetsortbagsrighttoleft) | ✓ | · | · | · |
-| [HasContainerItem](#c_containerhascontaineritem) | ✓ | ✓ | ✓ | ✓ |
-| [IsBagSlotFlagEnabledOnOtherBankBags](#c_containerisbagslotflagenabledonotherbankbags) | · | ✓ | ✓ | ✓ |
-| [IsBattlePayItem](#c_containerisbattlepayitem) | ✓ | · | · | · |
-| [IsContainerFiltered](#c_containeriscontainerfiltered) | ✓ | ✓ | ✓ | ✓ |
-| [PickupContainerItem](#c_containerpickupcontaineritem) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerHasHearthstone](#c_containerplayerhashearthstone) | ✓ | · | · | · |
-| [SetBackpackAutosortDisabled](#c_containersetbackpackautosortdisabled) | ✓ | · | · | · |
-| [SetBackpackSellJunkDisabled](#c_containersetbackpackselljunkdisabled) | ✓ | · | · | · |
-| [SetBagPortraitTexture](#c_containersetbagportraittexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetBagSlotFlag](#c_containersetbagslotflag) | ✓ | ✓ | ✓ | ✓ |
-| [SetBankAutosortDisabled](#c_containersetbankautosortdisabled) | ✓ | · | · | · |
-| [SetInsertItemsLeftToRight](#c_containersetinsertitemslefttoright) | ✓ | ✓ | ✓ | ✓ |
-| [SetItemSearch](#c_containersetitemsearch) | ✓ | ✓ | ✓ | ✓ |
-| [SetSortBagsRightToLeft](#c_containersetsortbagsrighttoleft) | ✓ | · | · | · |
-| [ShowContainerSellCursor](#c_containershowcontainersellcursor) | ✓ | ✓ | ✓ | ✓ |
-| [SocketContainerItem](#c_containersocketcontaineritem) | ✓ | ✓ | ✓ | ✓ |
-| [SortAccountBankBags](#c_containersortaccountbankbags) | ✓ | · | · | · |
-| [SortBags](#c_containersortbags) | ✓ | · | · | · |
-| [SortBank](#c_containersortbank) | ✓ | · | · | · |
-| [SortBankBags](#c_containersortbankbags) | ✓ | · | · | · |
-| [SplitContainerItem](#c_containersplitcontaineritem) | ✓ | ✓ | ✓ | ✓ |
-| [UseContainerItem](#c_containerusecontaineritem) | ✓ | ✓ | ✓ | ✓ |
-| [UseHearthstone](#c_containerusehearthstone) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CalculateTotalNumberOfFreeBagSlots](#c_containercalculatetotalnumberoffreebagslots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContainerIDToInventoryID](#c_containercontaineridtoinventoryid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ContainerRefundItemPurchase](#c_containercontainerrefunditempurchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBackpackAutosortDisabled](#c_containergetbackpackautosortdisabled) | ✓ | ✓ | · | · | · |
+| [GetBackpackSellJunkDisabled](#c_containergetbackpackselljunkdisabled) | ✓ | ✓ | · | · | · |
+| [GetBagName](#c_containergetbagname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBagSlotFlag](#c_containergetbagslotflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBankAutosortDisabled](#c_containergetbankautosortdisabled) | ✓ | ✓ | · | · | · |
+| [GetContainerFreeSlots](#c_containergetcontainerfreeslots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemCooldown](#c_containergetcontaineritemcooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemDurability](#c_containergetcontaineritemdurability) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemEquipmentSetInfo](#c_containergetcontaineritemequipmentsetinfo) | ✓ | ✓ | · | · | · |
+| [GetContainerItemGems](#c_containergetcontaineritemgems) | · | · | ✓ | ✓ | ✓ |
+| [GetContainerItemID](#c_containergetcontaineritemid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemInfo](#c_containergetcontaineriteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemLink](#c_containergetcontaineritemlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemPurchaseCurrency](#c_containergetcontaineritempurchasecurrency) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemPurchaseInfo](#c_containergetcontaineritempurchaseinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemPurchaseItem](#c_containergetcontaineritempurchaseitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerItemQuestInfo](#c_containergetcontaineritemquestinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerNumFreeSlots](#c_containergetcontainernumfreeslots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetContainerNumSlots](#c_containergetcontainernumslots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInsertItemsLeftToRight](#c_containergetinsertitemslefttoright) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemCooldown](#c_containergetitemcooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxArenaCurrency](#c_containergetmaxarenacurrency) | ✓ | ✓ | · | · | · |
+| [GetSortBagsRightToLeft](#c_containergetsortbagsrighttoleft) | ✓ | ✓ | · | · | · |
+| [HasContainerItem](#c_containerhascontaineritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBagSlotFlagEnabledOnOtherBankBags](#c_containerisbagslotflagenabledonotherbankbags) | · | · | ✓ | ✓ | ✓ |
+| [IsBattlePayItem](#c_containerisbattlepayitem) | ✓ | ✓ | · | · | · |
+| [IsContainerFiltered](#c_containeriscontainerfiltered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupContainerItem](#c_containerpickupcontaineritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerHasHearthstone](#c_containerplayerhashearthstone) | ✓ | ✓ | · | · | · |
+| [SetBackpackAutosortDisabled](#c_containersetbackpackautosortdisabled) | ✓ | ✓ | · | · | · |
+| [SetBackpackSellJunkDisabled](#c_containersetbackpackselljunkdisabled) | ✓ | ✓ | · | · | · |
+| [SetBagPortraitTexture](#c_containersetbagportraittexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBagSlotFlag](#c_containersetbagslotflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBankAutosortDisabled](#c_containersetbankautosortdisabled) | ✓ | ✓ | · | · | · |
+| [SetInsertItemsLeftToRight](#c_containersetinsertitemslefttoright) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetItemSearch](#c_containersetitemsearch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSortBagsRightToLeft](#c_containersetsortbagsrighttoleft) | ✓ | ✓ | · | · | · |
+| [ShowContainerSellCursor](#c_containershowcontainersellcursor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SocketContainerItem](#c_containersocketcontaineritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SortAccountBankBags](#c_containersortaccountbankbags) | ✓ | ✓ | · | · | · |
+| [SortBags](#c_containersortbags) | ✓ | ✓ | · | · | · |
+| [SortBank](#c_containersortbank) | ✓ | ✓ | · | · | · |
+| [SortBankBags](#c_containersortbankbags) | ✓ | ✓ | · | · | · |
+| [SplitContainerItem](#c_containersplitcontaineritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UseContainerItem](#c_containerusecontaineritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UseHearthstone](#c_containerusehearthstone) | ✓ | ✓ | · | · | · |
 
 ### C_Container.CalculateTotalNumberOfFreeBagSlots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalFreeSlots = C_Container.CalculateTotalNumberOfFreeBagSlots()
@@ -75,7 +75,7 @@ totalFreeSlots = C_Container.CalculateTotalNumberOfFreeBagSlots()
 
 ### C_Container.ContainerIDToInventoryID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inventoryID = C_Container.ContainerIDToInventoryID(containerID)
@@ -93,7 +93,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.ContainerRefundItemPurchase
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.ContainerRefundItemPurchase(containerIndex, slotIndex, isEquipped)
@@ -109,7 +109,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetBackpackAutosortDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDisabled = C_Container.GetBackpackAutosortDisabled()
@@ -121,7 +121,7 @@ isDisabled = C_Container.GetBackpackAutosortDisabled()
 
 ### C_Container.GetBackpackSellJunkDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDisabled = C_Container.GetBackpackSellJunkDisabled()
@@ -133,7 +133,7 @@ isDisabled = C_Container.GetBackpackSellJunkDisabled()
 
 ### C_Container.GetBagName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = C_Container.GetBagName(bagIndex)
@@ -151,7 +151,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetBagSlotFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSet = C_Container.GetBagSlotFlag(bagIndex, flag)
@@ -170,7 +170,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetBankAutosortDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDisabled = C_Container.GetBankAutosortDisabled()
@@ -182,7 +182,7 @@ isDisabled = C_Container.GetBankAutosortDisabled()
 
 ### C_Container.GetContainerFreeSlots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 freeSlots = C_Container.GetContainerFreeSlots(containerIndex)
@@ -200,7 +200,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemCooldown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime, duration, enable = C_Container.GetContainerItemCooldown(containerIndex, slotIndex)
@@ -221,7 +221,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemDurability
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 durability, maxDurability = C_Container.GetContainerItemDurability(containerIndex, slotIndex)
@@ -241,7 +241,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemEquipmentSetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 inSet, setList = C_Container.GetContainerItemEquipmentSetInfo(containerIndex, slotIndex)
@@ -261,7 +261,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemGems
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 numGems = C_Container.GetContainerItemGems(containerIndex, slotIndex)
@@ -278,7 +278,7 @@ numGems = C_Container.GetContainerItemGems(containerIndex, slotIndex)
 
 ### C_Container.GetContainerItemID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 containerID = C_Container.GetContainerItemID(containerIndex, slotIndex)
@@ -297,7 +297,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 containerInfo = C_Container.GetContainerItemInfo(containerIndex, slotIndex)
@@ -316,7 +316,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemLink = C_Container.GetContainerItemLink(containerIndex, slotIndex)
@@ -335,7 +335,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemPurchaseCurrency
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currencyInfo = C_Container.GetContainerItemPurchaseCurrency(containerIndex, slotIndex, itemIndex, isEquipped)
@@ -356,7 +356,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemPurchaseInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Container.GetContainerItemPurchaseInfo(containerIndex, slotIndex, isEquipped)
@@ -376,7 +376,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemPurchaseItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemInfo = C_Container.GetContainerItemPurchaseItem(containerIndex, slotIndex, itemIndex, isEquipped)
@@ -397,7 +397,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerItemQuestInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 questInfo = C_Container.GetContainerItemQuestInfo(containerIndex, slotIndex)
@@ -416,7 +416,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerNumFreeSlots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numFreeSlots, bagFamily = C_Container.GetContainerNumFreeSlots(bagIndex)
@@ -435,7 +435,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetContainerNumSlots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numSlots = C_Container.GetContainerNumSlots(containerIndex)
@@ -453,7 +453,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetInsertItemsLeftToRight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_Container.GetInsertItemsLeftToRight()
@@ -465,7 +465,7 @@ isEnabled = C_Container.GetInsertItemsLeftToRight()
 
 ### C_Container.GetItemCooldown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime, duration, enable = C_Container.GetItemCooldown(itemID)
@@ -485,7 +485,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.GetMaxArenaCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxCurrency = C_Container.GetMaxArenaCurrency()
@@ -497,7 +497,7 @@ maxCurrency = C_Container.GetMaxArenaCurrency()
 
 ### C_Container.GetSortBagsRightToLeft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEnabled = C_Container.GetSortBagsRightToLeft()
@@ -509,7 +509,7 @@ isEnabled = C_Container.GetSortBagsRightToLeft()
 
 ### C_Container.HasContainerItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasItem = C_Container.HasContainerItem(containerIndex, slotIndex)
@@ -528,7 +528,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.IsBagSlotFlagEnabledOnOtherBankBags
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 isSet = C_Container.IsBagSlotFlagEnabledOnOtherBankBags(bagIndex, flagIndex)
@@ -545,7 +545,7 @@ isSet = C_Container.IsBagSlotFlagEnabledOnOtherBankBags(bagIndex, flagIndex)
 
 ### C_Container.IsBattlePayItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isBattlePayItem = C_Container.IsBattlePayItem(containerIndex, slotIndex)
@@ -564,7 +564,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.IsContainerFiltered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFiltered = C_Container.IsContainerFiltered(containerIndex)
@@ -582,7 +582,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.PickupContainerItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.PickupContainerItem(containerIndex, slotIndex)
@@ -597,7 +597,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.PlayerHasHearthstone
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID = C_Container.PlayerHasHearthstone()
@@ -609,7 +609,7 @@ itemID = C_Container.PlayerHasHearthstone()
 
 ### C_Container.SetBackpackAutosortDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SetBackpackAutosortDisabled(disable)
@@ -623,7 +623,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetBackpackSellJunkDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SetBackpackSellJunkDisabled(disable)
@@ -637,7 +637,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetBagPortraitTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.SetBagPortraitTexture(texture, bagIndex)
@@ -652,7 +652,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetBagSlotFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.SetBagSlotFlag(bagIndex, flag, isSet)
@@ -668,7 +668,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetBankAutosortDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SetBankAutosortDisabled(disable)
@@ -682,7 +682,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetInsertItemsLeftToRight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.SetInsertItemsLeftToRight(enable)
@@ -696,7 +696,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetItemSearch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.SetItemSearch(searchString)
@@ -710,7 +710,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SetSortBagsRightToLeft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SetSortBagsRightToLeft(enable)
@@ -724,7 +724,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.ShowContainerSellCursor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.ShowContainerSellCursor(containerIndex, slotIndex)
@@ -739,7 +739,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SocketContainerItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_Container.SocketContainerItem(containerIndex, slotIndex)
@@ -758,7 +758,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SortAccountBankBags
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SortAccountBankBags()
@@ -766,7 +766,7 @@ C_Container.SortAccountBankBags()
 
 ### C_Container.SortBags
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SortBags()
@@ -774,7 +774,7 @@ C_Container.SortBags()
 
 ### C_Container.SortBank
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SortBank(bankType)
@@ -788,7 +788,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.SortBankBags
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Container.SortBankBags()
@@ -796,7 +796,7 @@ C_Container.SortBankBags()
 
 ### C_Container.SplitContainerItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.SplitContainerItem(containerIndex, slotIndex, amount)
@@ -812,7 +812,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.UseContainerItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Container.UseContainerItem(containerIndex, slotIndex, unitToken?, bankType?, reagentBankOpen)
@@ -830,7 +830,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Container.UseHearthstone
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 used = C_Container.UseHearthstone()
@@ -842,29 +842,29 @@ used = C_Container.UseHearthstone()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BAG_CLOSED](#bag_closed) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_CONTAINER_UPDATE](#bag_container_update) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_NEW_ITEMS_UPDATED](#bag_new_items_updated) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_OPEN](#bag_open) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_OVERFLOW_WITH_FULL_INVENTORY](#bag_overflow_with_full_inventory) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_SLOT_FLAGS_UPDATED](#bag_slot_flags_updated) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_UPDATE](#bag_update) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_UPDATE_COOLDOWN](#bag_update_cooldown) | ✓ | ✓ | ✓ | ✓ |
-| [BAG_UPDATE_DELAYED](#bag_update_delayed) | ✓ | ✓ | ✓ | ✓ |
-| [EQUIP_BIND_REFUNDABLE_CONFIRM](#equip_bind_refundable_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [EQUIP_BIND_TRADEABLE_CONFIRM](#equip_bind_tradeable_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [EXPAND_BAG_BAR_CHANGED](#expand_bag_bar_changed) | ✓ | ✓ | ✓ | ✓ |
-| [INVENTORY_SEARCH_UPDATE](#inventory_search_update) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_LOCKED](#item_locked) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_LOCK_CHANGED](#item_lock_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_UNLOCKED](#item_unlocked) | ✓ | ✓ | ✓ | ✓ |
-| [USE_COMBINED_BAGS_CHANGED](#use_combined_bags_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BAG_CLOSED](#bag_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_CONTAINER_UPDATE](#bag_container_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_NEW_ITEMS_UPDATED](#bag_new_items_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_OPEN](#bag_open) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_OVERFLOW_WITH_FULL_INVENTORY](#bag_overflow_with_full_inventory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_SLOT_FLAGS_UPDATED](#bag_slot_flags_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_UPDATE](#bag_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_UPDATE_COOLDOWN](#bag_update_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BAG_UPDATE_DELAYED](#bag_update_delayed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EQUIP_BIND_REFUNDABLE_CONFIRM](#equip_bind_refundable_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EQUIP_BIND_TRADEABLE_CONFIRM](#equip_bind_tradeable_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EXPAND_BAG_BAR_CHANGED](#expand_bag_bar_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [INVENTORY_SEARCH_UPDATE](#inventory_search_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_LOCKED](#item_locked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_LOCK_CHANGED](#item_lock_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_UNLOCKED](#item_unlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [USE_COMBINED_BAGS_CHANGED](#use_combined_bags_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BAG_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -874,7 +874,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_CONTAINER_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -882,7 +882,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_NEW_ITEMS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -890,7 +890,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_OPEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -900,7 +900,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_OVERFLOW_WITH_FULL_INVENTORY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -908,7 +908,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_SLOT_FLAGS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -918,7 +918,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -928,7 +928,7 @@ Flags: `SynchronousEvent`
 
 ### BAG_UPDATE_COOLDOWN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -936,7 +936,7 @@ Flags: `UniqueEvent`
 
 ### BAG_UPDATE_DELAYED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -944,9 +944,9 @@ Flags: `UniqueEvent`
 
 ### EQUIP_BIND_REFUNDABLE_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -965,9 +965,9 @@ Flags: `SynchronousEvent`
 
 ### EQUIP_BIND_TRADEABLE_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -986,7 +986,7 @@ Flags: `SynchronousEvent`
 
 ### EXPAND_BAG_BAR_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -996,7 +996,7 @@ Flags: `SynchronousEvent`
 
 ### INVENTORY_SEARCH_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1004,7 +1004,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_LOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1015,7 +1015,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_LOCK_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1026,7 +1026,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_UNLOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1037,7 +1037,7 @@ Flags: `SynchronousEvent`
 
 ### USE_COMBINED_BAGS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1049,7 +1049,7 @@ Flags: `SynchronousEvent`
 
 ### ContainerItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1068,7 +1068,7 @@ Flags: `SynchronousEvent`
 
 ### ItemPurchaseCurrency
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1078,7 +1078,7 @@ Flags: `SynchronousEvent`
 
 ### ItemPurchaseInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1090,7 +1090,7 @@ Flags: `SynchronousEvent`
 
 ### ItemPurchaseItem
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1100,7 +1100,7 @@ Flags: `SynchronousEvent`
 
 ### ItemQuestInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

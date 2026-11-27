@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** FrameAPITabardModelBase
 - **Source file(s):** `FrameAPITabardModelBaseDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanSaveTabardNow](#objcansavetabardnow) | ✓ | ✓ | ✓ | ✓ |
-| [CycleVariation](#objcyclevariation) | ✓ | ✓ | ✓ | ✓ |
-| [GetLowerEmblemTexture](#objgetloweremblemtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetUpperEmblemTexture](#objgetupperemblemtexture) | ✓ | ✓ | ✓ | ✓ |
-| [InitializeTabardColors](#objinitializetabardcolors) | ✓ | ✓ | ✓ | ✓ |
-| [IsGuildTabard](#objisguildtabard) | ✓ | ✓ | ✓ | ✓ |
-| [Save](#objsave) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanSaveTabardNow](#objcansavetabardnow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CycleVariation](#objcyclevariation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLowerEmblemTexture](#objgetloweremblemtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUpperEmblemTexture](#objgetupperemblemtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InitializeTabardColors](#objinitializetabardcolors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGuildTabard](#objisguildtabard) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Save](#objsave) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanSaveTabardNow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canSave = obj:CanSaveTabardNow()
@@ -33,7 +33,7 @@ canSave = obj:CanSaveTabardNow()
 
 ### CycleVariation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:CycleVariation(variationIndex, delta)
@@ -48,7 +48,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetLowerEmblemTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:GetLowerEmblemTexture(texture)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetUpperEmblemTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:GetUpperEmblemTexture(texture)
@@ -76,7 +76,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### InitializeTabardColors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:InitializeTabardColors()
@@ -84,7 +84,7 @@ obj:InitializeTabardColors()
 
 ### IsGuildTabard
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isGuildTabard = obj:IsGuildTabard()
@@ -96,7 +96,7 @@ isGuildTabard = obj:IsGuildTabard()
 
 ### Save
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Save()

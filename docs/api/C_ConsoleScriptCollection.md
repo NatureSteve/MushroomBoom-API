@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** ConsoleScriptCollection
 - **Source file(s):** `ConsoleScriptCollectionDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCollectionDataByID](#c_consolescriptcollectiongetcollectiondatabyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCollectionDataByTag](#c_consolescriptcollectiongetcollectiondatabytag) | ✓ | ✓ | ✓ | ✓ |
-| [GetElements](#c_consolescriptcollectiongetelements) | ✓ | ✓ | ✓ | ✓ |
-| [GetScriptData](#c_consolescriptcollectiongetscriptdata) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCollectionDataByID](#c_consolescriptcollectiongetcollectiondatabyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCollectionDataByTag](#c_consolescriptcollectiongetcollectiondatabytag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetElements](#c_consolescriptcollectiongetelements) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScriptData](#c_consolescriptcollectiongetscriptdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ConsoleScriptCollection.GetCollectionDataByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 data = C_ConsoleScriptCollection.GetCollectionDataByID(collectionID)
@@ -36,7 +36,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ConsoleScriptCollection.GetCollectionDataByTag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 data = C_ConsoleScriptCollection.GetCollectionDataByTag(collectionTag)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ConsoleScriptCollection.GetElements
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 elementIDs = C_ConsoleScriptCollection.GetElements(collectionID)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ConsoleScriptCollection.GetScriptData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 data = C_ConsoleScriptCollection.GetScriptData(consoleScriptID)
@@ -92,7 +92,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleScriptCollectionData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -101,7 +101,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleScriptCollectionElementData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -110,7 +110,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleScriptData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -123,7 +123,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleScriptParameter
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** SeasonsScripts
 - **Source file(s):** `SeasonsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveSeason](#c_seasonsgetactiveseason) | · | ✓ | ✓ | ✓ |
-| [HasActiveSeason](#c_seasonshasactiveseason) | · | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveSeason](#c_seasonsgetactiveseason) | · | · | ✓ | ✓ | ✓ |
+| [HasActiveSeason](#c_seasonshasactiveseason) | · | · | ✓ | ✓ | ✓ |
 
 ### C_Seasons.GetActiveSeason
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 seasonID = C_Seasons.GetActiveSeason()
@@ -28,7 +28,7 @@ seasonID = C_Seasons.GetActiveSeason()
 
 ### C_Seasons.HasActiveSeason
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 value = C_Seasons.HasActiveSeason()

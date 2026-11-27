@@ -5,38 +5,38 @@
 - **Blizzard system name(s):** EncounterJournal
 - **Source file(s):** `EncounterJournalDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetBaseDifficultyID](#c_encounterjournalgetbasedifficultyid) | ✓ | · | · | · |
-| [GetDungeonEntrancesForMap](#c_encounterjournalgetdungeonentrancesformap) | ✓ | ✓ | ✓ | ✓ |
-| [GetEncounterJournalLink](#c_encounterjournalgetencounterjournallink) | ✓ | ✓ | ✓ | ✓ |
-| [GetEncountersOnMap](#c_encounterjournalgetencountersonmap) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceForGameMap](#c_encounterjournalgetinstanceforgamemap) | ✓ | ✓ | ✓ | ✓ |
-| [GetLootInfo](#c_encounterjournalgetlootinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetLootInfoByIndex](#c_encounterjournalgetlootinfobyindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetSectionIconFlags](#c_encounterjournalgetsectioniconflags) | ✓ | ✓ | ✓ | ✓ |
-| [GetSectionInfo](#c_encounterjournalgetsectioninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSlotFilter](#c_encounterjournalgetslotfilter) | ✓ | ✓ | ✓ | ✓ |
-| [InitalizeSelectedTier](#c_encounterjournalinitalizeselectedtier) | ✓ | · | · | · |
-| [InstanceHasDifficultyID](#c_encounterjournalinstancehasdifficultyid) | ✓ | · | · | · |
-| [InstanceHasLoot](#c_encounterjournalinstancehasloot) | ✓ | ✓ | ✓ | ✓ |
-| [IsEncounterComplete](#c_encounterjournalisencountercomplete) | ✓ | ✓ | ✓ | ✓ |
-| [OnClose](#c_encounterjournalonclose) | ✓ | · | · | · |
-| [OnOpen](#c_encounterjournalonopen) | ✓ | · | · | · |
-| [ResetSlotFilter](#c_encounterjournalresetslotfilter) | ✓ | ✓ | ✓ | ✓ |
-| [SetPreviewMythicPlusLevel](#c_encounterjournalsetpreviewmythicpluslevel) | ✓ | · | · | · |
-| [SetPreviewPvpTier](#c_encounterjournalsetpreviewpvptier) | ✓ | · | · | · |
-| [SetSlotFilter](#c_encounterjournalsetslotfilter) | ✓ | ✓ | ✓ | ✓ |
-| [SetTab](#c_encounterjournalsettab) | ✓ | ✓ | ✓ | ✓ |
-| [StartArathiRPE](#c_encounterjournalstartarathirpe) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetBaseDifficultyID](#c_encounterjournalgetbasedifficultyid) | ✓ | ✓ | · | · | · |
+| [GetDungeonEntrancesForMap](#c_encounterjournalgetdungeonentrancesformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEncounterJournalLink](#c_encounterjournalgetencounterjournallink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEncountersOnMap](#c_encounterjournalgetencountersonmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceForGameMap](#c_encounterjournalgetinstanceforgamemap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLootInfo](#c_encounterjournalgetlootinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLootInfoByIndex](#c_encounterjournalgetlootinfobyindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSectionIconFlags](#c_encounterjournalgetsectioniconflags) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSectionInfo](#c_encounterjournalgetsectioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSlotFilter](#c_encounterjournalgetslotfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InitalizeSelectedTier](#c_encounterjournalinitalizeselectedtier) | ✓ | ✓ | · | · | · |
+| [InstanceHasDifficultyID](#c_encounterjournalinstancehasdifficultyid) | ✓ | ✓ | · | · | · |
+| [InstanceHasLoot](#c_encounterjournalinstancehasloot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEncounterComplete](#c_encounterjournalisencountercomplete) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnClose](#c_encounterjournalonclose) | ✓ | ✓ | · | · | · |
+| [OnOpen](#c_encounterjournalonopen) | ✓ | ✓ | · | · | · |
+| [ResetSlotFilter](#c_encounterjournalresetslotfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPreviewMythicPlusLevel](#c_encounterjournalsetpreviewmythicpluslevel) | ✓ | ✓ | · | · | · |
+| [SetPreviewPvpTier](#c_encounterjournalsetpreviewpvptier) | ✓ | ✓ | · | · | · |
+| [SetSlotFilter](#c_encounterjournalsetslotfilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTab](#c_encounterjournalsettab) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartArathiRPE](#c_encounterjournalstartarathirpe) | ✓ | ✓ | · | · | · |
 
 ### C_EncounterJournal.GetBaseDifficultyID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 baseDifficultyID = C_EncounterJournal.GetBaseDifficultyID(difficultyID)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetDungeonEntrancesForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dungeonEntrances = C_EncounterJournal.GetDungeonEntrancesForMap(uiMapID)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetEncounterJournalLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 link = C_EncounterJournal.GetEncounterJournalLink(linkType, ID, displayText, difficultyID)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetEncountersOnMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 encounters = C_EncounterJournal.GetEncountersOnMap(uiMapID)
@@ -111,7 +111,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetInstanceForGameMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 journalInstanceID = C_EncounterJournal.GetInstanceForGameMap(mapID)
@@ -131,7 +131,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetLootInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemInfo = C_EncounterJournal.GetLootInfo(id)
@@ -149,7 +149,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetLootInfoByIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemInfo = C_EncounterJournal.GetLootInfoByIndex(index, encounterIndex?)
@@ -168,7 +168,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetSectionIconFlags
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 iconFlags = C_EncounterJournal.GetSectionIconFlags(sectionID)
@@ -188,7 +188,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetSectionInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_EncounterJournal.GetSectionInfo(sectionID)
@@ -206,7 +206,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.GetSlotFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 filter = C_EncounterJournal.GetSlotFilter()
@@ -218,7 +218,7 @@ filter = C_EncounterJournal.GetSlotFilter()
 
 ### C_EncounterJournal.InitalizeSelectedTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EncounterJournal.InitalizeSelectedTier()
@@ -226,7 +226,7 @@ C_EncounterJournal.InitalizeSelectedTier()
 
 ### C_EncounterJournal.InstanceHasDifficultyID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasDifficultyID = C_EncounterJournal.InstanceHasDifficultyID(difficultyID)
@@ -244,7 +244,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.InstanceHasLoot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasLoot = C_EncounterJournal.InstanceHasLoot(instanceID?)
@@ -262,7 +262,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.IsEncounterComplete
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEncounterComplete = C_EncounterJournal.IsEncounterComplete(journalEncounterID)
@@ -280,7 +280,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.OnClose
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EncounterJournal.OnClose()
@@ -290,7 +290,7 @@ Flags: `HasRestrictions`
 
 ### C_EncounterJournal.OnOpen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EncounterJournal.OnOpen()
@@ -300,7 +300,7 @@ Flags: `HasRestrictions`
 
 ### C_EncounterJournal.ResetSlotFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterJournal.ResetSlotFilter()
@@ -308,7 +308,7 @@ C_EncounterJournal.ResetSlotFilter()
 
 ### C_EncounterJournal.SetPreviewMythicPlusLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EncounterJournal.SetPreviewMythicPlusLevel(level)
@@ -322,7 +322,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.SetPreviewPvpTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EncounterJournal.SetPreviewPvpTier(tier)
@@ -336,7 +336,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.SetSlotFilter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterJournal.SetSlotFilter(filterSlot)
@@ -350,7 +350,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.SetTab
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterJournal.SetTab(tabIdx)
@@ -364,7 +364,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterJournal.StartArathiRPE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_EncounterJournal.StartArathiRPE()
@@ -372,15 +372,15 @@ C_EncounterJournal.StartArathiRPE()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EJ_DIFFICULTY_UPDATE](#ej_difficulty_update) | ✓ | ✓ | ✓ | ✓ |
-| [EJ_LOOT_DATA_RECIEVED](#ej_loot_data_recieved) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_JOURNEYS_UI](#show_journeys_ui) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EJ_DIFFICULTY_UPDATE](#ej_difficulty_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EJ_LOOT_DATA_RECIEVED](#ej_loot_data_recieved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_JOURNEYS_UI](#show_journeys_ui) | ✓ | ✓ | · | · | · |
 
 ### EJ_DIFFICULTY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -390,7 +390,7 @@ Flags: `SynchronousEvent`
 
 ### EJ_LOOT_DATA_RECIEVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -400,7 +400,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### SHOW_JOURNEYS_UI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -413,7 +413,7 @@ Flags: `SynchronousEvent`
 
 ### DungeonEntranceMapInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -426,7 +426,7 @@ Flags: `SynchronousEvent`
 
 ### EncounterJournalItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -448,7 +448,7 @@ Flags: `SynchronousEvent`
 
 ### EncounterJournalMapEncounterInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -458,7 +458,7 @@ Flags: `SynchronousEvent`
 
 ### EncounterJournalSectionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -479,7 +479,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ItemSlotFilterType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

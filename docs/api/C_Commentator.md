@@ -5,160 +5,160 @@
 - **Blizzard system name(s):** CommentatorFrame
 - **Source file(s):** `CommentatorFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddPlayerOverrideName](#c_commentatoraddplayeroverridename) | ✓ | ✓ | ✓ | ✓ |
-| [AddTrackedDefensiveAuras](#c_commentatoraddtrackeddefensiveauras) | ✓ | ✓ | ✓ | ✓ |
-| [AddTrackedOffensiveAuras](#c_commentatoraddtrackedoffensiveauras) | ✓ | ✓ | ✓ | ✓ |
-| [AreTeamsSwapped](#c_commentatorareteamsswapped) | ✓ | ✓ | ✓ | ✓ |
-| [AssignPlayerToTeam](#c_commentatorassignplayertoteam) | ✓ | ✓ | ✓ | ✓ |
-| [AssignPlayersToTeam](#c_commentatorassignplayerstoteam) | ✓ | ✓ | ✓ | ✓ |
-| [AssignPlayersToTeamInCurrentInstance](#c_commentatorassignplayerstoteamincurrentinstance) | ✓ | ✓ | ✓ | ✓ |
-| [CanUseCommentatorCheats](#c_commentatorcanusecommentatorcheats) | ✓ | ✓ | ✓ | ✓ |
-| [ClearCameraTarget](#c_commentatorclearcameratarget) | ✓ | ✓ | ✓ | ✓ |
-| [ClearFollowTarget](#c_commentatorclearfollowtarget) | ✓ | ✓ | ✓ | ✓ |
-| [ClearLookAtTarget](#c_commentatorclearlookattarget) | ✓ | ✓ | ✓ | ✓ |
-| [EnterInstance](#c_commentatorenterinstance) | ✓ | ✓ | ✓ | ✓ |
-| [ExitInstance](#c_commentatorexitinstance) | ✓ | ✓ | ✓ | ✓ |
-| [FindSpectatedUnit](#c_commentatorfindspectatedunit) | ✓ | ✓ | ✓ | ✓ |
-| [FindTeamNameInCurrentInstance](#c_commentatorfindteamnameincurrentinstance) | ✓ | ✓ | ✓ | ✓ |
-| [FindTeamNameInDirectory](#c_commentatorfindteamnameindirectory) | ✓ | ✓ | ✓ | ✓ |
-| [FlushCommentatorHistory](#c_commentatorflushcommentatorhistory) | ✓ | ✓ | ✓ | ✓ |
-| [FollowPlayer](#c_commentatorfollowplayer) | ✓ | ✓ | ✓ | ✓ |
-| [FollowUnit](#c_commentatorfollowunit) | ✓ | ✓ | ✓ | ✓ |
-| [ForceFollowTransition](#c_commentatorforcefollowtransition) | ✓ | ✓ | ✓ | ✓ |
-| [GetAdditionalCameraWeight](#c_commentatorgetadditionalcameraweight) | ✓ | ✓ | ✓ | ✓ |
-| [GetAdditionalCameraWeightByToken](#c_commentatorgetadditionalcameraweightbytoken) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllPlayerOverrideNames](#c_commentatorgetallplayeroverridenames) | ✓ | ✓ | ✓ | ✓ |
-| [GetCamera](#c_commentatorgetcamera) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraCollision](#c_commentatorgetcameracollision) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraPosition](#c_commentatorgetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetCombatEventInfo](#c_commentatorgetcombateventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCommentatorHistory](#c_commentatorgetcommentatorhistory) | ✓ | ✓ | ✓ | ✓ |
-| [GetCommentatorMatchDataState](#c_commentatorgetcommentatormatchdatastate) | ✓ | · | · | · |
-| [GetCurrentMapID](#c_commentatorgetcurrentmapid) | ✓ | ✓ | ✓ | ✓ |
-| [GetDampeningPercent](#c_commentatorgetdampeningpercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetDistanceBeforeForcedHorizontalConvergence](#c_commentatorgetdistancebeforeforcedhorizontalconvergence) | ✓ | ✓ | ✓ | ✓ |
-| [GetDurationToForceHorizontalConvergence](#c_commentatorgetdurationtoforcehorizontalconvergence) | ✓ | ✓ | ✓ | ✓ |
-| [GetExcludeDistance](#c_commentatorgetexcludedistance) | ✓ | ✓ | ✓ | ✓ |
-| [GetHardlockWeight](#c_commentatorgethardlockweight) | ✓ | ✓ | ✓ | ✓ |
-| [GetHorizontalAngleThresholdToSmooth](#c_commentatorgethorizontalanglethresholdtosmooth) | ✓ | ✓ | ✓ | ✓ |
-| [GetIndirectSpellID](#c_commentatorgetindirectspellid) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceInfo](#c_commentatorgetinstanceinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetLookAtLerpAmount](#c_commentatorgetlookatlerpamount) | ✓ | ✓ | ✓ | ✓ |
-| [GetMapInfo](#c_commentatorgetmapinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMatchDuration](#c_commentatorgetmatchduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxNumPlayersPerTeam](#c_commentatorgetmaxnumplayersperteam) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxNumTeams](#c_commentatorgetmaxnumteams) | ✓ | ✓ | ✓ | ✓ |
-| [GetMode](#c_commentatorgetmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetMsToHoldForHorizontalMovement](#c_commentatorgetmstoholdforhorizontalmovement) | ✓ | ✓ | ✓ | ✓ |
-| [GetMsToHoldForVerticalMovement](#c_commentatorgetmstoholdforverticalmovement) | ✓ | ✓ | ✓ | ✓ |
-| [GetMsToSmoothHorizontalChange](#c_commentatorgetmstosmoothhorizontalchange) | ✓ | ✓ | ✓ | ✓ |
-| [GetMsToSmoothVerticalChange](#c_commentatorgetmstosmoothverticalchange) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumMaps](#c_commentatorgetnummaps) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumPlayers](#c_commentatorgetnumplayers) | ✓ | ✓ | ✓ | ✓ |
-| [GetOrCreateSeries](#c_commentatorgetorcreateseries) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerAuraInfo](#c_commentatorgetplayeraurainfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerAuraInfoByUnit](#c_commentatorgetplayeraurainfobyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerCooldownInfo](#c_commentatorgetplayercooldowninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerCooldownInfoByUnit](#c_commentatorgetplayercooldowninfobyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerCrowdControlInfo](#c_commentatorgetplayercrowdcontrolinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerCrowdControlInfoByUnit](#c_commentatorgetplayercrowdcontrolinfobyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerData](#c_commentatorgetplayerdata) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerFlagInfo](#c_commentatorgetplayerflaginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerFlagInfoByUnit](#c_commentatorgetplayerflaginfobyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerItemCooldownInfo](#c_commentatorgetplayeritemcooldowninfo) | ✓ | · | · | · |
-| [GetPlayerItemCooldownInfoByUnit](#c_commentatorgetplayeritemcooldowninfobyunit) | ✓ | · | · | · |
-| [GetPlayerOverrideName](#c_commentatorgetplayeroverridename) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerSpellCharges](#c_commentatorgetplayerspellcharges) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerSpellChargesByUnit](#c_commentatorgetplayerspellchargesbyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetPositionLerpAmount](#c_commentatorgetpositionlerpamount) | ✓ | ✓ | ✓ | ✓ |
-| [GetSmoothFollowTransitioning](#c_commentatorgetsmoothfollowtransitioning) | ✓ | ✓ | ✓ | ✓ |
-| [GetSoftlockWeight](#c_commentatorgetsoftlockweight) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpeedFactor](#c_commentatorgetspeedfactor) | ✓ | ✓ | ✓ | ✓ |
-| [GetStartLocation](#c_commentatorgetstartlocation) | ✓ | ✓ | ✓ | ✓ |
-| [GetTeamColor](#c_commentatorgetteamcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetTeamColorByUnit](#c_commentatorgetteamcolorbyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetTimeLeftInMatch](#c_commentatorgettimeleftinmatch) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackedSpellID](#c_commentatorgettrackedspellid) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackedSpells](#c_commentatorgettrackedspells) | ✓ | ✓ | ✓ | ✓ |
-| [GetTrackedSpellsByUnit](#c_commentatorgettrackedspellsbyunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetUnitData](#c_commentatorgetunitdata) | ✓ | ✓ | ✓ | ✓ |
-| [GetWargameInfo](#c_commentatorgetwargameinfo) | ✓ | ✓ | ✓ | ✓ |
-| [HasTrackedAuras](#c_commentatorhastrackedauras) | ✓ | ✓ | ✓ | ✓ |
-| [IsSmartCameraLocked](#c_commentatorissmartcameralocked) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpectating](#c_commentatorisspectating) | ✓ | ✓ | ✓ | ✓ |
-| [IsTrackedDefensiveAura](#c_commentatoristrackeddefensiveaura) | ✓ | ✓ | ✓ | ✓ |
-| [IsTrackedOffensiveAura](#c_commentatoristrackedoffensiveaura) | ✓ | ✓ | ✓ | ✓ |
-| [IsTrackedSpell](#c_commentatoristrackedspell) | ✓ | ✓ | ✓ | ✓ |
-| [IsTrackedSpellByUnit](#c_commentatoristrackedspellbyunit) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingSmartCamera](#c_commentatorisusingsmartcamera) | ✓ | ✓ | ✓ | ✓ |
-| [LookAtPlayer](#c_commentatorlookatplayer) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveAllOverrideNames](#c_commentatorremovealloverridenames) | ✓ | ✓ | ✓ | ✓ |
-| [RemovePlayerOverrideName](#c_commentatorremoveplayeroverridename) | ✓ | ✓ | ✓ | ✓ |
-| [RequestPlayerCooldownInfo](#c_commentatorrequestplayercooldowninfo) | ✓ | ✓ | ✓ | ✓ |
-| [ResetFoVTarget](#c_commentatorresetfovtarget) | ✓ | ✓ | ✓ | ✓ |
-| [ResetSeriesScores](#c_commentatorresetseriesscores) | ✓ | ✓ | ✓ | ✓ |
-| [ResetSettings](#c_commentatorresetsettings) | ✓ | ✓ | ✓ | ✓ |
-| [ResetTrackedAuras](#c_commentatorresettrackedauras) | ✓ | ✓ | ✓ | ✓ |
-| [SendAddonMessage](#c_commentatorsendaddonmessage) | ✓ | · | · | · |
-| [SendAddonMessageLogged](#c_commentatorsendaddonmessagelogged) | ✓ | · | · | · |
-| [SetAdditionalCameraWeight](#c_commentatorsetadditionalcameraweight) | ✓ | ✓ | ✓ | ✓ |
-| [SetAdditionalCameraWeightByToken](#c_commentatorsetadditionalcameraweightbytoken) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlocklistedAuras](#c_commentatorsetblocklistedauras) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlocklistedCooldowns](#c_commentatorsetblocklistedcooldowns) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlocklistedItemCooldowns](#c_commentatorsetblocklisteditemcooldowns) | ✓ | · | · | · |
-| [SetCamera](#c_commentatorsetcamera) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraCollision](#c_commentatorsetcameracollision) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraPosition](#c_commentatorsetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetCheatsEnabled](#c_commentatorsetcheatsenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetCommentatorHistory](#c_commentatorsetcommentatorhistory) | ✓ | ✓ | ✓ | ✓ |
-| [SetDistanceBeforeForcedHorizontalConvergence](#c_commentatorsetdistancebeforeforcedhorizontalconvergence) | ✓ | ✓ | ✓ | ✓ |
-| [SetDurationToForceHorizontalConvergence](#c_commentatorsetdurationtoforcehorizontalconvergence) | ✓ | ✓ | ✓ | ✓ |
-| [SetExcludeDistance](#c_commentatorsetexcludedistance) | ✓ | ✓ | ✓ | ✓ |
-| [SetFollowCameraSpeeds](#c_commentatorsetfollowcameraspeeds) | ✓ | ✓ | ✓ | ✓ |
-| [SetHardlockWeight](#c_commentatorsethardlockweight) | ✓ | ✓ | ✓ | ✓ |
-| [SetHorizontalAngleThresholdToSmooth](#c_commentatorsethorizontalanglethresholdtosmooth) | ✓ | ✓ | ✓ | ✓ |
-| [SetLookAtLerpAmount](#c_commentatorsetlookatlerpamount) | ✓ | ✓ | ✓ | ✓ |
-| [SetMapAndInstanceIndex](#c_commentatorsetmapandinstanceindex) | ✓ | ✓ | ✓ | ✓ |
-| [SetMouseDisabled](#c_commentatorsetmousedisabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetMoveSpeed](#c_commentatorsetmovespeed) | ✓ | ✓ | ✓ | ✓ |
-| [SetMsToHoldForHorizontalMovement](#c_commentatorsetmstoholdforhorizontalmovement) | ✓ | ✓ | ✓ | ✓ |
-| [SetMsToHoldForVerticalMovement](#c_commentatorsetmstoholdforverticalmovement) | ✓ | ✓ | ✓ | ✓ |
-| [SetMsToSmoothHorizontalChange](#c_commentatorsetmstosmoothhorizontalchange) | ✓ | ✓ | ✓ | ✓ |
-| [SetMsToSmoothVerticalChange](#c_commentatorsetmstosmoothverticalchange) | ✓ | ✓ | ✓ | ✓ |
-| [SetPositionLerpAmount](#c_commentatorsetpositionlerpamount) | ✓ | ✓ | ✓ | ✓ |
-| [SetRequestedDebuffCooldowns](#c_commentatorsetrequesteddebuffcooldowns) | ✓ | ✓ | ✓ | ✓ |
-| [SetRequestedDefensiveCooldowns](#c_commentatorsetrequesteddefensivecooldowns) | ✓ | ✓ | ✓ | ✓ |
-| [SetRequestedItemCooldowns](#c_commentatorsetrequesteditemcooldowns) | ✓ | · | · | · |
-| [SetRequestedOffensiveCooldowns](#c_commentatorsetrequestedoffensivecooldowns) | ✓ | ✓ | ✓ | ✓ |
-| [SetSeriesScore](#c_commentatorsetseriesscore) | ✓ | ✓ | ✓ | ✓ |
-| [SetSeriesScores](#c_commentatorsetseriesscores) | ✓ | ✓ | ✓ | ✓ |
-| [SetSmartCameraLocked](#c_commentatorsetsmartcameralocked) | ✓ | ✓ | ✓ | ✓ |
-| [SetSmoothFollowTransitioning](#c_commentatorsetsmoothfollowtransitioning) | ✓ | ✓ | ✓ | ✓ |
-| [SetSoftlockWeight](#c_commentatorsetsoftlockweight) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpeedFactor](#c_commentatorsetspeedfactor) | ✓ | ✓ | ✓ | ✓ |
-| [SetTargetHeightOffset](#c_commentatorsettargetheightoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseSmartCamera](#c_commentatorsetusesmartcamera) | ✓ | ✓ | ✓ | ✓ |
-| [SnapCameraLookAtPoint](#c_commentatorsnapcameralookatpoint) | ✓ | ✓ | ✓ | ✓ |
-| [SpellUsesItemCharges](#c_commentatorspellusesitemcharges) | ✓ | · | · | · |
-| [StartWargame](#c_commentatorstartwargame) | ✓ | ✓ | ✓ | ✓ |
-| [SwapTeamSides](#c_commentatorswapteamsides) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleCheats](#c_commentatortogglecheats) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateMapInfo](#c_commentatorupdatemapinfo) | ✓ | ✓ | ✓ | ✓ |
-| [UpdatePlayerInfo](#c_commentatorupdateplayerinfo) | ✓ | ✓ | ✓ | ✓ |
-| [ZoomIn](#c_commentatorzoomin) | ✓ | ✓ | ✓ | ✓ |
-| [ZoomIn_Position](#c_commentatorzoomin_position) | ✓ | · | · | · |
-| [ZoomOut](#c_commentatorzoomout) | ✓ | ✓ | ✓ | ✓ |
-| [ZoomOut_Position](#c_commentatorzoomout_position) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddPlayerOverrideName](#c_commentatoraddplayeroverridename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddTrackedDefensiveAuras](#c_commentatoraddtrackeddefensiveauras) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddTrackedOffensiveAuras](#c_commentatoraddtrackedoffensiveauras) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AreTeamsSwapped](#c_commentatorareteamsswapped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AssignPlayerToTeam](#c_commentatorassignplayertoteam) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AssignPlayersToTeam](#c_commentatorassignplayerstoteam) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AssignPlayersToTeamInCurrentInstance](#c_commentatorassignplayerstoteamincurrentinstance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanUseCommentatorCheats](#c_commentatorcanusecommentatorcheats) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearCameraTarget](#c_commentatorclearcameratarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearFollowTarget](#c_commentatorclearfollowtarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearLookAtTarget](#c_commentatorclearlookattarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnterInstance](#c_commentatorenterinstance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ExitInstance](#c_commentatorexitinstance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindSpectatedUnit](#c_commentatorfindspectatedunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindTeamNameInCurrentInstance](#c_commentatorfindteamnameincurrentinstance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindTeamNameInDirectory](#c_commentatorfindteamnameindirectory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FlushCommentatorHistory](#c_commentatorflushcommentatorhistory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FollowPlayer](#c_commentatorfollowplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FollowUnit](#c_commentatorfollowunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ForceFollowTransition](#c_commentatorforcefollowtransition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAdditionalCameraWeight](#c_commentatorgetadditionalcameraweight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAdditionalCameraWeightByToken](#c_commentatorgetadditionalcameraweightbytoken) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllPlayerOverrideNames](#c_commentatorgetallplayeroverridenames) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCamera](#c_commentatorgetcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraCollision](#c_commentatorgetcameracollision) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraPosition](#c_commentatorgetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCombatEventInfo](#c_commentatorgetcombateventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCommentatorHistory](#c_commentatorgetcommentatorhistory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCommentatorMatchDataState](#c_commentatorgetcommentatormatchdatastate) | ✓ | ✓ | · | · | · |
+| [GetCurrentMapID](#c_commentatorgetcurrentmapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDampeningPercent](#c_commentatorgetdampeningpercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDistanceBeforeForcedHorizontalConvergence](#c_commentatorgetdistancebeforeforcedhorizontalconvergence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDurationToForceHorizontalConvergence](#c_commentatorgetdurationtoforcehorizontalconvergence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExcludeDistance](#c_commentatorgetexcludedistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHardlockWeight](#c_commentatorgethardlockweight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHorizontalAngleThresholdToSmooth](#c_commentatorgethorizontalanglethresholdtosmooth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIndirectSpellID](#c_commentatorgetindirectspellid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceInfo](#c_commentatorgetinstanceinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLookAtLerpAmount](#c_commentatorgetlookatlerpamount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMapInfo](#c_commentatorgetmapinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMatchDuration](#c_commentatorgetmatchduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxNumPlayersPerTeam](#c_commentatorgetmaxnumplayersperteam) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxNumTeams](#c_commentatorgetmaxnumteams) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMode](#c_commentatorgetmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMsToHoldForHorizontalMovement](#c_commentatorgetmstoholdforhorizontalmovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMsToHoldForVerticalMovement](#c_commentatorgetmstoholdforverticalmovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMsToSmoothHorizontalChange](#c_commentatorgetmstosmoothhorizontalchange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMsToSmoothVerticalChange](#c_commentatorgetmstosmoothverticalchange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumMaps](#c_commentatorgetnummaps) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumPlayers](#c_commentatorgetnumplayers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOrCreateSeries](#c_commentatorgetorcreateseries) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerAuraInfo](#c_commentatorgetplayeraurainfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerAuraInfoByUnit](#c_commentatorgetplayeraurainfobyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerCooldownInfo](#c_commentatorgetplayercooldowninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerCooldownInfoByUnit](#c_commentatorgetplayercooldowninfobyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerCrowdControlInfo](#c_commentatorgetplayercrowdcontrolinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerCrowdControlInfoByUnit](#c_commentatorgetplayercrowdcontrolinfobyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerData](#c_commentatorgetplayerdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerFlagInfo](#c_commentatorgetplayerflaginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerFlagInfoByUnit](#c_commentatorgetplayerflaginfobyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerItemCooldownInfo](#c_commentatorgetplayeritemcooldowninfo) | ✓ | ✓ | · | · | · |
+| [GetPlayerItemCooldownInfoByUnit](#c_commentatorgetplayeritemcooldowninfobyunit) | ✓ | ✓ | · | · | · |
+| [GetPlayerOverrideName](#c_commentatorgetplayeroverridename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerSpellCharges](#c_commentatorgetplayerspellcharges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerSpellChargesByUnit](#c_commentatorgetplayerspellchargesbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPositionLerpAmount](#c_commentatorgetpositionlerpamount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSmoothFollowTransitioning](#c_commentatorgetsmoothfollowtransitioning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSoftlockWeight](#c_commentatorgetsoftlockweight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpeedFactor](#c_commentatorgetspeedfactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStartLocation](#c_commentatorgetstartlocation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTeamColor](#c_commentatorgetteamcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTeamColorByUnit](#c_commentatorgetteamcolorbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTimeLeftInMatch](#c_commentatorgettimeleftinmatch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackedSpellID](#c_commentatorgettrackedspellid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackedSpells](#c_commentatorgettrackedspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTrackedSpellsByUnit](#c_commentatorgettrackedspellsbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUnitData](#c_commentatorgetunitdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWargameInfo](#c_commentatorgetwargameinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasTrackedAuras](#c_commentatorhastrackedauras) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSmartCameraLocked](#c_commentatorissmartcameralocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpectating](#c_commentatorisspectating) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTrackedDefensiveAura](#c_commentatoristrackeddefensiveaura) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTrackedOffensiveAura](#c_commentatoristrackedoffensiveaura) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTrackedSpell](#c_commentatoristrackedspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTrackedSpellByUnit](#c_commentatoristrackedspellbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingSmartCamera](#c_commentatorisusingsmartcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LookAtPlayer](#c_commentatorlookatplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveAllOverrideNames](#c_commentatorremovealloverridenames) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemovePlayerOverrideName](#c_commentatorremoveplayeroverridename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestPlayerCooldownInfo](#c_commentatorrequestplayercooldowninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetFoVTarget](#c_commentatorresetfovtarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetSeriesScores](#c_commentatorresetseriesscores) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetSettings](#c_commentatorresetsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetTrackedAuras](#c_commentatorresettrackedauras) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendAddonMessage](#c_commentatorsendaddonmessage) | ✓ | ✓ | · | · | · |
+| [SendAddonMessageLogged](#c_commentatorsendaddonmessagelogged) | ✓ | ✓ | · | · | · |
+| [SetAdditionalCameraWeight](#c_commentatorsetadditionalcameraweight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAdditionalCameraWeightByToken](#c_commentatorsetadditionalcameraweightbytoken) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlocklistedAuras](#c_commentatorsetblocklistedauras) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlocklistedCooldowns](#c_commentatorsetblocklistedcooldowns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlocklistedItemCooldowns](#c_commentatorsetblocklisteditemcooldowns) | ✓ | ✓ | · | · | · |
+| [SetCamera](#c_commentatorsetcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraCollision](#c_commentatorsetcameracollision) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraPosition](#c_commentatorsetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCheatsEnabled](#c_commentatorsetcheatsenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCommentatorHistory](#c_commentatorsetcommentatorhistory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDistanceBeforeForcedHorizontalConvergence](#c_commentatorsetdistancebeforeforcedhorizontalconvergence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDurationToForceHorizontalConvergence](#c_commentatorsetdurationtoforcehorizontalconvergence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetExcludeDistance](#c_commentatorsetexcludedistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFollowCameraSpeeds](#c_commentatorsetfollowcameraspeeds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHardlockWeight](#c_commentatorsethardlockweight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHorizontalAngleThresholdToSmooth](#c_commentatorsethorizontalanglethresholdtosmooth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLookAtLerpAmount](#c_commentatorsetlookatlerpamount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMapAndInstanceIndex](#c_commentatorsetmapandinstanceindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMouseDisabled](#c_commentatorsetmousedisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMoveSpeed](#c_commentatorsetmovespeed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMsToHoldForHorizontalMovement](#c_commentatorsetmstoholdforhorizontalmovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMsToHoldForVerticalMovement](#c_commentatorsetmstoholdforverticalmovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMsToSmoothHorizontalChange](#c_commentatorsetmstosmoothhorizontalchange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMsToSmoothVerticalChange](#c_commentatorsetmstosmoothverticalchange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPositionLerpAmount](#c_commentatorsetpositionlerpamount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRequestedDebuffCooldowns](#c_commentatorsetrequesteddebuffcooldowns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRequestedDefensiveCooldowns](#c_commentatorsetrequesteddefensivecooldowns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRequestedItemCooldowns](#c_commentatorsetrequesteditemcooldowns) | ✓ | ✓ | · | · | · |
+| [SetRequestedOffensiveCooldowns](#c_commentatorsetrequestedoffensivecooldowns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSeriesScore](#c_commentatorsetseriesscore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSeriesScores](#c_commentatorsetseriesscores) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSmartCameraLocked](#c_commentatorsetsmartcameralocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSmoothFollowTransitioning](#c_commentatorsetsmoothfollowtransitioning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSoftlockWeight](#c_commentatorsetsoftlockweight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpeedFactor](#c_commentatorsetspeedfactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTargetHeightOffset](#c_commentatorsettargetheightoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseSmartCamera](#c_commentatorsetusesmartcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SnapCameraLookAtPoint](#c_commentatorsnapcameralookatpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SpellUsesItemCharges](#c_commentatorspellusesitemcharges) | ✓ | ✓ | · | · | · |
+| [StartWargame](#c_commentatorstartwargame) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SwapTeamSides](#c_commentatorswapteamsides) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleCheats](#c_commentatortogglecheats) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateMapInfo](#c_commentatorupdatemapinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdatePlayerInfo](#c_commentatorupdateplayerinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZoomIn](#c_commentatorzoomin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZoomIn_Position](#c_commentatorzoomin_position) | ✓ | ✓ | · | · | · |
+| [ZoomOut](#c_commentatorzoomout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ZoomOut_Position](#c_commentatorzoomout_position) | ✓ | ✓ | · | · | · |
 
 ### C_Commentator.AddPlayerOverrideName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.AddPlayerOverrideName(playerName, overrideName)
@@ -173,7 +173,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.AddTrackedDefensiveAuras
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.AddTrackedDefensiveAuras(spellIDs)
@@ -187,7 +187,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.AddTrackedOffensiveAuras
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.AddTrackedOffensiveAuras(spellIDs)
@@ -201,7 +201,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.AreTeamsSwapped
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 teamsAreSwapped = C_Commentator.AreTeamsSwapped()
@@ -213,7 +213,7 @@ teamsAreSwapped = C_Commentator.AreTeamsSwapped()
 
 ### C_Commentator.AssignPlayerToTeam
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.AssignPlayerToTeam(playerName, teamName)
@@ -228,7 +228,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.AssignPlayersToTeam
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.AssignPlayersToTeam(playerName, teamName)
@@ -243,7 +243,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.AssignPlayersToTeamInCurrentInstance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.AssignPlayersToTeamInCurrentInstance(teamIndex, teamName)
@@ -258,7 +258,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.CanUseCommentatorCheats
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUseCommentatorCheats = C_Commentator.CanUseCommentatorCheats()
@@ -270,7 +270,7 @@ canUseCommentatorCheats = C_Commentator.CanUseCommentatorCheats()
 
 ### C_Commentator.ClearCameraTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ClearCameraTarget()
@@ -280,7 +280,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.ClearFollowTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ClearFollowTarget()
@@ -290,7 +290,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.ClearLookAtTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ClearLookAtTarget(lookAtIndex?)
@@ -304,7 +304,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.EnterInstance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.EnterInstance()
@@ -314,7 +314,7 @@ Flags: `RequiresCommentator`
 
 ### C_Commentator.ExitInstance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ExitInstance()
@@ -324,7 +324,7 @@ Flags: `RequiresCommentator`
 
 ### C_Commentator.FindSpectatedUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 playerIndex, teamIndex, isPet = C_Commentator.FindSpectatedUnit(unitToken)
@@ -344,7 +344,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.FindTeamNameInCurrentInstance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 teamName = C_Commentator.FindTeamNameInCurrentInstance(teamIndex)
@@ -362,7 +362,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.FindTeamNameInDirectory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 teamName = C_Commentator.FindTeamNameInDirectory(playerNames)
@@ -380,7 +380,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.FlushCommentatorHistory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.FlushCommentatorHistory()
@@ -388,7 +388,7 @@ C_Commentator.FlushCommentatorHistory()
 
 ### C_Commentator.FollowPlayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.FollowPlayer(factionIndex, playerIndex, forceInstantTransition?)
@@ -404,7 +404,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.FollowUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.FollowUnit(token)
@@ -418,7 +418,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.ForceFollowTransition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ForceFollowTransition()
@@ -428,7 +428,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetAdditionalCameraWeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 teamIndex, playerIndex = C_Commentator.GetAdditionalCameraWeight()
@@ -443,7 +443,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetAdditionalCameraWeightByToken
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 weight = C_Commentator.GetAdditionalCameraWeightByToken(unitToken)
@@ -461,7 +461,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetAllPlayerOverrideNames
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 nameEntries = C_Commentator.GetAllPlayerOverrideNames()
@@ -475,7 +475,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 xPos, yPos, zPos, yaw, pitch, roll, fov = C_Commentator.GetCamera()
@@ -495,7 +495,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`
 
 ### C_Commentator.GetCameraCollision
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isColliding = C_Commentator.GetCameraCollision()
@@ -507,7 +507,7 @@ isColliding = C_Commentator.GetCameraCollision()
 
 ### C_Commentator.GetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 xPos, yPos, zPos = C_Commentator.GetCameraPosition()
@@ -523,7 +523,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`
 
 ### C_Commentator.GetCombatEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.GetCombatEventInfo()
@@ -533,7 +533,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetCommentatorHistory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 history = C_Commentator.GetCommentatorHistory()
@@ -545,7 +545,7 @@ history = C_Commentator.GetCommentatorHistory()
 
 ### C_Commentator.GetCommentatorMatchDataState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 state = C_Commentator.GetCommentatorMatchDataState()
@@ -559,7 +559,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetCurrentMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapID = C_Commentator.GetCurrentMapID()
@@ -573,7 +573,7 @@ Flags: `RequiresCommentator`
 
 ### C_Commentator.GetDampeningPercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 percentage = C_Commentator.GetDampeningPercent()
@@ -585,7 +585,7 @@ percentage = C_Commentator.GetDampeningPercent()
 
 ### C_Commentator.GetDistanceBeforeForcedHorizontalConvergence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 distance = C_Commentator.GetDistanceBeforeForcedHorizontalConvergence()
@@ -597,7 +597,7 @@ distance = C_Commentator.GetDistanceBeforeForcedHorizontalConvergence()
 
 ### C_Commentator.GetDurationToForceHorizontalConvergence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ms = C_Commentator.GetDurationToForceHorizontalConvergence()
@@ -609,7 +609,7 @@ ms = C_Commentator.GetDurationToForceHorizontalConvergence()
 
 ### C_Commentator.GetExcludeDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 excludeDistance = C_Commentator.GetExcludeDistance()
@@ -621,7 +621,7 @@ excludeDistance = C_Commentator.GetExcludeDistance()
 
 ### C_Commentator.GetHardlockWeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 weight = C_Commentator.GetHardlockWeight()
@@ -633,7 +633,7 @@ weight = C_Commentator.GetHardlockWeight()
 
 ### C_Commentator.GetHorizontalAngleThresholdToSmooth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 angle = C_Commentator.GetHorizontalAngleThresholdToSmooth()
@@ -645,7 +645,7 @@ angle = C_Commentator.GetHorizontalAngleThresholdToSmooth()
 
 ### C_Commentator.GetIndirectSpellID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 indirectSpellID = C_Commentator.GetIndirectSpellID(trackedSpellID)
@@ -663,7 +663,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetInstanceInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapID, mapName, status, instanceIDLow, instanceIDHigh = C_Commentator.GetInstanceInfo(mapIndex, instanceIndex)
@@ -686,7 +686,7 @@ Flags: `MayReturnNothing`, `RequiresCommentator`, `SecretArguments=AllowedWhenUn
 
 ### C_Commentator.GetLookAtLerpAmount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount = C_Commentator.GetLookAtLerpAmount()
@@ -698,7 +698,7 @@ amount = C_Commentator.GetLookAtLerpAmount()
 
 ### C_Commentator.GetMapInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 teamSize, minLevel, maxLevel, numInstances = C_Commentator.GetMapInfo(mapIndex)
@@ -719,7 +719,7 @@ Flags: `MayReturnNothing`, `RequiresCommentator`, `SecretArguments=AllowedWhenUn
 
 ### C_Commentator.GetMatchDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 seconds = C_Commentator.GetMatchDuration()
@@ -731,7 +731,7 @@ seconds = C_Commentator.GetMatchDuration()
 
 ### C_Commentator.GetMaxNumPlayersPerTeam
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxNumPlayersPerTeam = C_Commentator.GetMaxNumPlayersPerTeam()
@@ -743,7 +743,7 @@ maxNumPlayersPerTeam = C_Commentator.GetMaxNumPlayersPerTeam()
 
 ### C_Commentator.GetMaxNumTeams
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxNumTeams = C_Commentator.GetMaxNumTeams()
@@ -755,7 +755,7 @@ maxNumTeams = C_Commentator.GetMaxNumTeams()
 
 ### C_Commentator.GetMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 commentatorMode = C_Commentator.GetMode()
@@ -767,7 +767,7 @@ commentatorMode = C_Commentator.GetMode()
 
 ### C_Commentator.GetMsToHoldForHorizontalMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ms = C_Commentator.GetMsToHoldForHorizontalMovement()
@@ -779,7 +779,7 @@ ms = C_Commentator.GetMsToHoldForHorizontalMovement()
 
 ### C_Commentator.GetMsToHoldForVerticalMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ms = C_Commentator.GetMsToHoldForVerticalMovement()
@@ -791,7 +791,7 @@ ms = C_Commentator.GetMsToHoldForVerticalMovement()
 
 ### C_Commentator.GetMsToSmoothHorizontalChange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ms = C_Commentator.GetMsToSmoothHorizontalChange()
@@ -803,7 +803,7 @@ ms = C_Commentator.GetMsToSmoothHorizontalChange()
 
 ### C_Commentator.GetMsToSmoothVerticalChange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ms = C_Commentator.GetMsToSmoothVerticalChange()
@@ -815,7 +815,7 @@ ms = C_Commentator.GetMsToSmoothVerticalChange()
 
 ### C_Commentator.GetNumMaps
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numMaps = C_Commentator.GetNumMaps()
@@ -827,7 +827,7 @@ numMaps = C_Commentator.GetNumMaps()
 
 ### C_Commentator.GetNumPlayers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numPlayers = C_Commentator.GetNumPlayers(factionIndex)
@@ -845,7 +845,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetOrCreateSeries
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 data = C_Commentator.GetOrCreateSeries(teamName1, teamName2)
@@ -864,7 +864,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetPlayerAuraInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime, duration, enable = C_Commentator.GetPlayerAuraInfo(teamIndex, playerIndex, spellID)
@@ -886,7 +886,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerAuraInfoByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime, duration, enable = C_Commentator.GetPlayerAuraInfoByUnit(token, spellID)
@@ -907,7 +907,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerCooldownInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime, duration, enable = C_Commentator.GetPlayerCooldownInfo(teamIndex, playerIndex, spellID)
@@ -929,7 +929,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerCooldownInfoByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 startTime, duration, enable = C_Commentator.GetPlayerCooldownInfoByUnit(unitToken, spellID)
@@ -950,7 +950,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerCrowdControlInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID, expiration, duration = C_Commentator.GetPlayerCrowdControlInfo(teamIndex, playerIndex)
@@ -971,7 +971,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerCrowdControlInfoByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID, expiration, duration = C_Commentator.GetPlayerCrowdControlInfoByUnit(token)
@@ -991,7 +991,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_Commentator.GetPlayerData(teamIndex, playerIndex)
@@ -1010,7 +1010,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetPlayerFlagInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasFlag = C_Commentator.GetPlayerFlagInfo(teamIndex, playerIndex)
@@ -1029,7 +1029,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetPlayerFlagInfoByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasFlag = C_Commentator.GetPlayerFlagInfoByUnit(unitToken)
@@ -1047,7 +1047,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetPlayerItemCooldownInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startTime, duration, enable = C_Commentator.GetPlayerItemCooldownInfo(teamIndex, playerIndex, itemID)
@@ -1069,7 +1069,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerItemCooldownInfoByUnit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startTime, duration, enable = C_Commentator.GetPlayerItemCooldownInfoByUnit(unitToken, itemID)
@@ -1090,7 +1090,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerOverrideName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 overrideName = C_Commentator.GetPlayerOverrideName(originalName)
@@ -1108,7 +1108,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetPlayerSpellCharges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 charges, maxCharges, startTime, duration = C_Commentator.GetPlayerSpellCharges(teamIndex, playerIndex, spellID)
@@ -1131,7 +1131,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPlayerSpellChargesByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 charges, maxCharges, startTime, duration = C_Commentator.GetPlayerSpellChargesByUnit(unitToken, spellID)
@@ -1153,7 +1153,7 @@ Flags: `MayReturnNothing`, `RequiresActiveCommentator`, `SecretArguments=Allowed
 
 ### C_Commentator.GetPositionLerpAmount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount = C_Commentator.GetPositionLerpAmount()
@@ -1165,7 +1165,7 @@ amount = C_Commentator.GetPositionLerpAmount()
 
 ### C_Commentator.GetSmoothFollowTransitioning
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_Commentator.GetSmoothFollowTransitioning()
@@ -1179,7 +1179,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetSoftlockWeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 weight = C_Commentator.GetSoftlockWeight()
@@ -1191,7 +1191,7 @@ weight = C_Commentator.GetSoftlockWeight()
 
 ### C_Commentator.GetSpeedFactor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 factor = C_Commentator.GetSpeedFactor()
@@ -1203,7 +1203,7 @@ factor = C_Commentator.GetSpeedFactor()
 
 ### C_Commentator.GetStartLocation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 pos = C_Commentator.GetStartLocation(mapID)
@@ -1221,7 +1221,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetTeamColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = C_Commentator.GetTeamColor(teamIndex)
@@ -1239,7 +1239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetTeamColorByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = C_Commentator.GetTeamColorByUnit(unitToken)
@@ -1257,7 +1257,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetTimeLeftInMatch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 timeLeft = C_Commentator.GetTimeLeftInMatch()
@@ -1269,7 +1269,7 @@ timeLeft = C_Commentator.GetTimeLeftInMatch()
 
 ### C_Commentator.GetTrackedSpellID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 trackedSpellID = C_Commentator.GetTrackedSpellID(indirectSpellID)
@@ -1287,9 +1287,9 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetTrackedSpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 spells, result = C_Commentator.GetTrackedSpells(teamIndex, playerIndex, category)
@@ -1328,9 +1328,9 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetTrackedSpellsByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 spells, result = C_Commentator.GetTrackedSpellsByUnit(unitToken, category)
@@ -1367,7 +1367,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.GetUnitData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 data = C_Commentator.GetUnitData(unitToken)
@@ -1385,7 +1385,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.GetWargameInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, minPlayers, maxPlayers, isArena = C_Commentator.GetWargameInfo(listID)
@@ -1406,7 +1406,7 @@ Flags: `MayReturnNothing`, `RequiresCommentator`, `SecretArguments=AllowedWhenUn
 
 ### C_Commentator.HasTrackedAuras
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasOffensiveAura, hasDefensiveAura = C_Commentator.HasTrackedAuras(token)
@@ -1425,7 +1425,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.IsSmartCameraLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSmartCameraLocked = C_Commentator.IsSmartCameraLocked()
@@ -1437,7 +1437,7 @@ isSmartCameraLocked = C_Commentator.IsSmartCameraLocked()
 
 ### C_Commentator.IsSpectating
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSpectating = C_Commentator.IsSpectating()
@@ -1449,7 +1449,7 @@ isSpectating = C_Commentator.IsSpectating()
 
 ### C_Commentator.IsTrackedDefensiveAura
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDefensiveTrigger = C_Commentator.IsTrackedDefensiveAura(spellID)
@@ -1467,7 +1467,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.IsTrackedOffensiveAura
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOffensiveTrigger = C_Commentator.IsTrackedOffensiveAura(spellID)
@@ -1485,7 +1485,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.IsTrackedSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTracked = C_Commentator.IsTrackedSpell(teamIndex, playerIndex, spellID, category)
@@ -1506,7 +1506,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.IsTrackedSpellByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTracked = C_Commentator.IsTrackedSpellByUnit(unitToken, spellID, category)
@@ -1526,7 +1526,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.IsUsingSmartCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsingSmartCamera = C_Commentator.IsUsingSmartCamera()
@@ -1538,7 +1538,7 @@ isUsingSmartCamera = C_Commentator.IsUsingSmartCamera()
 
 ### C_Commentator.LookAtPlayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.LookAtPlayer(factionIndex, playerIndex, lookAtIndex?)
@@ -1554,7 +1554,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.RemoveAllOverrideNames
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.RemoveAllOverrideNames()
@@ -1562,7 +1562,7 @@ C_Commentator.RemoveAllOverrideNames()
 
 ### C_Commentator.RemovePlayerOverrideName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.RemovePlayerOverrideName(originalPlayerName)
@@ -1576,7 +1576,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.RequestPlayerCooldownInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.RequestPlayerCooldownInfo(teamIndex, playerIndex)
@@ -1591,7 +1591,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.ResetFoVTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ResetFoVTarget()
@@ -1599,7 +1599,7 @@ C_Commentator.ResetFoVTarget()
 
 ### C_Commentator.ResetSeriesScores
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ResetSeriesScores(teamName1, teamName2)
@@ -1614,7 +1614,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.ResetSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ResetSettings()
@@ -1622,7 +1622,7 @@ C_Commentator.ResetSettings()
 
 ### C_Commentator.ResetTrackedAuras
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ResetTrackedAuras()
@@ -1632,7 +1632,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.SendAddonMessage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Commentator.SendAddonMessage(prefix, message, chatType?, target?)
@@ -1655,7 +1655,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SendAddonMessageLogged
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Commentator.SendAddonMessageLogged(prefix, message, chatType?, target?)
@@ -1678,7 +1678,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetAdditionalCameraWeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetAdditionalCameraWeight(teamIndex, playerIndex, weight)
@@ -1694,7 +1694,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetAdditionalCameraWeightByToken
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetAdditionalCameraWeightByToken(unitToken, weight)
@@ -1709,7 +1709,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetBlocklistedAuras
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetBlocklistedAuras(spellIDs)
@@ -1723,9 +1723,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetBlocklistedCooldowns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_Commentator.SetBlocklistedCooldowns(specID, spellIDs)
@@ -1751,7 +1751,7 @@ C_Commentator.SetBlocklistedCooldowns(classID, spellIDs)
 
 ### C_Commentator.SetBlocklistedItemCooldowns
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Commentator.SetBlocklistedItemCooldowns(itemIDs)
@@ -1765,7 +1765,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetCamera(xPos, yPos, zPos, yaw, pitch, roll, fov)
@@ -1785,7 +1785,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetCameraCollision
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetCameraCollision(collide)
@@ -1799,7 +1799,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetCameraPosition(xPos, yPos, zPos, snapToLocation)
@@ -1816,7 +1816,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetCheatsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetCheatsEnabled(enableCheats)
@@ -1830,7 +1830,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetCommentatorHistory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetCommentatorHistory(history)
@@ -1844,7 +1844,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetDistanceBeforeForcedHorizontalConvergence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetDistanceBeforeForcedHorizontalConvergence(distance)
@@ -1858,7 +1858,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetDurationToForceHorizontalConvergence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetDurationToForceHorizontalConvergence(ms)
@@ -1872,7 +1872,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetExcludeDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetExcludeDistance(excludeDistance)
@@ -1886,7 +1886,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetFollowCameraSpeeds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetFollowCameraSpeeds(elasticSpeed, minSpeed)
@@ -1901,7 +1901,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetHardlockWeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetHardlockWeight(weight)
@@ -1915,7 +1915,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetHorizontalAngleThresholdToSmooth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetHorizontalAngleThresholdToSmooth(angle)
@@ -1929,7 +1929,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetLookAtLerpAmount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetLookAtLerpAmount(amount)
@@ -1943,7 +1943,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMapAndInstanceIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMapAndInstanceIndex(mapIndex, instanceIndex)
@@ -1958,7 +1958,7 @@ Flags: `RequiresCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMouseDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMouseDisabled(disabled)
@@ -1972,7 +1972,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMoveSpeed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMoveSpeed(newSpeed)
@@ -1986,7 +1986,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMsToHoldForHorizontalMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMsToHoldForHorizontalMovement(ms)
@@ -2000,7 +2000,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMsToHoldForVerticalMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMsToHoldForVerticalMovement(ms)
@@ -2014,7 +2014,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMsToSmoothHorizontalChange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMsToSmoothHorizontalChange(ms)
@@ -2028,7 +2028,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetMsToSmoothVerticalChange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetMsToSmoothVerticalChange(ms)
@@ -2042,7 +2042,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetPositionLerpAmount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetPositionLerpAmount(amount)
@@ -2056,9 +2056,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetRequestedDebuffCooldowns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_Commentator.SetRequestedDebuffCooldowns(specID, spellIDs)
@@ -2084,9 +2084,9 @@ C_Commentator.SetRequestedDebuffCooldowns(classID, spellIDs)
 
 ### C_Commentator.SetRequestedDefensiveCooldowns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_Commentator.SetRequestedDefensiveCooldowns(specID, spellIDs)
@@ -2112,7 +2112,7 @@ C_Commentator.SetRequestedDefensiveCooldowns(classID, spellIDs)
 
 ### C_Commentator.SetRequestedItemCooldowns
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Commentator.SetRequestedItemCooldowns(itemIDs)
@@ -2126,9 +2126,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetRequestedOffensiveCooldowns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_Commentator.SetRequestedOffensiveCooldowns(specID, spellIDs)
@@ -2154,7 +2154,7 @@ C_Commentator.SetRequestedOffensiveCooldowns(classID, spellIDs)
 
 ### C_Commentator.SetSeriesScore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetSeriesScore(teamName1, teamName2, scoringTeamName, score)
@@ -2171,7 +2171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetSeriesScores
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetSeriesScores(teamName1, teamName2, score1, score2)
@@ -2188,7 +2188,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetSmartCameraLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetSmartCameraLocked(locked)
@@ -2202,7 +2202,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetSmoothFollowTransitioning
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetSmoothFollowTransitioning(enabled)
@@ -2216,7 +2216,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetSoftlockWeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetSoftlockWeight(weight)
@@ -2230,7 +2230,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetSpeedFactor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetSpeedFactor(factor)
@@ -2244,7 +2244,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetTargetHeightOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetTargetHeightOffset(offset)
@@ -2258,7 +2258,7 @@ Flags: `RequiresActiveCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SetUseSmartCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SetUseSmartCamera(useSmartCamera)
@@ -2272,7 +2272,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SnapCameraLookAtPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SnapCameraLookAtPoint()
@@ -2282,7 +2282,7 @@ Flags: `RequiresActiveCommentator`
 
 ### C_Commentator.SpellUsesItemCharges
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellUsesItemCharges = C_Commentator.SpellUsesItemCharges(spellID)
@@ -2300,7 +2300,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.StartWargame
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.StartWargame(listID, teamSize, tournamentRules, teamOneCaptain, teamTwoCaptain)
@@ -2318,7 +2318,7 @@ Flags: `RequiresCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.SwapTeamSides
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.SwapTeamSides()
@@ -2326,7 +2326,7 @@ C_Commentator.SwapTeamSides()
 
 ### C_Commentator.ToggleCheats
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ToggleCheats()
@@ -2334,7 +2334,7 @@ C_Commentator.ToggleCheats()
 
 ### C_Commentator.UpdateMapInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.UpdateMapInfo(targetPlayer?)
@@ -2348,7 +2348,7 @@ Flags: `RequiresCommentator`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.UpdatePlayerInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.UpdatePlayerInfo()
@@ -2358,7 +2358,7 @@ Flags: `RequiresCommentator`
 
 ### C_Commentator.ZoomIn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ZoomIn()
@@ -2366,7 +2366,7 @@ C_Commentator.ZoomIn()
 
 ### C_Commentator.ZoomIn_Position
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Commentator.ZoomIn_Position(zoomAmount?)
@@ -2380,7 +2380,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Commentator.ZoomOut
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Commentator.ZoomOut()
@@ -2388,7 +2388,7 @@ C_Commentator.ZoomOut()
 
 ### C_Commentator.ZoomOut_Position
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Commentator.ZoomOut_Position(zoomAmount?)
@@ -2402,22 +2402,22 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COMMENTATOR_COMBAT_EVENT](#commentator_combat_event) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_ENTER_WORLD](#commentator_enter_world) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_HISTORY_FLUSHED](#commentator_history_flushed) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_IMMEDIATE_FOV_UPDATE](#commentator_immediate_fov_update) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_MAP_UPDATE](#commentator_map_update) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE](#commentator_player_name_override_update) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_PLAYER_UPDATE](#commentator_player_update) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_RESET_SETTINGS](#commentator_reset_settings) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_TEAMS_SWAPPED](#commentator_teams_swapped) | ✓ | ✓ | ✓ | ✓ |
-| [COMMENTATOR_TEAM_NAME_UPDATE](#commentator_team_name_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COMMENTATOR_COMBAT_EVENT](#commentator_combat_event) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_ENTER_WORLD](#commentator_enter_world) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_HISTORY_FLUSHED](#commentator_history_flushed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_IMMEDIATE_FOV_UPDATE](#commentator_immediate_fov_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_MAP_UPDATE](#commentator_map_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE](#commentator_player_name_override_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_PLAYER_UPDATE](#commentator_player_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_RESET_SETTINGS](#commentator_reset_settings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_TEAMS_SWAPPED](#commentator_teams_swapped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMENTATOR_TEAM_NAME_UPDATE](#commentator_team_name_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### COMMENTATOR_COMBAT_EVENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2425,7 +2425,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_ENTER_WORLD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2433,7 +2433,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_HISTORY_FLUSHED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2441,7 +2441,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_IMMEDIATE_FOV_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2451,7 +2451,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_MAP_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2459,7 +2459,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_PLAYER_NAME_OVERRIDE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2470,7 +2470,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_PLAYER_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2478,7 +2478,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### COMMENTATOR_RESET_SETTINGS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2486,7 +2486,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_TEAMS_SWAPPED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2496,7 +2496,7 @@ Flags: `SynchronousEvent`
 
 ### COMMENTATOR_TEAM_NAME_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2508,7 +2508,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorHistory
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2518,7 +2518,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorMatchDataState
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2529,7 +2529,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorOverrideNameEntry
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2538,9 +2538,9 @@ Flags: `SynchronousEvent`
 
 ### CommentatorPlayerData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2574,7 +2574,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorSeries
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2582,7 +2582,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorSeriesTeam
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2591,7 +2591,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorTeamDirectoryEntry
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2600,7 +2600,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorTrackedItemCooldown
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2609,7 +2609,7 @@ Flags: `SynchronousEvent`
 
 ### CommentatorUnitData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2624,7 +2624,7 @@ Flags: `SynchronousEvent`
 
 ### NameOverrideEntry
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2633,7 +2633,7 @@ Flags: `SynchronousEvent`
 
 ### TeamPlayerRequestedCooldownInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2645,7 +2645,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.TrackedSpellsResult`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

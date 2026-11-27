@@ -5,32 +5,32 @@
 - **Blizzard system name(s):** ItemUpgrade
 - **Source file(s):** `ItemUpgradeDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanUpgradeItem](#c_itemupgradecanupgradeitem) | ✓ | ✓ | ✓ | ✓ |
-| [ClearItemUpgrade](#c_itemupgradeclearitemupgrade) | ✓ | ✓ | ✓ | ✓ |
-| [CloseItemUpgrade](#c_itemupgradecloseitemupgrade) | ✓ | ✓ | ✓ | ✓ |
-| [GetHighWatermarkForItem](#c_itemupgradegethighwatermarkforitem) | ✓ | · | · | · |
-| [GetHighWatermarkForSlot](#c_itemupgradegethighwatermarkforslot) | ✓ | · | · | · |
-| [GetHighWatermarkSlotForItem](#c_itemupgradegethighwatermarkslotforitem) | ✓ | · | · | · |
-| [GetItemHyperlink](#c_itemupgradegetitemhyperlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemUpgradeCurrentLevel](#c_itemupgradegetitemupgradecurrentlevel) | ✓ | · | · | · |
-| [GetItemUpgradeEffect](#c_itemupgradegetitemupgradeeffect) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemUpgradeItemInfo](#c_itemupgradegetitemupgradeiteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemUpgradePvpItemLevelDeltaValues](#c_itemupgradegetitemupgradepvpitemleveldeltavalues) | ✓ | · | · | · |
-| [GetNumItemUpgradeEffects](#c_itemupgradegetnumitemupgradeeffects) | ✓ | ✓ | ✓ | ✓ |
-| [IsItemBound](#c_itemupgradeisitembound) | ✓ | · | · | · |
-| [SetItemUpgradeFromCursorItem](#c_itemupgradesetitemupgradefromcursoritem) | ✓ | ✓ | ✓ | ✓ |
-| [SetItemUpgradeFromLocation](#c_itemupgradesetitemupgradefromlocation) | ✓ | · | · | · |
-| [UpgradeItem](#c_itemupgradeupgradeitem) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanUpgradeItem](#c_itemupgradecanupgradeitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearItemUpgrade](#c_itemupgradeclearitemupgrade) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CloseItemUpgrade](#c_itemupgradecloseitemupgrade) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHighWatermarkForItem](#c_itemupgradegethighwatermarkforitem) | ✓ | ✓ | · | · | · |
+| [GetHighWatermarkForSlot](#c_itemupgradegethighwatermarkforslot) | ✓ | ✓ | · | · | · |
+| [GetHighWatermarkSlotForItem](#c_itemupgradegethighwatermarkslotforitem) | ✓ | ✓ | · | · | · |
+| [GetItemHyperlink](#c_itemupgradegetitemhyperlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemUpgradeCurrentLevel](#c_itemupgradegetitemupgradecurrentlevel) | ✓ | ✓ | · | · | · |
+| [GetItemUpgradeEffect](#c_itemupgradegetitemupgradeeffect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemUpgradeItemInfo](#c_itemupgradegetitemupgradeiteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemUpgradePvpItemLevelDeltaValues](#c_itemupgradegetitemupgradepvpitemleveldeltavalues) | ✓ | ✓ | · | · | · |
+| [GetNumItemUpgradeEffects](#c_itemupgradegetnumitemupgradeeffects) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsItemBound](#c_itemupgradeisitembound) | ✓ | ✓ | · | · | · |
+| [SetItemUpgradeFromCursorItem](#c_itemupgradesetitemupgradefromcursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetItemUpgradeFromLocation](#c_itemupgradesetitemupgradefromlocation) | ✓ | ✓ | · | · | · |
+| [UpgradeItem](#c_itemupgradeupgradeitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ItemUpgrade.CanUpgradeItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = C_ItemUpgrade.CanUpgradeItem(baseItem)
@@ -48,7 +48,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.ClearItemUpgrade
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemUpgrade.ClearItemUpgrade()
@@ -56,7 +56,7 @@ C_ItemUpgrade.ClearItemUpgrade()
 
 ### C_ItemUpgrade.CloseItemUpgrade
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemUpgrade.CloseItemUpgrade()
@@ -64,7 +64,7 @@ C_ItemUpgrade.CloseItemUpgrade()
 
 ### C_ItemUpgrade.GetHighWatermarkForItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 characterHighWatermark, accountHighWatermark = C_ItemUpgrade.GetHighWatermarkForItem(itemInfo)
@@ -83,7 +83,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.GetHighWatermarkForSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 characterHighWatermark, accountHighWatermark = C_ItemUpgrade.GetHighWatermarkForSlot(itemRedundancySlot)
@@ -102,7 +102,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.GetHighWatermarkSlotForItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemRedundancySlot = C_ItemUpgrade.GetHighWatermarkSlotForItem(itemInfo)
@@ -120,7 +120,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.GetItemHyperlink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 link = C_ItemUpgrade.GetItemHyperlink()
@@ -134,7 +134,7 @@ Flags: `MayReturnNothing`
 
 ### C_ItemUpgrade.GetItemUpgradeCurrentLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemLevel, isPvpItemLevel = C_ItemUpgrade.GetItemUpgradeCurrentLevel()
@@ -149,7 +149,7 @@ Flags: `MayReturnNothing`
 
 ### C_ItemUpgrade.GetItemUpgradeEffect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 outBaseEffect, outUpgradedEffect = C_ItemUpgrade.GetItemUpgradeEffect(effectIndex, numUpgradeLevels?)
@@ -169,7 +169,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.GetItemUpgradeItemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemInfo = C_ItemUpgrade.GetItemUpgradeItemInfo()
@@ -183,7 +183,7 @@ Flags: `MayReturnNothing`
 
 ### C_ItemUpgrade.GetItemUpgradePvpItemLevelDeltaValues
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currentPvPItemLevel, upgradedPvPItemLevel = C_ItemUpgrade.GetItemUpgradePvpItemLevelDeltaValues(numUpgradeLevels)
@@ -202,7 +202,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.GetNumItemUpgradeEffects
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numItemUpgradeEffects = C_ItemUpgrade.GetNumItemUpgradeEffects()
@@ -214,7 +214,7 @@ numItemUpgradeEffects = C_ItemUpgrade.GetNumItemUpgradeEffects()
 
 ### C_ItemUpgrade.IsItemBound
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isBound = C_ItemUpgrade.IsItemBound()
@@ -226,7 +226,7 @@ isBound = C_ItemUpgrade.IsItemBound()
 
 ### C_ItemUpgrade.SetItemUpgradeFromCursorItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemUpgrade.SetItemUpgradeFromCursorItem()
@@ -234,7 +234,7 @@ C_ItemUpgrade.SetItemUpgradeFromCursorItem()
 
 ### C_ItemUpgrade.SetItemUpgradeFromLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ItemUpgrade.SetItemUpgradeFromLocation(itemToSet)
@@ -248,7 +248,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemUpgrade.UpgradeItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemUpgrade.UpgradeItem(numUpgrades)
@@ -262,15 +262,15 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ITEM_UPGRADE_FAILED](#item_upgrade_failed) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_UPGRADE_MASTER_SET_ITEM](#item_upgrade_master_set_item) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_UPGRADE_MASTER_UPDATE](#item_upgrade_master_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ITEM_UPGRADE_FAILED](#item_upgrade_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_UPGRADE_MASTER_SET_ITEM](#item_upgrade_master_set_item) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_UPGRADE_MASTER_UPDATE](#item_upgrade_master_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ITEM_UPGRADE_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -278,7 +278,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_UPGRADE_MASTER_SET_ITEM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -286,7 +286,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_UPGRADE_MASTER_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -296,7 +296,7 @@ Flags: `SynchronousEvent`
 
 ### ItemUpgradeCostDiscountInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -308,7 +308,7 @@ Flags: `SynchronousEvent`
 
 ### ItemUpgradeCurrencyCost
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -318,7 +318,7 @@ Flags: `SynchronousEvent`
 
 ### ItemUpgradeItemCost
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -328,7 +328,7 @@ Flags: `SynchronousEvent`
 
 ### ItemUpgradeItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -347,7 +347,7 @@ Flags: `SynchronousEvent`
 
 ### ItemUpgradeLevelInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -362,7 +362,7 @@ Flags: `SynchronousEvent`
 
 ### ItemUpgradeSeasonalCostType
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -374,7 +374,7 @@ Flags: `SynchronousEvent`
 > Costs are made up of either an Item OR a Currency, so either itemID or currencyID will be nil
 ### ItemUpgradeStat
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

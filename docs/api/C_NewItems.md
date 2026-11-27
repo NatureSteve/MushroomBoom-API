@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** NewItems
 - **Source file(s):** `NewItemsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearAll](#c_newitemsclearall) | ✓ | ✓ | ✓ | ✓ |
-| [IsNewItem](#c_newitemsisnewitem) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveNewItem](#c_newitemsremovenewitem) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearAll](#c_newitemsclearall) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNewItem](#c_newitemsisnewitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveNewItem](#c_newitemsremovenewitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_NewItems.ClearAll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_NewItems.ClearAll()
@@ -25,7 +25,7 @@ C_NewItems.ClearAll()
 
 ### C_NewItems.IsNewItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isNew = C_NewItems.IsNewItem(containerIndex, slotIndex)
@@ -44,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_NewItems.RemoveNewItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_NewItems.RemoveNewItem(containerIndex, slotIndex)

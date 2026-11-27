@@ -1,38 +1,38 @@
 # C_ContentTracking
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_ContentTracking` (functions are called as `C_ContentTracking.Name(...)`)
 - **Blizzard system name(s):** ContentTracking
 - **Source file(s):** `ContentTrackingDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetBestMapForTrackable](#c_contenttrackinggetbestmapfortrackable) | ✓ | · | · | · |
-| [GetCollectableSourceTrackingEnabled](#c_contenttrackinggetcollectablesourcetrackingenabled) | ✓ | · | · | · |
-| [GetCollectableSourceTypes](#c_contenttrackinggetcollectablesourcetypes) | ✓ | · | · | · |
-| [GetCurrentTrackingTarget](#c_contenttrackinggetcurrenttrackingtarget) | ✓ | · | · | · |
-| [GetEncounterTrackingInfo](#c_contenttrackinggetencountertrackinginfo) | ✓ | · | · | · |
-| [GetNextWaypointForTrackable](#c_contenttrackinggetnextwaypointfortrackable) | ✓ | · | · | · |
-| [GetObjectiveText](#c_contenttrackinggetobjectivetext) | ✓ | · | · | · |
-| [GetTitle](#c_contenttrackinggettitle) | ✓ | · | · | · |
-| [GetTrackablesOnMap](#c_contenttrackinggettrackablesonmap) | ✓ | · | · | · |
-| [GetTrackedIDs](#c_contenttrackinggettrackedids) | ✓ | · | · | · |
-| [GetVendorTrackingInfo](#c_contenttrackinggetvendortrackinginfo) | ✓ | · | · | · |
-| [GetWaypointText](#c_contenttrackinggetwaypointtext) | ✓ | · | · | · |
-| [IsNavigable](#c_contenttrackingisnavigable) | ✓ | · | · | · |
-| [IsTrackable](#c_contenttrackingistrackable) | ✓ | · | · | · |
-| [IsTracking](#c_contenttrackingistracking) | ✓ | · | · | · |
-| [StartTracking](#c_contenttrackingstarttracking) | ✓ | · | · | · |
-| [StopTracking](#c_contenttrackingstoptracking) | ✓ | · | · | · |
-| [ToggleTracking](#c_contenttrackingtoggletracking) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetBestMapForTrackable](#c_contenttrackinggetbestmapfortrackable) | ✓ | ✓ | · | · | · |
+| [GetCollectableSourceTrackingEnabled](#c_contenttrackinggetcollectablesourcetrackingenabled) | ✓ | ✓ | · | · | · |
+| [GetCollectableSourceTypes](#c_contenttrackinggetcollectablesourcetypes) | ✓ | ✓ | · | · | · |
+| [GetCurrentTrackingTarget](#c_contenttrackinggetcurrenttrackingtarget) | ✓ | ✓ | · | · | · |
+| [GetEncounterTrackingInfo](#c_contenttrackinggetencountertrackinginfo) | ✓ | ✓ | · | · | · |
+| [GetNextWaypointForTrackable](#c_contenttrackinggetnextwaypointfortrackable) | ✓ | ✓ | · | · | · |
+| [GetObjectiveText](#c_contenttrackinggetobjectivetext) | ✓ | ✓ | · | · | · |
+| [GetTitle](#c_contenttrackinggettitle) | ✓ | ✓ | · | · | · |
+| [GetTrackablesOnMap](#c_contenttrackinggettrackablesonmap) | ✓ | ✓ | · | · | · |
+| [GetTrackedIDs](#c_contenttrackinggettrackedids) | ✓ | ✓ | · | · | · |
+| [GetVendorTrackingInfo](#c_contenttrackinggetvendortrackinginfo) | ✓ | ✓ | · | · | · |
+| [GetWaypointText](#c_contenttrackinggetwaypointtext) | ✓ | ✓ | · | · | · |
+| [IsNavigable](#c_contenttrackingisnavigable) | ✓ | ✓ | · | · | · |
+| [IsTrackable](#c_contenttrackingistrackable) | ✓ | ✓ | · | · | · |
+| [IsTracking](#c_contenttrackingistracking) | ✓ | ✓ | · | · | · |
+| [StartTracking](#c_contenttrackingstarttracking) | ✓ | ✓ | · | · | · |
+| [StopTracking](#c_contenttrackingstoptracking) | ✓ | ✓ | · | · | · |
+| [ToggleTracking](#c_contenttrackingtoggletracking) | ✓ | ✓ | · | · | · |
 
 ### C_ContentTracking.GetBestMapForTrackable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, mapID = C_ContentTracking.GetBestMapForTrackable(trackableType, trackableID, ignoreWaypoint)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetCollectableSourceTrackingEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEnabled = C_ContentTracking.GetCollectableSourceTrackingEnabled()
@@ -65,7 +65,7 @@ isEnabled = C_ContentTracking.GetCollectableSourceTrackingEnabled()
 
 ### C_ContentTracking.GetCollectableSourceTypes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 collectableSourceTypes = C_ContentTracking.GetCollectableSourceTypes()
@@ -77,7 +77,7 @@ collectableSourceTypes = C_ContentTracking.GetCollectableSourceTypes()
 
 ### C_ContentTracking.GetCurrentTrackingTarget
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 targetType, targetID = C_ContentTracking.GetCurrentTrackingTarget(type, id)
@@ -97,7 +97,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetEncounterTrackingInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trackingInfo = C_ContentTracking.GetEncounterTrackingInfo(journalEncounterID)
@@ -115,7 +115,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetNextWaypointForTrackable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, mapInfo = C_ContentTracking.GetNextWaypointForTrackable(trackableType, trackableID, uiMapID)
@@ -136,7 +136,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetObjectiveText
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 objectiveText = C_ContentTracking.GetObjectiveText(targetType, targetID, includeHyperlinks)
@@ -156,7 +156,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetTitle
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 title = C_ContentTracking.GetTitle(trackableType, trackableID)
@@ -175,7 +175,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetTrackablesOnMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, trackableMapInfos = C_ContentTracking.GetTrackablesOnMap(trackableType, uiMapID)
@@ -195,7 +195,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetTrackedIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 entryIDs = C_ContentTracking.GetTrackedIDs(trackableType)
@@ -213,7 +213,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetVendorTrackingInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vendorTrackingInfo = C_ContentTracking.GetVendorTrackingInfo(collectableEntryID)
@@ -231,7 +231,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.GetWaypointText
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 waypointText = C_ContentTracking.GetWaypointText(trackableType, trackableID)
@@ -250,7 +250,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.IsNavigable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, isNavigable = C_ContentTracking.IsNavigable(trackableType, trackableID)
@@ -272,7 +272,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.IsTrackable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTrackable = C_ContentTracking.IsTrackable(type, id)
@@ -291,7 +291,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.IsTracking
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTracking = C_ContentTracking.IsTracking(type, id)
@@ -310,7 +310,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.StartTracking
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 error = C_ContentTracking.StartTracking(type, id)
@@ -329,7 +329,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.StopTracking
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ContentTracking.StopTracking(type, id, stopType)
@@ -345,7 +345,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ContentTracking.ToggleTracking
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 error = C_ContentTracking.ToggleTracking(type, id, stopType)
@@ -365,17 +365,17 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CONTENT_TRACKING_IS_ENABLED_UPDATE](#content_tracking_is_enabled_update) | ✓ | · | · | · |
-| [CONTENT_TRACKING_LIST_UPDATE](#content_tracking_list_update) | ✓ | · | · | · |
-| [CONTENT_TRACKING_UPDATE](#content_tracking_update) | ✓ | · | · | · |
-| [TRACKABLE_INFO_UPDATE](#trackable_info_update) | ✓ | · | · | · |
-| [TRACKING_TARGET_INFO_UPDATE](#tracking_target_info_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CONTENT_TRACKING_IS_ENABLED_UPDATE](#content_tracking_is_enabled_update) | ✓ | ✓ | · | · | · |
+| [CONTENT_TRACKING_LIST_UPDATE](#content_tracking_list_update) | ✓ | ✓ | · | · | · |
+| [CONTENT_TRACKING_UPDATE](#content_tracking_update) | ✓ | ✓ | · | · | · |
+| [TRACKABLE_INFO_UPDATE](#trackable_info_update) | ✓ | ✓ | · | · | · |
+| [TRACKING_TARGET_INFO_UPDATE](#tracking_target_info_update) | ✓ | ✓ | · | · | · |
 
 ### CONTENT_TRACKING_IS_ENABLED_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -385,7 +385,7 @@ Flags: `SynchronousEvent`
 
 ### CONTENT_TRACKING_LIST_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -393,7 +393,7 @@ Flags: `SynchronousEvent`
 
 ### CONTENT_TRACKING_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -405,7 +405,7 @@ Flags: `SynchronousEvent`
 
 ### TRACKABLE_INFO_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -416,7 +416,7 @@ Flags: `SynchronousEvent`
 
 ### TRACKING_TARGET_INFO_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

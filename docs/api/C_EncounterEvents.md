@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** EncounterEvents
 - **Source file(s):** `EncounterEventsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetEventColor](#c_encountereventsgeteventcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventInfo](#c_encountereventsgeteventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventList](#c_encountereventsgeteventlist) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventSound](#c_encountereventsgeteventsound) | ✓ | ✓ | ✓ | ✓ |
-| [HasEventInfo](#c_encountereventshaseventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [PlayEventSound](#c_encountereventsplayeventsound) | ✓ | ✓ | ✓ | ✓ |
-| [SetEventColor](#c_encountereventsseteventcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetEventSound](#c_encountereventsseteventsound) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetEventColor](#c_encountereventsgeteventcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventInfo](#c_encountereventsgeteventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventList](#c_encountereventsgeteventlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventSound](#c_encountereventsgeteventsound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasEventInfo](#c_encountereventshaseventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayEventSound](#c_encountereventsplayeventsound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEventColor](#c_encountereventsseteventcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEventSound](#c_encountereventsseteventsound) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EncounterEvents.GetEventColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = C_EncounterEvents.GetEventColor(encounterEventID, trigger)
@@ -43,7 +43,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterEvents.GetEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 encounterEventInfo = C_EncounterEvents.GetEventInfo(encounterEventID)
@@ -63,7 +63,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterEvents.GetEventList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 encounterEventIDs = C_EncounterEvents.GetEventList()
@@ -77,7 +77,7 @@ encounterEventIDs = C_EncounterEvents.GetEventList()
 
 ### C_EncounterEvents.GetEventSound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sound = C_EncounterEvents.GetEventSound(encounterEventID, trigger)
@@ -98,7 +98,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterEvents.HasEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 exists = C_EncounterEvents.HasEventInfo(encounterEventID)
@@ -118,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterEvents.PlayEventSound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 handle = C_EncounterEvents.PlayEventSound(encounterEventID, trigger)
@@ -139,7 +139,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EncounterEvents.SetEventColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterEvents.SetEventColor(encounterEventID, trigger, color?)
@@ -157,7 +157,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_EncounterEvents.SetEventSound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EncounterEvents.SetEventSound(encounterEventID, trigger, sound?)

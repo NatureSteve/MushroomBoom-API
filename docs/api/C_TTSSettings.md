@@ -5,35 +5,35 @@
 - **Blizzard system name(s):** TTSSettings
 - **Source file(s):** `TTSSettingsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetChannelEnabled](#c_ttssettingsgetchannelenabled) | ✓ | ✓ | ✓ | ✓ |
-| [GetCharacterSettingsSaved](#c_ttssettingsgetcharactersettingssaved) | ✓ | ✓ | ✓ | ✓ |
-| [GetChatTypeEnabled](#c_ttssettingsgetchattypeenabled) | ✓ | ✓ | ✓ | ✓ |
-| [GetSetting](#c_ttssettingsgetsetting) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpeechRate](#c_ttssettingsgetspeechrate) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpeechVolume](#c_ttssettingsgetspeechvolume) | ✓ | ✓ | ✓ | ✓ |
-| [GetVoiceOptionID](#c_ttssettingsgetvoiceoptionid) | ✓ | ✓ | ✓ | ✓ |
-| [GetVoiceOptionName](#c_ttssettingsgetvoiceoptionname) | ✓ | ✓ | ✓ | ✓ |
-| [MarkCharacterSettingsSaved](#c_ttssettingsmarkcharactersettingssaved) | ✓ | ✓ | ✓ | ✓ |
-| [SetChannelEnabled](#c_ttssettingssetchannelenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetChannelKeyEnabled](#c_ttssettingssetchannelkeyenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetChatTypeEnabled](#c_ttssettingssetchattypeenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetDefaultSettings](#c_ttssettingssetdefaultsettings) | ✓ | ✓ | ✓ | ✓ |
-| [SetSetting](#c_ttssettingssetsetting) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpeechRate](#c_ttssettingssetspeechrate) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpeechVolume](#c_ttssettingssetspeechvolume) | ✓ | ✓ | ✓ | ✓ |
-| [SetVoiceOption](#c_ttssettingssetvoiceoption) | ✓ | ✓ | ✓ | ✓ |
-| [SetVoiceOptionName](#c_ttssettingssetvoiceoptionname) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldOverrideMessage](#c_ttssettingsshouldoverridemessage) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetChannelEnabled](#c_ttssettingsgetchannelenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCharacterSettingsSaved](#c_ttssettingsgetcharactersettingssaved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetChatTypeEnabled](#c_ttssettingsgetchattypeenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSetting](#c_ttssettingsgetsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpeechRate](#c_ttssettingsgetspeechrate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpeechVolume](#c_ttssettingsgetspeechvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVoiceOptionID](#c_ttssettingsgetvoiceoptionid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVoiceOptionName](#c_ttssettingsgetvoiceoptionname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MarkCharacterSettingsSaved](#c_ttssettingsmarkcharactersettingssaved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetChannelEnabled](#c_ttssettingssetchannelenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetChannelKeyEnabled](#c_ttssettingssetchannelkeyenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetChatTypeEnabled](#c_ttssettingssetchattypeenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDefaultSettings](#c_ttssettingssetdefaultsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSetting](#c_ttssettingssetsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpeechRate](#c_ttssettingssetspeechrate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpeechVolume](#c_ttssettingssetspeechvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVoiceOption](#c_ttssettingssetvoiceoption) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVoiceOptionName](#c_ttssettingssetvoiceoptionname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldOverrideMessage](#c_ttssettingsshouldoverridemessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_TTSSettings.GetChannelEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_TTSSettings.GetChannelEnabled(channelInfo)
@@ -51,7 +51,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.GetCharacterSettingsSaved
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 settingsBeenSaved = C_TTSSettings.GetCharacterSettingsSaved()
@@ -63,7 +63,7 @@ settingsBeenSaved = C_TTSSettings.GetCharacterSettingsSaved()
 
 ### C_TTSSettings.GetChatTypeEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_TTSSettings.GetChatTypeEnabled(chatName)
@@ -81,7 +81,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.GetSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_TTSSettings.GetSetting(setting)
@@ -99,7 +99,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.GetSpeechRate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rate = C_TTSSettings.GetSpeechRate()
@@ -111,7 +111,7 @@ rate = C_TTSSettings.GetSpeechRate()
 
 ### C_TTSSettings.GetSpeechVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 volume = C_TTSSettings.GetSpeechVolume()
@@ -123,7 +123,7 @@ volume = C_TTSSettings.GetSpeechVolume()
 
 ### C_TTSSettings.GetVoiceOptionID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 voiceID = C_TTSSettings.GetVoiceOptionID(voiceType)
@@ -141,7 +141,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.GetVoiceOptionName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 voiceName = C_TTSSettings.GetVoiceOptionName(voiceType)
@@ -159,7 +159,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.MarkCharacterSettingsSaved
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.MarkCharacterSettingsSaved()
@@ -167,7 +167,7 @@ C_TTSSettings.MarkCharacterSettingsSaved()
 
 ### C_TTSSettings.SetChannelEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetChannelEnabled(channelInfo, newVal)
@@ -182,7 +182,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetChannelKeyEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetChannelKeyEnabled(channelKey, newVal)
@@ -197,7 +197,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetChatTypeEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetChatTypeEnabled(chatName, newVal)
@@ -212,7 +212,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetDefaultSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetDefaultSettings()
@@ -220,7 +220,7 @@ C_TTSSettings.SetDefaultSettings()
 
 ### C_TTSSettings.SetSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetSetting(setting, newVal)
@@ -235,7 +235,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetSpeechRate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetSpeechRate(newVal)
@@ -249,7 +249,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetSpeechVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetSpeechVolume(newVal)
@@ -263,7 +263,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetVoiceOption
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetVoiceOption(voiceType, voiceID)
@@ -278,7 +278,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.SetVoiceOptionName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TTSSettings.SetVoiceOptionName(voiceType, voiceName)
@@ -293,7 +293,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TTSSettings.ShouldOverrideMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 overrideMessage = C_TTSSettings.ShouldOverrideMessage(language, messageText)

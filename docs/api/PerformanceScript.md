@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** PerformanceScript
 - **Source file(s):** `PerformanceDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAddOnCPUUsage](#getaddoncpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnMemoryUsage](#getaddonmemoryusage) | ✓ | ✓ | ✓ | ✓ |
-| [GetEventCPUUsage](#geteventcpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [GetFrameCPUUsage](#getframecpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [GetFunctionCPUUsage](#getfunctioncpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [GetScriptCPUUsage](#getscriptcpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [ResetCPUUsage](#resetcpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateAddOnCPUUsage](#updateaddoncpuusage) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateAddOnMemoryUsage](#updateaddonmemoryusage) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAddOnCPUUsage](#getaddoncpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnMemoryUsage](#getaddonmemoryusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEventCPUUsage](#geteventcpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFrameCPUUsage](#getframecpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFunctionCPUUsage](#getfunctioncpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScriptCPUUsage](#getscriptcpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetCPUUsage](#resetcpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateAddOnCPUUsage](#updateaddoncpuusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateAddOnMemoryUsage](#updateaddonmemoryusage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetAddOnCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAddOnCPUUsage(name)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetAddOnMemoryUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAddOnMemoryUsage(name)
@@ -59,7 +59,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetEventCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 call_time, call_count = GetEventCPUUsage()
@@ -72,7 +72,7 @@ call_time, call_count = GetEventCPUUsage()
 
 ### GetFrameCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 call_time, call_count = GetFrameCPUUsage(frame, includeChildren)
@@ -92,7 +92,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetFunctionCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 call_time, call_count = GetFunctionCPUUsage()
@@ -105,7 +105,7 @@ call_time, call_count = GetFunctionCPUUsage()
 
 ### GetScriptCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetScriptCPUUsage()
@@ -117,7 +117,7 @@ result = GetScriptCPUUsage()
 
 ### ResetCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ResetCPUUsage()
@@ -125,7 +125,7 @@ ResetCPUUsage()
 
 ### UpdateAddOnCPUUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 UpdateAddOnCPUUsage()
@@ -133,7 +133,7 @@ UpdateAddOnCPUUsage()
 
 ### UpdateAddOnMemoryUsage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 UpdateAddOnMemoryUsage()

@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** CurrencyConstants
 - **Source file(s):** `CurrencyConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.AccountCurrencyTransferResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -31,7 +31,46 @@ Lua: `Enum.AccountCurrencyTransferResult`
 
 ### CurrencyConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Type | Value |
+|---|---|---|
+| `PLAYER_CURRENCY_CLIENT_FLAGS` | `PlayerCurrencyFlagsDbFlags` | `Enum.PlayerCurrencyFlagsDbFlags.InBackpack + Enum.PlayerCurrencyFlagsDbFlags.UnusedInUI` |
+| `MAX_CURRENCY_QUANTITY` | `number` | `100000000` |
+| `CONQUEST_ARENA_AND_BG_META_CURRENCY_ID` | `number` | `483` |
+| `CONQUEST_RATED_BG_META_CURRENCY_ID` | `number` | `484` |
+| `CONQUEST_ASHRAN_META_CURRENCY_ID` | `number` | `692` |
+| `ACCOUNT_WIDE_HONOR_CURRENCY_ID` | `number` | `1585` |
+| `ACCOUNT_WIDE_HONOR_LEVEL_CURRENCY_ID` | `number` | `1586` |
+| `CONQUEST_CURRENCY_ID` | `number` | `1602` |
+| `CONQUEST_POINTS_CURRENCY_ID` | `number` | `390` |
+| `CONQUEST_ARENA_META_CURRENCY_ID` | `number` | `483` |
+| `CONQUEST_BG_META_CURRENCY_ID` | `number` | `484` |
+| `HONOR_CURRENCY_ID` | `number` | `1792` |
+| `CLASSIC_HONOR_CURRENCY_ID` | `number` | `1901` |
+| `ARTIFACT_KNOWLEDGE_CURRENCY_ID` | `number` | `1171` |
+| `WAR_RESOURCES_CURRENCY_ID` | `number` | `1560` |
+| `ECHOES_OF_NYALOTHA_CURRENCY_ID` | `number` | `1803` |
+| `DRAGON_ISLES_SUPPLIES_CURRENCY_ID` | `number` | `2003` |
+| `QUESTIONMARK_INV_ICON` | `number` | `134400` |
+| `PVP_CURRENCY_CONQUEST_ALLIANCE_INV_ICON` | `number` | `463448` |
+| `PVP_CURRENCY_CONQUEST_HORDE_INV_ICON` | `number` | `463449` |
+| `PVP_CURRENCY_HONOR_ALLIANCE_INV_ICON` | `number` | `463450` |
+| `PVP_CURRENCY_HONOR_HORDE_INV_ICON` | `number` | `463451` |
+| `CURRENCY_ID_RENOWN` | `number` | `1822` |
+| `CURRENCY_ID_RENOWN_KYRIAN` | `number` | `1829` |
+| `CURRENCY_ID_RENOWN_VENTHYR` | `number` | `1830` |
+| `CURRENCY_ID_RENOWN_NIGHT_FAE` | `number` | `1831` |
+| `CURRENCY_ID_RENOWN_NECROLORD` | `number` | `1832` |
+| `CURRENCY_ID_WILLING_SOUL` | `number` | `1810` |
+| `CURRENCY_ID_RESERVOIR_ANIMA` | `number` | `1813` |
+| `CURRENCY_ID_PERKS_PROGRAM_DISPLAY_INFO` | `number` | `2032` |
+| `CURRENCY_ID_RENOWN_PVP_RANK` | `number` | `3473` |
+| `CURRENCY_ID_RENOWN_LEGACY` | `number` | `3485` |
+| `IMMEDIATE_CURRENCY_WALLET_ITEM_ID` | `number` | `276637` |
+| `CURRENCY_WALLET_TYPE_WOWMONEY` | `number` | `0` |
 
 **In Retail:**
 
@@ -112,7 +151,7 @@ Lua: `Enum.AccountCurrencyTransferResult`
 
 Lua: `Enum.CurrencyConversionResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -124,7 +163,7 @@ Lua: `Enum.CurrencyConversionResult`
 
 Lua: `Enum.CurrencyFilterType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -136,7 +175,7 @@ Lua: `Enum.CurrencyFilterType`
 
 Lua: `Enum.CurrencyFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -177,7 +216,7 @@ Lua: `Enum.CurrencyFlags`
 
 Lua: `Enum.CurrencyFlagsB`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -198,7 +237,7 @@ Lua: `Enum.CurrencyFlagsB`
 
 Lua: `Enum.CurrencyGainFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -212,7 +251,7 @@ Lua: `Enum.CurrencyGainFlags`
 
 Lua: `Enum.CurrencyTokenCategoryFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -222,11 +261,22 @@ Lua: `Enum.CurrencyTokenCategoryFlags`
 | `Virtual` | 8 |
 | `StartsCollapsed` | 16 |
 
+### CurrencyWeeksFromStartOption
+
+Lua: `Enum.CurrencyWeeksFromStartOption`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `DebugLogging` | 1 |
+| `IgnoreTimeBeforeStart` | 2 |
+
 ### LinkedCurrencyFlags
 
 Lua: `Enum.LinkedCurrencyFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -239,7 +289,7 @@ Lua: `Enum.LinkedCurrencyFlags`
 
 Lua: `Enum.PlayerCurrencyFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -250,7 +300,7 @@ Lua: `Enum.PlayerCurrencyFlags`
 
 Lua: `Enum.PlayerCurrencyFlagsDbFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

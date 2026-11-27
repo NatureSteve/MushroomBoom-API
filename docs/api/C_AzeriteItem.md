@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** AzeriteItem
 - **Source file(s):** `AzeriteItemDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FindActiveAzeriteItem](#c_azeriteitemfindactiveazeriteitem) | ✓ | ✓ | ✓ | ✓ |
-| [GetAzeriteItemXPInfo](#c_azeriteitemgetazeriteitemxpinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPowerLevel](#c_azeriteitemgetpowerlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetUnlimitedPowerLevel](#c_azeriteitemgetunlimitedpowerlevel) | ✓ | ✓ | ✓ | ✓ |
-| [HasActiveAzeriteItem](#c_azeriteitemhasactiveazeriteitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsAzeriteItem](#c_azeriteitemisazeriteitem) | ✓ | ✓ | ✓ | ✓ |
-| [IsAzeriteItemAtMaxLevel](#c_azeriteitemisazeriteitematmaxlevel) | ✓ | ✓ | ✓ | ✓ |
-| [IsAzeriteItemByID](#c_azeriteitemisazeriteitembyid) | ✓ | ✓ | ✓ | ✓ |
-| [IsAzeriteItemEnabled](#c_azeriteitemisazeriteitemenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsUnlimitedLevelingUnlocked](#c_azeriteitemisunlimitedlevelingunlocked) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FindActiveAzeriteItem](#c_azeriteitemfindactiveazeriteitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAzeriteItemXPInfo](#c_azeriteitemgetazeriteitemxpinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPowerLevel](#c_azeriteitemgetpowerlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUnlimitedPowerLevel](#c_azeriteitemgetunlimitedpowerlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasActiveAzeriteItem](#c_azeriteitemhasactiveazeriteitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAzeriteItem](#c_azeriteitemisazeriteitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAzeriteItemAtMaxLevel](#c_azeriteitemisazeriteitematmaxlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAzeriteItemByID](#c_azeriteitemisazeriteitembyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAzeriteItemEnabled](#c_azeriteitemisazeriteitemenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUnlimitedLevelingUnlocked](#c_azeriteitemisunlimitedlevelingunlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AzeriteItem.FindActiveAzeriteItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 activeAzeriteItemLocation = C_AzeriteItem.FindActiveAzeriteItem()
@@ -38,7 +38,7 @@ Flags: `MayReturnNothing`
 
 ### C_AzeriteItem.GetAzeriteItemXPInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 xp, totalLevelXP = C_AzeriteItem.GetAzeriteItemXPInfo(azeriteItemLocation)
@@ -57,7 +57,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteItem.GetPowerLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 powerLevel = C_AzeriteItem.GetPowerLevel(azeriteItemLocation)
@@ -75,7 +75,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteItem.GetUnlimitedPowerLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 powerLevel = C_AzeriteItem.GetUnlimitedPowerLevel(azeriteItemLocation)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteItem.HasActiveAzeriteItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasActiveAzeriteItem = C_AzeriteItem.HasActiveAzeriteItem()
@@ -105,7 +105,7 @@ hasActiveAzeriteItem = C_AzeriteItem.HasActiveAzeriteItem()
 
 ### C_AzeriteItem.IsAzeriteItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAzeriteItem = C_AzeriteItem.IsAzeriteItem(itemLocation)
@@ -123,7 +123,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteItem.IsAzeriteItemAtMaxLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAtMax = C_AzeriteItem.IsAzeriteItemAtMaxLevel()
@@ -135,7 +135,7 @@ isAtMax = C_AzeriteItem.IsAzeriteItemAtMaxLevel()
 
 ### C_AzeriteItem.IsAzeriteItemByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAzeriteItem = C_AzeriteItem.IsAzeriteItemByID(itemInfo)
@@ -153,7 +153,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteItem.IsAzeriteItemEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_AzeriteItem.IsAzeriteItemEnabled(azeriteItemLocation)
@@ -171,7 +171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteItem.IsUnlimitedLevelingUnlocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUnlimitedLevelingUnlocked = C_AzeriteItem.IsUnlimitedLevelingUnlocked()
@@ -183,15 +183,15 @@ isUnlimitedLevelingUnlocked = C_AzeriteItem.IsUnlimitedLevelingUnlocked()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AZERITE_ITEM_ENABLED_STATE_CHANGED](#azerite_item_enabled_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ITEM_EXPERIENCE_CHANGED](#azerite_item_experience_changed) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ITEM_POWER_LEVEL_CHANGED](#azerite_item_power_level_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AZERITE_ITEM_ENABLED_STATE_CHANGED](#azerite_item_enabled_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ITEM_EXPERIENCE_CHANGED](#azerite_item_experience_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ITEM_POWER_LEVEL_CHANGED](#azerite_item_power_level_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AZERITE_ITEM_ENABLED_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -201,7 +201,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ITEM_EXPERIENCE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -213,7 +213,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ITEM_POWER_LEVEL_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -229,7 +229,7 @@ Flags: `SynchronousEvent`
 
 ### UnlockedAzeriteEmpoweredItems
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

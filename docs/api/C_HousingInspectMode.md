@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** HousingInspectModeUI
 - **Source file(s):** `HousingInspectModeUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EnterInspectMode](#c_housinginspectmodeenterinspectmode) | ✓ | ✓ | ✓ | ✓ |
-| [ExitInspectMode](#c_housinginspectmodeexitinspectmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetHoveredDecorGUID](#c_housinginspectmodegethovereddecorguid) | ✓ | ✓ | ✓ | ✓ |
-| [IsHoveringDecor](#c_housinginspectmodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ |
-| [IsInInspectMode](#c_housinginspectmodeisininspectmode) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EnterInspectMode](#c_housinginspectmodeenterinspectmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ExitInspectMode](#c_housinginspectmodeexitinspectmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHoveredDecorGUID](#c_housinginspectmodegethovereddecorguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHoveringDecor](#c_housinginspectmodeishoveringdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInInspectMode](#c_housinginspectmodeisininspectmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingInspectMode.EnterInspectMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingInspectMode.EnterInspectMode()
@@ -29,7 +29,7 @@ C_HousingInspectMode.EnterInspectMode()
 
 ### C_HousingInspectMode.ExitInspectMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingInspectMode.ExitInspectMode()
@@ -39,7 +39,7 @@ C_HousingInspectMode.ExitInspectMode()
 
 ### C_HousingInspectMode.GetHoveredDecorGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 decorGUID = C_HousingInspectMode.GetHoveredDecorGUID()
@@ -53,7 +53,7 @@ decorGUID = C_HousingInspectMode.GetHoveredDecorGUID()
 
 ### C_HousingInspectMode.IsHoveringDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHoveringDecor = C_HousingInspectMode.IsHoveringDecor()
@@ -67,7 +67,7 @@ isHoveringDecor = C_HousingInspectMode.IsHoveringDecor()
 
 ### C_HousingInspectMode.IsInInspectMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInInspectMode = C_HousingInspectMode.IsInInspectMode()
@@ -81,14 +81,14 @@ isInInspectMode = C_HousingInspectMode.IsInInspectMode()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_INSPECT_MODE_DECOR_HOVERED_CHANGED](#housing_inspect_mode_decor_hovered_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_INSPECT_MODE_STATE_UPDATED](#housing_inspect_mode_state_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_INSPECT_MODE_DECOR_HOVERED_CHANGED](#housing_inspect_mode_decor_hovered_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_INSPECT_MODE_STATE_UPDATED](#housing_inspect_mode_state_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSING_INSPECT_MODE_DECOR_HOVERED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -96,7 +96,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_INSPECT_MODE_STATE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

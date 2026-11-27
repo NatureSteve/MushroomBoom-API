@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** TransmogOutfitConstants
 - **Source file(s):** `TransmogOutfitConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.TransmogOutfitCostModifiersApplied`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -24,7 +24,17 @@ Lua: `Enum.TransmogOutfitCostModifiersApplied`
 
 ### TransmogOutfitDataConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Type | Value |
+|---|---|---|
+| `EQUIP_TRANSMOG_OUTFIT_MANUAL_SPELL_ID` | `number` | `1247613` |
+| `CLEAR_TRANSMOG_OUTFIT_MANUAL_SPELL_ID` | `number` | `1247917` |
+| `TRANSMOG_OUTFIT_SLOT_NONE` | `TransmogOutfitSlot` | `-1` |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -35,7 +45,7 @@ Lua: `Enum.TransmogOutfitCostModifiersApplied`
 
 Lua: `Enum.TransmogOutfitDataFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -45,7 +55,7 @@ Lua: `Enum.TransmogOutfitDataFlags`
 
 Lua: `Enum.TransmogOutfitDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -59,7 +69,7 @@ Lua: `Enum.TransmogOutfitDisplayType`
 
 Lua: `Enum.TransmogOutfitEntryFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -74,7 +84,7 @@ Lua: `Enum.TransmogOutfitEntryFlags`
 
 Lua: `Enum.TransmogOutfitEntrySource`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -86,7 +96,7 @@ Lua: `Enum.TransmogOutfitEntrySource`
 
 Lua: `Enum.TransmogOutfitEquipAction`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -101,7 +111,7 @@ Lua: `Enum.TransmogOutfitEquipAction`
 
 Lua: `Enum.TransmogOutfitSetType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -113,7 +123,7 @@ Lua: `Enum.TransmogOutfitSetType`
 
 Lua: `Enum.TransmogOutfitSlot`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -137,7 +147,7 @@ Lua: `Enum.TransmogOutfitSlot`
 
 Lua: `Enum.TransmogOutfitSlotError`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -161,7 +171,7 @@ Lua: `Enum.TransmogOutfitSlotError`
 
 Lua: `Enum.TransmogOutfitSlotFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -173,7 +183,30 @@ Lua: `Enum.TransmogOutfitSlotFlags`
 
 Lua: `Enum.TransmogOutfitSlotOption`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `OneHandedWeapon` | 1 |
+| `TwoHandedWeapon` | 2 |
+| `RangedWeapon` | 3 |
+| `OffHand` | 4 |
+| `Shield` | 5 |
+| `DeprecatedReuseMe` | 6 |
+| `FuryTwoHandedWeapon` | 7 |
+| `ArtifactSpecOne` | 8 |
+| `ArtifactSpecTwo` | 9 |
+| `ArtifactSpecThree` | 10 |
+| `ArtifactSpecFour` | 11 |
+| `ArmorCloth` | 12 |
+| `ArmorLeather` | 13 |
+| `ArmorMail` | 14 |
+| `ArmorPlate` | 15 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -194,7 +227,7 @@ Lua: `Enum.TransmogOutfitSlotOption`
 
 Lua: `Enum.TransmogOutfitSlotOptionFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -206,7 +239,7 @@ Lua: `Enum.TransmogOutfitSlotOptionFlags`
 
 Lua: `Enum.TransmogOutfitSlotOptionSheatheCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -219,7 +252,7 @@ Lua: `Enum.TransmogOutfitSlotOptionSheatheCategory`
 
 Lua: `Enum.TransmogOutfitSlotPosition`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -231,7 +264,7 @@ Lua: `Enum.TransmogOutfitSlotPosition`
 
 Lua: `Enum.TransmogOutfitSlotSaveFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -241,7 +274,22 @@ Lua: `Enum.TransmogOutfitSlotSaveFlags`
 
 Lua: `Enum.TransmogOutfitSlotWarning`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Ok` | 0 |
+| `InvalidEquippedDestinationItem` | 1 |
+| `WrongWeaponCategoryEquipped` | 2 |
+| `WrongArmorTypeEquipped` | 3 |
+| `EquippedItemLowLevel` | 4 |
+| `PendingWeaponChanges` | 5 |
+| `WeaponDoesNotSupportIllusions` | 6 |
+| `NothingEquipped` | 7 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -256,7 +304,7 @@ Lua: `Enum.TransmogOutfitSlotWarning`
 
 Lua: `Enum.TransmogOutfitTransactionFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -275,7 +323,7 @@ Lua: `Enum.TransmogOutfitTransactionFlags`
 
 Lua: `Enum.TransmogOutfitTransactionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -285,11 +333,22 @@ Lua: `Enum.TransmogOutfitTransactionType`
 | `UpdateSlots` | 3 |
 | `UpdateSituations` | 4 |
 
+### TransmogSettingsUpdateType
+
+Lua: `Enum.TransmogSettingsUpdateType`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `OptOut` | 1 |
+
 ### TransmogSituation
 
 Lua: `Enum.TransmogSituation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -330,7 +389,7 @@ Lua: `Enum.TransmogSituation`
 
 Lua: `Enum.TransmogSituationFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -346,7 +405,7 @@ Lua: `Enum.TransmogSituationFlags`
 
 Lua: `Enum.TransmogSituationGroupFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -356,7 +415,26 @@ Lua: `Enum.TransmogSituationGroupFlags`
 
 Lua: `Enum.TransmogSituationTrigger`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Manual` | 1 |
+| `TransmogUpdate` | 2 |
+| `Location` | 3 |
+| `Movement` | 4 |
+| `Specialization` | 5 |
+| `EquipmentSet` | 6 |
+| `Forms` | 7 |
+| `EventOutfit` | 8 |
+| `Weather` | 9 |
+| `TimeOfDay` | 10 |
+| `SettingsUpdate` | 11 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -376,7 +454,7 @@ Lua: `Enum.TransmogSituationTrigger`
 
 Lua: `Enum.TransmogSituationTriggerFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -390,7 +468,7 @@ Lua: `Enum.TransmogSituationTriggerFlags`
 
 Lua: `Enum.TransmogSituationTriggerType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -403,7 +481,7 @@ Lua: `Enum.TransmogSituationTriggerType`
 
 Lua: `Enum.TransmogTimeOfDayCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

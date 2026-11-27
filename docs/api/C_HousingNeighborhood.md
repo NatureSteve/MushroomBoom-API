@@ -5,46 +5,46 @@
 - **Blizzard system name(s):** HousingNeighborhoodUI
 - **Source file(s):** `HousingNeighborhoodUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanReturnAfterVisitingHouse](#c_housingneighborhoodcanreturnaftervisitinghouse) | ✓ | ✓ | ✓ | ✓ |
-| [CancelInviteToNeighborhood](#c_housingneighborhoodcancelinvitetoneighborhood) | ✓ | ✓ | ✓ | ✓ |
-| [DemoteToResident](#c_housingneighborhooddemotetoresident) | ✓ | ✓ | ✓ | ✓ |
-| [GetCornerstoneHouseInfo](#c_housingneighborhoodgetcornerstonehouseinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCornerstoneNeighborhoodInfo](#c_housingneighborhoodgetcornerstoneneighborhoodinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCornerstonePurchaseMode](#c_housingneighborhoodgetcornerstonepurchasemode) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentNeighborhoodTextureSuffix](#c_housingneighborhoodgetcurrentneighborhoodtexturesuffix) | ✓ | ✓ | ✓ | ✓ |
-| [GetDiscountedMovePrice](#c_housingneighborhoodgetdiscountedmoveprice) | ✓ | ✓ | ✓ | ✓ |
-| [GetMoveCooldownTime](#c_housingneighborhoodgetmovecooldowntime) | ✓ | ✓ | ✓ | ✓ |
-| [GetNeighborhoodMapData](#c_housingneighborhoodgetneighborhoodmapdata) | ✓ | ✓ | ✓ | ✓ |
-| [GetNeighborhoodName](#c_housingneighborhoodgetneighborhoodname) | ✓ | ✓ | ✓ | ✓ |
-| [GetNeighborhoodPlotName](#c_housingneighborhoodgetneighborhoodplotname) | ✓ | ✓ | ✓ | ✓ |
-| [GetPreviousHouseIdentifier](#c_housingneighborhoodgetprevioushouseidentifier) | ✓ | ✓ | ✓ | ✓ |
-| [HasPermissionToPurchase](#c_housingneighborhoodhaspermissiontopurchase) | ✓ | ✓ | ✓ | ✓ |
-| [InvitePlayerToNeighborhood](#c_housingneighborhoodinviteplayertoneighborhood) | ✓ | ✓ | ✓ | ✓ |
-| [IsNeighborhoodManager](#c_housingneighborhoodisneighborhoodmanager) | ✓ | ✓ | ✓ | ✓ |
-| [IsNeighborhoodOwner](#c_housingneighborhoodisneighborhoodowner) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerInOtherPlayersPlot](#c_housingneighborhoodisplayerinotherplayersplot) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlotAvailableForPurchase](#c_housingneighborhoodisplotavailableforpurchase) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlotOwnedByPlayer](#c_housingneighborhoodisplotownedbyplayer) | ✓ | ✓ | ✓ | ✓ |
-| [OnBulletinBoardClosed](#c_housingneighborhoodonbulletinboardclosed) | ✓ | ✓ | ✓ | ✓ |
-| [OnCornerstoneClosed](#c_housingneighborhoodoncornerstoneclosed) | ✓ | ✓ | ✓ | ✓ |
-| [PromoteToManager](#c_housingneighborhoodpromotetomanager) | ✓ | ✓ | ✓ | ✓ |
-| [RequestNeighborhoodInfo](#c_housingneighborhoodrequestneighborhoodinfo) | ✓ | ✓ | ✓ | ✓ |
-| [RequestNeighborhoodRoster](#c_housingneighborhoodrequestneighborhoodroster) | ✓ | ✓ | ✓ | ✓ |
-| [RequestPendingNeighborhoodInvites](#c_housingneighborhoodrequestpendingneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ |
-| [TransferNeighborhoodOwnership](#c_housingneighborhoodtransferneighborhoodownership) | ✓ | ✓ | ✓ | ✓ |
-| [TryEvictPlayer](#c_housingneighborhoodtryevictplayer) | ✓ | ✓ | ✓ | ✓ |
-| [TryMoveHouse](#c_housingneighborhoodtrymovehouse) | ✓ | ✓ | ✓ | ✓ |
-| [TryPurchasePlot](#c_housingneighborhoodtrypurchaseplot) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanReturnAfterVisitingHouse](#c_housingneighborhoodcanreturnaftervisitinghouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelInviteToNeighborhood](#c_housingneighborhoodcancelinvitetoneighborhood) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DemoteToResident](#c_housingneighborhooddemotetoresident) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCornerstoneHouseInfo](#c_housingneighborhoodgetcornerstonehouseinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCornerstoneNeighborhoodInfo](#c_housingneighborhoodgetcornerstoneneighborhoodinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCornerstonePurchaseMode](#c_housingneighborhoodgetcornerstonepurchasemode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentNeighborhoodTextureSuffix](#c_housingneighborhoodgetcurrentneighborhoodtexturesuffix) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDiscountedMovePrice](#c_housingneighborhoodgetdiscountedmoveprice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMoveCooldownTime](#c_housingneighborhoodgetmovecooldowntime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNeighborhoodMapData](#c_housingneighborhoodgetneighborhoodmapdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNeighborhoodName](#c_housingneighborhoodgetneighborhoodname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNeighborhoodPlotName](#c_housingneighborhoodgetneighborhoodplotname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPreviousHouseIdentifier](#c_housingneighborhoodgetprevioushouseidentifier) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPermissionToPurchase](#c_housingneighborhoodhaspermissiontopurchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InvitePlayerToNeighborhood](#c_housingneighborhoodinviteplayertoneighborhood) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNeighborhoodManager](#c_housingneighborhoodisneighborhoodmanager) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNeighborhoodOwner](#c_housingneighborhoodisneighborhoodowner) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerInOtherPlayersPlot](#c_housingneighborhoodisplayerinotherplayersplot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlotAvailableForPurchase](#c_housingneighborhoodisplotavailableforpurchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlotOwnedByPlayer](#c_housingneighborhoodisplotownedbyplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnBulletinBoardClosed](#c_housingneighborhoodonbulletinboardclosed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnCornerstoneClosed](#c_housingneighborhoodoncornerstoneclosed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PromoteToManager](#c_housingneighborhoodpromotetomanager) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestNeighborhoodInfo](#c_housingneighborhoodrequestneighborhoodinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestNeighborhoodRoster](#c_housingneighborhoodrequestneighborhoodroster) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestPendingNeighborhoodInvites](#c_housingneighborhoodrequestpendingneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TransferNeighborhoodOwnership](#c_housingneighborhoodtransferneighborhoodownership) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TryEvictPlayer](#c_housingneighborhoodtryevictplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TryMoveHouse](#c_housingneighborhoodtrymovehouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TryPurchasePlot](#c_housingneighborhoodtrypurchaseplot) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingNeighborhood.CanReturnAfterVisitingHouse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canReturn = C_HousingNeighborhood.CanReturnAfterVisitingHouse()
@@ -56,7 +56,7 @@ canReturn = C_HousingNeighborhood.CanReturnAfterVisitingHouse()
 
 ### C_HousingNeighborhood.CancelInviteToNeighborhood
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.CancelInviteToNeighborhood(playerName)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.DemoteToResident
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.DemoteToResident(playerGUID)
@@ -88,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.GetCornerstoneHouseInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 houseInfo = C_HousingNeighborhood.GetCornerstoneHouseInfo()
@@ -102,7 +102,7 @@ houseInfo = C_HousingNeighborhood.GetCornerstoneHouseInfo()
 
 ### C_HousingNeighborhood.GetCornerstoneNeighborhoodInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 neighborhoodInfo = C_HousingNeighborhood.GetCornerstoneNeighborhoodInfo()
@@ -116,7 +116,7 @@ neighborhoodInfo = C_HousingNeighborhood.GetCornerstoneNeighborhoodInfo()
 
 ### C_HousingNeighborhood.GetCornerstonePurchaseMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 purchaseMode = C_HousingNeighborhood.GetCornerstonePurchaseMode()
@@ -130,7 +130,7 @@ purchaseMode = C_HousingNeighborhood.GetCornerstonePurchaseMode()
 
 ### C_HousingNeighborhood.GetCurrentNeighborhoodTextureSuffix
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 neighborhoodTextureSuffix = C_HousingNeighborhood.GetCurrentNeighborhoodTextureSuffix()
@@ -142,7 +142,7 @@ neighborhoodTextureSuffix = C_HousingNeighborhood.GetCurrentNeighborhoodTextureS
 
 ### C_HousingNeighborhood.GetDiscountedMovePrice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 movePrice = C_HousingNeighborhood.GetDiscountedMovePrice()
@@ -156,7 +156,7 @@ movePrice = C_HousingNeighborhood.GetDiscountedMovePrice()
 
 ### C_HousingNeighborhood.GetMoveCooldownTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 movecooldownTime = C_HousingNeighborhood.GetMoveCooldownTime()
@@ -170,7 +170,7 @@ movecooldownTime = C_HousingNeighborhood.GetMoveCooldownTime()
 
 ### C_HousingNeighborhood.GetNeighborhoodMapData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 neighborhoodPlots = C_HousingNeighborhood.GetNeighborhoodMapData()
@@ -182,7 +182,7 @@ neighborhoodPlots = C_HousingNeighborhood.GetNeighborhoodMapData()
 
 ### C_HousingNeighborhood.GetNeighborhoodName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 neighborhoodName = C_HousingNeighborhood.GetNeighborhoodName()
@@ -194,7 +194,7 @@ neighborhoodName = C_HousingNeighborhood.GetNeighborhoodName()
 
 ### C_HousingNeighborhood.GetNeighborhoodPlotName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 neighborhoodName = C_HousingNeighborhood.GetNeighborhoodPlotName(plotIndex)
@@ -212,7 +212,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.GetPreviousHouseIdentifier
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 previousHouseIdentifier = C_HousingNeighborhood.GetPreviousHouseIdentifier()
@@ -226,7 +226,7 @@ previousHouseIdentifier = C_HousingNeighborhood.GetPreviousHouseIdentifier()
 
 ### C_HousingNeighborhood.HasPermissionToPurchase
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cantPurchaseReason = C_HousingNeighborhood.HasPermissionToPurchase()
@@ -240,7 +240,7 @@ cantPurchaseReason = C_HousingNeighborhood.HasPermissionToPurchase()
 
 ### C_HousingNeighborhood.InvitePlayerToNeighborhood
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.InvitePlayerToNeighborhood(playerName)
@@ -256,7 +256,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.IsNeighborhoodManager
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isManager = C_HousingNeighborhood.IsNeighborhoodManager()
@@ -268,7 +268,7 @@ isManager = C_HousingNeighborhood.IsNeighborhoodManager()
 
 ### C_HousingNeighborhood.IsNeighborhoodOwner
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOwner = C_HousingNeighborhood.IsNeighborhoodOwner()
@@ -280,7 +280,7 @@ isOwner = C_HousingNeighborhood.IsNeighborhoodOwner()
 
 ### C_HousingNeighborhood.IsPlayerInOtherPlayersPlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInUnownedPlot = C_HousingNeighborhood.IsPlayerInOtherPlayersPlot()
@@ -294,7 +294,7 @@ isInUnownedPlot = C_HousingNeighborhood.IsPlayerInOtherPlayersPlot()
 
 ### C_HousingNeighborhood.IsPlotAvailableForPurchase
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailable = C_HousingNeighborhood.IsPlotAvailableForPurchase()
@@ -308,7 +308,7 @@ isAvailable = C_HousingNeighborhood.IsPlotAvailableForPurchase()
 
 ### C_HousingNeighborhood.IsPlotOwnedByPlayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPlayerOwned = C_HousingNeighborhood.IsPlotOwnedByPlayer()
@@ -322,7 +322,7 @@ isPlayerOwned = C_HousingNeighborhood.IsPlotOwnedByPlayer()
 
 ### C_HousingNeighborhood.OnBulletinBoardClosed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.OnBulletinBoardClosed()
@@ -330,7 +330,7 @@ C_HousingNeighborhood.OnBulletinBoardClosed()
 
 ### C_HousingNeighborhood.OnCornerstoneClosed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.OnCornerstoneClosed()
@@ -338,7 +338,7 @@ C_HousingNeighborhood.OnCornerstoneClosed()
 
 ### C_HousingNeighborhood.PromoteToManager
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.PromoteToManager(playerGUID)
@@ -354,7 +354,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.RequestNeighborhoodInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.RequestNeighborhoodInfo()
@@ -362,7 +362,7 @@ C_HousingNeighborhood.RequestNeighborhoodInfo()
 
 ### C_HousingNeighborhood.RequestNeighborhoodRoster
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.RequestNeighborhoodRoster()
@@ -372,7 +372,7 @@ C_HousingNeighborhood.RequestNeighborhoodRoster()
 
 ### C_HousingNeighborhood.RequestPendingNeighborhoodInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.RequestPendingNeighborhoodInvites()
@@ -382,7 +382,7 @@ C_HousingNeighborhood.RequestPendingNeighborhoodInvites()
 
 ### C_HousingNeighborhood.TransferNeighborhoodOwnership
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.TransferNeighborhoodOwnership(playerGUID)
@@ -398,7 +398,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.TryEvictPlayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.TryEvictPlayer(plotID)
@@ -414,7 +414,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingNeighborhood.TryMoveHouse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.TryMoveHouse()
@@ -424,7 +424,7 @@ C_HousingNeighborhood.TryMoveHouse()
 
 ### C_HousingNeighborhood.TryPurchasePlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingNeighborhood.TryPurchasePlot()
@@ -434,25 +434,25 @@ C_HousingNeighborhood.TryPurchasePlot()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CANCEL_NEIGHBORHOOD_INVITE_RESPONSE](#cancel_neighborhood_invite_response) | ✓ | ✓ | ✓ | ✓ |
-| [CLOSE_PLOT_CORNERSTONE](#close_plot_cornerstone) | ✓ | ✓ | ✓ | ✓ |
-| [NEIGHBORHOOD_INFO_UPDATED](#neighborhood_info_updated) | ✓ | ✓ | ✓ | ✓ |
-| [NEIGHBORHOOD_INVITE_RESPONSE](#neighborhood_invite_response) | ✓ | ✓ | ✓ | ✓ |
-| [NEIGHBORHOOD_MAP_DATA_UPDATED](#neighborhood_map_data_updated) | ✓ | ✓ | ✓ | ✓ |
-| [NEIGHBORHOOD_NAME_UPDATED](#neighborhood_name_updated) | ✓ | ✓ | ✓ | ✓ |
-| [OPEN_PLOT_CORNERSTONE](#open_plot_cornerstone) | ✓ | ✓ | ✓ | ✓ |
-| [PENDING_NEIGHBORHOOD_INVITES_RECIEVED](#pending_neighborhood_invites_recieved) | ✓ | ✓ | ✓ | ✓ |
-| [PURCHASE_PLOT_RESULT](#purchase_plot_result) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_PLAYER_EVICTED_DIALOG](#show_player_evicted_dialog) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BULLETIN_BOARD_MEMBER_TYPE](#update_bulletin_board_member_type) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BULLETIN_BOARD_ROSTER](#update_bulletin_board_roster) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BULLETIN_BOARD_ROSTER_STATUSES](#update_bulletin_board_roster_statuses) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CANCEL_NEIGHBORHOOD_INVITE_RESPONSE](#cancel_neighborhood_invite_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLOSE_PLOT_CORNERSTONE](#close_plot_cornerstone) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEIGHBORHOOD_INFO_UPDATED](#neighborhood_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEIGHBORHOOD_INVITE_RESPONSE](#neighborhood_invite_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEIGHBORHOOD_MAP_DATA_UPDATED](#neighborhood_map_data_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEIGHBORHOOD_NAME_UPDATED](#neighborhood_name_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OPEN_PLOT_CORNERSTONE](#open_plot_cornerstone) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PENDING_NEIGHBORHOOD_INVITES_RECIEVED](#pending_neighborhood_invites_recieved) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PURCHASE_PLOT_RESULT](#purchase_plot_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_PLAYER_EVICTED_DIALOG](#show_player_evicted_dialog) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BULLETIN_BOARD_MEMBER_TYPE](#update_bulletin_board_member_type) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BULLETIN_BOARD_ROSTER](#update_bulletin_board_roster) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BULLETIN_BOARD_ROSTER_STATUSES](#update_bulletin_board_roster_statuses) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CANCEL_NEIGHBORHOOD_INVITE_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -463,7 +463,7 @@ Flags: `SynchronousEvent`
 
 ### CLOSE_PLOT_CORNERSTONE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -471,7 +471,7 @@ Flags: `SynchronousEvent`
 
 ### NEIGHBORHOOD_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -481,7 +481,7 @@ Flags: `SynchronousEvent`
 
 ### NEIGHBORHOOD_INVITE_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -491,7 +491,7 @@ Flags: `SynchronousEvent`
 
 ### NEIGHBORHOOD_MAP_DATA_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -499,7 +499,7 @@ Flags: `UniqueEvent`
 
 ### NEIGHBORHOOD_NAME_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -510,7 +510,7 @@ Flags: `UniqueEvent`
 
 ### OPEN_PLOT_CORNERSTONE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -518,7 +518,7 @@ Flags: `SynchronousEvent`
 
 ### PENDING_NEIGHBORHOOD_INVITES_RECIEVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -529,7 +529,7 @@ Flags: `SynchronousEvent`
 
 ### PURCHASE_PLOT_RESULT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -539,7 +539,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_PLAYER_EVICTED_DIALOG
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -547,7 +547,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BULLETIN_BOARD_MEMBER_TYPE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -558,7 +558,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BULLETIN_BOARD_ROSTER
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -569,7 +569,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BULLETIN_BOARD_ROSTER_STATUSES
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -583,7 +583,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.CornerstonePurchaseMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

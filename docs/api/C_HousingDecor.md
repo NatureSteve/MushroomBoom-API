@@ -5,51 +5,51 @@
 - **Blizzard system name(s):** HousingDecorUI
 - **Source file(s):** `HousingDecorUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AnyDecorPlacedInRoom](#c_housingdecoranydecorplacedinroom) | ✓ | · | · | · |
-| [CancelActiveEditing](#c_housingdecorcancelactiveediting) | ✓ | ✓ | ✓ | ✓ |
-| [CommitDecorMovement](#c_housingdecorcommitdecormovement) | ✓ | ✓ | ✓ | ✓ |
-| [EnterPreviewState](#c_housingdecorenterpreviewstate) | ✓ | ✓ | ✓ | ✓ |
-| [ExitPreviewState](#c_housingdecorexitpreviewstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllMaxPlacementBudgets](#c_housingdecorgetallmaxplacementbudgets) | ✓ | · | · | · |
-| [GetAllPlacedDecor](#c_housingdecorgetallplaceddecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllSpentPlacementBudgets](#c_housingdecorgetallspentplacementbudgets) | ✓ | · | · | · |
-| [GetDecorAssignedPetName](#c_housingdecorgetdecorassignedpetname) | ✓ | · | · | · |
-| [GetDecorCanAttachPet](#c_housingdecorgetdecorcanattachpet) | ✓ | · | · | · |
-| [GetDecorHyperlink](#c_housingdecorgetdecorhyperlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetDecorIcon](#c_housingdecorgetdecoricon) | ✓ | ✓ | ✓ | ✓ |
-| [GetDecorInstanceInfoForGUID](#c_housingdecorgetdecorinstanceinfoforguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetDecorName](#c_housingdecorgetdecorname) | ✓ | ✓ | ✓ | ✓ |
-| [GetHoveredDecorInfo](#c_housingdecorgethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxPetPlacementBudget](#c_housingdecorgetmaxpetplacementbudget) | ✓ | · | · | · |
-| [GetMaxPlacementBudget](#c_housingdecorgetmaxplacementbudget) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumDecorPlaced](#c_housingdecorgetnumdecorplaced) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumPreviewDecor](#c_housingdecorgetnumpreviewdecor) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedDecorInfo](#c_housingdecorgetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpentPetPlacementBudget](#c_housingdecorgetspentpetplacementbudget) | ✓ | · | · | · |
-| [GetSpentPlacementBudget](#c_housingdecorgetspentplacementbudget) | ✓ | ✓ | ✓ | ✓ |
-| [HasMaxPlacementBudget](#c_housingdecorhasmaxplacementbudget) | ✓ | ✓ | ✓ | ✓ |
-| [IsDecorSelected](#c_housingdecorisdecorselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsGridVisible](#c_housingdecorisgridvisible) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorDoorHovered](#c_housingdecorishouseexteriordoorhovered) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseExteriorHovered](#c_housingdecorishouseexteriorhovered) | ✓ | ✓ | ✓ | ✓ |
-| [IsHoveringDecor](#c_housingdecorishoveringdecor) | ✓ | ✓ | ✓ | ✓ |
-| [IsModeDisabledForPreviewState](#c_housingdecorismodedisabledforpreviewstate) | ✓ | ✓ | ✓ | ✓ |
-| [IsPreviewState](#c_housingdecorispreviewstate) | ✓ | ✓ | ✓ | ✓ |
-| [RemovePlacedDecorEntry](#c_housingdecorremoveplaceddecorentry) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveSelectedDecor](#c_housingdecorremoveselecteddecor) | ✓ | ✓ | ✓ | ✓ |
-| [SetGridVisible](#c_housingdecorsetgridvisible) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlacedDecorEntryHovered](#c_housingdecorsetplaceddecorentryhovered) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlacedDecorEntrySelected](#c_housingdecorsetplaceddecorentryselected) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AnyDecorPlacedInRoom](#c_housingdecoranydecorplacedinroom) | ✓ | ✓ | · | · | · |
+| [CancelActiveEditing](#c_housingdecorcancelactiveediting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CommitDecorMovement](#c_housingdecorcommitdecormovement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnterPreviewState](#c_housingdecorenterpreviewstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ExitPreviewState](#c_housingdecorexitpreviewstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllMaxPlacementBudgets](#c_housingdecorgetallmaxplacementbudgets) | ✓ | ✓ | · | · | · |
+| [GetAllPlacedDecor](#c_housingdecorgetallplaceddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllSpentPlacementBudgets](#c_housingdecorgetallspentplacementbudgets) | ✓ | ✓ | · | · | · |
+| [GetDecorAssignedPetName](#c_housingdecorgetdecorassignedpetname) | ✓ | ✓ | · | · | · |
+| [GetDecorCanAttachPet](#c_housingdecorgetdecorcanattachpet) | ✓ | ✓ | · | · | · |
+| [GetDecorHyperlink](#c_housingdecorgetdecorhyperlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDecorIcon](#c_housingdecorgetdecoricon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDecorInstanceInfoForGUID](#c_housingdecorgetdecorinstanceinfoforguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDecorName](#c_housingdecorgetdecorname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHoveredDecorInfo](#c_housingdecorgethovereddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxPetPlacementBudget](#c_housingdecorgetmaxpetplacementbudget) | ✓ | ✓ | · | · | · |
+| [GetMaxPlacementBudget](#c_housingdecorgetmaxplacementbudget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumDecorPlaced](#c_housingdecorgetnumdecorplaced) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumPreviewDecor](#c_housingdecorgetnumpreviewdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedDecorInfo](#c_housingdecorgetselecteddecorinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpentPetPlacementBudget](#c_housingdecorgetspentpetplacementbudget) | ✓ | ✓ | · | · | · |
+| [GetSpentPlacementBudget](#c_housingdecorgetspentplacementbudget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasMaxPlacementBudget](#c_housingdecorhasmaxplacementbudget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDecorSelected](#c_housingdecorisdecorselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGridVisible](#c_housingdecorisgridvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorDoorHovered](#c_housingdecorishouseexteriordoorhovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseExteriorHovered](#c_housingdecorishouseexteriorhovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHoveringDecor](#c_housingdecorishoveringdecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsModeDisabledForPreviewState](#c_housingdecorismodedisabledforpreviewstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPreviewState](#c_housingdecorispreviewstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemovePlacedDecorEntry](#c_housingdecorremoveplaceddecorentry) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveSelectedDecor](#c_housingdecorremoveselecteddecor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGridVisible](#c_housingdecorsetgridvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlacedDecorEntryHovered](#c_housingdecorsetplaceddecorentryhovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlacedDecorEntrySelected](#c_housingdecorsetplaceddecorentryselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HousingDecor.AnyDecorPlacedInRoom
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPlaced = C_HousingDecor.AnyDecorPlacedInRoom(roomGUID)
@@ -69,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.CancelActiveEditing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.CancelActiveEditing()
@@ -79,7 +79,7 @@ C_HousingDecor.CancelActiveEditing()
 
 ### C_HousingDecor.CommitDecorMovement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.CommitDecorMovement()
@@ -89,7 +89,7 @@ C_HousingDecor.CommitDecorMovement()
 
 ### C_HousingDecor.EnterPreviewState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.EnterPreviewState()
@@ -97,7 +97,7 @@ C_HousingDecor.EnterPreviewState()
 
 ### C_HousingDecor.ExitPreviewState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.ExitPreviewState()
@@ -105,7 +105,7 @@ C_HousingDecor.ExitPreviewState()
 
 ### C_HousingDecor.GetAllMaxPlacementBudgets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 interiorMaxBudgets, exteriorMaxBudgets = C_HousingDecor.GetAllMaxPlacementBudgets()
@@ -120,7 +120,7 @@ interiorMaxBudgets, exteriorMaxBudgets = C_HousingDecor.GetAllMaxPlacementBudget
 
 ### C_HousingDecor.GetAllPlacedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 placedDecor = C_HousingDecor.GetAllPlacedDecor()
@@ -136,7 +136,7 @@ Flags: `HasRestrictions`
 
 ### C_HousingDecor.GetAllSpentPlacementBudgets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 interiorSpentBudgets, exteriorSpentBudgets = C_HousingDecor.GetAllSpentPlacementBudgets()
@@ -151,7 +151,7 @@ interiorSpentBudgets, exteriorSpentBudgets = C_HousingDecor.GetAllSpentPlacement
 
 ### C_HousingDecor.GetDecorAssignedPetName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_HousingDecor.GetDecorAssignedPetName(decorGUID)
@@ -171,7 +171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.GetDecorCanAttachPet
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canAttachPet = C_HousingDecor.GetDecorCanAttachPet(decorID)
@@ -189,7 +189,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.GetDecorHyperlink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hyperLink = C_HousingDecor.GetDecorHyperlink(decorID)
@@ -207,7 +207,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.GetDecorIcon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 icon = C_HousingDecor.GetDecorIcon(decorID)
@@ -225,7 +225,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.GetDecorInstanceInfoForGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingDecor.GetDecorInstanceInfoForGUID(decorGUID)
@@ -245,7 +245,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.GetDecorName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = C_HousingDecor.GetDecorName(decorID)
@@ -263,7 +263,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.GetHoveredDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingDecor.GetHoveredDecorInfo()
@@ -277,7 +277,7 @@ info = C_HousingDecor.GetHoveredDecorInfo()
 
 ### C_HousingDecor.GetMaxPetPlacementBudget
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxBudget = C_HousingDecor.GetMaxPetPlacementBudget()
@@ -291,9 +291,9 @@ maxBudget = C_HousingDecor.GetMaxPetPlacementBudget()
 
 ### C_HousingDecor.GetMaxPlacementBudget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 maxBudget = C_HousingDecor.GetMaxPlacementBudget()
@@ -319,7 +319,7 @@ maxBudget = C_HousingDecor.GetMaxPlacementBudget()
 
 ### C_HousingDecor.GetNumDecorPlaced
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numPlaced = C_HousingDecor.GetNumDecorPlaced()
@@ -333,7 +333,7 @@ numPlaced = C_HousingDecor.GetNumDecorPlaced()
 
 ### C_HousingDecor.GetNumPreviewDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numDecor = C_HousingDecor.GetNumPreviewDecor()
@@ -345,7 +345,7 @@ numDecor = C_HousingDecor.GetNumPreviewDecor()
 
 ### C_HousingDecor.GetSelectedDecorInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_HousingDecor.GetSelectedDecorInfo()
@@ -359,7 +359,7 @@ info = C_HousingDecor.GetSelectedDecorInfo()
 
 ### C_HousingDecor.GetSpentPetPlacementBudget
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalCost = C_HousingDecor.GetSpentPetPlacementBudget()
@@ -373,9 +373,9 @@ totalCost = C_HousingDecor.GetSpentPetPlacementBudget()
 
 ### C_HousingDecor.GetSpentPlacementBudget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 totalCost = C_HousingDecor.GetSpentPlacementBudget()
@@ -401,7 +401,7 @@ totalCost = C_HousingDecor.GetSpentPlacementBudget()
 
 ### C_HousingDecor.HasMaxPlacementBudget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasMaxBudget = C_HousingDecor.HasMaxPlacementBudget()
@@ -415,7 +415,7 @@ hasMaxBudget = C_HousingDecor.HasMaxPlacementBudget()
 
 ### C_HousingDecor.IsDecorSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelectedDecor = C_HousingDecor.IsDecorSelected()
@@ -429,7 +429,7 @@ hasSelectedDecor = C_HousingDecor.IsDecorSelected()
 
 ### C_HousingDecor.IsGridVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 gridVisible = C_HousingDecor.IsGridVisible()
@@ -441,7 +441,7 @@ gridVisible = C_HousingDecor.IsGridVisible()
 
 ### C_HousingDecor.IsHouseExteriorDoorHovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorDoorHovered = C_HousingDecor.IsHouseExteriorDoorHovered()
@@ -455,7 +455,7 @@ isHouseExteriorDoorHovered = C_HousingDecor.IsHouseExteriorDoorHovered()
 
 ### C_HousingDecor.IsHouseExteriorHovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHouseExteriorHovered = C_HousingDecor.IsHouseExteriorHovered()
@@ -469,7 +469,7 @@ isHouseExteriorHovered = C_HousingDecor.IsHouseExteriorHovered()
 
 ### C_HousingDecor.IsHoveringDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHoveringDecor = C_HousingDecor.IsHoveringDecor()
@@ -483,7 +483,7 @@ isHoveringDecor = C_HousingDecor.IsHoveringDecor()
 
 ### C_HousingDecor.IsModeDisabledForPreviewState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isModeDisabled = C_HousingDecor.IsModeDisabledForPreviewState(mode)
@@ -501,7 +501,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.IsPreviewState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPreviewState = C_HousingDecor.IsPreviewState()
@@ -513,7 +513,7 @@ isPreviewState = C_HousingDecor.IsPreviewState()
 
 ### C_HousingDecor.RemovePlacedDecorEntry
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.RemovePlacedDecorEntry(decorGUID)
@@ -529,7 +529,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.RemoveSelectedDecor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.RemoveSelectedDecor()
@@ -539,7 +539,7 @@ C_HousingDecor.RemoveSelectedDecor()
 
 ### C_HousingDecor.SetGridVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.SetGridVisible(gridVisible)
@@ -553,7 +553,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.SetPlacedDecorEntryHovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.SetPlacedDecorEntryHovered(decorGUID, hovered)
@@ -570,7 +570,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingDecor.SetPlacedDecorEntrySelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HousingDecor.SetPlacedDecorEntrySelected(decorGUID, selected)
@@ -587,23 +587,23 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSE_DECOR_ADDED_TO_CHEST](#house_decor_added_to_chest) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSE_EXTERIOR_POSITION_FAILURE](#house_exterior_position_failure) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSE_EXTERIOR_POSITION_SUCCESS](#house_exterior_position_success) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED](#housing_decor_grid_visibility_status_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PLACE_FAILURE](#housing_decor_place_failure) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PLACE_SUCCESS](#housing_decor_place_success) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_PREVIEW_STATE_CHANGED](#housing_decor_preview_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_REMOVED](#housing_decor_removed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_DECOR_SELECT_RESPONSE](#housing_decor_select_response) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSING_NEW_DECOR_PLACE_COMPLETE](#housing_new_decor_place_complete) | ✓ | · | · | · |
-| [HOUSING_NUM_DECOR_PLACED_CHANGED](#housing_num_decor_placed_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSE_DECOR_ADDED_TO_CHEST](#house_decor_added_to_chest) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSE_EXTERIOR_POSITION_FAILURE](#house_exterior_position_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSE_EXTERIOR_POSITION_SUCCESS](#house_exterior_position_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED](#housing_decor_grid_visibility_status_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PLACE_FAILURE](#housing_decor_place_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PLACE_SUCCESS](#housing_decor_place_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_PREVIEW_STATE_CHANGED](#housing_decor_preview_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_REMOVED](#housing_decor_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_DECOR_SELECT_RESPONSE](#housing_decor_select_response) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSING_NEW_DECOR_PLACE_COMPLETE](#housing_new_decor_place_complete) | ✓ | ✓ | · | · | · |
+| [HOUSING_NUM_DECOR_PLACED_CHANGED](#housing_num_decor_placed_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSE_DECOR_ADDED_TO_CHEST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -614,7 +614,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSE_EXTERIOR_POSITION_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -624,7 +624,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSE_EXTERIOR_POSITION_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -632,7 +632,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_GRID_VISIBILITY_STATUS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -642,7 +642,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PLACE_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -652,7 +652,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PLACE_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -665,7 +665,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_PREVIEW_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -675,7 +675,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -685,7 +685,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_DECOR_SELECT_RESPONSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -695,7 +695,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_NEW_DECOR_PLACE_COMPLETE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -705,7 +705,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_NUM_DECOR_PLACED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -715,7 +715,7 @@ Flags: `SynchronousEvent`
 
 ### HousingDecorInstanceListEntry
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -727,7 +727,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.LightRadiusIndicatorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

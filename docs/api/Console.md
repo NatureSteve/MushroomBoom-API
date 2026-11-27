@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** Console
 - **Source file(s):** `ConsoleDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CalculateStringEditDistance](#calculatestringeditdistance) | ✓ | · | · | · |
-| [ConsoleEcho](#consoleecho) | ✓ | ✓ | ✓ | ✓ |
-| [ConsoleExec](#consoleexec) | ✓ | ✓ | ✓ | ✓ |
-| [ConsoleGetAllCommands](#consolegetallcommands) | ✓ | ✓ | ✓ | ✓ |
-| [ConsoleGetColorFromType](#consolegetcolorfromtype) | ✓ | ✓ | ✓ | ✓ |
-| [ConsoleGetFontHeight](#consolegetfontheight) | ✓ | ✓ | ✓ | ✓ |
-| [ConsoleIsActive](#consoleisactive) | ✓ | · | · | · |
-| [ConsolePrintAllMatchingCommands](#consoleprintallmatchingcommands) | ✓ | ✓ | ✓ | ✓ |
-| [ConsoleSetFontHeight](#consolesetfontheight) | ✓ | ✓ | ✓ | ✓ |
-| [SetConsoleKey](#setconsolekey) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CalculateStringEditDistance](#calculatestringeditdistance) | ✓ | ✓ | · | · | · |
+| [ConsoleEcho](#consoleecho) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConsoleExec](#consoleexec) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConsoleGetAllCommands](#consolegetallcommands) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConsoleGetColorFromType](#consolegetcolorfromtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConsoleGetFontHeight](#consolegetfontheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConsoleIsActive](#consoleisactive) | ✓ | ✓ | · | · | · |
+| [ConsolePrintAllMatchingCommands](#consoleprintallmatchingcommands) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConsoleSetFontHeight](#consolesetfontheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetConsoleKey](#setconsolekey) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CalculateStringEditDistance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 distance = CalculateStringEditDistance(firstString, secondString)
@@ -43,7 +43,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleEcho
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = ConsoleEcho(command, addToHistory, prefix?)
@@ -63,7 +63,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleExec
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = ConsoleExec(command, addToHistory)
@@ -82,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleGetAllCommands
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 commands = ConsoleGetAllCommands()
@@ -94,7 +94,7 @@ commands = ConsoleGetAllCommands()
 
 ### ConsoleGetColorFromType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 color = ConsoleGetColorFromType(colorType)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleGetFontHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontHeightInPixels = ConsoleGetFontHeight()
@@ -124,7 +124,7 @@ fontHeightInPixels = ConsoleGetFontHeight()
 
 ### ConsoleIsActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 consoleIsActive = ConsoleIsActive()
@@ -136,7 +136,7 @@ consoleIsActive = ConsoleIsActive()
 
 ### ConsolePrintAllMatchingCommands
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ConsolePrintAllMatchingCommands(partialCommandText)
@@ -150,7 +150,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ConsoleSetFontHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ConsoleSetFontHeight(fontHeightInPixels)
@@ -164,7 +164,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetConsoleKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetConsoleKey(keystring)
@@ -178,19 +178,19 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CONSOLE_CLEAR](#console_clear) | ✓ | ✓ | ✓ | ✓ |
-| [CONSOLE_COLORS_CHANGED](#console_colors_changed) | ✓ | ✓ | ✓ | ✓ |
-| [CONSOLE_FONT_SIZE_CHANGED](#console_font_size_changed) | ✓ | ✓ | ✓ | ✓ |
-| [CONSOLE_LOG](#console_log) | ✓ | ✓ | ✓ | ✓ |
-| [CONSOLE_MESSAGE](#console_message) | ✓ | ✓ | ✓ | ✓ |
-| [CVAR_UPDATE](#cvar_update) | ✓ | ✓ | ✓ | ✓ |
-| [TOGGLE_CONSOLE](#toggle_console) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CONSOLE_CLEAR](#console_clear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONSOLE_COLORS_CHANGED](#console_colors_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONSOLE_FONT_SIZE_CHANGED](#console_font_size_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONSOLE_LOG](#console_log) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONSOLE_MESSAGE](#console_message) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CVAR_UPDATE](#cvar_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TOGGLE_CONSOLE](#toggle_console) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CONSOLE_CLEAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -198,7 +198,7 @@ Flags: `UniqueEvent`
 
 ### CONSOLE_COLORS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -206,7 +206,7 @@ Flags: `UniqueEvent`
 
 ### CONSOLE_FONT_SIZE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -214,7 +214,7 @@ Flags: `UniqueEvent`
 
 ### CONSOLE_LOG
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -224,7 +224,7 @@ Flags: `SynchronousEvent`
 
 ### CONSOLE_MESSAGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -235,7 +235,7 @@ Flags: `SynchronousEvent`
 
 ### CVAR_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -246,7 +246,7 @@ Flags: `SynchronousEvent`
 
 ### TOGGLE_CONSOLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -260,7 +260,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ConsoleCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -280,7 +280,7 @@ Lua: `Enum.ConsoleCategory`
 
 Lua: `Enum.ConsoleColorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -299,7 +299,7 @@ Lua: `Enum.ConsoleColorType`
 
 ### ConsoleCommandInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -314,7 +314,7 @@ Lua: `Enum.ConsoleColorType`
 
 Lua: `Enum.ConsoleCommandType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

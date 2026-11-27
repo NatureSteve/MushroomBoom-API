@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** PartyPose
 - **Source file(s):** `PartyPoseUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ExtraAction](#c_partyposeextraaction) | ✓ | · | · | · |
-| [GetPartyPoseInfoByID](#c_partyposegetpartyposeinfobyid) | ✓ | · | · | · |
-| [GetPartyPoseInfoByMapID](#c_partyposegetpartyposeinfobymapid) | ✓ | · | · | · |
-| [HasExtraAction](#c_partyposehasextraaction) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ExtraAction](#c_partyposeextraaction) | ✓ | ✓ | · | · | · |
+| [GetPartyPoseInfoByID](#c_partyposegetpartyposeinfobyid) | ✓ | ✓ | · | · | · |
+| [GetPartyPoseInfoByMapID](#c_partyposegetpartyposeinfobymapid) | ✓ | ✓ | · | · | · |
+| [HasExtraAction](#c_partyposehasextraaction) | ✓ | ✓ | · | · | · |
 
 ### C_PartyPose.ExtraAction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PartyPose.ExtraAction(partyPoseID)
@@ -32,7 +32,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyPose.GetPartyPoseInfoByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PartyPose.GetPartyPoseInfoByID(mapID)
@@ -50,7 +50,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyPose.GetPartyPoseInfoByMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_PartyPose.GetPartyPoseInfoByMapID(mapID)
@@ -68,7 +68,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PartyPose.HasExtraAction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasExtraAction = C_PartyPose.HasExtraAction(partyPoseID)
@@ -86,13 +86,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SHOW_PARTY_POSE_UI](#show_party_pose_ui) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SHOW_PARTY_POSE_UI](#show_party_pose_ui) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SHOW_PARTY_POSE_UI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -105,7 +105,7 @@ Flags: `SynchronousEvent`
 
 ### PartyPoseInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** ScriptedAnimations
 - **Source file(s):** `ScriptedAnimationsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllScriptedAnimationEffects](#c_scriptedanimationsgetallscriptedanimationeffects) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllScriptedAnimationEffects](#c_scriptedanimationsgetallscriptedanimationeffects) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ScriptedAnimations.GetAllScriptedAnimationEffects
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scriptedAnimationEffects = C_ScriptedAnimations.GetAllScriptedAnimationEffects()
@@ -27,13 +27,13 @@ scriptedAnimationEffects = C_ScriptedAnimations.GetAllScriptedAnimationEffects()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SCRIPTED_ANIMATIONS_UPDATE](#scripted_animations_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SCRIPTED_ANIMATIONS_UPDATE](#scripted_animations_update) | ✓ | ✓ | · | · | · |
 
 ### SCRIPTED_ANIMATIONS_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -45,7 +45,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ScriptedAnimationBehavior`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -58,7 +58,7 @@ Lua: `Enum.ScriptedAnimationBehavior`
 
 ### ScriptedAnimationEffect
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -94,7 +94,7 @@ Lua: `Enum.ScriptedAnimationBehavior`
 
 Lua: `Enum.ScriptedAnimationFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -104,7 +104,7 @@ Lua: `Enum.ScriptedAnimationFlags`
 
 Lua: `Enum.ScriptedAnimationTrajectory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

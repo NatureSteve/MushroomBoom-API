@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** SpellDiminishUI
 - **Source file(s):** `SpellDiminishUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllSpellDiminishCategories](#c_spelldiminishgetallspelldiminishcategories) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellDiminishCategoryInfo](#c_spelldiminishgetspelldiminishcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsSystemSupported](#c_spelldiminishissystemsupported) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldTrackSpellDiminishCategory](#c_spelldiminishshouldtrackspelldiminishcategory) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllSpellDiminishCategories](#c_spelldiminishgetallspelldiminishcategories) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellDiminishCategoryInfo](#c_spelldiminishgetspelldiminishcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSystemSupported](#c_spelldiminishissystemsupported) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldTrackSpellDiminishCategory](#c_spelldiminishshouldtrackspelldiminishcategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_SpellDiminish.GetAllSpellDiminishCategories
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categories = C_SpellDiminish.GetAllSpellDiminishCategories(ruleset?)
@@ -36,7 +36,7 @@ Flags: `RequiresSpellDiminishUI`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellDiminish.GetSpellDiminishCategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryInfo = C_SpellDiminish.GetSpellDiminishCategoryInfo(category)
@@ -54,7 +54,7 @@ Flags: `RequiresSpellDiminishUI`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellDiminish.IsSystemSupported
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSystemSupported = C_SpellDiminish.IsSystemSupported()
@@ -66,7 +66,7 @@ isSystemSupported = C_SpellDiminish.IsSystemSupported()
 
 ### C_SpellDiminish.ShouldTrackSpellDiminishCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTracked = C_SpellDiminish.ShouldTrackSpellDiminishCategory(category, ruleset)
@@ -85,13 +85,13 @@ Flags: `RequiresSpellDiminishUI`, `SecretReturns`, `SecretArguments=AllowedWhenU
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [UNIT_SPELL_DIMINISH_CATEGORY_STATE_UPDATED](#unit_spell_diminish_category_state_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [UNIT_SPELL_DIMINISH_CATEGORY_STATE_UPDATED](#unit_spell_diminish_category_state_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### UNIT_SPELL_DIMINISH_CATEGORY_STATE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -104,7 +104,7 @@ Flags: `SynchronousEvent`, `SecretPayloads`
 
 ### SpellDiminishCategoryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -114,7 +114,7 @@ Flags: `SynchronousEvent`, `SecretPayloads`
 
 ### SpellDiminishTrackerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -128,6 +128,6 @@ Flags: `SynchronousEvent`, `SecretPayloads`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresSpellDiminishUI` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresSpellDiminishUI` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |

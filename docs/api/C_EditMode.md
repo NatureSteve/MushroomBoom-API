@@ -5,27 +5,28 @@
 - **Blizzard system name(s):** EditModeManager
 - **Source file(s):** `EditModeManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ConvertLayoutInfoToString](#c_editmodeconvertlayoutinfotostring) | ✓ | ✓ | ✓ | ✓ |
-| [ConvertStringToLayoutInfo](#c_editmodeconvertstringtolayoutinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetAccountSettings](#c_editmodegetaccountsettings) | ✓ | ✓ | ✓ | ✓ |
-| [GetLayouts](#c_editmodegetlayouts) | ✓ | ✓ | ✓ | ✓ |
-| [IsValidLayoutName](#c_editmodeisvalidlayoutname) | ✓ | ✓ | ✓ | ✓ |
-| [OnEditModeExit](#c_editmodeoneditmodeexit) | ✓ | ✓ | ✓ | ✓ |
-| [OnLayoutAdded](#c_editmodeonlayoutadded) | ✓ | ✓ | ✓ | ✓ |
-| [OnLayoutDeleted](#c_editmodeonlayoutdeleted) | ✓ | ✓ | ✓ | ✓ |
-| [SaveLayouts](#c_editmodesavelayouts) | ✓ | ✓ | ✓ | ✓ |
-| [SetAccountSetting](#c_editmodesetaccountsetting) | ✓ | ✓ | ✓ | ✓ |
-| [SetActiveLayout](#c_editmodesetactivelayout) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ConvertLayoutInfoToString](#c_editmodeconvertlayoutinfotostring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConvertStringToLayoutInfo](#c_editmodeconvertstringtolayoutinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAccountSettings](#c_editmodegetaccountsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEditModeDefaultLayout](#c_editmodegeteditmodedefaultlayout) | ✓ | · | · | · | · |
+| [GetLayouts](#c_editmodegetlayouts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValidLayoutName](#c_editmodeisvalidlayoutname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnEditModeExit](#c_editmodeoneditmodeexit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnLayoutAdded](#c_editmodeonlayoutadded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnLayoutDeleted](#c_editmodeonlayoutdeleted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SaveLayouts](#c_editmodesavelayouts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAccountSetting](#c_editmodesetaccountsetting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetActiveLayout](#c_editmodesetactivelayout) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EditMode.ConvertLayoutInfoToString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layoutInfoAsString = C_EditMode.ConvertLayoutInfoToString(layoutInfo)
@@ -43,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.ConvertStringToLayoutInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layoutInfo = C_EditMode.ConvertStringToLayoutInfo(layoutInfoAsString)
@@ -61,7 +62,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.GetAccountSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 accountSettings = C_EditMode.GetAccountSettings()
@@ -71,9 +72,21 @@ accountSettings = C_EditMode.GetAccountSettings()
 |---|---|---|
 | `accountSettings` | [`EditModeSettingInfo[]`](#editmodesettinginfo) |  |
 
+### C_EditMode.GetEditModeDefaultLayout
+
+**Versions:** Forever `[F----]`
+
+```lua
+defaultLayout = C_EditMode.GetEditModeDefaultLayout()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `defaultLayout` | `number` |  |
+
 ### C_EditMode.GetLayouts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layoutInfo = C_EditMode.GetLayouts()
@@ -85,7 +98,7 @@ layoutInfo = C_EditMode.GetLayouts()
 
 ### C_EditMode.IsValidLayoutName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isApproved = C_EditMode.IsValidLayoutName(name)
@@ -103,7 +116,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.OnEditModeExit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EditMode.OnEditModeExit()
@@ -111,7 +124,7 @@ C_EditMode.OnEditModeExit()
 
 ### C_EditMode.OnLayoutAdded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EditMode.OnLayoutAdded(addedLayoutIndex, activateNewLayout, isLayoutImported)
@@ -127,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.OnLayoutDeleted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EditMode.OnLayoutDeleted(deletedLayoutIndex)
@@ -141,7 +154,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.SaveLayouts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EditMode.SaveLayouts(saveInfo)
@@ -155,7 +168,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.SetAccountSetting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EditMode.SetAccountSetting(setting, value)
@@ -170,7 +183,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EditMode.SetActiveLayout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_EditMode.SetActiveLayout(activeLayout)
@@ -184,13 +197,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EDIT_MODE_LAYOUTS_UPDATED](#edit_mode_layouts_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EDIT_MODE_LAYOUTS_UPDATED](#edit_mode_layouts_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### EDIT_MODE_LAYOUTS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -203,7 +216,7 @@ Flags: `SynchronousEvent`
 
 ### EditModeAnchorInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -215,7 +228,18 @@ Flags: `SynchronousEvent`
 
 ### EditModeLayoutInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `layoutName` | `string` |  |
+| `layoutType` | [`EditModeLayoutType`](EditModeManagerConstants.md#editmodelayouttype) |  |
+| `interfaceStyle` | [`InputDeviceInterfaceType?`](InputConstants.md#inputdeviceinterfacetype) |  |
+| `systems` | [`EditModeSystemInfo[]`](#editmodesysteminfo) |  |
+
+**In Retail, Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -225,7 +249,7 @@ Flags: `SynchronousEvent`
 
 ### EditModeLayouts
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -234,7 +258,7 @@ Flags: `SynchronousEvent`
 
 ### EditModeSettingInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -243,7 +267,7 @@ Flags: `SynchronousEvent`
 
 ### EditModeSystemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** AdventureMap
 - **Source file(s):** `AdventureMapDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAdventureMapTextureKit](#c_adventuremapgetadventuremaptexturekit) | ✓ | · | · | · |
-| [GetNumMapInsets](#c_adventuremapgetnummapinsets) | ✓ | · | · | · |
-| [GetNumQuestOffers](#c_adventuremapgetnumquestoffers) | ✓ | · | · | · |
-| [GetNumZoneChoices](#c_adventuremapgetnumzonechoices) | ✓ | · | · | · |
-| [GetQuestPortraitInfo](#c_adventuremapgetquestportraitinfo) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAdventureMapTextureKit](#c_adventuremapgetadventuremaptexturekit) | ✓ | ✓ | · | · | · |
+| [GetNumMapInsets](#c_adventuremapgetnummapinsets) | ✓ | ✓ | · | · | · |
+| [GetNumQuestOffers](#c_adventuremapgetnumquestoffers) | ✓ | ✓ | · | · | · |
+| [GetNumZoneChoices](#c_adventuremapgetnumzonechoices) | ✓ | ✓ | · | · | · |
+| [GetQuestPortraitInfo](#c_adventuremapgetquestportraitinfo) | ✓ | ✓ | · | · | · |
 
 ### C_AdventureMap.GetAdventureMapTextureKit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 adventureMapTextureKit = C_AdventureMap.GetAdventureMapTextureKit()
@@ -31,7 +31,7 @@ adventureMapTextureKit = C_AdventureMap.GetAdventureMapTextureKit()
 
 ### C_AdventureMap.GetNumMapInsets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numMapInsets = C_AdventureMap.GetNumMapInsets()
@@ -43,7 +43,7 @@ numMapInsets = C_AdventureMap.GetNumMapInsets()
 
 ### C_AdventureMap.GetNumQuestOffers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numQuestOffers = C_AdventureMap.GetNumQuestOffers()
@@ -55,7 +55,7 @@ numQuestOffers = C_AdventureMap.GetNumQuestOffers()
 
 ### C_AdventureMap.GetNumZoneChoices
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numZoneChoices = C_AdventureMap.GetNumZoneChoices()
@@ -67,7 +67,7 @@ numZoneChoices = C_AdventureMap.GetNumZoneChoices()
 
 ### C_AdventureMap.GetQuestPortraitInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_AdventureMap.GetQuestPortraitInfo(questID)
@@ -85,17 +85,17 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ADVENTURE_MAP_CLOSE](#adventure_map_close) | ✓ | ✓ | ✓ | ✓ |
-| [ADVENTURE_MAP_OPEN](#adventure_map_open) | ✓ | ✓ | ✓ | ✓ |
-| [ADVENTURE_MAP_QUEST_UPDATE](#adventure_map_quest_update) | ✓ | ✓ | ✓ | ✓ |
-| [ADVENTURE_MAP_UPDATE_INSETS](#adventure_map_update_insets) | ✓ | ✓ | ✓ | ✓ |
-| [ADVENTURE_MAP_UPDATE_POIS](#adventure_map_update_pois) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ADVENTURE_MAP_CLOSE](#adventure_map_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADVENTURE_MAP_OPEN](#adventure_map_open) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADVENTURE_MAP_QUEST_UPDATE](#adventure_map_quest_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADVENTURE_MAP_UPDATE_INSETS](#adventure_map_update_insets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADVENTURE_MAP_UPDATE_POIS](#adventure_map_update_pois) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ADVENTURE_MAP_CLOSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -103,7 +103,7 @@ Flags: `SynchronousEvent`
 
 ### ADVENTURE_MAP_OPEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -113,7 +113,7 @@ Flags: `SynchronousEvent`
 
 ### ADVENTURE_MAP_QUEST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -123,7 +123,7 @@ Flags: `SynchronousEvent`
 
 ### ADVENTURE_MAP_UPDATE_INSETS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -131,7 +131,7 @@ Flags: `UniqueEvent`
 
 ### ADVENTURE_MAP_UPDATE_POIS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -141,7 +141,7 @@ Flags: `UniqueEvent`
 
 ### AdventureMapQuestPortraitInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

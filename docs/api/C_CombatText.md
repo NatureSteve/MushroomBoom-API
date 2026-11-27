@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** CombatText
 - **Source file(s):** `CombatTextDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveUnit](#c_combattextgetactiveunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentEventInfo](#c_combattextgetcurrenteventinfo) | ✓ | ✓ | ✓ | ✓ |
-| [SetActiveUnit](#c_combattextsetactiveunit) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveUnit](#c_combattextgetactiveunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentEventInfo](#c_combattextgetcurrenteventinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetActiveUnit](#c_combattextsetactiveunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_CombatText.GetActiveUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 unitTarget = C_CombatText.GetActiveUnit()
@@ -31,7 +31,7 @@ Flags: `MayReturnNothing`
 
 ### C_CombatText.GetCurrentEventInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CombatText.GetCurrentEventInfo()
@@ -41,7 +41,7 @@ Flags: `SecretReturns`
 
 ### C_CombatText.SetActiveUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CombatText.SetActiveUnit(unitToken)
@@ -55,13 +55,13 @@ Flags: `RequiresDeclassifiedUnitIdentity`, `SecretArguments=AllowedWhenUntainted
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COMBAT_TEXT_UPDATE](#combat_text_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COMBAT_TEXT_UPDATE](#combat_text_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### COMBAT_TEXT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

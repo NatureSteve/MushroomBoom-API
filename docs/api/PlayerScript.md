@@ -5,188 +5,209 @@
 - **Blizzard system name(s):** PlayerScript
 - **Source file(s):** `PlayerScriptDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AcceptAreaSpiritHeal](#acceptareaspiritheal) | ✓ | ✓ | ✓ | ✓ |
-| [AcceptGuild](#acceptguild) | ✓ | ✓ | ✓ | ✓ |
-| [AcceptResurrect](#acceptresurrect) | ✓ | ✓ | ✓ | ✓ |
-| [Ambiguate](#ambiguate) | ✓ | ✓ | ✓ | ✓ |
-| [AutoEquipCursorItem](#autoequipcursoritem) | ✓ | ✓ | ✓ | ✓ |
-| [BeginTrade](#begintrade) | ✓ | ✓ | ✓ | ✓ |
-| [CanDualWield](#candualwield) | ✓ | ✓ | ✓ | ✓ |
-| [CanInspect](#caninspect) | ✓ | ✓ | ✓ | ✓ |
-| [CanLootUnit](#canlootunit) | ✓ | ✓ | ✓ | ✓ |
-| [CancelAreaSpiritHeal](#cancelareaspiritheal) | ✓ | ✓ | ✓ | ✓ |
-| [CancelPendingEquip](#cancelpendingequip) | ✓ | ✓ | ✓ | ✓ |
-| [CancelTrade](#canceltrade) | ✓ | ✓ | ✓ | ✓ |
-| [CheckInteractDistance](#checkinteractdistance) | ✓ | ✓ | ✓ | ✓ |
-| [CheckTalentMasterDist](#checktalentmasterdist) | ✓ | ✓ | ✓ | ✓ |
-| [ClearPendingBindConversionItem](#clearpendingbindconversionitem) | ✓ | · | · | · |
-| [ConfirmBarbersChoice](#confirmbarberschoice) | · | ✓ | ✓ | ✓ |
-| [ConfirmBinder](#confirmbinder) | · | ✓ | ✓ | ✓ |
-| [ConfirmPetUnlearn](#confirmpetunlearn) | · | ✓ | ✓ | ✓ |
-| [ConfirmTalentWipe](#confirmtalentwipe) | ✓ | ✓ | ✓ | ✓ |
-| [ConvertItemToBindToAccount](#convertitemtobindtoaccount) | ✓ | · | · | · |
-| [DeclineGuild](#declineguild) | ✓ | ✓ | ✓ | ✓ |
-| [DeclineResurrect](#declineresurrect) | ✓ | ✓ | ✓ | ✓ |
-| [Dismount](#dismount) | ✓ | ✓ | ✓ | ✓ |
-| [EquipPendingItem](#equippendingitem) | ✓ | ✓ | ✓ | ✓ |
-| [FollowUnit](#followunit) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllowLowLevelRaid](#getallowlowlevelraid) | ✓ | ✓ | ✓ | ✓ |
-| [GetAllowRecentAlliesSeeLocation](#getallowrecentalliesseelocation) | ✓ | · | · | · |
-| [GetAreaSpiritHealerTime](#getareaspirithealertime) | ✓ | ✓ | ✓ | ✓ |
-| [GetAttackPowerForStat](#getattackpowerforstat) | ✓ | · | · | · |
-| [GetAutoDeclineGuildInvites](#getautodeclineguildinvites) | ✓ | ✓ | ✓ | ✓ |
-| [GetAutoDeclineNeighborhoodInvites](#getautodeclineneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvoidance](#getavoidance) | ✓ | · | · | · |
-| [GetBindLocation](#getbindlocation) | ✓ | ✓ | ✓ | ✓ |
-| [GetBlockChance](#getblockchance) | ✓ | · | · | · |
-| [GetCemeteryPreference](#getcemeterypreference) | ✓ | ✓ | ✓ | ✓ |
-| [GetCollapsingStarCost](#getcollapsingstarcost) | ✓ | · | · | · |
-| [GetCombatRating](#getcombatrating) | ✓ | · | · | · |
-| [GetCombatRatingBonus](#getcombatratingbonus) | ✓ | · | · | · |
-| [GetCombatRatingBonusForCombatRatingValue](#getcombatratingbonusforcombatratingvalue) | ✓ | · | · | · |
-| [GetCorpseRecoveryDelay](#getcorpserecoverydelay) | ✓ | ✓ | ✓ | ✓ |
-| [GetCorruption](#getcorruption) | ✓ | · | · | · |
-| [GetCorruptionResistance](#getcorruptionresistance) | ✓ | · | · | · |
-| [GetCritChance](#getcritchance) | ✓ | · | · | · |
-| [GetCritChanceProvidesParryEffect](#getcritchanceprovidesparryeffect) | ✓ | · | · | · |
-| [GetDodgeChance](#getdodgechance) | ✓ | · | · | · |
-| [GetDodgeChanceFromAttribute](#getdodgechancefromattribute) | ✓ | · | · | · |
-| [GetExpertise](#getexpertise) | ✓ | ✓ | ✓ | ✓ |
-| [GetExpertisePercent](#getexpertisepercent) | ✓ | ✓ | ✓ | ✓ |
-| [GetHaste](#gethaste) | ✓ | · | · | · |
-| [GetHitModifier](#gethitmodifier) | ✓ | · | · | · |
-| [GetJailersTowerLevel](#getjailerstowerlevel) | ✓ | · | · | · |
-| [GetLifesteal](#getlifesteal) | ✓ | · | · | · |
-| [GetLootSpecialization](#getlootspecialization) | ✓ | ✓ | ✓ | ✓ |
-| [GetManaRegen](#getmanaregen) | ✓ | · | · | · |
-| [GetMastery](#getmastery) | ✓ | ✓ | ✓ | ✓ |
-| [GetMasteryEffect](#getmasteryeffect) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxPlayerLevel](#getmaxplayerlevel) | ✓ | · | · | · |
-| [GetMeleeHaste](#getmeleehaste) | ✓ | · | · | · |
-| [GetModResilienceDamageReduction](#getmodresiliencedamagereduction) | ✓ | ✓ | ✓ | ✓ |
-| [GetMoney](#getmoney) | ✓ | · | · | · |
-| [GetNormalizedRealmName](#getnormalizedrealmname) | ✓ | ✓ | ✓ | ✓ |
-| [GetOverrideAPBySpellPower](#getoverrideapbyspellpower) | ✓ | ✓ | ✓ | ✓ |
-| [GetOverrideSpellPowerByAP](#getoverridespellpowerbyap) | ✓ | ✓ | ✓ | ✓ |
-| [GetPVPDesired](#getpvpdesired) | ✓ | ✓ | ✓ | ✓ |
-| [GetPVPGearStatRules](#getpvpgearstatrules) | ✓ | · | · | · |
-| [GetPVPLifetimeStats](#getpvplifetimestats) | ✓ | · | · | · |
-| [GetPVPSessionStats](#getpvpsessionstats) | ✓ | · | · | · |
-| [GetPVPTimer](#getpvptimer) | ✓ | ✓ | ✓ | ✓ |
-| [GetPVPYesterdayStats](#getpvpyesterdaystats) | ✓ | · | · | · |
-| [GetParryChance](#getparrychance) | ✓ | · | · | · |
-| [GetParryChanceFromAttribute](#getparrychancefromattribute) | ✓ | · | · | · |
-| [GetPetMeleeHaste](#getpetmeleehaste) | ✓ | · | · | · |
-| [GetPetSpellBonusDamage](#getpetspellbonusdamage) | ✓ | · | · | · |
-| [GetPlayerFacing](#getplayerfacing) | ✓ | · | · | · |
-| [GetPlayerInfoByGUID](#getplayerinfobyguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetPowerRegen](#getpowerregen) | ✓ | · | · | · |
-| [GetPowerRegenForPowerType](#getpowerregenforpowertype) | ✓ | · | · | · |
-| [GetPvpPowerDamage](#getpvppowerdamage) | ✓ | ✓ | ✓ | ✓ |
-| [GetPvpPowerHealing](#getpvppowerhealing) | ✓ | ✓ | ✓ | ✓ |
-| [GetRangedCritChance](#getrangedcritchance) | ✓ | · | · | · |
-| [GetRangedHaste](#getrangedhaste) | ✓ | · | · | · |
-| [GetReleaseTimeRemaining](#getreleasetimeremaining) | ✓ | ✓ | ✓ | ✓ |
-| [GetResSicknessDuration](#getressicknessduration) | ✓ | · | · | · |
-| [GetRestState](#getreststate) | ✓ | ✓ | ✓ | ✓ |
-| [GetRestrictedAccountData](#getrestrictedaccountdata) | ✓ | ✓ | ✓ | ✓ |
-| [GetRuneCooldown](#getrunecooldown) | ✓ | · | · | · |
-| [GetRuneCount](#getrunecount) | ✓ | · | · | · |
-| [GetSheathState](#getsheathstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetShieldBlock](#getshieldblock) | ✓ | · | · | · |
-| [GetSpeed](#getspeed) | ✓ | · | · | · |
-| [GetSpellBonusDamage](#getspellbonusdamage) | ✓ | · | · | · |
-| [GetSpellBonusHealing](#getspellbonushealing) | ✓ | · | · | · |
-| [GetSpellCritChance](#getspellcritchance) | ✓ | · | · | · |
-| [GetSpellHitModifier](#getspellhitmodifier) | ✓ | · | · | · |
-| [GetSpellPenetration](#getspellpenetration) | ✓ | · | · | · |
-| [GetSturdiness](#getsturdiness) | ✓ | · | · | · |
-| [GetTaxiBenchmarkMode](#gettaxibenchmarkmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetVersatilityBonus](#getversatilitybonus) | ✓ | · | · | · |
-| [GetXPExhaustion](#getxpexhaustion) | ✓ | ✓ | ✓ | ✓ |
-| [HasAPEffectsSpellPower](#hasapeffectsspellpower) | ✓ | · | · | · |
-| [HasDualWieldPenalty](#hasdualwieldpenalty) | ✓ | · | · | · |
-| [HasFullControl](#hasfullcontrol) | ✓ | · | · | · |
-| [HasIgnoreDualWieldWeapon](#hasignoredualwieldweapon) | ✓ | ✓ | ✓ | ✓ |
-| [HasKey](#haskey) | ✓ | ✓ | ✓ | ✓ |
-| [HasNoReleaseAura](#hasnoreleaseaura) | ✓ | ✓ | ✓ | ✓ |
-| [HasSPEffectsAttackPower](#hasspeffectsattackpower) | ✓ | · | · | · |
-| [InitiateTrade](#initiatetrade) | ✓ | ✓ | ✓ | ✓ |
-| [IsAccountSecured](#isaccountsecured) | ✓ | ✓ | ✓ | ✓ |
-| [IsAdvancedFlyableArea](#isadvancedflyablearea) | ✓ | · | · | · |
-| [IsCemeterySelectionAvailable](#iscemeteryselectionavailable) | ✓ | ✓ | ✓ | ✓ |
-| [IsCharacterNewlyBoosted](#ischaracternewlyboosted) | ✓ | ✓ | ✓ | ✓ |
-| [IsDrivableArea](#isdrivablearea) | ✓ | · | · | · |
-| [IsDualWielding](#isdualwielding) | ✓ | · | · | · |
-| [IsFlyableArea](#isflyablearea) | ✓ | · | · | · |
-| [IsGuildLeader](#isguildleader) | ✓ | ✓ | ✓ | ✓ |
-| [IsInGuild](#isinguild) | ✓ | ✓ | ✓ | ✓ |
-| [IsInJailersTower](#isinjailerstower) | ✓ | · | · | · |
-| [IsIndoors](#isindoors) | ✓ | · | · | · |
-| [IsInsane](#isinsane) | ✓ | · | · | · |
-| [IsItemPreferredArmorType](#isitempreferredarmortype) | ✓ | ✓ | ✓ | ✓ |
-| [IsJailersTowerLayerTimeLocked](#isjailerstowerlayertimelocked) | ✓ | · | · | · |
-| [IsLoggedIn](#isloggedin) | ✓ | · | · | · |
-| [IsMounted](#ismounted) | ✓ | · | · | · |
-| [IsOnGroundFloorInJailersTower](#isongroundfloorinjailerstower) | ✓ | · | · | · |
-| [IsOutOfBounds](#isoutofbounds) | ✓ | · | · | · |
-| [IsOutdoors](#isoutdoors) | ✓ | · | · | · |
-| [IsPVPTimerRunning](#ispvptimerrunning) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerInWorld](#isplayerinworld) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerMoving](#isplayermoving) | ✓ | ✓ | ✓ | ✓ |
-| [IsRangedWeapon](#israngedweapon) | ✓ | · | · | · |
-| [IsResting](#isresting) | ✓ | · | · | · |
-| [IsRestrictedAccount](#isrestrictedaccount) | ✓ | ✓ | ✓ | ✓ |
-| [IsStealthed](#isstealthed) | ✓ | · | · | · |
-| [IsXPUserDisabled](#isxpuserdisabled) | ✓ | · | · | · |
-| [NoPlayTime](#noplaytime) | ✓ | ✓ | ✓ | ✓ |
-| [NotifyInspect](#notifyinspect) | ✓ | ✓ | ✓ | ✓ |
-| [PartialPlayTime](#partialplaytime) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerCanTeleport](#playercanteleport) | ✓ | · | · | · |
-| [PlayerEffectiveAttackPower](#playereffectiveattackpower) | ✓ | · | · | · |
-| [PlayerGetTimerunningSeasonID](#playergettimerunningseasonid) | ✓ | · | · | · |
-| [PlayerIsInCombat](#playerisincombat) | ✓ | ✓ | ✓ | ✓ |
-| [PlayerIsTimerunning](#playeristimerunning) | ✓ | ✓ | ✓ | ✓ |
-| [PortGraveyard](#portgraveyard) | ✓ | ✓ | ✓ | ✓ |
-| [RandomRoll](#randomroll) | ✓ | ✓ | ✓ | ✓ |
-| [RepopMe](#repopme) | ✓ | ✓ | ✓ | ✓ |
-| [RequestTimePlayed](#requesttimeplayed) | ✓ | ✓ | ✓ | ✓ |
-| [RespondInstanceLock](#respondinstancelock) | ✓ | · | · | · |
-| [ResurrectGetOfferer](#resurrectgetofferer) | ✓ | ✓ | ✓ | ✓ |
-| [ResurrectHasSickness](#resurrecthassickness) | ✓ | ✓ | ✓ | ✓ |
-| [ResurrectHasTimer](#resurrecthastimer) | ✓ | ✓ | ✓ | ✓ |
-| [RetrieveCorpse](#retrievecorpse) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllowLowLevelRaid](#setallowlowlevelraid) | ✓ | ✓ | ✓ | ✓ |
-| [SetAllowRecentAlliesSeeLocation](#setallowrecentalliesseelocation) | ✓ | · | · | · |
-| [SetAutoDeclineGuildInvites](#setautodeclineguildinvites) | ✓ | ✓ | ✓ | ✓ |
-| [SetAutoDeclineNeighborhoodInvites](#setautodeclineneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ |
-| [SetCemeteryPreference](#setcemeterypreference) | ✓ | ✓ | ✓ | ✓ |
-| [SetLootSpecialization](#setlootspecialization) | ✓ | ✓ | ✓ | ✓ |
-| [SetTaxiBenchmarkMode](#settaxibenchmarkmode) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldShowIslandsWeeklyPOI](#shouldshowislandsweeklypoi) | ✓ | · | · | · |
-| [ShouldShowSpecialSplashScreen](#shouldshowspecialsplashscreen) | ✓ | · | · | · |
-| [ShowCloak](#showcloak) | ✓ | ✓ | ✓ | ✓ |
-| [ShowHelm](#showhelm) | ✓ | ✓ | ✓ | ✓ |
-| [ShowingCloak](#showingcloak) | ✓ | ✓ | ✓ | ✓ |
-| [ShowingHelm](#showinghelm) | ✓ | ✓ | ✓ | ✓ |
-| [SitStandOrDescendStart](#sitstandordescendstart) | ✓ | ✓ | ✓ | ✓ |
-| [SplashFrameCanBeShown](#splashframecanbeshown) | ✓ | · | · | · |
-| [StartAttack](#startattack) | ✓ | ✓ | ✓ | ✓ |
-| [StopAttack](#stopattack) | ✓ | ✓ | ✓ | ✓ |
-| [Stuck](#stuck) | ✓ | ✓ | ✓ | ✓ |
-| [TimeoutResurrect](#timeoutresurrect) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleSelfHighlight](#toggleselfhighlight) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleSheath](#togglesheath) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AcceptAreaSpiritHeal](#acceptareaspiritheal) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AcceptGuild](#acceptguild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AcceptResurrect](#acceptresurrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Ambiguate](#ambiguate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AutoEquipCursorItem](#autoequipcursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BeginTrade](#begintrade) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanDualWield](#candualwield) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanInspect](#caninspect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanLootUnit](#canlootunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPortGraveyard](#canportgraveyard) | ✓ | · | · | · | · |
+| [CancelAreaSpiritHeal](#cancelareaspiritheal) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelPendingEquip](#cancelpendingequip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CancelTrade](#canceltrade) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CheckInteractDistance](#checkinteractdistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CheckTalentMasterDist](#checktalentmasterdist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearPendingBindConversionItem](#clearpendingbindconversionitem) | ✓ | ✓ | · | · | · |
+| [ConfirmBarbersChoice](#confirmbarberschoice) | · | · | ✓ | ✓ | ✓ |
+| [ConfirmBinder](#confirmbinder) | · | · | ✓ | ✓ | ✓ |
+| [ConfirmPetUnlearn](#confirmpetunlearn) | · | · | ✓ | ✓ | ✓ |
+| [ConfirmTalentWipe](#confirmtalentwipe) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConvertItemToBindToAccount](#convertitemtobindtoaccount) | ✓ | ✓ | · | · | · |
+| [DeclineGuild](#declineguild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeclineResurrect](#declineresurrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Dismount](#dismount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EquipPendingItem](#equippendingitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FollowUnit](#followunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllowLowLevelRaid](#getallowlowlevelraid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAllowRecentAlliesSeeLocation](#getallowrecentalliesseelocation) | ✓ | ✓ | · | · | · |
+| [GetAreaSpiritHealerTime](#getareaspirithealertime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetArmorPenetration](#getarmorpenetration) | ✓ | · | · | · | · |
+| [GetAttackPowerForStat](#getattackpowerforstat) | ✓ | ✓ | · | · | · |
+| [GetAutoDeclineGuildInvites](#getautodeclineguildinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAutoDeclineNeighborhoodInvites](#getautodeclineneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvoidance](#getavoidance) | ✓ | ✓ | · | · | · |
+| [GetBindLocation](#getbindlocation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBlockChance](#getblockchance) | ✓ | ✓ | · | · | · |
+| [GetCemeteryPreference](#getcemeterypreference) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCollapsingStarCost](#getcollapsingstarcost) | ✓ | ✓ | · | · | · |
+| [GetCombatRating](#getcombatrating) | ✓ | ✓ | · | · | · |
+| [GetCombatRatingBonus](#getcombatratingbonus) | ✓ | ✓ | · | · | · |
+| [GetCombatRatingBonusForCombatRatingValue](#getcombatratingbonusforcombatratingvalue) | ✓ | ✓ | · | · | · |
+| [GetCorpseRecoveryDelay](#getcorpserecoverydelay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCorruption](#getcorruption) | ✓ | ✓ | · | · | · |
+| [GetCorruptionResistance](#getcorruptionresistance) | ✓ | ✓ | · | · | · |
+| [GetCritChance](#getcritchance) | ✓ | ✓ | · | · | · |
+| [GetCritChanceFromStat](#getcritchancefromstat) | ✓ | · | · | · | · |
+| [GetCritChanceProvidesParryEffect](#getcritchanceprovidesparryeffect) | ✓ | ✓ | · | · | · |
+| [GetDodgeChance](#getdodgechance) | ✓ | ✓ | · | · | · |
+| [GetDodgeChanceFromAttribute](#getdodgechancefromattribute) | ✓ | ✓ | · | · | · |
+| [GetEvictionTimeRemaining](#getevictiontimeremaining) | ✓ | · | · | · | · |
+| [GetExpertise](#getexpertise) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExpertisePercent](#getexpertisepercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGlancingBlowChance](#getglancingblowchance) | ✓ | · | · | · | · |
+| [GetGlancingBlowPenalty](#getglancingblowpenalty) | ✓ | · | · | · | · |
+| [GetHaste](#gethaste) | ✓ | ✓ | · | · | · |
+| [GetHealthRegen](#gethealthregen) | ✓ | · | · | · | · |
+| [GetHealthRegenFromSpirit](#gethealthregenfromspirit) | ✓ | · | · | · | · |
+| [GetHitModifier](#gethitmodifier) | ✓ | ✓ | · | · | · |
+| [GetJailersTowerLevel](#getjailerstowerlevel) | ✓ | ✓ | · | · | · |
+| [GetLifesteal](#getlifesteal) | ✓ | ✓ | · | · | · |
+| [GetLootSpecialization](#getlootspecialization) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetManaRegen](#getmanaregen) | ✓ | ✓ | · | · | · |
+| [GetManaRegenFromSpirit](#getmanaregenfromspirit) | ✓ | · | · | · | · |
+| [GetMastery](#getmastery) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMasteryEffect](#getmasteryeffect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxPlayerLevel](#getmaxplayerlevel) | ✓ | ✓ | · | · | · |
+| [GetMeleeHaste](#getmeleehaste) | ✓ | ✓ | · | · | · |
+| [GetModResilienceDamageReduction](#getmodresiliencedamagereduction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMoney](#getmoney) | ✓ | ✓ | · | · | · |
+| [GetNormalizedRealmName](#getnormalizedrealmname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOffhandHitModifier](#getoffhandhitmodifier) | ✓ | · | · | · | · |
+| [GetOverrideAPBySpellPower](#getoverrideapbyspellpower) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOverrideSpellPowerByAP](#getoverridespellpowerbyap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPVPDesired](#getpvpdesired) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPVPGearStatRules](#getpvpgearstatrules) | ✓ | ✓ | · | · | · |
+| [GetPVPLifetimeStats](#getpvplifetimestats) | ✓ | ✓ | · | · | · |
+| [GetPVPSessionStats](#getpvpsessionstats) | ✓ | ✓ | · | · | · |
+| [GetPVPTimer](#getpvptimer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPVPYesterdayStats](#getpvpyesterdaystats) | ✓ | ✓ | · | · | · |
+| [GetParryChance](#getparrychance) | ✓ | ✓ | · | · | · |
+| [GetParryChanceFromAttribute](#getparrychancefromattribute) | ✓ | ✓ | · | · | · |
+| [GetPetCritChance](#getpetcritchance) | ✓ | · | · | · | · |
+| [GetPetDodgeChance](#getpetdodgechance) | ✓ | · | · | · | · |
+| [GetPetHitChanceModifier](#getpethitchancemodifier) | ✓ | · | · | · | · |
+| [GetPetMeleeHaste](#getpetmeleehaste) | ✓ | ✓ | · | · | · |
+| [GetPetSpellBonusDamage](#getpetspellbonusdamage) | ✓ | ✓ | · | · | · |
+| [GetPetSpellHitChanceModifier](#getpetspellhitchancemodifier) | ✓ | · | · | · | · |
+| [GetPlayerFacing](#getplayerfacing) | ✓ | ✓ | · | · | · |
+| [GetPlayerInfoByGUID](#getplayerinfobyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPowerRegen](#getpowerregen) | ✓ | ✓ | · | · | · |
+| [GetPowerRegenForPowerType](#getpowerregenforpowertype) | ✓ | ✓ | · | · | · |
+| [GetPvpPowerDamage](#getpvppowerdamage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPvpPowerHealing](#getpvppowerhealing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRangedAttackPowerForStat](#getrangedattackpowerforstat) | ✓ | · | · | · | · |
+| [GetRangedCritChance](#getrangedcritchance) | ✓ | ✓ | · | · | · |
+| [GetRangedHaste](#getrangedhaste) | ✓ | ✓ | · | · | · |
+| [GetRangedHitModifier](#getrangedhitmodifier) | ✓ | · | · | · | · |
+| [GetReleaseTimeRemaining](#getreleasetimeremaining) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetResSicknessDuration](#getressicknessduration) | ✓ | ✓ | · | · | · |
+| [GetRestState](#getreststate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRestrictedAccountData](#getrestrictedaccountdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRuneCooldown](#getrunecooldown) | ✓ | ✓ | · | · | · |
+| [GetRuneCount](#getrunecount) | ✓ | ✓ | · | · | · |
+| [GetSheathState](#getsheathstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShieldBlock](#getshieldblock) | ✓ | ✓ | · | · | · |
+| [GetSpeed](#getspeed) | ✓ | ✓ | · | · | · |
+| [GetSpellBonusDamage](#getspellbonusdamage) | ✓ | ✓ | · | · | · |
+| [GetSpellBonusHealing](#getspellbonushealing) | ✓ | ✓ | · | · | · |
+| [GetSpellCritChance](#getspellcritchance) | ✓ | ✓ | · | · | · |
+| [GetSpellCritChanceFromStat](#getspellcritchancefromstat) | ✓ | · | · | · | · |
+| [GetSpellHitModifier](#getspellhitmodifier) | ✓ | ✓ | · | · | · |
+| [GetSpellPenetration](#getspellpenetration) | ✓ | ✓ | · | · | · |
+| [GetSturdiness](#getsturdiness) | ✓ | ✓ | · | · | · |
+| [GetTaxiBenchmarkMode](#gettaxibenchmarkmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVersatilityBonus](#getversatilitybonus) | ✓ | ✓ | · | · | · |
+| [GetXPExhaustion](#getxpexhaustion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAPEffectsSpellPower](#hasapeffectsspellpower) | ✓ | ✓ | · | · | · |
+| [HasDualWieldPenalty](#hasdualwieldpenalty) | ✓ | ✓ | · | · | · |
+| [HasFullControl](#hasfullcontrol) | ✓ | ✓ | · | · | · |
+| [HasIgnoreDualWieldWeapon](#hasignoredualwieldweapon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasKey](#haskey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasNoReleaseAura](#hasnoreleaseaura) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSPEffectsAttackPower](#hasspeffectsattackpower) | ✓ | ✓ | · | · | · |
+| [InitiateTrade](#initiatetrade) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAccountSecured](#isaccountsecured) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAdvancedFlyableArea](#isadvancedflyablearea) | ✓ | ✓ | · | · | · |
+| [IsCemeterySelectionAvailable](#iscemeteryselectionavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCharacterNewlyBoosted](#ischaracternewlyboosted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDrivableArea](#isdrivablearea) | ✓ | ✓ | · | · | · |
+| [IsDualWielding](#isdualwielding) | ✓ | ✓ | · | · | · |
+| [IsFlyableArea](#isflyablearea) | ✓ | ✓ | · | · | · |
+| [IsGuildLeader](#isguildleader) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInGuild](#isinguild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInJailersTower](#isinjailerstower) | ✓ | ✓ | · | · | · |
+| [IsIndoors](#isindoors) | ✓ | ✓ | · | · | · |
+| [IsInsane](#isinsane) | ✓ | ✓ | · | · | · |
+| [IsItemPreferredArmorType](#isitempreferredarmortype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsJailersTowerLayerTimeLocked](#isjailerstowerlayertimelocked) | ✓ | ✓ | · | · | · |
+| [IsLoggedIn](#isloggedin) | ✓ | ✓ | · | · | · |
+| [IsMounted](#ismounted) | ✓ | ✓ | · | · | · |
+| [IsOnGroundFloorInJailersTower](#isongroundfloorinjailerstower) | ✓ | ✓ | · | · | · |
+| [IsOutOfBounds](#isoutofbounds) | ✓ | ✓ | · | · | · |
+| [IsOutdoors](#isoutdoors) | ✓ | ✓ | · | · | · |
+| [IsPVPTimerRunning](#ispvptimerrunning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerInWorld](#isplayerinworld) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerMoving](#isplayermoving) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRangedWeapon](#israngedweapon) | ✓ | ✓ | · | · | · |
+| [IsResting](#isresting) | ✓ | ✓ | · | · | · |
+| [IsRestrictedAccount](#isrestrictedaccount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsStealthed](#isstealthed) | ✓ | ✓ | · | · | · |
+| [IsXPUserDisabled](#isxpuserdisabled) | ✓ | ✓ | · | · | · |
+| [NoPlayTime](#noplaytime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NotifyInspect](#notifyinspect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PartialPlayTime](#partialplaytime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerCanTeleport](#playercanteleport) | ✓ | ✓ | · | · | · |
+| [PlayerEffectiveAttackPower](#playereffectiveattackpower) | ✓ | ✓ | · | · | · |
+| [PlayerGetTimerunningSeasonID](#playergettimerunningseasonid) | ✓ | ✓ | · | · | · |
+| [PlayerIsInCombat](#playerisincombat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayerIsTimerunning](#playeristimerunning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PortGraveyard](#portgraveyard) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RandomRoll](#randomroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReagentsFromBankAllowed](#reagentsfrombankallowed) | ✓ | · | · | · | · |
+| [RepopMe](#repopme) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestTimePlayed](#requesttimeplayed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RespondInstanceLock](#respondinstancelock) | ✓ | ✓ | · | · | · |
+| [ResurrectGetOfferer](#resurrectgetofferer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResurrectHasSickness](#resurrecthassickness) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResurrectHasTimer](#resurrecthastimer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RetrieveCorpse](#retrievecorpse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllowLowLevelRaid](#setallowlowlevelraid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAllowRecentAlliesSeeLocation](#setallowrecentalliesseelocation) | ✓ | ✓ | · | · | · |
+| [SetAutoDeclineGuildInvites](#setautodeclineguildinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAutoDeclineNeighborhoodInvites](#setautodeclineneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCemeteryPreference](#setcemeterypreference) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLootSpecialization](#setlootspecialization) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTaxiBenchmarkMode](#settaxibenchmarkmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldDisplayRaidRolesInSocialFrame](#shoulddisplayraidrolesinsocialframe) | ✓ | · | · | · | · |
+| [ShouldDisplayStoryModeTooltipInSocialFrame](#shoulddisplaystorymodetooltipinsocialframe) | ✓ | · | · | · | · |
+| [ShouldShowIslandsWeeklyPOI](#shouldshowislandsweeklypoi) | ✓ | ✓ | · | · | · |
+| [ShouldShowSpecialSplashScreen](#shouldshowspecialsplashscreen) | ✓ | ✓ | · | · | · |
+| [ShowCloak](#showcloak) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShowHelm](#showhelm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShowingCloak](#showingcloak) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShowingHelm](#showinghelm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SitStandOrDescendStart](#sitstandordescendstart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SplashFrameCanBeShown](#splashframecanbeshown) | ✓ | ✓ | · | · | · |
+| [StartAttack](#startattack) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopAttack](#stopattack) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Stuck](#stuck) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TimeoutResurrect](#timeoutresurrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleSelfHighlight](#toggleselfhighlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleSheath](#togglesheath) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleSit](#togglesit) | ✓ | · | · | · | · |
 
 ### AcceptAreaSpiritHeal
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 AcceptAreaSpiritHeal()
@@ -194,7 +215,7 @@ AcceptAreaSpiritHeal()
 
 ### AcceptGuild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 AcceptGuild()
@@ -202,7 +223,7 @@ AcceptGuild()
 
 ### AcceptResurrect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 AcceptResurrect()
@@ -210,7 +231,7 @@ AcceptResurrect()
 
 ### Ambiguate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = Ambiguate(fullName, context)
@@ -229,7 +250,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### AutoEquipCursorItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 AutoEquipCursorItem()
@@ -237,7 +258,7 @@ AutoEquipCursorItem()
 
 ### BeginTrade
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 BeginTrade()
@@ -245,7 +266,7 @@ BeginTrade()
 
 ### CanDualWield
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CanDualWield()
@@ -257,7 +278,7 @@ result = CanDualWield()
 
 ### CanInspect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CanInspect(targetGUID)
@@ -275,7 +296,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CanLootUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasLoot, canLoot = CanLootUnit(targetUnit)
@@ -292,9 +313,21 @@ hasLoot, canLoot = CanLootUnit(targetUnit)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
+### CanPortGraveyard
+
+**Versions:** Forever `[F----]`
+
+```lua
+canPortGraveyard = CanPortGraveyard()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `canPortGraveyard` | `bool` |  |
+
 ### CancelAreaSpiritHeal
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 CancelAreaSpiritHeal()
@@ -302,7 +335,7 @@ CancelAreaSpiritHeal()
 
 ### CancelPendingEquip
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 CancelPendingEquip(index)
@@ -316,7 +349,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CancelTrade
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 CancelTrade()
@@ -324,7 +357,7 @@ CancelTrade()
 
 ### CheckInteractDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CheckInteractDistance(unitGUID, distIndex)
@@ -343,7 +376,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CheckTalentMasterDist
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CheckTalentMasterDist()
@@ -355,7 +388,7 @@ result = CheckTalentMasterDist()
 
 ### ClearPendingBindConversionItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 ClearPendingBindConversionItem()
@@ -363,7 +396,7 @@ ClearPendingBindConversionItem()
 
 ### ConfirmBarbersChoice
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ConfirmBarbersChoice()
@@ -371,7 +404,7 @@ ConfirmBarbersChoice()
 
 ### ConfirmBinder
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ConfirmBinder()
@@ -379,7 +412,7 @@ ConfirmBinder()
 
 ### ConfirmPetUnlearn
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 ConfirmPetUnlearn()
@@ -387,7 +420,7 @@ ConfirmPetUnlearn()
 
 ### ConfirmTalentWipe
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ConfirmTalentWipe()
@@ -395,7 +428,7 @@ ConfirmTalentWipe()
 
 ### ConvertItemToBindToAccount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 ConvertItemToBindToAccount()
@@ -403,7 +436,7 @@ ConvertItemToBindToAccount()
 
 ### DeclineGuild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 DeclineGuild()
@@ -411,7 +444,7 @@ DeclineGuild()
 
 ### DeclineResurrect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 DeclineResurrect()
@@ -419,7 +452,7 @@ DeclineResurrect()
 
 ### Dismount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 Dismount()
@@ -427,7 +460,7 @@ Dismount()
 
 ### EquipPendingItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 EquipPendingItem(index)
@@ -441,7 +474,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### FollowUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 FollowUnit(name, exactMatch)
@@ -456,7 +489,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetAllowLowLevelRaid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAllowLowLevelRaid()
@@ -468,7 +501,7 @@ result = GetAllowLowLevelRaid()
 
 ### GetAllowRecentAlliesSeeLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allowRecentAlliesSeeLocation = GetAllowRecentAlliesSeeLocation()
@@ -480,7 +513,7 @@ allowRecentAlliesSeeLocation = GetAllowRecentAlliesSeeLocation()
 
 ### GetAreaSpiritHealerTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAreaSpiritHealerTime()
@@ -490,9 +523,23 @@ result = GetAreaSpiritHealerTime()
 |---|---|---|
 | `result` | `number` |  |
 
+### GetArmorPenetration
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetArmorPenetration()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
 ### GetAttackPowerForStat
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetAttackPowerForStat(stat, value)
@@ -511,7 +558,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetAutoDeclineGuildInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAutoDeclineGuildInvites()
@@ -523,7 +570,7 @@ result = GetAutoDeclineGuildInvites()
 
 ### GetAutoDeclineNeighborhoodInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAutoDeclineNeighborhoodInvites()
@@ -535,7 +582,7 @@ result = GetAutoDeclineNeighborhoodInvites()
 
 ### GetAvoidance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetAvoidance()
@@ -549,7 +596,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetBindLocation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetBindLocation()
@@ -561,7 +608,7 @@ result = GetBindLocation()
 
 ### GetBlockChance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetBlockChance()
@@ -575,7 +622,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetCemeteryPreference
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetCemeteryPreference()
@@ -587,7 +634,7 @@ result = GetCemeteryPreference()
 
 ### GetCollapsingStarCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cost = GetCollapsingStarCost()
@@ -599,7 +646,7 @@ cost = GetCollapsingStarCost()
 
 ### GetCombatRating
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCombatRating(ratingIndex)
@@ -617,7 +664,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetCombatRatingBonus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCombatRatingBonus(ratingIndex)
@@ -635,7 +682,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetCombatRatingBonusForCombatRatingValue
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCombatRatingBonusForCombatRatingValue(ratingIndex, value)
@@ -654,7 +701,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetCorpseRecoveryDelay
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetCorpseRecoveryDelay()
@@ -666,7 +713,7 @@ result = GetCorpseRecoveryDelay()
 
 ### GetCorruption
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCorruption()
@@ -678,7 +725,7 @@ result = GetCorruption()
 
 ### GetCorruptionResistance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCorruptionResistance()
@@ -690,7 +737,7 @@ result = GetCorruptionResistance()
 
 ### GetCritChance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCritChance()
@@ -702,9 +749,28 @@ result = GetCritChance()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetCritChanceFromStat
+
+**Versions:** Forever `[F----]`
+
+```lua
+critChance = GetCritChanceFromStat(stat, value)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `stat` | `luaIndex` |  |
+| `value` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `critChance` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
 ### GetCritChanceProvidesParryEffect
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetCritChanceProvidesParryEffect()
@@ -716,7 +782,7 @@ result = GetCritChanceProvidesParryEffect()
 
 ### GetDodgeChance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetDodgeChance()
@@ -730,7 +796,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetDodgeChanceFromAttribute
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetDodgeChanceFromAttribute()
@@ -742,9 +808,21 @@ result = GetDodgeChanceFromAttribute()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetEvictionTimeRemaining
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetEvictionTimeRemaining()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
 ### GetExpertise
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mainhandExpertise, offhandExpertise, rangedExpertise = GetExpertise()
@@ -760,7 +838,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetExpertisePercent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mainhandExpertisePercent, offhandExpertisePercent, rangedExpertisePercent = GetExpertisePercent()
@@ -774,9 +852,51 @@ mainhandExpertisePercent, offhandExpertisePercent, rangedExpertisePercent = GetE
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetGlancingBlowChance
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetGlancingBlowChance(playerWeaponSkill?, targetDefenseSkill)
+```
+
+> If no playerWeaponSkill value is provided, uses the skill value for the player's main hand weapon/shapeshift form.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `playerWeaponSkill` | `number?` |  |
+| `targetDefenseSkill` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+### GetGlancingBlowPenalty
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetGlancingBlowPenalty(playerWeaponSkill?, targetDefenseSkill)
+```
+
+> If no playerWeaponSkill value is provided, uses the skill value for the player's main hand weapon/shapeshift form.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `playerWeaponSkill` | `number?` |  |
+| `targetDefenseSkill` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
 ### GetHaste
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetHaste()
@@ -788,9 +908,35 @@ result = GetHaste()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetHealthRegen
+
+**Versions:** Forever `[F----]`
+
+```lua
+healthRegen, combatHealthRegen = GetHealthRegen()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `healthRegen` | `number` |  |
+| `combatHealthRegen` | `number` |  |
+
+### GetHealthRegenFromSpirit
+
+**Versions:** Forever `[F----]`
+
+```lua
+healthRegen, combatHealthRegen = GetHealthRegenFromSpirit()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `healthRegen` | `number` |  |
+| `combatHealthRegen` | `number` |  |
+
 ### GetHitModifier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetHitModifier()
@@ -804,7 +950,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetJailersTowerLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetJailersTowerLevel()
@@ -816,7 +962,7 @@ result = GetJailersTowerLevel()
 
 ### GetLifesteal
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetLifesteal()
@@ -830,7 +976,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetLootSpecialization
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 specializationID = GetLootSpecialization()
@@ -842,7 +988,7 @@ specializationID = GetLootSpecialization()
 
 ### GetManaRegen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 baseManaRegen, castingManaRegen = GetManaRegen()
@@ -855,9 +1001,22 @@ baseManaRegen, castingManaRegen = GetManaRegen()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetManaRegenFromSpirit
+
+**Versions:** Forever `[F----]`
+
+```lua
+powerRegen, combatPowerRegen = GetManaRegenFromSpirit()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `powerRegen` | `number` |  |
+| `combatPowerRegen` | `number` |  |
+
 ### GetMastery
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetMastery()
@@ -871,7 +1030,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetMasteryEffect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 masteryEffect, bonusCoefficient = GetMasteryEffect()
@@ -886,7 +1045,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetMaxPlayerLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxPlayerLevel = GetMaxPlayerLevel()
@@ -898,7 +1057,7 @@ maxPlayerLevel = GetMaxPlayerLevel()
 
 ### GetMeleeHaste
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetMeleeHaste()
@@ -912,7 +1071,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetModResilienceDamageReduction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetModResilienceDamageReduction()
@@ -926,7 +1085,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetMoney()
@@ -938,7 +1097,7 @@ result = GetMoney()
 
 ### GetNormalizedRealmName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetNormalizedRealmName()
@@ -948,9 +1107,23 @@ result = GetNormalizedRealmName()
 |---|---|---|
 | `result` | `cstring` |  |
 
+### GetOffhandHitModifier
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetOffhandHitModifier()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
 ### GetOverrideAPBySpellPower
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetOverrideAPBySpellPower()
@@ -964,7 +1137,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetOverrideSpellPowerByAP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetOverrideSpellPowerByAP()
@@ -978,7 +1151,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPVPDesired
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetPVPDesired()
@@ -990,7 +1163,7 @@ result = GetPVPDesired()
 
 ### GetPVPGearStatRules
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPVPGearStatRules()
@@ -1002,7 +1175,7 @@ result = GetPVPGearStatRules()
 
 ### GetPVPLifetimeStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 lifetimeHonorableKills, lifetimeMaxPVPRank = GetPVPLifetimeStats()
@@ -1015,7 +1188,7 @@ lifetimeHonorableKills, lifetimeMaxPVPRank = GetPVPLifetimeStats()
 
 ### GetPVPSessionStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honorableKills, dishonorableKills = GetPVPSessionStats()
@@ -1028,7 +1201,7 @@ honorableKills, dishonorableKills = GetPVPSessionStats()
 
 ### GetPVPTimer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetPVPTimer()
@@ -1040,7 +1213,7 @@ result = GetPVPTimer()
 
 ### GetPVPYesterdayStats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 honorableKills, dishonorableKills = GetPVPYesterdayStats()
@@ -1053,7 +1226,7 @@ honorableKills, dishonorableKills = GetPVPYesterdayStats()
 
 ### GetParryChance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetParryChance()
@@ -1067,7 +1240,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetParryChanceFromAttribute
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetParryChanceFromAttribute()
@@ -1079,9 +1252,52 @@ result = GetParryChanceFromAttribute()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetPetCritChance
+
+**Versions:** Forever `[F----]`
+
+```lua
+meleeCrit, spellCrit = GetPetCritChance()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `meleeCrit` | `number` |  |
+| `spellCrit` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
+### GetPetDodgeChance
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetPetDodgeChance()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
+### GetPetHitChanceModifier
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetPetHitChanceModifier()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
 ### GetPetMeleeHaste
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPetMeleeHaste()
@@ -1095,7 +1311,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPetSpellBonusDamage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPetSpellBonusDamage()
@@ -1107,9 +1323,23 @@ result = GetPetSpellBonusDamage()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetPetSpellHitChanceModifier
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetPetSpellHitChanceModifier()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
 ### GetPlayerFacing
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPlayerFacing()
@@ -1121,7 +1351,30 @@ result = GetPlayerFacing()
 
 ### GetPlayerInfoByGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+localizedClass, englishClass, localizedRace, englishRace, sex, name, realmName, level = GetPlayerInfoByGUID(guid)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `guid` | `WOWGUID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `localizedClass` | `cstring` |  |
+| `englishClass` | `cstring` |  |
+| `localizedRace` | `cstring` |  |
+| `englishRace` | `cstring` |  |
+| `sex` | `number` |  |
+| `name` | `string` |  |
+| `realmName` | `cstring` |  |
+| `level` | `number?` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 **Signature in Retail:**
 
@@ -1170,7 +1423,7 @@ Flags: `MayReturnNothing`
 
 ### GetPowerRegen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 basePowerRegen, castingPowerRegen = GetPowerRegen()
@@ -1185,7 +1438,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPowerRegenForPowerType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 basePowerRegen, castingPowerRegen = GetPowerRegenForPowerType(powerType)
@@ -1204,7 +1457,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetPvpPowerDamage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetPvpPowerDamage()
@@ -1218,7 +1471,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPvpPowerHealing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetPvpPowerHealing()
@@ -1230,9 +1483,28 @@ result = GetPvpPowerHealing()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetRangedAttackPowerForStat
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetRangedAttackPowerForStat(stat, value)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `stat` | `luaIndex` |  |
+| `value` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
 ### GetRangedCritChance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetRangedCritChance()
@@ -1246,7 +1518,22 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetRangedHaste
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
+
+```lua
+result, quiverHaste = GetRangedHaste()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+| `quiverHaste` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
+**Signature in Retail:**
 
 ```lua
 result = GetRangedHaste()
@@ -1258,9 +1545,23 @@ result = GetRangedHaste()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetRangedHitModifier
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = GetRangedHitModifier()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
 ### GetReleaseTimeRemaining
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetReleaseTimeRemaining()
@@ -1272,7 +1573,7 @@ result = GetReleaseTimeRemaining()
 
 ### GetResSicknessDuration
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetResSicknessDuration()
@@ -1284,7 +1585,7 @@ result = GetResSicknessDuration()
 
 ### GetRestState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 exhaustionID, name, factor = GetRestState()
@@ -1300,7 +1601,7 @@ Flags: `MayReturnNothing`
 
 ### GetRestrictedAccountData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLevel, maxMoney, professionCap = GetRestrictedAccountData()
@@ -1314,7 +1615,7 @@ maxLevel, maxMoney, professionCap = GetRestrictedAccountData()
 
 ### GetRuneCooldown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startTime, duration, isRuneReady = GetRuneCooldown(runeIndex)
@@ -1334,7 +1635,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetRuneCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetRuneCount(runeIndex)
@@ -1352,7 +1653,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetSheathState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetSheathState()
@@ -1364,7 +1665,7 @@ result = GetSheathState()
 
 ### GetShieldBlock
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetShieldBlock()
@@ -1378,7 +1679,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetSpeed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSpeed()
@@ -1392,7 +1693,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetSpellBonusDamage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSpellBonusDamage(school)
@@ -1410,7 +1711,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetSpellBonusHealing
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSpellBonusHealing()
@@ -1424,7 +1725,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetSpellCritChance
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSpellCritChance()
@@ -1436,9 +1737,28 @@ result = GetSpellCritChance()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetSpellCritChanceFromStat
+
+**Versions:** Forever `[F----]`
+
+```lua
+spellCritChance = GetSpellCritChanceFromStat(stat, value)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `stat` | `luaIndex` |  |
+| `value` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `spellCritChance` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
 ### GetSpellHitModifier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSpellHitModifier()
@@ -1452,7 +1772,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetSpellPenetration
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSpellPenetration()
@@ -1466,7 +1786,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetSturdiness
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetSturdiness()
@@ -1480,7 +1800,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetTaxiBenchmarkMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetTaxiBenchmarkMode()
@@ -1492,7 +1812,7 @@ result = GetTaxiBenchmarkMode()
 
 ### GetVersatilityBonus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetVersatilityBonus(combatRating)
@@ -1510,7 +1830,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetXPExhaustion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetXPExhaustion()
@@ -1522,7 +1842,7 @@ result = GetXPExhaustion()
 
 ### HasAPEffectsSpellPower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = HasAPEffectsSpellPower()
@@ -1534,7 +1854,7 @@ result = HasAPEffectsSpellPower()
 
 ### HasDualWieldPenalty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = HasDualWieldPenalty()
@@ -1546,7 +1866,7 @@ result = HasDualWieldPenalty()
 
 ### HasFullControl
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = HasFullControl()
@@ -1558,7 +1878,7 @@ result = HasFullControl()
 
 ### HasIgnoreDualWieldWeapon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = HasIgnoreDualWieldWeapon()
@@ -1570,7 +1890,7 @@ result = HasIgnoreDualWieldWeapon()
 
 ### HasKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasKey = HasKey()
@@ -1582,7 +1902,7 @@ hasKey = HasKey()
 
 ### HasNoReleaseAura
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasCannotReleaseEffect, longestDuration, hasUntilCancelledDuration = HasNoReleaseAura()
@@ -1596,7 +1916,7 @@ hasCannotReleaseEffect, longestDuration, hasUntilCancelledDuration = HasNoReleas
 
 ### HasSPEffectsAttackPower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = HasSPEffectsAttackPower()
@@ -1608,7 +1928,7 @@ result = HasSPEffectsAttackPower()
 
 ### InitiateTrade
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 InitiateTrade(guid)
@@ -1622,7 +1942,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsAccountSecured
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsAccountSecured()
@@ -1634,7 +1954,7 @@ result = IsAccountSecured()
 
 ### IsAdvancedFlyableArea
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsAdvancedFlyableArea()
@@ -1646,7 +1966,7 @@ result = IsAdvancedFlyableArea()
 
 ### IsCemeterySelectionAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsCemeterySelectionAvailable()
@@ -1658,7 +1978,7 @@ result = IsCemeterySelectionAvailable()
 
 ### IsCharacterNewlyBoosted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 newlyBoosted = IsCharacterNewlyBoosted()
@@ -1670,7 +1990,7 @@ newlyBoosted = IsCharacterNewlyBoosted()
 
 ### IsDrivableArea
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsDrivableArea()
@@ -1682,7 +2002,7 @@ result = IsDrivableArea()
 
 ### IsDualWielding
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsDualWielding()
@@ -1694,7 +2014,7 @@ result = IsDualWielding()
 
 ### IsFlyableArea
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsFlyableArea()
@@ -1706,7 +2026,7 @@ result = IsFlyableArea()
 
 ### IsGuildLeader
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsGuildLeader()
@@ -1718,7 +2038,7 @@ result = IsGuildLeader()
 
 ### IsInGuild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsInGuild()
@@ -1730,7 +2050,7 @@ result = IsInGuild()
 
 ### IsInJailersTower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsInJailersTower()
@@ -1742,7 +2062,7 @@ result = IsInJailersTower()
 
 ### IsIndoors
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsIndoors()
@@ -1754,7 +2074,7 @@ result = IsIndoors()
 
 ### IsInsane
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsInsane()
@@ -1766,7 +2086,7 @@ result = IsInsane()
 
 ### IsItemPreferredArmorType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isItemPreferredArmorType = IsItemPreferredArmorType(itemLocation)
@@ -1784,7 +2104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsJailersTowerLayerTimeLocked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsJailersTowerLayerTimeLocked(layerLevel)
@@ -1802,7 +2122,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsLoggedIn
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsLoggedIn()
@@ -1814,7 +2134,7 @@ result = IsLoggedIn()
 
 ### IsMounted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsMounted()
@@ -1826,7 +2146,7 @@ result = IsMounted()
 
 ### IsOnGroundFloorInJailersTower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsOnGroundFloorInJailersTower()
@@ -1838,7 +2158,7 @@ result = IsOnGroundFloorInJailersTower()
 
 ### IsOutOfBounds
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsOutOfBounds()
@@ -1850,7 +2170,7 @@ result = IsOutOfBounds()
 
 ### IsOutdoors
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsOutdoors()
@@ -1862,7 +2182,7 @@ result = IsOutdoors()
 
 ### IsPVPTimerRunning
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsPVPTimerRunning()
@@ -1874,7 +2194,7 @@ result = IsPVPTimerRunning()
 
 ### IsPlayerInWorld
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsPlayerInWorld()
@@ -1886,7 +2206,7 @@ result = IsPlayerInWorld()
 
 ### IsPlayerMoving
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsPlayerMoving()
@@ -1898,7 +2218,7 @@ result = IsPlayerMoving()
 
 ### IsRangedWeapon
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsRangedWeapon()
@@ -1910,7 +2230,7 @@ result = IsRangedWeapon()
 
 ### IsResting
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsResting()
@@ -1922,7 +2242,7 @@ result = IsResting()
 
 ### IsRestrictedAccount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsRestrictedAccount()
@@ -1934,7 +2254,7 @@ result = IsRestrictedAccount()
 
 ### IsStealthed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsStealthed()
@@ -1946,7 +2266,7 @@ result = IsStealthed()
 
 ### IsXPUserDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = IsXPUserDisabled()
@@ -1958,7 +2278,7 @@ result = IsXPUserDisabled()
 
 ### NoPlayTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = NoPlayTime()
@@ -1970,7 +2290,7 @@ result = NoPlayTime()
 
 ### NotifyInspect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 NotifyInspect(targetGUID)
@@ -1984,7 +2304,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### PartialPlayTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = PartialPlayTime()
@@ -1996,7 +2316,7 @@ result = PartialPlayTime()
 
 ### PlayerCanTeleport
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = PlayerCanTeleport()
@@ -2008,7 +2328,7 @@ result = PlayerCanTeleport()
 
 ### PlayerEffectiveAttackPower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 mainHandAttackPower, offHandAttackPower, rangedAttackPower, baseAttackPower, baseRangedAttackPower = PlayerEffectiveAttackPower()
@@ -2026,7 +2346,7 @@ Flags: `MayReturnNothing`, `SecretWhenUnitStatsRestricted`
 
 ### PlayerGetTimerunningSeasonID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 timerunningSeasonID = PlayerGetTimerunningSeasonID()
@@ -2038,7 +2358,7 @@ timerunningSeasonID = PlayerGetTimerunningSeasonID()
 
 ### PlayerIsInCombat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 playerIsInCombat = PlayerIsInCombat()
@@ -2050,7 +2370,7 @@ playerIsInCombat = PlayerIsInCombat()
 
 ### PlayerIsTimerunning
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 playerIsTimerunning = PlayerIsTimerunning()
@@ -2062,7 +2382,7 @@ playerIsTimerunning = PlayerIsTimerunning()
 
 ### PortGraveyard
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 PortGraveyard()
@@ -2070,7 +2390,7 @@ PortGraveyard()
 
 ### RandomRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RandomRoll(min, max)
@@ -2083,9 +2403,21 @@ RandomRoll(min, max)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### ReagentsFromBankAllowed
+
+**Versions:** Forever `[F----]`
+
+```lua
+allowed = ReagentsFromBankAllowed()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `allowed` | `bool` |  |
+
 ### RepopMe
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RepopMe()
@@ -2093,7 +2425,7 @@ RepopMe()
 
 ### RequestTimePlayed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RequestTimePlayed()
@@ -2101,7 +2433,7 @@ RequestTimePlayed()
 
 ### RespondInstanceLock
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 RespondInstanceLock(acceptLock)
@@ -2115,7 +2447,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ResurrectGetOfferer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = ResurrectGetOfferer()
@@ -2127,7 +2459,7 @@ name = ResurrectGetOfferer()
 
 ### ResurrectHasSickness
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = ResurrectHasSickness()
@@ -2139,7 +2471,7 @@ result = ResurrectHasSickness()
 
 ### ResurrectHasTimer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = ResurrectHasTimer()
@@ -2151,7 +2483,7 @@ result = ResurrectHasTimer()
 
 ### RetrieveCorpse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RetrieveCorpse()
@@ -2159,7 +2491,7 @@ RetrieveCorpse()
 
 ### SetAllowLowLevelRaid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetAllowLowLevelRaid(allow)
@@ -2173,7 +2505,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAllowRecentAlliesSeeLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 SetAllowRecentAlliesSeeLocation(allowRecentAlliesSeeLocation)
@@ -2187,7 +2519,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAutoDeclineGuildInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetAutoDeclineGuildInvites(allow)
@@ -2201,7 +2533,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAutoDeclineNeighborhoodInvites
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetAutoDeclineNeighborhoodInvites(allow)
@@ -2215,7 +2547,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCemeteryPreference
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetCemeteryPreference(cemetaryID)
@@ -2229,7 +2561,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLootSpecialization
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetLootSpecialization(specializationID)
@@ -2243,7 +2575,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTaxiBenchmarkMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetTaxiBenchmarkMode(enable)
@@ -2255,9 +2587,33 @@ SetTaxiBenchmarkMode(enable)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### ShouldDisplayRaidRolesInSocialFrame
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = ShouldDisplayRaidRolesInSocialFrame()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `bool` |  |
+
+### ShouldDisplayStoryModeTooltipInSocialFrame
+
+**Versions:** Forever `[F----]`
+
+```lua
+result = ShouldDisplayStoryModeTooltipInSocialFrame()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `bool` |  |
+
 ### ShouldShowIslandsWeeklyPOI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = ShouldShowIslandsWeeklyPOI()
@@ -2269,7 +2625,7 @@ result = ShouldShowIslandsWeeklyPOI()
 
 ### ShouldShowSpecialSplashScreen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = ShouldShowSpecialSplashScreen()
@@ -2281,7 +2637,7 @@ result = ShouldShowSpecialSplashScreen()
 
 ### ShowCloak
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ShowCloak(show)
@@ -2295,7 +2651,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ShowHelm
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ShowHelm(show)
@@ -2309,7 +2665,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ShowingCloak
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = ShowingCloak()
@@ -2321,7 +2677,7 @@ result = ShowingCloak()
 
 ### ShowingHelm
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = ShowingHelm()
@@ -2333,7 +2689,7 @@ result = ShowingHelm()
 
 ### SitStandOrDescendStart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SitStandOrDescendStart()
@@ -2343,7 +2699,7 @@ Flags: `HasRestrictions`
 
 ### SplashFrameCanBeShown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = SplashFrameCanBeShown()
@@ -2355,7 +2711,7 @@ result = SplashFrameCanBeShown()
 
 ### StartAttack
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 StartAttack(name, exactMatch)
@@ -2370,7 +2726,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StopAttack
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 StopAttack()
@@ -2378,7 +2734,7 @@ StopAttack()
 
 ### Stuck
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 Stuck()
@@ -2386,7 +2742,7 @@ Stuck()
 
 ### TimeoutResurrect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 TimeoutResurrect()
@@ -2394,7 +2750,7 @@ TimeoutResurrect()
 
 ### ToggleSelfHighlight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = ToggleSelfHighlight()
@@ -2406,22 +2762,32 @@ enabled = ToggleSelfHighlight()
 
 ### ToggleSheath
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ToggleSheath()
 ```
 
+### ToggleSit
+
+**Versions:** Forever `[F----]`
+
+```lua
+ToggleSit()
+```
+
+Flags: `HasRestrictions`
+
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PLAYER_IN_COMBAT_CHANGED](#player_in_combat_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_TARGET_DIED](#player_target_died) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PLAYER_IN_COMBAT_CHANGED](#player_in_combat_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_TARGET_DIED](#player_target_died) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### PLAYER_IN_COMBAT_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2431,7 +2797,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_TARGET_DIED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -2441,7 +2807,7 @@ Flags: `SynchronousEvent`
 
 ### PlayerAttackPowerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

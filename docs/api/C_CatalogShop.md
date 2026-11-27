@@ -5,54 +5,54 @@
 - **Blizzard system name(s):** CatalogShop
 - **Source file(s):** `CatalogShopDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BulkPurchaseProducts](#c_catalogshopbulkpurchaseproducts) | ✓ | ✓ | ✓ | ✓ |
-| [BulkRefundDecors](#c_catalogshopbulkrefunddecors) | ✓ | ✓ | ✓ | ✓ |
-| [CloseCatalogShopInteraction](#c_catalogshopclosecatalogshopinteraction) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmHousingPurchase](#c_catalogshopconfirmhousingpurchase) | ✓ | ✓ | ✓ | ✓ |
-| [FindBestCurrencyProductForNeededAmount](#c_catalogshopfindbestcurrencyproductforneededamount) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableCategoryIDs](#c_catalogshopgetavailablecategoryids) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableTransmogRaceInfos](#c_catalogshopgetavailabletransmograceinfos) | ✓ | ✓ | ✓ | ✓ |
-| [GetCatalogShopProductDisplayInfo](#c_catalogshopgetcatalogshopproductdisplayinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategoryInfo](#c_catalogshopgetcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategorySectionInfo](#c_catalogshopgetcategorysectioninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFailureInfo](#c_catalogshopgetfailureinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFirstCategoryByProductID](#c_catalogshopgetfirstcategorybyproductid) | ✓ | ✓ | ✓ | ✓ |
-| [GetNewProducts](#c_catalogshopgetnewproducts) | ✓ | ✓ | ✓ | ✓ |
-| [GetProductAvailabilityTimeRemainingSecs](#c_catalogshopgetproductavailabilitytimeremainingsecs) | ✓ | ✓ | ✓ | ✓ |
-| [GetProductIDsForBundle](#c_catalogshopgetproductidsforbundle) | ✓ | ✓ | ✓ | ✓ |
-| [GetProductIDsForCategory](#c_catalogshopgetproductidsforcategory) | ✓ | ✓ | ✓ | ✓ |
-| [GetProductIDsForCategorySection](#c_catalogshopgetproductidsforcategorysection) | ✓ | ✓ | ✓ | ✓ |
-| [GetProductInfo](#c_catalogshopgetproductinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetProductSortOrder](#c_catalogshopgetproductsortorder) | ✓ | ✓ | ✓ | ✓ |
-| [GetRefundableDecors](#c_catalogshopgetrefundabledecors) | ✓ | ✓ | ✓ | ✓ |
-| [GetSectionIDsForCategory](#c_catalogshopgetsectionidsforcategory) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellVisualInfoForMount](#c_catalogshopgetspellvisualinfoformount) | ✓ | ✓ | ✓ | ✓ |
-| [GetVCProductInfos](#c_catalogshopgetvcproductinfos) | ✓ | ✓ | ✓ | ✓ |
-| [GetVirtualCurrencyBalance](#c_catalogshopgetvirtualcurrencybalance) | ✓ | ✓ | ✓ | ✓ |
-| [HasNewProducts](#c_catalogshophasnewproducts) | ✓ | ✓ | ✓ | ✓ |
-| [IsProductIncludedInAnyBundle](#c_catalogshopisproductincludedinanybundle) | ✓ | ✓ | ✓ | ✓ |
-| [IsShop2Enabled](#c_catalogshopisshop2enabled) | ✓ | ✓ | ✓ | ✓ |
-| [OnLegalDisclaimerClicked](#c_catalogshoponlegaldisclaimerclicked) | ✓ | ✓ | ✓ | ✓ |
-| [OnLegalPersonalizedOptOutClicked](#c_catalogshoponlegalpersonalizedoptoutclicked) | ✓ | ✓ | ✓ | ✓ |
-| [OpenCatalogShopInteractionFromHouse](#c_catalogshopopencatalogshopinteractionfromhouse) | ✓ | ✓ | ✓ | ✓ |
-| [OpenCatalogShopInteractionFromShop](#c_catalogshopopencatalogshopinteractionfromshop) | ✓ | ✓ | ✓ | ✓ |
-| [ProductDisplayedTelemetry](#c_catalogshopproductdisplayedtelemetry) | ✓ | ✓ | ✓ | ✓ |
-| [ProductSelectedTelemetry](#c_catalogshopproductselectedtelemetry) | ✓ | ✓ | ✓ | ✓ |
-| [PurchaseProduct](#c_catalogshoppurchaseproduct) | ✓ | ✓ | ✓ | ✓ |
-| [RefreshRefundableDecors](#c_catalogshoprefreshrefundabledecors) | ✓ | ✓ | ✓ | ✓ |
-| [RefreshVirtualCurrencyBalance](#c_catalogshoprefreshvirtualcurrencybalance) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldShowHousingWarning](#c_catalogshopshouldshowhousingwarning) | ✓ | ✓ | ✓ | ✓ |
-| [StartHousingVCPurchaseConfirmation](#c_catalogshopstarthousingvcpurchaseconfirmation) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BulkPurchaseProducts](#c_catalogshopbulkpurchaseproducts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BulkRefundDecors](#c_catalogshopbulkrefunddecors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CloseCatalogShopInteraction](#c_catalogshopclosecatalogshopinteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmHousingPurchase](#c_catalogshopconfirmhousingpurchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindBestCurrencyProductForNeededAmount](#c_catalogshopfindbestcurrencyproductforneededamount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableCategoryIDs](#c_catalogshopgetavailablecategoryids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableTransmogRaceInfos](#c_catalogshopgetavailabletransmograceinfos) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCatalogShopProductDisplayInfo](#c_catalogshopgetcatalogshopproductdisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategoryInfo](#c_catalogshopgetcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategorySectionInfo](#c_catalogshopgetcategorysectioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFailureInfo](#c_catalogshopgetfailureinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFirstCategoryByProductID](#c_catalogshopgetfirstcategorybyproductid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNewProducts](#c_catalogshopgetnewproducts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProductAvailabilityTimeRemainingSecs](#c_catalogshopgetproductavailabilitytimeremainingsecs) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProductIDsForBundle](#c_catalogshopgetproductidsforbundle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProductIDsForCategory](#c_catalogshopgetproductidsforcategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProductIDsForCategorySection](#c_catalogshopgetproductidsforcategorysection) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProductInfo](#c_catalogshopgetproductinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProductSortOrder](#c_catalogshopgetproductsortorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRefundableDecors](#c_catalogshopgetrefundabledecors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSectionIDsForCategory](#c_catalogshopgetsectionidsforcategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellVisualInfoForMount](#c_catalogshopgetspellvisualinfoformount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVCProductInfos](#c_catalogshopgetvcproductinfos) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVirtualCurrencyBalance](#c_catalogshopgetvirtualcurrencybalance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasNewProducts](#c_catalogshophasnewproducts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsProductIncludedInAnyBundle](#c_catalogshopisproductincludedinanybundle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsShop2Enabled](#c_catalogshopisshop2enabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnLegalDisclaimerClicked](#c_catalogshoponlegaldisclaimerclicked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OnLegalPersonalizedOptOutClicked](#c_catalogshoponlegalpersonalizedoptoutclicked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenCatalogShopInteractionFromHouse](#c_catalogshopopencatalogshopinteractionfromhouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenCatalogShopInteractionFromShop](#c_catalogshopopencatalogshopinteractionfromshop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ProductDisplayedTelemetry](#c_catalogshopproductdisplayedtelemetry) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ProductSelectedTelemetry](#c_catalogshopproductselectedtelemetry) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PurchaseProduct](#c_catalogshoppurchaseproduct) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefreshRefundableDecors](#c_catalogshoprefreshrefundabledecors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefreshVirtualCurrencyBalance](#c_catalogshoprefreshvirtualcurrencybalance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldShowHousingWarning](#c_catalogshopshouldshowhousingwarning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartHousingVCPurchaseConfirmation](#c_catalogshopstarthousingvcpurchaseconfirmation) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_CatalogShop.BulkPurchaseProducts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canPurchaseProducts = C_CatalogShop.BulkPurchaseProducts(productIDs)
@@ -70,7 +70,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.BulkRefundDecors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.BulkRefundDecors(decorGUIDs)
@@ -84,7 +84,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.CloseCatalogShopInteraction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.CloseCatalogShopInteraction()
@@ -92,7 +92,7 @@ C_CatalogShop.CloseCatalogShopInteraction()
 
 ### C_CatalogShop.ConfirmHousingPurchase
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.ConfirmHousingPurchase(productIDs)
@@ -106,7 +106,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.FindBestCurrencyProductForNeededAmount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 vcProductID = C_CatalogShop.FindBestCurrencyProductForNeededAmount(vcCurrencyCode, amountNeeded)
@@ -125,7 +125,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetAvailableCategoryIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryIDs = C_CatalogShop.GetAvailableCategoryIDs()
@@ -137,7 +137,7 @@ categoryIDs = C_CatalogShop.GetAvailableCategoryIDs()
 
 ### C_CatalogShop.GetAvailableTransmogRaceInfos
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 raceIDs = C_CatalogShop.GetAvailableTransmogRaceInfos()
@@ -149,7 +149,7 @@ raceIDs = C_CatalogShop.GetAvailableTransmogRaceInfos()
 
 ### C_CatalogShop.GetCatalogShopProductDisplayInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 item = C_CatalogShop.GetCatalogShopProductDisplayInfo(catalogShopProductID)
@@ -167,7 +167,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetCategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryInfo = C_CatalogShop.GetCategoryInfo(categoryID)
@@ -185,7 +185,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetCategorySectionInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sectionInfo = C_CatalogShop.GetCategorySectionInfo(categoryID, sectionID)
@@ -204,7 +204,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetFailureInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 errorResultEnum, errorResultRaw = C_CatalogShop.GetFailureInfo()
@@ -217,7 +217,7 @@ errorResultEnum, errorResultRaw = C_CatalogShop.GetFailureInfo()
 
 ### C_CatalogShop.GetFirstCategoryByProductID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryInfo = C_CatalogShop.GetFirstCategoryByProductID(productID)
@@ -235,7 +235,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetNewProducts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 newProducts = C_CatalogShop.GetNewProducts()
@@ -247,7 +247,7 @@ newProducts = C_CatalogShop.GetNewProducts()
 
 ### C_CatalogShop.GetProductAvailabilityTimeRemainingSecs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 timeRemainingSecs = C_CatalogShop.GetProductAvailabilityTimeRemainingSecs(catalogShopProductID)
@@ -265,7 +265,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetProductIDsForBundle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 childIDs = C_CatalogShop.GetProductIDsForBundle(bundleProductID)
@@ -283,7 +283,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetProductIDsForCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 productIDs = C_CatalogShop.GetProductIDsForCategory(categoryID)
@@ -301,7 +301,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetProductIDsForCategorySection
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 productIDs = C_CatalogShop.GetProductIDsForCategorySection(categoryID, sectionID)
@@ -320,7 +320,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetProductInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 productInfo = C_CatalogShop.GetProductInfo(productID)
@@ -338,7 +338,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetProductSortOrder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sortOrder = C_CatalogShop.GetProductSortOrder(categoryID, sectionID, productID)
@@ -358,7 +358,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetRefundableDecors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 refundableDecorInfos, minTimeRemainingSeconds = C_CatalogShop.GetRefundableDecors(productIdFilterOpt?)
@@ -377,7 +377,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetSectionIDsForCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sectionIDs = C_CatalogShop.GetSectionIDsForCategory(categoryID)
@@ -395,7 +395,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetSpellVisualInfoForMount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellVisualInfo = C_CatalogShop.GetSpellVisualInfoForMount(spellVisualID)
@@ -413,7 +413,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.GetVCProductInfos
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 vcProductInfos = C_CatalogShop.GetVCProductInfos()
@@ -425,7 +425,7 @@ vcProductInfos = C_CatalogShop.GetVCProductInfos()
 
 ### C_CatalogShop.GetVirtualCurrencyBalance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 balance = C_CatalogShop.GetVirtualCurrencyBalance(currencyCode)
@@ -443,7 +443,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.HasNewProducts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasNewProducts = C_CatalogShop.HasNewProducts()
@@ -455,7 +455,7 @@ hasNewProducts = C_CatalogShop.HasNewProducts()
 
 ### C_CatalogShop.IsProductIncludedInAnyBundle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIncludedInAnyBundle = C_CatalogShop.IsProductIncludedInAnyBundle(productID)
@@ -473,7 +473,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.IsShop2Enabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CatalogShop.IsShop2Enabled()
@@ -485,7 +485,7 @@ value = C_CatalogShop.IsShop2Enabled()
 
 ### C_CatalogShop.OnLegalDisclaimerClicked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.OnLegalDisclaimerClicked(catalogShopProductID)
@@ -499,7 +499,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.OnLegalPersonalizedOptOutClicked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.OnLegalPersonalizedOptOutClicked()
@@ -507,7 +507,7 @@ C_CatalogShop.OnLegalPersonalizedOptOutClicked()
 
 ### C_CatalogShop.OpenCatalogShopInteractionFromHouse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shoppingSessionUUIDStr = C_CatalogShop.OpenCatalogShopInteractionFromHouse()
@@ -519,7 +519,7 @@ shoppingSessionUUIDStr = C_CatalogShop.OpenCatalogShopInteractionFromHouse()
 
 ### C_CatalogShop.OpenCatalogShopInteractionFromShop
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shoppingSessionUUIDStr = C_CatalogShop.OpenCatalogShopInteractionFromShop()
@@ -531,7 +531,7 @@ shoppingSessionUUIDStr = C_CatalogShop.OpenCatalogShopInteractionFromShop()
 
 ### C_CatalogShop.ProductDisplayedTelemetry
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.ProductDisplayedTelemetry(categoryId, sectionId, catalogShopProductID)
@@ -547,7 +547,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.ProductSelectedTelemetry
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.ProductSelectedTelemetry(categoryId, sectionId, catalogShopProductID, wasCodeSelection)
@@ -564,7 +564,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.PurchaseProduct
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canPurchase = C_CatalogShop.PurchaseProduct(productID)
@@ -582,7 +582,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.RefreshRefundableDecors
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.RefreshRefundableDecors()
@@ -590,7 +590,7 @@ C_CatalogShop.RefreshRefundableDecors()
 
 ### C_CatalogShop.RefreshVirtualCurrencyBalance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.RefreshVirtualCurrencyBalance(currencyCode)
@@ -604,7 +604,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CatalogShop.ShouldShowHousingWarning
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldShowHousingWarning = C_CatalogShop.ShouldShowHousingWarning()
@@ -616,7 +616,7 @@ shouldShowHousingWarning = C_CatalogShop.ShouldShowHousingWarning()
 
 ### C_CatalogShop.StartHousingVCPurchaseConfirmation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_CatalogShop.StartHousingVCPurchaseConfirmation(productID)
@@ -630,30 +630,30 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BULK_PURCHASE_RESULT_RECEIVED](#bulk_purchase_result_received) | ✓ | ✓ | ✓ | ✓ |
-| [BULK_REFUND_RESULT_RECEIVED](#bulk_refund_result_received) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_ADD_PENDING_PRODUCT](#catalog_shop_add_pending_product) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_DATA_REFRESH](#catalog_shop_data_refresh) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_DISABLED](#catalog_shop_disabled) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_FETCH_FAILURE](#catalog_shop_fetch_failure) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_FETCH_SUCCESS](#catalog_shop_fetch_success) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT](#catalog_shop_open_simple_checkout) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_PURCHASE_SUCCESS](#catalog_shop_purchase_success) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_REBUILD_SCROLL_BOX](#catalog_shop_rebuild_scroll_box) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED](#catalog_shop_refundable_decors_updated) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_REMOVE_PENDING_PRODUCT](#catalog_shop_remove_pending_product) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_RESULT_ERROR](#catalog_shop_result_error) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH](#catalog_shop_specific_product_refresh) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE](#catalog_shop_virtual_currency_balance_update) | ✓ | ✓ | ✓ | ✓ |
-| [CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE](#catalog_shop_virtual_currency_balance_update_failure) | ✓ | ✓ | ✓ | ✓ |
-| [SET_SEEN_PRODUCTS](#set_seen_products) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_NEW_PRODUCT_NOTIFICATION](#show_new_product_notification) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BULK_PURCHASE_RESULT_RECEIVED](#bulk_purchase_result_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BULK_REFUND_RESULT_RECEIVED](#bulk_refund_result_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_ADD_PENDING_PRODUCT](#catalog_shop_add_pending_product) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_DATA_REFRESH](#catalog_shop_data_refresh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_DISABLED](#catalog_shop_disabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_FETCH_FAILURE](#catalog_shop_fetch_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_FETCH_SUCCESS](#catalog_shop_fetch_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT](#catalog_shop_open_simple_checkout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_PURCHASE_SUCCESS](#catalog_shop_purchase_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_REBUILD_SCROLL_BOX](#catalog_shop_rebuild_scroll_box) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED](#catalog_shop_refundable_decors_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_REMOVE_PENDING_PRODUCT](#catalog_shop_remove_pending_product) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_RESULT_ERROR](#catalog_shop_result_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH](#catalog_shop_specific_product_refresh) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE](#catalog_shop_virtual_currency_balance_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE](#catalog_shop_virtual_currency_balance_update_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SET_SEEN_PRODUCTS](#set_seen_products) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_NEW_PRODUCT_NOTIFICATION](#show_new_product_notification) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BULK_PURCHASE_RESULT_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -666,7 +666,7 @@ Flags: `SynchronousEvent`
 
 ### BULK_REFUND_RESULT_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -676,7 +676,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_ADD_PENDING_PRODUCT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -686,7 +686,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_DATA_REFRESH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -696,7 +696,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_DISABLED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -704,7 +704,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_FETCH_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -714,7 +714,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_FETCH_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -724,7 +724,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_OPEN_SIMPLE_CHECKOUT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -734,7 +734,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_PURCHASE_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -744,7 +744,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_REBUILD_SCROLL_BOX
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -752,7 +752,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_REFUNDABLE_DECORS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -760,7 +760,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_REMOVE_PENDING_PRODUCT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -770,7 +770,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_RESULT_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -778,7 +778,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_SPECIFIC_PRODUCT_REFRESH
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -788,7 +788,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -799,7 +799,7 @@ Flags: `SynchronousEvent`
 
 ### CATALOG_SHOP_VIRTUAL_CURRENCY_BALANCE_UPDATE_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -809,7 +809,7 @@ Flags: `SynchronousEvent`
 
 ### SET_SEEN_PRODUCTS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -819,7 +819,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_NEW_PRODUCT_NOTIFICATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -829,7 +829,7 @@ Flags: `SynchronousEvent`
 
 ### AvailableRaceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -838,7 +838,7 @@ Flags: `SynchronousEvent`
 
 ### BulkPurchaseIndividualProductResult
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -850,7 +850,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopBundleChildInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -860,7 +860,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopCategoryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -873,7 +873,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopProductDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -914,9 +914,9 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopProductInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1017,7 +1017,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopSectionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1030,7 +1030,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopSpellVisualInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1039,7 +1039,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopSubItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1051,7 +1051,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopVCProductInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1059,7 +1059,7 @@ Flags: `SynchronousEvent`
 
 ### CatalogShopVirtualCurrency
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1068,7 +1068,7 @@ Flags: `SynchronousEvent`
 
 ### DecorQuantity
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1077,7 +1077,7 @@ Flags: `SynchronousEvent`
 
 ### RefundableDecorInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,47 +5,48 @@
 - **Blizzard system name(s):** FriendList
 - **Source file(s):** `FriendListDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddFriend](#c_friendlistaddfriend) | ✓ | ✓ | ✓ | ✓ |
-| [AddIgnore](#c_friendlistaddignore) | ✓ | ✓ | ✓ | ✓ |
-| [AddOrDelIgnore](#c_friendlistaddordelignore) | ✓ | ✓ | ✓ | ✓ |
-| [AddOrRemoveFriend](#c_friendlistaddorremovefriend) | ✓ | ✓ | ✓ | ✓ |
-| [DelIgnore](#c_friendlistdelignore) | ✓ | ✓ | ✓ | ✓ |
-| [DelIgnoreByIndex](#c_friendlistdelignorebyindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetFriendInfo](#c_friendlistgetfriendinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFriendInfoByIndex](#c_friendlistgetfriendinfobyindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetIgnoreName](#c_friendlistgetignorename) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumFriends](#c_friendlistgetnumfriends) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumIgnores](#c_friendlistgetnumignores) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumOnlineFriends](#c_friendlistgetnumonlinefriends) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumWhoResults](#c_friendlistgetnumwhoresults) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedFriend](#c_friendlistgetselectedfriend) | ✓ | ✓ | ✓ | ✓ |
-| [GetSelectedIgnore](#c_friendlistgetselectedignore) | ✓ | ✓ | ✓ | ✓ |
-| [GetWhoInfo](#c_friendlistgetwhoinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsFriend](#c_friendlistisfriend) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnored](#c_friendlistisignored) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnoredByGuid](#c_friendlistisignoredbyguid) | ✓ | ✓ | ✓ | ✓ |
-| [IsLegacyFriendSystemEnabled](#c_friendlistislegacyfriendsystemenabled) | ✓ | · | · | · |
-| [IsOnIgnoredList](#c_friendlistisonignoredlist) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveFriend](#c_friendlistremovefriend) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveFriendByIndex](#c_friendlistremovefriendbyindex) | ✓ | ✓ | ✓ | ✓ |
-| [SendWho](#c_friendlistsendwho) | ✓ | ✓ | ✓ | ✓ |
-| [SetFriendNotes](#c_friendlistsetfriendnotes) | ✓ | ✓ | ✓ | ✓ |
-| [SetFriendNotesByIndex](#c_friendlistsetfriendnotesbyindex) | ✓ | ✓ | ✓ | ✓ |
-| [SetSelectedFriend](#c_friendlistsetselectedfriend) | ✓ | ✓ | ✓ | ✓ |
-| [SetSelectedIgnore](#c_friendlistsetselectedignore) | ✓ | ✓ | ✓ | ✓ |
-| [SetWhoToUi](#c_friendlistsetwhotoui) | ✓ | ✓ | ✓ | ✓ |
-| [ShowFriends](#c_friendlistshowfriends) | ✓ | ✓ | ✓ | ✓ |
-| [SortWho](#c_friendlistsortwho) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddFriend](#c_friendlistaddfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddIgnore](#c_friendlistaddignore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddOrDelIgnore](#c_friendlistaddordelignore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddOrRemoveFriend](#c_friendlistaddorremovefriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DelIgnore](#c_friendlistdelignore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DelIgnoreByIndex](#c_friendlistdelignorebyindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFriendInfo](#c_friendlistgetfriendinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFriendInfoByIndex](#c_friendlistgetfriendinfobyindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetIgnoreName](#c_friendlistgetignorename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumFriends](#c_friendlistgetnumfriends) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumIgnores](#c_friendlistgetnumignores) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumOnlineFriends](#c_friendlistgetnumonlinefriends) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumWhoResults](#c_friendlistgetnumwhoresults) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedFriend](#c_friendlistgetselectedfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectedIgnore](#c_friendlistgetselectedignore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWhoInfo](#c_friendlistgetwhoinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWhoRaceFilters](#c_friendlistgetwhoracefilters) | ✓ | · | · | · | · |
+| [IsFriend](#c_friendlistisfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnored](#c_friendlistisignored) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnoredByGuid](#c_friendlistisignoredbyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLegacyFriendSystemEnabled](#c_friendlistislegacyfriendsystemenabled) | ✓ | ✓ | · | · | · |
+| [IsOnIgnoredList](#c_friendlistisonignoredlist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveFriend](#c_friendlistremovefriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveFriendByIndex](#c_friendlistremovefriendbyindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendWho](#c_friendlistsendwho) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFriendNotes](#c_friendlistsetfriendnotes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFriendNotesByIndex](#c_friendlistsetfriendnotesbyindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSelectedFriend](#c_friendlistsetselectedfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSelectedIgnore](#c_friendlistsetselectedignore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetWhoToUi](#c_friendlistsetwhotoui) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShowFriends](#c_friendlistshowfriends) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SortWho](#c_friendlistsortwho) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_FriendList.AddFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.AddFriend(name, notes?)
@@ -60,7 +61,7 @@ Flags: `HasRestrictions`, `RequiresFriendList`, `SecretArguments=AllowedWhenUnta
 
 ### C_FriendList.AddIgnore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 added = C_FriendList.AddIgnore(name)
@@ -78,7 +79,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.AddOrDelIgnore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.AddOrDelIgnore(name)
@@ -92,7 +93,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.AddOrRemoveFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.AddOrRemoveFriend(name, notes)
@@ -107,7 +108,7 @@ Flags: `HasRestrictions`, `RequiresFriendList`, `SecretArguments=AllowedWhenUnta
 
 ### C_FriendList.DelIgnore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 removed = C_FriendList.DelIgnore(name)
@@ -125,7 +126,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.DelIgnoreByIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.DelIgnoreByIndex(index)
@@ -139,7 +140,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.GetFriendInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_FriendList.GetFriendInfo(name)
@@ -157,7 +158,7 @@ Flags: `MayReturnNothing`, `RequiresFriendList`, `SecretArguments=AllowedWhenUnt
 
 ### C_FriendList.GetFriendInfoByIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_FriendList.GetFriendInfoByIndex(index)
@@ -175,7 +176,7 @@ Flags: `MayReturnNothing`, `RequiresFriendList`, `SecretArguments=AllowedWhenUnt
 
 ### C_FriendList.GetIgnoreName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = C_FriendList.GetIgnoreName(index)
@@ -193,7 +194,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.GetNumFriends
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numFriends = C_FriendList.GetNumFriends()
@@ -207,7 +208,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.GetNumIgnores
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numIgnores = C_FriendList.GetNumIgnores()
@@ -221,7 +222,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.GetNumOnlineFriends
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numOnline = C_FriendList.GetNumOnlineFriends()
@@ -235,7 +236,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.GetNumWhoResults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numWhos, totalNumWhos = C_FriendList.GetNumWhoResults()
@@ -250,7 +251,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.GetSelectedFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 index = C_FriendList.GetSelectedFriend()
@@ -264,7 +265,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.GetSelectedIgnore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 index = C_FriendList.GetSelectedIgnore()
@@ -278,7 +279,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.GetWhoInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_FriendList.GetWhoInfo(index)
@@ -294,9 +295,23 @@ info = C_FriendList.GetWhoInfo(index)
 
 Flags: `MayReturnNothing`, `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
+### C_FriendList.GetWhoRaceFilters
+
+**Versions:** Forever `[F----]`
+
+```lua
+filters = C_FriendList.GetWhoRaceFilters()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `filters` | [`WhoFilter[]`](#whofilter) |  |
+
+Flags: `RequiresFriendList`
+
 ### C_FriendList.IsFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFriend = C_FriendList.IsFriend(guid)
@@ -314,7 +329,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.IsIgnored
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIgnored = C_FriendList.IsIgnored(token)
@@ -332,7 +347,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.IsIgnoredByGuid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIgnored = C_FriendList.IsIgnoredByGuid(guid)
@@ -350,7 +365,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.IsLegacyFriendSystemEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isLegacyFriendSystemEnabled = C_FriendList.IsLegacyFriendSystemEnabled()
@@ -364,7 +379,7 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.IsOnIgnoredList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIgnored = C_FriendList.IsOnIgnoredList(token)
@@ -382,7 +397,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.RemoveFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 removed = C_FriendList.RemoveFriend(name)
@@ -400,7 +415,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.RemoveFriendByIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.RemoveFriendByIndex(index)
@@ -414,7 +429,23 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.SendWho
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_FriendList.SendWho(filter, origin?, filters?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `filter` | `cstring` |  |
+| `origin` | `number?` |  |
+| `filters` | [`SendWhoFilters?`](#sendwhofilters) |  |
+
+Flags: `HasRestrictions`, `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_FriendList.SendWho(filter, origin?)
@@ -429,7 +460,7 @@ Flags: `HasRestrictions`, `RequiresFriendList`, `SecretArguments=AllowedWhenUnta
 
 ### C_FriendList.SetFriendNotes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 found = C_FriendList.SetFriendNotes(name, notes)
@@ -448,7 +479,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.SetFriendNotesByIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.SetFriendNotesByIndex(index, notes)
@@ -463,7 +494,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.SetSelectedFriend
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.SetSelectedFriend(index)
@@ -477,7 +508,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.SetSelectedIgnore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.SetSelectedIgnore(index)
@@ -491,7 +522,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.SetWhoToUi
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.SetWhoToUi(whoToUi)
@@ -505,7 +536,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_FriendList.ShowFriends
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_FriendList.ShowFriends()
@@ -515,7 +546,22 @@ Flags: `RequiresFriendList`
 
 ### C_FriendList.SortWho
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_FriendList.SortWho(sorting, ascending?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `sorting` | `cstring` |  |
+| `ascending` | `bool?` |  |
+
+Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_FriendList.SortWho(sorting)
@@ -529,40 +575,40 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BATTLETAG_INVITE_SHOW](#battletag_invite_show) | · | ✓ | ✓ | ✓ |
-| [BATTLE_NET_FRIEND_TAG_ENABLED_STATUS_UPDATED](#battle_net_friend_tag_enabled_status_updated) | ✓ | · | · | · |
-| [BATTLE_NET_TITLE_FRIEND_CUSTOM_NAME_ENABLED_STATUS_UPDATED](#battle_net_title_friend_custom_name_enabled_status_updated) | ✓ | · | · | · |
-| [BN_BLOCK_FAILED_TOO_MANY](#bn_block_failed_too_many) | ✓ | ✓ | ✓ | ✓ |
-| [BN_BLOCK_LIST_UPDATED](#bn_block_list_updated) | ✓ | ✓ | ✓ | ✓ |
-| [BN_CHAT_WHISPER_UNDELIVERABLE](#bn_chat_whisper_undeliverable) | ✓ | ✓ | ✓ | ✓ |
-| [BN_CONNECTED](#bn_connected) | ✓ | ✓ | ✓ | ✓ |
-| [BN_CUSTOM_MESSAGE_CHANGED](#bn_custom_message_changed) | ✓ | ✓ | ✓ | ✓ |
-| [BN_CUSTOM_MESSAGE_LOADED](#bn_custom_message_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [BN_DISCONNECTED](#bn_disconnected) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_ACCOUNT_OFFLINE](#bn_friend_account_offline) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_ACCOUNT_ONLINE](#bn_friend_account_online) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_INFO_CHANGED](#bn_friend_info_changed) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_INVITE_ADDED](#bn_friend_invite_added) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_INVITE_LIST_INITIALIZED](#bn_friend_invite_list_initialized) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_INVITE_REMOVED](#bn_friend_invite_removed) | ✓ | ✓ | ✓ | ✓ |
-| [BN_FRIEND_LIST_SIZE_CHANGED](#bn_friend_list_size_changed) | ✓ | ✓ | ✓ | ✓ |
-| [BN_INFO_CHANGED](#bn_info_changed) | ✓ | ✓ | ✓ | ✓ |
-| [BN_REQUEST_FOF_SUCCEEDED](#bn_request_fof_succeeded) | ✓ | ✓ | ✓ | ✓ |
-| [CONFIRM_BATTLE_NET_FRIEND_INVITE_SHOW](#confirm_battle_net_friend_invite_show) | ✓ | · | · | · |
-| [FRIENDLIST_UPDATE](#friendlist_update) | ✓ | ✓ | ✓ | ✓ |
-| [IGNORELIST_UPDATE](#ignorelist_update) | ✓ | ✓ | ✓ | ✓ |
-| [LEGACY_FRIEND_SYSTEM_STATUS_UPDATED](#legacy_friend_system_status_updated) | ✓ | · | · | · |
-| [MUTELIST_UPDATE](#mutelist_update) | ✓ | ✓ | ✓ | ✓ |
-| [NEW_MATCHMAKING_PARTY_INVITE](#new_matchmaking_party_invite) | ✓ | ✓ | ✓ | ✓ |
-| [REJECTED_MATCHMAKING_PARTY_INVITE](#rejected_matchmaking_party_invite) | ✓ | ✓ | ✓ | ✓ |
-| [SOCIAL_UI_FRIENDS_LIST_SYSTEM_STATUS_UPDATED](#social_ui_friends_list_system_status_updated) | ✓ | · | · | · |
-| [WHO_LIST_UPDATE](#who_list_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BATTLETAG_INVITE_SHOW](#battletag_invite_show) | · | · | ✓ | ✓ | ✓ |
+| [BATTLE_NET_FRIEND_TAG_ENABLED_STATUS_UPDATED](#battle_net_friend_tag_enabled_status_updated) | ✓ | ✓ | · | · | · |
+| [BATTLE_NET_TITLE_FRIEND_CUSTOM_NAME_ENABLED_STATUS_UPDATED](#battle_net_title_friend_custom_name_enabled_status_updated) | ✓ | ✓ | · | · | · |
+| [BN_BLOCK_FAILED_TOO_MANY](#bn_block_failed_too_many) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_BLOCK_LIST_UPDATED](#bn_block_list_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_CHAT_WHISPER_UNDELIVERABLE](#bn_chat_whisper_undeliverable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_CONNECTED](#bn_connected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_CUSTOM_MESSAGE_CHANGED](#bn_custom_message_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_CUSTOM_MESSAGE_LOADED](#bn_custom_message_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_DISCONNECTED](#bn_disconnected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_ACCOUNT_OFFLINE](#bn_friend_account_offline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_ACCOUNT_ONLINE](#bn_friend_account_online) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_INFO_CHANGED](#bn_friend_info_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_INVITE_ADDED](#bn_friend_invite_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_INVITE_LIST_INITIALIZED](#bn_friend_invite_list_initialized) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_INVITE_REMOVED](#bn_friend_invite_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_FRIEND_LIST_SIZE_CHANGED](#bn_friend_list_size_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_INFO_CHANGED](#bn_info_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BN_REQUEST_FOF_SUCCEEDED](#bn_request_fof_succeeded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CONFIRM_BATTLE_NET_FRIEND_INVITE_SHOW](#confirm_battle_net_friend_invite_show) | ✓ | ✓ | · | · | · |
+| [FRIENDLIST_UPDATE](#friendlist_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IGNORELIST_UPDATE](#ignorelist_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LEGACY_FRIEND_SYSTEM_STATUS_UPDATED](#legacy_friend_system_status_updated) | ✓ | ✓ | · | · | · |
+| [MUTELIST_UPDATE](#mutelist_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEW_MATCHMAKING_PARTY_INVITE](#new_matchmaking_party_invite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [REJECTED_MATCHMAKING_PARTY_INVITE](#rejected_matchmaking_party_invite) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCIAL_UI_FRIENDS_LIST_SYSTEM_STATUS_UPDATED](#social_ui_friends_list_system_status_updated) | ✓ | ✓ | · | · | · |
+| [WHO_LIST_UPDATE](#who_list_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BATTLETAG_INVITE_SHOW
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -572,7 +618,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLE_NET_FRIEND_TAG_ENABLED_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -580,7 +626,7 @@ Flags: `SynchronousEvent`
 
 ### BATTLE_NET_TITLE_FRIEND_CUSTOM_NAME_ENABLED_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -588,7 +634,7 @@ Flags: `SynchronousEvent`
 
 ### BN_BLOCK_FAILED_TOO_MANY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -598,7 +644,7 @@ Flags: `SynchronousEvent`
 
 ### BN_BLOCK_LIST_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -606,7 +652,7 @@ Flags: `SynchronousEvent`
 
 ### BN_CHAT_WHISPER_UNDELIVERABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -616,9 +662,9 @@ Flags: `SynchronousEvent`
 
 ### BN_CONNECTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -634,7 +680,7 @@ Flags: `SynchronousEvent`
 
 ### BN_CUSTOM_MESSAGE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -644,7 +690,7 @@ Flags: `SynchronousEvent`
 
 ### BN_CUSTOM_MESSAGE_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -652,9 +698,9 @@ Flags: `SynchronousEvent`
 
 ### BN_DISCONNECTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -673,7 +719,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_ACCOUNT_OFFLINE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -684,7 +730,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_ACCOUNT_ONLINE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -695,7 +741,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_INFO_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -705,7 +751,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_INVITE_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -715,7 +761,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_INVITE_LIST_INITIALIZED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -725,7 +771,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_INVITE_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -733,7 +779,7 @@ Flags: `SynchronousEvent`
 
 ### BN_FRIEND_LIST_SIZE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -743,7 +789,7 @@ Flags: `SynchronousEvent`
 
 ### BN_INFO_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -751,7 +797,7 @@ Flags: `SynchronousEvent`
 
 ### BN_REQUEST_FOF_SUCCEEDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -759,7 +805,7 @@ Flags: `SynchronousEvent`
 
 ### CONFIRM_BATTLE_NET_FRIEND_INVITE_SHOW
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -770,7 +816,7 @@ Flags: `SynchronousEvent`
 
 ### FRIENDLIST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -778,7 +824,7 @@ Flags: `SynchronousEvent`
 
 ### IGNORELIST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -786,7 +832,7 @@ Flags: `SynchronousEvent`
 
 ### LEGACY_FRIEND_SYSTEM_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -794,7 +840,7 @@ Flags: `SynchronousEvent`
 
 ### MUTELIST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -802,7 +848,7 @@ Flags: `SynchronousEvent`
 
 ### NEW_MATCHMAKING_PARTY_INVITE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -810,7 +856,7 @@ Flags: `SynchronousEvent`
 
 ### REJECTED_MATCHMAKING_PARTY_INVITE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -820,7 +866,7 @@ Flags: `SynchronousEvent`
 
 ### SOCIAL_UI_FRIENDS_LIST_SYSTEM_STATUS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -828,7 +874,7 @@ Flags: `SynchronousEvent`
 
 ### WHO_LIST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -838,7 +884,7 @@ Flags: `SynchronousEvent`
 
 ### FriendInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -853,9 +899,28 @@ Flags: `SynchronousEvent`
 | `afk` | `bool` |  |
 | `rafLinkType` | [`RafLinkType`](RecruitAFriendShared.md#raflinktype) |  |
 
+### SendWhoFilters
+
+*Structure* · **Versions:** Forever `[F----]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `classIDs` | `number[]` |  |
+| `raceIDs` | `number[]` |  |
+| `uiMapIDs` | `number[]` |  |
+
+### WhoFilter
+
+*Structure* · **Versions:** Forever `[F----]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `string` |  |
+| `ID` | `number` |  |
+
 ### WhoInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -873,6 +938,6 @@ Flags: `SynchronousEvent`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RequiresFriendList` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RequiresFriendList` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |

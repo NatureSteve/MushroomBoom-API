@@ -5,22 +5,39 @@
 - **Blizzard system name(s):** Video
 - **Source file(s):** `VideoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCurrentGameWindowSize](#c_videooptionsgetcurrentgamewindowsize) | ✓ | ✓ | ✓ | ✓ |
-| [GetDefaultGameWindowSize](#c_videooptionsgetdefaultgamewindowsize) | ✓ | ✓ | ✓ | ✓ |
-| [GetGameWindowSizes](#c_videooptionsgetgamewindowsizes) | ✓ | ✓ | ✓ | ✓ |
-| [GetGxAdapterInfo](#c_videooptionsgetgxadapterinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellVisualDensitySystemSupported](#c_videooptionsisspellvisualdensitysystemsupported) | ✓ | ✓ | ✓ | ✓ |
-| [SetGameWindowSize](#c_videooptionssetgamewindowsize) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreHighResTexturesAvailable](#c_videooptionsarehighrestexturesavailable) | ✓ | · | · | · | · |
+| [GetCurrentGameWindowSize](#c_videooptionsgetcurrentgamewindowsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDefaultGameWindowSize](#c_videooptionsgetdefaultgamewindowsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGameWindowSizes](#c_videooptionsgetgamewindowsizes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGxAdapterInfo](#c_videooptionsgetgxadapterinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLinearEnabledOnStart](#c_videooptionsislinearenabledonstart) | ✓ | · | · | · | · |
+| [IsOutlineModeSupported](#c_videooptionsisoutlinemodesupported) | ✓ | · | · | · | · |
+| [IsPBRWaterSupported](#c_videooptionsispbrwatersupported) | ✓ | · | · | · | · |
+| [IsSecondaryLightingSupported](#c_videooptionsissecondarylightingsupported) | ✓ | · | · | · | · |
+| [IsSpellVisualDensitySystemSupported](#c_videooptionsisspellvisualdensitysystemsupported) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGameWindowSize](#c_videooptionssetgamewindowsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### C_VideoOptions.AreHighResTexturesAvailable
+
+**Versions:** Forever `[F----]`
+
+```lua
+areAvailable = C_VideoOptions.AreHighResTexturesAvailable()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `areAvailable` | `bool` |  |
 
 ### C_VideoOptions.GetCurrentGameWindowSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 size = C_VideoOptions.GetCurrentGameWindowSize()
@@ -32,7 +49,7 @@ size = C_VideoOptions.GetCurrentGameWindowSize()
 
 ### C_VideoOptions.GetDefaultGameWindowSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 size = C_VideoOptions.GetDefaultGameWindowSize(monitor)
@@ -50,7 +67,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VideoOptions.GetGameWindowSizes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sizes = C_VideoOptions.GetGameWindowSizes(monitor, fullscreen)
@@ -69,7 +86,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VideoOptions.GetGxAdapterInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 adapters = C_VideoOptions.GetGxAdapterInfo()
@@ -79,9 +96,57 @@ adapters = C_VideoOptions.GetGxAdapterInfo()
 |---|---|---|
 | `adapters` | [`GxAdapterInfoDetails[]`](#gxadapterinfodetails) |  |
 
+### C_VideoOptions.IsLinearEnabledOnStart
+
+**Versions:** Forever `[F----]`
+
+```lua
+isEnabled = C_VideoOptions.IsLinearEnabledOnStart()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isEnabled` | `bool` |  |
+
+### C_VideoOptions.IsOutlineModeSupported
+
+**Versions:** Forever `[F----]`
+
+```lua
+isSupported = C_VideoOptions.IsOutlineModeSupported()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isSupported` | `bool` |  |
+
+### C_VideoOptions.IsPBRWaterSupported
+
+**Versions:** Forever `[F----]`
+
+```lua
+isSupported = C_VideoOptions.IsPBRWaterSupported()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isSupported` | `bool` |  |
+
+### C_VideoOptions.IsSecondaryLightingSupported
+
+**Versions:** Forever `[F----]`
+
+```lua
+isSupported = C_VideoOptions.IsSecondaryLightingSupported()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isSupported` | `bool` |  |
+
 ### C_VideoOptions.IsSpellVisualDensitySystemSupported
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSupported = C_VideoOptions.IsSpellVisualDensitySystemSupported()
@@ -93,7 +158,7 @@ isSupported = C_VideoOptions.IsSpellVisualDensitySystemSupported()
 
 ### C_VideoOptions.SetGameWindowSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VideoOptions.SetGameWindowSize(x, y)
@@ -108,21 +173,21 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ADAPTER_LIST_CHANGED](#adapter_list_changed) | ✓ | ✓ | ✓ | ✓ |
-| [DISPLAY_SIZE_CHANGED](#display_size_changed) | ✓ | ✓ | ✓ | ✓ |
-| [GLUE_SCREENSHOT_FAILED](#glue_screenshot_failed) | ✓ | ✓ | ✓ | ✓ |
-| [GLUE_SCREENSHOT_STARTED](#glue_screenshot_started) | ✓ | ✓ | ✓ | ✓ |
-| [GLUE_SCREENSHOT_SUCCEEDED](#glue_screenshot_succeeded) | ✓ | ✓ | ✓ | ✓ |
-| [GX_RESTARTED](#gx_restarted) | ✓ | ✓ | ✓ | ✓ |
-| [SCREENSHOT_FAILED](#screenshot_failed) | ✓ | ✓ | ✓ | ✓ |
-| [SCREENSHOT_STARTED](#screenshot_started) | ✓ | ✓ | ✓ | ✓ |
-| [SCREENSHOT_SUCCEEDED](#screenshot_succeeded) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ADAPTER_LIST_CHANGED](#adapter_list_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DISPLAY_SIZE_CHANGED](#display_size_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GLUE_SCREENSHOT_FAILED](#glue_screenshot_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GLUE_SCREENSHOT_STARTED](#glue_screenshot_started) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GLUE_SCREENSHOT_SUCCEEDED](#glue_screenshot_succeeded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GX_RESTARTED](#gx_restarted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCREENSHOT_FAILED](#screenshot_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCREENSHOT_STARTED](#screenshot_started) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SCREENSHOT_SUCCEEDED](#screenshot_succeeded) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ADAPTER_LIST_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -130,7 +195,7 @@ Flags: `SynchronousEvent`
 
 ### DISPLAY_SIZE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -138,7 +203,7 @@ Flags: `SynchronousEvent`
 
 ### GLUE_SCREENSHOT_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -146,7 +211,7 @@ Flags: `SynchronousEvent`
 
 ### GLUE_SCREENSHOT_STARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -154,7 +219,7 @@ Flags: `SynchronousEvent`
 
 ### GLUE_SCREENSHOT_SUCCEEDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -162,7 +227,7 @@ Flags: `SynchronousEvent`
 
 ### GX_RESTARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -170,7 +235,7 @@ Flags: `SynchronousEvent`
 
 ### SCREENSHOT_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -178,7 +243,7 @@ Flags: `SynchronousEvent`
 
 ### SCREENSHOT_STARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -186,7 +251,7 @@ Flags: `SynchronousEvent`
 
 ### SCREENSHOT_SUCCEEDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -198,7 +263,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.GraphicsValidationResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -248,7 +313,7 @@ Lua: `Enum.GraphicsValidationResult`
 
 ### GxAdapterInfoDetails
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,95 +5,112 @@
 - **Blizzard system name(s):** VoiceChat
 - **Source file(s):** `VoiceChatDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ActivateChannel](#c_voicechatactivatechannel) | ✓ | ✓ | ✓ | ✓ |
-| [ActivateChannelTranscription](#c_voicechatactivatechanneltranscription) | ✓ | ✓ | ✓ | ✓ |
-| [BeginLocalCapture](#c_voicechatbeginlocalcapture) | ✓ | ✓ | ✓ | ✓ |
-| [CanAccessSettings](#c_voicechatcanaccesssettings) | ✓ | ✓ | ✓ | ✓ |
-| [CanPlayerUseVoiceChat](#c_voicechatcanplayerusevoicechat) | ✓ | ✓ | ✓ | ✓ |
-| [CreateChannel](#c_voicechatcreatechannel) | ✓ | ✓ | ✓ | ✓ |
-| [DeactivateChannel](#c_voicechatdeactivatechannel) | ✓ | ✓ | ✓ | ✓ |
-| [DeactivateChannelTranscription](#c_voicechatdeactivatechanneltranscription) | ✓ | ✓ | ✓ | ✓ |
-| [EndLocalCapture](#c_voicechatendlocalcapture) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveChannelID](#c_voicechatgetactivechannelid) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveChannelType](#c_voicechatgetactivechanneltype) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableInputDevices](#c_voicechatgetavailableinputdevices) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableOutputDevices](#c_voicechatgetavailableoutputdevices) | ✓ | ✓ | ✓ | ✓ |
-| [GetChannel](#c_voicechatgetchannel) | ✓ | ✓ | ✓ | ✓ |
-| [GetChannelForChannelType](#c_voicechatgetchannelforchanneltype) | ✓ | ✓ | ✓ | ✓ |
-| [GetChannelForCommunityStream](#c_voicechatgetchannelforcommunitystream) | ✓ | ✓ | ✓ | ✓ |
-| [GetCommunicationMode](#c_voicechatgetcommunicationmode) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentVoiceChatConnectionStatusCode](#c_voicechatgetcurrentvoicechatconnectionstatuscode) | ✓ | ✓ | ✓ | ✓ |
-| [GetInputVolume](#c_voicechatgetinputvolume) | ✓ | ✓ | ✓ | ✓ |
-| [GetJoinClubVoiceChannelError](#c_voicechatgetjoinclubvoicechannelerror) | ✓ | · | · | · |
-| [GetLocalPlayerActiveChannelMemberInfo](#c_voicechatgetlocalplayeractivechannelmemberinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetLocalPlayerMemberID](#c_voicechatgetlocalplayermemberid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMasterVolumeScale](#c_voicechatgetmastervolumescale) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberGUID](#c_voicechatgetmemberguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberID](#c_voicechatgetmemberid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberInfo](#c_voicechatgetmemberinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberName](#c_voicechatgetmembername) | ✓ | ✓ | ✓ | ✓ |
-| [GetMemberVolume](#c_voicechatgetmembervolume) | ✓ | ✓ | ✓ | ✓ |
-| [GetOutputVolume](#c_voicechatgetoutputvolume) | ✓ | ✓ | ✓ | ✓ |
-| [GetPTTButtonPressedState](#c_voicechatgetpttbuttonpressedstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetProcesses](#c_voicechatgetprocesses) | ✓ | ✓ | ✓ | ✓ |
-| [GetPushToTalkBinding](#c_voicechatgetpushtotalkbinding) | ✓ | ✓ | ✓ | ✓ |
-| [GetRemoteTtsVoices](#c_voicechatgetremotettsvoices) | ✓ | ✓ | ✓ | ✓ |
-| [GetTtsVoices](#c_voicechatgetttsvoices) | ✓ | ✓ | ✓ | ✓ |
-| [GetVADSensitivity](#c_voicechatgetvadsensitivity) | ✓ | ✓ | ✓ | ✓ |
-| [IsChannelJoinPending](#c_voicechatischanneljoinpending) | ✓ | ✓ | ✓ | ✓ |
-| [IsDeafened](#c_voicechatisdeafened) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_voicechatisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsLoggedIn](#c_voicechatisloggedin) | ✓ | ✓ | ✓ | ✓ |
-| [IsMemberLocalPlayer](#c_voicechatismemberlocalplayer) | ✓ | ✓ | ✓ | ✓ |
-| [IsMemberMuted](#c_voicechatismembermuted) | ✓ | ✓ | ✓ | ✓ |
-| [IsMemberMutedForAll](#c_voicechatismembermutedforall) | ✓ | ✓ | ✓ | ✓ |
-| [IsMemberSilenced](#c_voicechatismembersilenced) | ✓ | ✓ | ✓ | ✓ |
-| [IsMuted](#c_voicechatismuted) | ✓ | ✓ | ✓ | ✓ |
-| [IsParentalDisabled](#c_voicechatisparentaldisabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsParentalMuted](#c_voicechatisparentalmuted) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerUsingVoice](#c_voicechatisplayerusingvoice) | ✓ | ✓ | ✓ | ✓ |
-| [IsSilenced](#c_voicechatissilenced) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpeakForMeActive](#c_voicechatisspeakformeactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpeakForMeAllowed](#c_voicechatisspeakformeallowed) | ✓ | ✓ | ✓ | ✓ |
-| [IsTranscribing](#c_voicechatistranscribing) | ✓ | ✓ | ✓ | ✓ |
-| [IsTranscriptionAllowed](#c_voicechatistranscriptionallowed) | ✓ | ✓ | ✓ | ✓ |
-| [IsVoiceChatConnected](#c_voicechatisvoicechatconnected) | ✓ | ✓ | ✓ | ✓ |
-| [LeaveChannel](#c_voicechatleavechannel) | ✓ | ✓ | ✓ | ✓ |
-| [Login](#c_voicechatlogin) | ✓ | ✓ | ✓ | ✓ |
-| [Logout](#c_voicechatlogout) | ✓ | ✓ | ✓ | ✓ |
-| [MarkChannelsDiscovered](#c_voicechatmarkchannelsdiscovered) | ✓ | ✓ | ✓ | ✓ |
-| [RequestJoinAndActivateCommunityStreamChannel](#c_voicechatrequestjoinandactivatecommunitystreamchannel) | ✓ | ✓ | ✓ | ✓ |
-| [RequestJoinChannelByChannelType](#c_voicechatrequestjoinchannelbychanneltype) | ✓ | ✓ | ✓ | ✓ |
-| [SetCommunicationMode](#c_voicechatsetcommunicationmode) | ✓ | ✓ | ✓ | ✓ |
-| [SetDeafened](#c_voicechatsetdeafened) | ✓ | ✓ | ✓ | ✓ |
-| [SetInputDevice](#c_voicechatsetinputdevice) | ✓ | ✓ | ✓ | ✓ |
-| [SetInputVolume](#c_voicechatsetinputvolume) | ✓ | ✓ | ✓ | ✓ |
-| [SetMasterVolumeScale](#c_voicechatsetmastervolumescale) | ✓ | ✓ | ✓ | ✓ |
-| [SetMemberMuted](#c_voicechatsetmembermuted) | ✓ | ✓ | ✓ | ✓ |
-| [SetMemberVolume](#c_voicechatsetmembervolume) | ✓ | ✓ | ✓ | ✓ |
-| [SetMuted](#c_voicechatsetmuted) | ✓ | ✓ | ✓ | ✓ |
-| [SetOutputDevice](#c_voicechatsetoutputdevice) | ✓ | ✓ | ✓ | ✓ |
-| [SetOutputVolume](#c_voicechatsetoutputvolume) | ✓ | ✓ | ✓ | ✓ |
-| [SetPortraitTexture](#c_voicechatsetportraittexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetPushToTalkBinding](#c_voicechatsetpushtotalkbinding) | ✓ | ✓ | ✓ | ✓ |
-| [SetVADSensitivity](#c_voicechatsetvadsensitivity) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldDiscoverChannels](#c_voicechatshoulddiscoverchannels) | ✓ | ✓ | ✓ | ✓ |
-| [SpeakRemoteTextSample](#c_voicechatspeakremotetextsample) | ✓ | ✓ | ✓ | ✓ |
-| [SpeakText](#c_voicechatspeaktext) | ✓ | ✓ | ✓ | ✓ |
-| [StopSpeakingText](#c_voicechatstopspeakingtext) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleDeafened](#c_voicechattoggledeafened) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleMemberMuted](#c_voicechattogglemembermuted) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleMuted](#c_voicechattogglemuted) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ActivateChannel](#c_voicechatactivatechannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ActivateChannelTranscription](#c_voicechatactivatechanneltranscription) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BeginLocalCapture](#c_voicechatbeginlocalcapture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanAccessSettings](#c_voicechatcanaccesssettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPlayerUseVoiceChat](#c_voicechatcanplayerusevoicechat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateChannel](#c_voicechatcreatechannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeactivateChannel](#c_voicechatdeactivatechannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeactivateChannelTranscription](#c_voicechatdeactivatechanneltranscription) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EndLocalCapture](#c_voicechatendlocalcapture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveChannelID](#c_voicechatgetactivechannelid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveChannelType](#c_voicechatgetactivechanneltype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveVoiceProviderID](#c_voicechatgetactivevoiceproviderid) | ✓ | · | · | · | · |
+| [GetAvailableInputDevices](#c_voicechatgetavailableinputdevices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableOutputDevices](#c_voicechatgetavailableoutputdevices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetChannel](#c_voicechatgetchannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetChannelForChannelType](#c_voicechatgetchannelforchanneltype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetChannelForCommunityStream](#c_voicechatgetchannelforcommunitystream) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCommunicationMode](#c_voicechatgetcommunicationmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentVoiceChatConnectionStatusCode](#c_voicechatgetcurrentvoicechatconnectionstatuscode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInputVolume](#c_voicechatgetinputvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetJoinClubVoiceChannelError](#c_voicechatgetjoinclubvoicechannelerror) | ✓ | ✓ | · | · | · |
+| [GetLocalPlayerActiveChannelMemberInfo](#c_voicechatgetlocalplayeractivechannelmemberinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLocalPlayerMemberID](#c_voicechatgetlocalplayermemberid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMasterVolumeScale](#c_voicechatgetmastervolumescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberGUID](#c_voicechatgetmemberguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberID](#c_voicechatgetmemberid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberInfo](#c_voicechatgetmemberinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberName](#c_voicechatgetmembername) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMemberVolume](#c_voicechatgetmembervolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOutputVolume](#c_voicechatgetoutputvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPTTButtonPressedState](#c_voicechatgetpttbuttonpressedstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProcesses](#c_voicechatgetprocesses) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPushToTalkBinding](#c_voicechatgetpushtotalkbinding) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRemoteTtsVoices](#c_voicechatgetremotettsvoices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTtsVoices](#c_voicechatgetttsvoices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVADSensitivity](#c_voicechatgetvadsensitivity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsChannelJoinPending](#c_voicechatischanneljoinpending) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDeafened](#c_voicechatisdeafened) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_voicechatisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLoggedIn](#c_voicechatisloggedin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMemberLocalPlayer](#c_voicechatismemberlocalplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMemberMuted](#c_voicechatismembermuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMemberMutedForAll](#c_voicechatismembermutedforall) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMemberSilenced](#c_voicechatismembersilenced) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMuted](#c_voicechatismuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsParentalDisabled](#c_voicechatisparentaldisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsParentalMuted](#c_voicechatisparentalmuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerUsingVoice](#c_voicechatisplayerusingvoice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSilenced](#c_voicechatissilenced) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpeakForMeActive](#c_voicechatisspeakformeactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpeakForMeAllowed](#c_voicechatisspeakformeallowed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTranscribing](#c_voicechatistranscribing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTranscriptionAllowed](#c_voicechatistranscriptionallowed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsVoiceChatConnected](#c_voicechatisvoicechatconnected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LeaveChannel](#c_voicechatleavechannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Login](#c_voicechatlogin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Logout](#c_voicechatlogout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MarkChannelsDiscovered](#c_voicechatmarkchannelsdiscovered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestJoinAndActivateCommunityStreamChannel](#c_voicechatrequestjoinandactivatecommunitystreamchannel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestJoinChannelByChannelType](#c_voicechatrequestjoinchannelbychanneltype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RestoreActiveVoiceProvider](#c_voicechatrestoreactivevoiceprovider) | ✓ | · | · | · | · |
+| [SetActiveVoiceProvider](#c_voicechatsetactivevoiceprovider) | ✓ | · | · | · | · |
+| [SetCommunicationMode](#c_voicechatsetcommunicationmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDeafened](#c_voicechatsetdeafened) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetInputDevice](#c_voicechatsetinputdevice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetInputVolume](#c_voicechatsetinputvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMasterVolumeScale](#c_voicechatsetmastervolumescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMemberMuted](#c_voicechatsetmembermuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMemberVolume](#c_voicechatsetmembervolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMuted](#c_voicechatsetmuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOutputDevice](#c_voicechatsetoutputdevice) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOutputVolume](#c_voicechatsetoutputvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPortraitTexture](#c_voicechatsetportraittexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPushToTalkBinding](#c_voicechatsetpushtotalkbinding) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVADSensitivity](#c_voicechatsetvadsensitivity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldDiscoverChannels](#c_voicechatshoulddiscoverchannels) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SpeakRemoteTextSample](#c_voicechatspeakremotetextsample) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SpeakText](#c_voicechatspeaktext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopSpeakingText](#c_voicechatstopspeakingtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleDeafened](#c_voicechattoggledeafened) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleMemberMuted](#c_voicechattogglemembermuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleMuted](#c_voicechattogglemuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_VoiceChat.ActivateChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_VoiceChat.ActivateChannel(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_VoiceChat.ActivateChannel(channelID)
@@ -107,7 +124,21 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.ActivateChannelTranscription
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_VoiceChat.ActivateChannelTranscription(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_VoiceChat.ActivateChannelTranscription(channelID)
@@ -121,7 +152,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.BeginLocalCapture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.BeginLocalCapture(listenToLocalUser)
@@ -135,7 +166,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.CanAccessSettings
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canAccess = C_VoiceChat.CanAccessSettings()
@@ -147,7 +178,7 @@ canAccess = C_VoiceChat.CanAccessSettings()
 
 ### C_VoiceChat.CanPlayerUseVoiceChat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUseVoiceChat = C_VoiceChat.CanPlayerUseVoiceChat()
@@ -159,7 +190,7 @@ canUseVoiceChat = C_VoiceChat.CanPlayerUseVoiceChat()
 
 ### C_VoiceChat.CreateChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 status = C_VoiceChat.CreateChannel(channelDisplayName)
@@ -177,7 +208,21 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.DeactivateChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_VoiceChat.DeactivateChannel(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_VoiceChat.DeactivateChannel(channelID)
@@ -191,7 +236,21 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.DeactivateChannelTranscription
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_VoiceChat.DeactivateChannelTranscription(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_VoiceChat.DeactivateChannelTranscription(channelID)
@@ -205,7 +264,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.EndLocalCapture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.EndLocalCapture()
@@ -213,7 +272,19 @@ C_VoiceChat.EndLocalCapture()
 
 ### C_VoiceChat.GetActiveChannelID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+channelID = C_VoiceChat.GetActiveChannelID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID?` |  |
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 channelID = C_VoiceChat.GetActiveChannelID()
@@ -225,7 +296,7 @@ channelID = C_VoiceChat.GetActiveChannelID()
 
 ### C_VoiceChat.GetActiveChannelType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 channelType = C_VoiceChat.GetActiveChannelType()
@@ -235,9 +306,21 @@ channelType = C_VoiceChat.GetActiveChannelType()
 |---|---|---|
 | `channelType` | [`ChatChannelType?`](ChatConstants.md#chatchanneltype) |  |
 
+### C_VoiceChat.GetActiveVoiceProviderID
+
+**Versions:** Forever `[F----]`
+
+```lua
+activeVoiceProviderID = C_VoiceChat.GetActiveVoiceProviderID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `activeVoiceProviderID` | [`VoiceProviderID`](#voiceproviderid) |  |
+
 ### C_VoiceChat.GetAvailableInputDevices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inputDevices = C_VoiceChat.GetAvailableInputDevices()
@@ -249,7 +332,7 @@ inputDevices = C_VoiceChat.GetAvailableInputDevices()
 
 ### C_VoiceChat.GetAvailableOutputDevices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 outputDevices = C_VoiceChat.GetAvailableOutputDevices()
@@ -261,7 +344,25 @@ outputDevices = C_VoiceChat.GetAvailableOutputDevices()
 
 ### C_VoiceChat.GetChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+channel = C_VoiceChat.GetChannel(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `channel` | [`VoiceChatChannel`](#voicechatchannel) |  |
+
+Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 channel = C_VoiceChat.GetChannel(channelID)
@@ -279,7 +380,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_VoiceChat.GetChannelForChannelType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 channel = C_VoiceChat.GetChannelForChannelType(channelType)
@@ -297,7 +398,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_VoiceChat.GetChannelForCommunityStream
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 channel = C_VoiceChat.GetChannelForCommunityStream(clubId, streamId)
@@ -316,7 +417,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_VoiceChat.GetCommunicationMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 communicationMode = C_VoiceChat.GetCommunicationMode()
@@ -328,7 +429,7 @@ communicationMode = C_VoiceChat.GetCommunicationMode()
 
 ### C_VoiceChat.GetCurrentVoiceChatConnectionStatusCode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 statusCode = C_VoiceChat.GetCurrentVoiceChatConnectionStatusCode()
@@ -340,7 +441,7 @@ statusCode = C_VoiceChat.GetCurrentVoiceChatConnectionStatusCode()
 
 ### C_VoiceChat.GetInputVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 volume = C_VoiceChat.GetInputVolume()
@@ -352,7 +453,7 @@ volume = C_VoiceChat.GetInputVolume()
 
 ### C_VoiceChat.GetJoinClubVoiceChannelError
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 errorReason = C_VoiceChat.GetJoinClubVoiceChannelError(clubId)
@@ -370,7 +471,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetLocalPlayerActiveChannelMemberInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 memberInfo = C_VoiceChat.GetLocalPlayerActiveChannelMemberInfo()
@@ -382,7 +483,25 @@ memberInfo = C_VoiceChat.GetLocalPlayerActiveChannelMemberInfo()
 
 ### C_VoiceChat.GetLocalPlayerMemberID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+memberID = C_VoiceChat.GetLocalPlayerMemberID(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID?` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 memberID = C_VoiceChat.GetLocalPlayerMemberID(channelID)
@@ -400,7 +519,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetMasterVolumeScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = C_VoiceChat.GetMasterVolumeScale()
@@ -412,7 +531,26 @@ scale = C_VoiceChat.GetMasterVolumeScale()
 
 ### C_VoiceChat.GetMemberGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+memberGUID = C_VoiceChat.GetMemberGUID(memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `memberGUID` | `WOWGUID` |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 memberGUID = C_VoiceChat.GetMemberGUID(memberID, channelID)
@@ -431,7 +569,26 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetMemberID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+memberID = C_VoiceChat.GetMemberID(channelID, memberGUID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `memberGUID` | `WOWGUID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID?` |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 memberID = C_VoiceChat.GetMemberID(channelID, memberGUID)
@@ -450,7 +607,26 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetMemberInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+memberInfo = C_VoiceChat.GetMemberInfo(memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `memberInfo` | [`VoiceChatMember?`](#voicechatmember) |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 memberInfo = C_VoiceChat.GetMemberInfo(memberID, channelID)
@@ -469,7 +645,26 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetMemberName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+memberName = C_VoiceChat.GetMemberName(memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `memberName` | `string?` |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 memberName = C_VoiceChat.GetMemberName(memberID, channelID)
@@ -488,7 +683,7 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetMemberVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 volume = C_VoiceChat.GetMemberVolume(playerLocation)
@@ -506,7 +701,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.GetOutputVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 volume = C_VoiceChat.GetOutputVolume()
@@ -518,7 +713,7 @@ volume = C_VoiceChat.GetOutputVolume()
 
 ### C_VoiceChat.GetPTTButtonPressedState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPressed = C_VoiceChat.GetPTTButtonPressedState()
@@ -530,7 +725,7 @@ isPressed = C_VoiceChat.GetPTTButtonPressedState()
 
 ### C_VoiceChat.GetProcesses
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 processes = C_VoiceChat.GetProcesses()
@@ -544,7 +739,7 @@ Flags: `MayReturnNothing`
 
 ### C_VoiceChat.GetPushToTalkBinding
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 keys = C_VoiceChat.GetPushToTalkBinding()
@@ -556,7 +751,7 @@ keys = C_VoiceChat.GetPushToTalkBinding()
 
 ### C_VoiceChat.GetRemoteTtsVoices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ttsVoices = C_VoiceChat.GetRemoteTtsVoices()
@@ -568,7 +763,7 @@ ttsVoices = C_VoiceChat.GetRemoteTtsVoices()
 
 ### C_VoiceChat.GetTtsVoices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ttsVoices = C_VoiceChat.GetTtsVoices()
@@ -580,7 +775,7 @@ ttsVoices = C_VoiceChat.GetTtsVoices()
 
 ### C_VoiceChat.GetVADSensitivity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sensitivity = C_VoiceChat.GetVADSensitivity()
@@ -592,7 +787,7 @@ sensitivity = C_VoiceChat.GetVADSensitivity()
 
 ### C_VoiceChat.IsChannelJoinPending
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPending = C_VoiceChat.IsChannelJoinPending(channelType, clubId?, streamId?)
@@ -612,7 +807,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.IsDeafened
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDeafened = C_VoiceChat.IsDeafened()
@@ -624,7 +819,7 @@ isDeafened = C_VoiceChat.IsDeafened()
 
 ### C_VoiceChat.IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_VoiceChat.IsEnabled()
@@ -636,7 +831,7 @@ isEnabled = C_VoiceChat.IsEnabled()
 
 ### C_VoiceChat.IsLoggedIn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLoggedIn = C_VoiceChat.IsLoggedIn()
@@ -648,7 +843,26 @@ isLoggedIn = C_VoiceChat.IsLoggedIn()
 
 ### C_VoiceChat.IsMemberLocalPlayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+isLocalPlayer = C_VoiceChat.IsMemberLocalPlayer(memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isLocalPlayer` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 isLocalPlayer = C_VoiceChat.IsMemberLocalPlayer(memberID, channelID)
@@ -667,7 +881,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.IsMemberMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mutedForMe = C_VoiceChat.IsMemberMuted(playerLocation)
@@ -685,7 +899,26 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.IsMemberMutedForAll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+mutedForAll = C_VoiceChat.IsMemberMutedForAll(memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `mutedForAll` | `bool?` |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 mutedForAll = C_VoiceChat.IsMemberMutedForAll(memberID, channelID)
@@ -704,7 +937,26 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.IsMemberSilenced
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+silenced = C_VoiceChat.IsMemberSilenced(memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `silenced` | `bool?` |  |
+
+Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 silenced = C_VoiceChat.IsMemberSilenced(memberID, channelID)
@@ -723,7 +975,7 @@ Flags: `SecretInChatMessagingLockdown`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.IsMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMuted = C_VoiceChat.IsMuted()
@@ -735,7 +987,7 @@ isMuted = C_VoiceChat.IsMuted()
 
 ### C_VoiceChat.IsParentalDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isParentalDisabled = C_VoiceChat.IsParentalDisabled()
@@ -747,7 +999,7 @@ isParentalDisabled = C_VoiceChat.IsParentalDisabled()
 
 ### C_VoiceChat.IsParentalMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isParentalMuted = C_VoiceChat.IsParentalMuted()
@@ -759,7 +1011,7 @@ isParentalMuted = C_VoiceChat.IsParentalMuted()
 
 ### C_VoiceChat.IsPlayerUsingVoice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsingVoice = C_VoiceChat.IsPlayerUsingVoice(playerLocation)
@@ -777,7 +1029,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.IsSilenced
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSilenced = C_VoiceChat.IsSilenced()
@@ -789,7 +1041,7 @@ isSilenced = C_VoiceChat.IsSilenced()
 
 ### C_VoiceChat.IsSpeakForMeActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = C_VoiceChat.IsSpeakForMeActive()
@@ -801,7 +1053,7 @@ isActive = C_VoiceChat.IsSpeakForMeActive()
 
 ### C_VoiceChat.IsSpeakForMeAllowed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAllowed = C_VoiceChat.IsSpeakForMeAllowed()
@@ -813,7 +1065,7 @@ isAllowed = C_VoiceChat.IsSpeakForMeAllowed()
 
 ### C_VoiceChat.IsTranscribing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTranscribing = C_VoiceChat.IsTranscribing()
@@ -825,7 +1077,7 @@ isTranscribing = C_VoiceChat.IsTranscribing()
 
 ### C_VoiceChat.IsTranscriptionAllowed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAllowed = C_VoiceChat.IsTranscriptionAllowed()
@@ -837,7 +1089,7 @@ isAllowed = C_VoiceChat.IsTranscriptionAllowed()
 
 ### C_VoiceChat.IsVoiceChatConnected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 connected = C_VoiceChat.IsVoiceChatConnected()
@@ -849,7 +1101,21 @@ connected = C_VoiceChat.IsVoiceChatConnected()
 
 ### C_VoiceChat.LeaveChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_VoiceChat.LeaveChannel(channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_VoiceChat.LeaveChannel(channelID)
@@ -863,7 +1129,25 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.Login
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+status = C_VoiceChat.Login(channelType?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `channelType` | [`ChatChannelType?`](ChatConstants.md#chatchanneltype) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `status` | [`VoiceChatStatusCode`](#voicechatstatuscode) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 status = C_VoiceChat.Login()
@@ -875,7 +1159,7 @@ status = C_VoiceChat.Login()
 
 ### C_VoiceChat.Logout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 status = C_VoiceChat.Logout()
@@ -887,7 +1171,7 @@ status = C_VoiceChat.Logout()
 
 ### C_VoiceChat.MarkChannelsDiscovered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.MarkChannelsDiscovered()
@@ -897,7 +1181,7 @@ C_VoiceChat.MarkChannelsDiscovered()
 
 ### C_VoiceChat.RequestJoinAndActivateCommunityStreamChannel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.RequestJoinAndActivateCommunityStreamChannel(clubId, streamId)
@@ -912,7 +1196,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.RequestJoinChannelByChannelType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.RequestJoinChannelByChannelType(channelType, autoActivate?)
@@ -925,9 +1209,43 @@ C_VoiceChat.RequestJoinChannelByChannelType(channelType, autoActivate?)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_VoiceChat.RestoreActiveVoiceProvider
+
+**Versions:** Forever `[F----]`
+
+```lua
+changed = C_VoiceChat.RestoreActiveVoiceProvider()
+```
+
+> Changes the active voice provider to the party voice provider, or to the preferred voice provider when the party has none.
+
+| Return | Type | Notes |
+|---|---|---|
+| `changed` | `bool` |  |
+
+### C_VoiceChat.SetActiveVoiceProvider
+
+**Versions:** Forever `[F----]`
+
+```lua
+success = C_VoiceChat.SetActiveVoiceProvider(voiceProviderID)
+```
+
+> Changes the active voice provider without changing the preferred voice provider.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `voiceProviderID` | [`VoiceProviderID`](#voiceproviderid) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `success` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_VoiceChat.SetCommunicationMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetCommunicationMode(communicationMode)
@@ -941,7 +1259,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetDeafened
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetDeafened(isDeafened)
@@ -955,7 +1273,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetInputDevice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetInputDevice(deviceID)
@@ -969,7 +1287,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetInputVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetInputVolume(volume)
@@ -983,7 +1301,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetMasterVolumeScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetMasterVolumeScale(scale)
@@ -997,7 +1315,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetMemberMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetMemberMuted(playerLocation, muted)
@@ -1012,7 +1330,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetMemberVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetMemberVolume(playerLocation, volume)
@@ -1029,7 +1347,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetMuted(isMuted)
@@ -1043,7 +1361,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetOutputDevice
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetOutputDevice(deviceID)
@@ -1057,7 +1375,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetOutputVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetOutputVolume(volume)
@@ -1071,7 +1389,23 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetPortraitTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+C_VoiceChat.SetPortraitTexture(textureObject, memberID, channelID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `textureObject` | `SimpleTexture` |  |
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 C_VoiceChat.SetPortraitTexture(textureObject, memberID, channelID)
@@ -1087,7 +1421,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetPushToTalkBinding
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetPushToTalkBinding(keys)
@@ -1101,7 +1435,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SetVADSensitivity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SetVADSensitivity(sensitivity)
@@ -1115,7 +1449,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.ShouldDiscoverChannels
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldDiscoverChannels = C_VoiceChat.ShouldDiscoverChannels()
@@ -1129,7 +1463,7 @@ shouldDiscoverChannels = C_VoiceChat.ShouldDiscoverChannels()
 
 ### C_VoiceChat.SpeakRemoteTextSample
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SpeakRemoteTextSample(text)
@@ -1143,7 +1477,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.SpeakText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.SpeakText(voiceID, text, rate, volume, overlap)
@@ -1163,7 +1497,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_VoiceChat.StopSpeakingText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.StopSpeakingText()
@@ -1171,7 +1505,7 @@ C_VoiceChat.StopSpeakingText()
 
 ### C_VoiceChat.ToggleDeafened
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.ToggleDeafened()
@@ -1179,7 +1513,7 @@ C_VoiceChat.ToggleDeafened()
 
 ### C_VoiceChat.ToggleMemberMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.ToggleMemberMuted(playerLocation)
@@ -1193,7 +1527,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VoiceChat.ToggleMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_VoiceChat.ToggleMuted()
@@ -1201,59 +1535,63 @@ C_VoiceChat.ToggleMuted()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED](#voice_chat_active_input_device_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED](#voice_chat_active_output_device_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_AUDIO_CAPTURE_ENERGY](#voice_chat_audio_capture_energy) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_AUDIO_CAPTURE_STARTED](#voice_chat_audio_capture_started) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_AUDIO_CAPTURE_STOPPED](#voice_chat_audio_capture_stopped) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_ACTIVATED](#voice_chat_channel_activated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_DEACTIVATED](#voice_chat_channel_deactivated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED](#voice_chat_channel_display_name_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_JOINED](#voice_chat_channel_joined) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED](#voice_chat_channel_member_active_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_ADDED](#voice_chat_channel_member_added) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED](#voice_chat_channel_member_energy_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED](#voice_chat_channel_member_guid_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED](#voice_chat_channel_member_mute_for_all_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED](#voice_chat_channel_member_mute_for_me_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_REMOVED](#voice_chat_channel_member_removed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED](#voice_chat_channel_member_silenced_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED](#voice_chat_channel_member_speaking_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE](#voice_chat_channel_member_stt_message) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED](#voice_chat_channel_member_volume_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED](#voice_chat_channel_mute_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_PTT_CHANGED](#voice_chat_channel_ptt_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_REMOVED](#voice_chat_channel_removed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED](#voice_chat_channel_transcribing_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED](#voice_chat_channel_transmit_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CHANNEL_VOLUME_CHANGED](#voice_chat_channel_volume_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_COMMUNICATION_MODE_CHANGED](#voice_chat_communication_mode_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_CONNECTION_SUCCESS](#voice_chat_connection_success) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_DEAFENED_CHANGED](#voice_chat_deafened_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_ERROR](#voice_chat_error) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_INPUT_DEVICES_UPDATED](#voice_chat_input_devices_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_LOGIN](#voice_chat_login) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_LOGOUT](#voice_chat_logout) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_MUTED_CHANGED](#voice_chat_muted_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_OUTPUT_DEVICES_UPDATED](#voice_chat_output_devices_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE](#voice_chat_pending_channel_join_state) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED](#voice_chat_ptt_button_pressed_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_SILENCED_CHANGED](#voice_chat_silenced_changed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED](#voice_chat_speak_for_me_active_status_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED](#voice_chat_speak_for_me_feature_status_updated) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_TTS_PLAYBACK_BOOKMARK](#voice_chat_tts_playback_bookmark) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_TTS_PLAYBACK_FAILED](#voice_chat_tts_playback_failed) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_TTS_PLAYBACK_FINISHED](#voice_chat_tts_playback_finished) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_TTS_PLAYBACK_STARTED](#voice_chat_tts_playback_started) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE](#voice_chat_tts_speak_text_update) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_TTS_VOICES_UPDATE](#voice_chat_tts_voices_update) | ✓ | ✓ | ✓ | ✓ |
-| [VOICE_CHAT_VAD_SETTINGS_UPDATED](#voice_chat_vad_settings_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED](#voice_chat_active_input_device_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED](#voice_chat_active_output_device_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED](#voice_chat_active_voice_provider_changed) | ✓ | · | · | · | · |
+| [VOICE_CHAT_AUDIO_CAPTURE_ENERGY](#voice_chat_audio_capture_energy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_AUDIO_CAPTURE_STARTED](#voice_chat_audio_capture_started) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_AUDIO_CAPTURE_STOPPED](#voice_chat_audio_capture_stopped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_ACTIVATED](#voice_chat_channel_activated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_DEACTIVATED](#voice_chat_channel_deactivated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED](#voice_chat_channel_display_name_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_JOINED](#voice_chat_channel_joined) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED](#voice_chat_channel_member_active_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_ADDED](#voice_chat_channel_member_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED](#voice_chat_channel_member_energy_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED](#voice_chat_channel_member_guid_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED](#voice_chat_channel_member_mute_for_all_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED](#voice_chat_channel_member_mute_for_me_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_REMOVED](#voice_chat_channel_member_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED](#voice_chat_channel_member_silenced_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED](#voice_chat_channel_member_speaking_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE](#voice_chat_channel_member_stt_message) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED](#voice_chat_channel_member_volume_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED](#voice_chat_channel_mute_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_PTT_CHANGED](#voice_chat_channel_ptt_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_REMOVED](#voice_chat_channel_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED](#voice_chat_channel_transcribing_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED](#voice_chat_channel_transmit_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CHANNEL_VOLUME_CHANGED](#voice_chat_channel_volume_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_COMMUNICATION_MODE_CHANGED](#voice_chat_communication_mode_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_CONNECTION_SUCCESS](#voice_chat_connection_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_DEAFENED_CHANGED](#voice_chat_deafened_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_DISCORD_SETTINGS_UPDATED](#voice_chat_discord_settings_updated) | ✓ | · | · | · | · |
+| [VOICE_CHAT_ERROR](#voice_chat_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_INPUT_DEVICES_UPDATED](#voice_chat_input_devices_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_LOGIN](#voice_chat_login) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_LOGOUT](#voice_chat_logout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_MUTED_CHANGED](#voice_chat_muted_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_OUTPUT_DEVICES_UPDATED](#voice_chat_output_devices_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE](#voice_chat_pending_channel_join_state) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED](#voice_chat_ptt_button_pressed_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_SILENCED_CHANGED](#voice_chat_silenced_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED](#voice_chat_speak_for_me_active_status_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED](#voice_chat_speak_for_me_feature_status_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_TTS_PLAYBACK_BOOKMARK](#voice_chat_tts_playback_bookmark) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_TTS_PLAYBACK_FAILED](#voice_chat_tts_playback_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_TTS_PLAYBACK_FINISHED](#voice_chat_tts_playback_finished) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_TTS_PLAYBACK_STARTED](#voice_chat_tts_playback_started) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE](#voice_chat_tts_speak_text_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_TTS_VOICES_UPDATE](#voice_chat_tts_voices_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_VAD_SETTINGS_UPDATED](#voice_chat_vad_settings_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED](#voice_chat_voice_providers_available_changed) | ✓ | · | · | · | · |
+| [VOICE_CHAT_VOICE_PROVIDER_CHANGED](#voice_chat_voice_provider_changed) | ✓ | · | · | · | · |
 
 ### VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1261,15 +1599,25 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
 Flags: `SynchronousEvent`
 
+### VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `voiceProviderID` | [`VoiceProviderID`](#voiceproviderid) |  |
+
+Flags: `SynchronousEvent`
+
 ### VOICE_CHAT_AUDIO_CAPTURE_ENERGY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1280,7 +1628,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_AUDIO_CAPTURE_STARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1288,7 +1636,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_AUDIO_CAPTURE_STOPPED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1296,7 +1644,17 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_ACTIVATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1306,7 +1664,17 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_DEACTIVATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1316,7 +1684,18 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_DISPLAY_NAME_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `channelDisplayName` | `cstring` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1327,7 +1706,21 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_JOINED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `status` | [`VoiceChatStatusCode`](#voicechatstatuscode) |  |
+| `channelID` | `VoiceChatID` |  |
+| `channelType` | [`ChatChannelType`](ChatConstants.md#chatchanneltype) |  |
+| `clubId` | `ClubId?` |  |
+| `streamId` | `ClubStreamId?` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1341,7 +1734,19 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_ACTIVE_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `isActive` | `bool` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1353,7 +1758,18 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1364,7 +1780,19 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_ENERGY_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `speakingEnergy` | `number` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1376,7 +1804,18 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_GUID_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1387,7 +1826,19 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ALL_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `isMutedForAll` | `bool` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1399,7 +1850,19 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_MUTE_FOR_ME_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `isMutedForMe` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1411,7 +1874,18 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1422,7 +1896,19 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_SILENCED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `isSilenced` | `bool` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1434,7 +1920,19 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_SPEAKING_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `isSpeaking` | `bool` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1446,7 +1944,20 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_STT_MESSAGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `message` | `string` |  |
+| `language` | `string` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1459,7 +1970,19 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MEMBER_VOLUME_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `memberID` | `VoiceChatID` |  |
+| `channelID` | `VoiceChatID` |  |
+| `volume` | `number` |  |
+
+Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1471,7 +1994,18 @@ Flags: `SynchronousEvent`, `SecretInChatMessagingLockdown`
 
 ### VOICE_CHAT_CHANNEL_MUTE_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `isMuted` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1482,7 +2016,18 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_PTT_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `pushToTalkSetting` | `cstring` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1493,7 +2038,17 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1503,7 +2058,18 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_TRANSCRIBING_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `isTranscribing` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1514,7 +2080,18 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_TRANSMIT_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `isTransmitting` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1525,7 +2102,18 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CHANNEL_VOLUME_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `channelID` | `VoiceChatID` |  |
+| `volume` | `number` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1536,7 +2124,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_COMMUNICATION_MODE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1546,7 +2134,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_CONNECTION_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1554,7 +2142,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_DEAFENED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1562,9 +2150,17 @@ Flags: `SynchronousEvent`
 
 Flags: `SynchronousEvent`
 
+### VOICE_CHAT_DISCORD_SETTINGS_UPDATED
+
+**Versions:** Forever `[F----]`
+
+No payload.
+
+Flags: `SynchronousEvent`
+
 ### VOICE_CHAT_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1575,7 +2171,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_INPUT_DEVICES_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1583,7 +2179,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_LOGIN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1593,7 +2189,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_LOGOUT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1603,7 +2199,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_MUTED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1613,7 +2209,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_OUTPUT_DEVICES_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1621,7 +2217,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_PENDING_CHANNEL_JOIN_STATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1634,7 +2230,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_PTT_BUTTON_PRESSED_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1644,7 +2240,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_SILENCED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1654,7 +2250,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_SPEAK_FOR_ME_ACTIVE_STATUS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1662,7 +2258,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_SPEAK_FOR_ME_FEATURE_STATUS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1670,7 +2266,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_TTS_PLAYBACK_BOOKMARK
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1681,7 +2277,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_TTS_PLAYBACK_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1692,7 +2288,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_TTS_PLAYBACK_FINISHED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1702,7 +2298,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_TTS_PLAYBACK_STARTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1712,7 +2308,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1723,7 +2319,7 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_TTS_VOICES_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1731,9 +2327,27 @@ Flags: `SynchronousEvent`
 
 ### VOICE_CHAT_VAD_SETTINGS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
+
+Flags: `SynchronousEvent`
+
+### VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED
+
+**Versions:** Forever `[F----]`
+
+No payload.
+
+Flags: `SynchronousEvent`
+
+### VOICE_CHAT_VOICE_PROVIDER_CHANGED
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `voiceProviderID` | [`VoiceProviderID`](#voiceproviderid) |  |
 
 Flags: `SynchronousEvent`
 
@@ -1743,7 +2357,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.CommunicationMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1752,7 +2366,7 @@ Lua: `Enum.CommunicationMode`
 
 ### VoiceAudioDevice
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1766,7 +2380,7 @@ Lua: `Enum.CommunicationMode`
 
 Lua: `Enum.VoiceChannelErrorReason`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -1775,7 +2389,23 @@ Lua: `Enum.VoiceChannelErrorReason`
 
 ### VoiceChatChannel
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `string` |  |
+| `channelID` | `VoiceChatID` | NeverSecret |
+| `channelType` | [`ChatChannelType`](ChatConstants.md#chatchanneltype) | NeverSecret |
+| `clubId` | `ClubId` | NeverSecret |
+| `streamId` | `ClubStreamId` | NeverSecret |
+| `volume` | `number` | NeverSecret |
+| `isActive` | `bool` | NeverSecret |
+| `isMuted` | `bool` | NeverSecret |
+| `isTransmitting` | `bool` | NeverSecret |
+| `isTranscribing` | `bool` | NeverSecret |
+| `members` | [`VoiceChatMember[]`](#voicechatmember) |  |
 
 **In Retail:**
 
@@ -1811,7 +2441,20 @@ Lua: `Enum.VoiceChannelErrorReason`
 
 ### VoiceChatMember
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `energy` | `number` |  |
+| `memberID` | `VoiceChatID` |  |
+| `isActive` | `bool` |  |
+| `isSpeaking` | `bool` |  |
+| `isMutedForAll` | `bool` |  |
+| `isSilenced` | `bool` |  |
+
+**In Retail, Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1824,7 +2467,7 @@ Lua: `Enum.VoiceChannelErrorReason`
 
 ### VoiceChatProcess
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1835,9 +2478,9 @@ Lua: `Enum.VoiceChannelErrorReason`
 
 Lua: `Enum.VoiceChatStatusCode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -1898,11 +2541,22 @@ Lua: `Enum.VoiceChatStatusCode`
 | `InvalidInputDevice` | 23 |
 | `InvalidOutputDevice` | 24 |
 
+### VoiceProviderID
+
+Lua: `Enum.VoiceProviderID`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Legacy` | 0 |
+| `Discord` | 1 |
+
 ### VoiceTtsStatusCode
 
 Lua: `Enum.VoiceTtsStatusCode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1923,7 +2577,7 @@ Lua: `Enum.VoiceTtsStatusCode`
 
 ### VoiceTtsVoiceType
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

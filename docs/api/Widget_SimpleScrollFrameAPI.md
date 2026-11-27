@@ -5,25 +5,25 @@
 - **Blizzard system name(s):** SimpleScrollFrameAPI
 - **Source file(s):** `SimpleScrollFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetHorizontalScroll](#objgethorizontalscroll) | ✓ | ✓ | ✓ | ✓ |
-| [GetHorizontalScrollRange](#objgethorizontalscrollrange) | ✓ | ✓ | ✓ | ✓ |
-| [GetScrollChild](#objgetscrollchild) | ✓ | ✓ | ✓ | ✓ |
-| [GetVerticalScroll](#objgetverticalscroll) | ✓ | ✓ | ✓ | ✓ |
-| [GetVerticalScrollRange](#objgetverticalscrollrange) | ✓ | ✓ | ✓ | ✓ |
-| [SetHorizontalScroll](#objsethorizontalscroll) | ✓ | ✓ | ✓ | ✓ |
-| [SetScrollChild](#objsetscrollchild) | ✓ | ✓ | ✓ | ✓ |
-| [SetVerticalScroll](#objsetverticalscroll) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateScrollChildRect](#objupdatescrollchildrect) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetHorizontalScroll](#objgethorizontalscroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHorizontalScrollRange](#objgethorizontalscrollrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScrollChild](#objgetscrollchild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVerticalScroll](#objgetverticalscroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVerticalScrollRange](#objgetverticalscrollrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHorizontalScroll](#objsethorizontalscroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScrollChild](#objsetscrollchild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVerticalScroll](#objsetverticalscroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateScrollChildRect](#objupdatescrollchildrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetHorizontalScroll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offset = obj:GetHorizontalScroll()
@@ -37,7 +37,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ScrollOffset']`
 
 ### GetHorizontalScrollRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 range = obj:GetHorizontalScrollRange()
@@ -51,7 +51,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ScrollRange']`
 
 ### GetScrollChild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scrollChild = obj:GetScrollChild()
@@ -63,7 +63,7 @@ scrollChild = obj:GetScrollChild()
 
 ### GetVerticalScroll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offset = obj:GetVerticalScroll()
@@ -77,7 +77,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ScrollOffset']`
 
 ### GetVerticalScrollRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 range = obj:GetVerticalScrollRange()
@@ -91,7 +91,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ScrollRange']`
 
 ### SetHorizontalScroll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHorizontalScroll(offset)
@@ -105,7 +105,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Scro
 
 ### SetScrollChild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScrollChild(scrollChild)
@@ -119,7 +119,7 @@ Flags: `IsProtectedFunction`, `CheckAllowChangeParent`, `SecretArguments=Allowed
 
 ### SetVerticalScroll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetVerticalScroll(offset)
@@ -133,7 +133,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Scro
 
 ### UpdateScrollChildRect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UpdateScrollChildRect()

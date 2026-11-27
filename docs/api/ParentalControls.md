@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** ParentalControls
 - **Source file(s):** `ParentalControlsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetSecondsUntilParentalControlsKick](#getsecondsuntilparentalcontrolskick) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetSecondsUntilParentalControlsKick](#getsecondsuntilparentalcontrolskick) | ✓ | ✓ | · | · | · |
 
 ### GetSecondsUntilParentalControlsKick
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 remaining = GetSecondsUntilParentalControlsKick()

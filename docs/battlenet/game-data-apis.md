@@ -29,7 +29,8 @@ outside the game (for example from the Classic auction house endpoints).
   | Classic Era (1.15) | `static-classic1x-us` | `dynamic-classic1x-us` | `profile-classic1x-us` |
   | Anniversary realms | `static-classicann-us` | `dynamic-classicann-us` | `profile-classicann-us` |
 
-  Replace `us` with the region. *The `classicann` names come from the client library, not from Blizzard's page.*
+  Replace `us` with the region. *No WoW Forever namespace appears in the client library, and I could not check
+  Blizzard's page; whether Forever realms have web API data is unknown.* *The `classicann` names come from the client library, not from Blizzard's page.*
 - **Locale:** `?locale=en_US` (and so on) returns one language; omit it to get every locale in each string field.
 - **Search endpoints** (`/data/wow/search/...`) take field filters such as `?name.en_US=Thunderfury&orderby=id&_page=1`.
 - **Auctions:** Retail has per-connected-realm auctions plus a region-wide `/data/wow/auctions/commodities`.

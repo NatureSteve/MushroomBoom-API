@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** MapExplorationInfo
 - **Source file(s):** `MapExplorationDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetExploredAreaIDsAtPosition](#c_mapexplorationinfogetexploredareaidsatposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetExploredMapTextures](#c_mapexplorationinfogetexploredmaptextures) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetExploredAreaIDsAtPosition](#c_mapexplorationinfogetexploredareaidsatposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExploredMapTextures](#c_mapexplorationinfogetexploredmaptextures) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_MapExplorationInfo.GetExploredAreaIDsAtPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 areaID = C_MapExplorationInfo.GetExploredAreaIDsAtPosition(uiMapID, normalizedPosition)
@@ -35,7 +35,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MapExplorationInfo.GetExploredMapTextures
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 overlayInfo = C_MapExplorationInfo.GetExploredMapTextures(uiMapID)
@@ -53,13 +53,13 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MAP_EXPLORATION_UPDATED](#map_exploration_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MAP_EXPLORATION_UPDATED](#map_exploration_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### MAP_EXPLORATION_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -69,7 +69,7 @@ Flags: `SynchronousEvent`
 
 ### UiMapExplorationHitRect
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -80,7 +80,7 @@ Flags: `SynchronousEvent`
 
 ### UiMapExplorationInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

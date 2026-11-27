@@ -5,105 +5,107 @@
 - **Blizzard system name(s):** TradeSkillUI
 - **Source file(s):** `TradeSkillUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanStoreEnchantInItem](#c_tradeskilluicanstoreenchantinitem) | ✓ | · | · | · |
-| [CancelProfessionRespec](#c_tradeskilluicancelprofessionrespec) | ✓ | · | · | · |
-| [CheckRespecNPC](#c_tradeskilluicheckrespecnpc) | ✓ | · | · | · |
-| [CloseTradeSkill](#c_tradeskilluiclosetradeskill) | ✓ | · | · | · |
-| [ConfirmProfessionRespec](#c_tradeskilluiconfirmprofessionrespec) | ✓ | · | · | · |
-| [CraftEnchant](#c_tradeskilluicraftenchant) | ✓ | · | · | · |
-| [CraftRecipe](#c_tradeskilluicraftrecipe) | ✓ | · | · | · |
-| [CraftSalvage](#c_tradeskilluicraftsalvage) | ✓ | · | · | · |
-| [DoesRecraftingRecipeAcceptItem](#c_tradeskilluidoesrecraftingrecipeacceptitem) | ✓ | · | · | · |
-| [GetAllProfessionTradeSkillLines](#c_tradeskilluigetallprofessiontradeskilllines) | ✓ | · | · | · |
-| [GetBaseProfessionInfo](#c_tradeskilluigetbaseprofessioninfo) | ✓ | · | · | · |
-| [GetChildProfessionInfo](#c_tradeskilluigetchildprofessioninfo) | ✓ | · | · | · |
-| [GetChildProfessionInfos](#c_tradeskilluigetchildprofessioninfos) | ✓ | · | · | · |
-| [GetConcentrationCurrencyID](#c_tradeskilluigetconcentrationcurrencyid) | ✓ | · | · | · |
-| [GetCraftableCount](#c_tradeskilluigetcraftablecount) | ✓ | · | · | · |
-| [GetCraftingOperationInfo](#c_tradeskilluigetcraftingoperationinfo) | ✓ | · | · | · |
-| [GetCraftingOperationInfoForOrder](#c_tradeskilluigetcraftingoperationinfofororder) | ✓ | · | · | · |
-| [GetCraftingReagentBonusText](#c_tradeskilluigetcraftingreagentbonustext) | ✓ | · | · | · |
-| [GetCraftingTargetItems](#c_tradeskilluigetcraftingtargetitems) | ✓ | · | · | · |
-| [GetDependentReagents](#c_tradeskilluigetdependentreagents) | ✓ | · | · | · |
-| [GetEnchantItems](#c_tradeskilluigetenchantitems) | ✓ | · | · | · |
-| [GetFactionSpecificOutputItem](#c_tradeskilluigetfactionspecificoutputitem) | ✓ | · | · | · |
-| [GetGatheringOperationInfo](#c_tradeskilluigetgatheringoperationinfo) | ✓ | · | · | · |
-| [GetHideUnownedFlags](#c_tradeskilluigethideunownedflags) | ✓ | · | · | · |
-| [GetItemCraftedQualityByItemInfo](#c_tradeskilluigetitemcraftedqualitybyiteminfo) | ✓ | · | · | · |
-| [GetItemCraftedQualityInfo](#c_tradeskilluigetitemcraftedqualityinfo) | ✓ | · | · | · |
-| [GetItemReagentQualityByItemInfo](#c_tradeskilluigetitemreagentqualitybyiteminfo) | ✓ | · | · | · |
-| [GetItemReagentQualityInfo](#c_tradeskilluigetitemreagentqualityinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemSlotModifications](#c_tradeskilluigetitemslotmodifications) | ✓ | · | · | · |
-| [GetItemSlotModificationsForOrder](#c_tradeskilluigetitemslotmodificationsfororder) | ✓ | · | · | · |
-| [GetOriginalCraftRecipeID](#c_tradeskilluigetoriginalcraftrecipeid) | ✓ | · | · | · |
-| [GetProfessionByInventorySlot](#c_tradeskilluigetprofessionbyinventoryslot) | ✓ | · | · | · |
-| [GetProfessionChildSkillLineID](#c_tradeskilluigetprofessionchildskilllineid) | ✓ | · | · | · |
-| [GetProfessionForCursorItem](#c_tradeskilluigetprofessionforcursoritem) | ✓ | · | · | · |
-| [GetProfessionInfoByRecipeID](#c_tradeskilluigetprofessioninfobyrecipeid) | ✓ | · | · | · |
-| [GetProfessionInfoBySkillLineID](#c_tradeskilluigetprofessioninfobyskilllineid) | ✓ | · | · | · |
-| [GetProfessionInventorySlots](#c_tradeskilluigetprofessioninventoryslots) | ✓ | · | · | · |
-| [GetProfessionNameForSkillLineAbility](#c_tradeskilluigetprofessionnameforskilllineability) | ✓ | · | · | · |
-| [GetProfessionSkillLineID](#c_tradeskilluigetprofessionskilllineid) | ✓ | · | · | · |
-| [GetProfessionSlots](#c_tradeskilluigetprofessionslots) | ✓ | · | · | · |
-| [GetProfessionSpells](#c_tradeskilluigetprofessionspells) | ✓ | · | · | · |
-| [GetQualitiesForRecipe](#c_tradeskilluigetqualitiesforrecipe) | ✓ | · | · | · |
-| [GetReagentDifficultyText](#c_tradeskilluigetreagentdifficultytext) | ✓ | · | · | · |
-| [GetReagentSlotStatus](#c_tradeskilluigetreagentslotstatus) | ✓ | · | · | · |
-| [GetRecipeDescription](#c_tradeskilluigetrecipedescription) | ✓ | · | · | · |
-| [GetRecipeInfo](#c_tradeskilluigetrecipeinfo) | ✓ | · | · | · |
-| [GetRecipeInfoForSkillLineAbility](#c_tradeskilluigetrecipeinfoforskilllineability) | ✓ | · | · | · |
-| [GetRecipeItemQualityInfo](#c_tradeskilluigetrecipeitemqualityinfo) | ✓ | · | · | · |
-| [GetRecipeOutputItemData](#c_tradeskilluigetrecipeoutputitemdata) | ✓ | · | · | · |
-| [GetRecipeQualityItemIDs](#c_tradeskilluigetrecipequalityitemids) | ✓ | · | · | · |
-| [GetRecipeQualityReagentLink](#c_tradeskilluigetrecipequalityreagentlink) | ✓ | · | · | · |
-| [GetRecipeRequirements](#c_tradeskilluigetreciperequirements) | ✓ | · | · | · |
-| [GetRecipeSchematic](#c_tradeskilluigetrecipeschematic) | ✓ | · | · | · |
-| [GetRecipesTracked](#c_tradeskilluigetrecipestracked) | ✓ | · | · | · |
-| [GetRecraftItems](#c_tradeskilluigetrecraftitems) | ✓ | · | · | · |
-| [GetRecraftRemovalWarnings](#c_tradeskilluigetrecraftremovalwarnings) | ✓ | · | · | · |
-| [GetRemainingRecasts](#c_tradeskilluigetremainingrecasts) | ✓ | · | · | · |
-| [GetSalvagableItemIDs](#c_tradeskilluigetsalvagableitemids) | ✓ | · | · | · |
-| [GetShowLearned](#c_tradeskilluigetshowlearned) | ✓ | · | · | · |
-| [GetShowUnlearned](#c_tradeskilluigetshowunlearned) | ✓ | · | · | · |
-| [GetSkillLineForGear](#c_tradeskilluigetskilllineforgear) | ✓ | · | · | · |
-| [GetSourceTypeFilter](#c_tradeskilluigetsourcetypefilter) | ✓ | · | · | · |
-| [GetTradeSkillDisplayName](#c_tradeskilluigettradeskilldisplayname) | ✓ | ✓ | ✓ | ✓ |
-| [GetTradeSkillTexture](#c_tradeskilluigettradeskilltexture) | · | ✓ | ✓ | ✓ |
-| [HasFavoriteOrderRecipes](#c_tradeskilluihasfavoriteorderrecipes) | ✓ | · | · | · |
-| [IsEnchantTargetValid](#c_tradeskilluiisenchanttargetvalid) | ✓ | · | · | · |
-| [IsGuildTradeSkillsEnabled](#c_tradeskilluiisguildtradeskillsenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsNPCCrafting](#c_tradeskilluiisnpccrafting) | ✓ | · | · | · |
-| [IsNearProfessionSpellFocus](#c_tradeskilluiisnearprofessionspellfocus) | ✓ | · | · | · |
-| [IsOriginalCraftRecipeLearned](#c_tradeskilluiisoriginalcraftrecipelearned) | ✓ | · | · | · |
-| [IsRecipeFirstCraft](#c_tradeskilluiisrecipefirstcraft) | ✓ | · | · | · |
-| [IsRecipeInBaseSkillLine](#c_tradeskilluiisrecipeinbaseskillline) | ✓ | · | · | · |
-| [IsRecipeInSkillLine](#c_tradeskilluiisrecipeinskillline) | ✓ | · | · | · |
-| [IsRecipeProfessionLearned](#c_tradeskilluiisrecipeprofessionlearned) | ✓ | · | · | · |
-| [IsRecipeTracked](#c_tradeskilluiisrecipetracked) | ✓ | · | · | · |
-| [IsRecraftItemEquipped](#c_tradeskilluiisrecraftitemequipped) | ✓ | · | · | · |
-| [IsRecraftReagentValid](#c_tradeskilluiisrecraftreagentvalid) | ✓ | · | · | · |
-| [IsRuneforging](#c_tradeskilluiisruneforging) | ✓ | · | · | · |
-| [OpenRecipe](#c_tradeskilluiopenrecipe) | ✓ | · | · | · |
-| [OpenTradeSkill](#c_tradeskilluiopentradeskill) | ✓ | · | · | · |
-| [RecraftLimitCategoryValid](#c_tradeskilluirecraftlimitcategoryvalid) | ✓ | · | · | · |
-| [RecraftRecipe](#c_tradeskilluirecraftrecipe) | ✓ | · | · | · |
-| [RecraftRecipeForOrder](#c_tradeskilluirecraftrecipefororder) | ✓ | · | · | · |
-| [SetOnlyShowAvailableForOrders](#c_tradeskilluisetonlyshowavailablefororders) | ✓ | · | · | · |
-| [SetProfessionChildSkillLineID](#c_tradeskilluisetprofessionchildskilllineid) | ✓ | · | · | · |
-| [SetRecipeTracked](#c_tradeskilluisetrecipetracked) | ✓ | · | · | · |
-| [SetShowLearned](#c_tradeskilluisetshowlearned) | ✓ | · | · | · |
-| [SetShowUnlearned](#c_tradeskilluisetshowunlearned) | ✓ | · | · | · |
-| [SetSourceTypeFilter](#c_tradeskilluisetsourcetypefilter) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanStoreEnchantInItem](#c_tradeskilluicanstoreenchantinitem) | ✓ | ✓ | · | · | · |
+| [CanTradeSkillShowCraftingUI](#c_tradeskilluicantradeskillshowcraftingui) | ✓ | · | · | · | · |
+| [CancelProfessionRespec](#c_tradeskilluicancelprofessionrespec) | ✓ | ✓ | · | · | · |
+| [CheckRespecNPC](#c_tradeskilluicheckrespecnpc) | ✓ | ✓ | · | · | · |
+| [CloseTradeSkill](#c_tradeskilluiclosetradeskill) | ✓ | ✓ | · | · | · |
+| [ConfirmProfessionRespec](#c_tradeskilluiconfirmprofessionrespec) | ✓ | ✓ | · | · | · |
+| [CraftEnchant](#c_tradeskilluicraftenchant) | ✓ | ✓ | · | · | · |
+| [CraftRecipe](#c_tradeskilluicraftrecipe) | ✓ | ✓ | · | · | · |
+| [CraftSalvage](#c_tradeskilluicraftsalvage) | ✓ | ✓ | · | · | · |
+| [DoesRecraftingRecipeAcceptItem](#c_tradeskilluidoesrecraftingrecipeacceptitem) | ✓ | ✓ | · | · | · |
+| [GetAllProfessionTradeSkillLines](#c_tradeskilluigetallprofessiontradeskilllines) | ✓ | ✓ | · | · | · |
+| [GetBaseProfessionInfo](#c_tradeskilluigetbaseprofessioninfo) | ✓ | ✓ | · | · | · |
+| [GetChildProfessionInfo](#c_tradeskilluigetchildprofessioninfo) | ✓ | ✓ | · | · | · |
+| [GetChildProfessionInfos](#c_tradeskilluigetchildprofessioninfos) | ✓ | ✓ | · | · | · |
+| [GetConcentrationCurrencyID](#c_tradeskilluigetconcentrationcurrencyid) | ✓ | ✓ | · | · | · |
+| [GetCraftableCount](#c_tradeskilluigetcraftablecount) | ✓ | ✓ | · | · | · |
+| [GetCraftingOperationInfo](#c_tradeskilluigetcraftingoperationinfo) | ✓ | ✓ | · | · | · |
+| [GetCraftingOperationInfoForOrder](#c_tradeskilluigetcraftingoperationinfofororder) | ✓ | ✓ | · | · | · |
+| [GetCraftingReagentBonusText](#c_tradeskilluigetcraftingreagentbonustext) | ✓ | ✓ | · | · | · |
+| [GetCraftingTargetItems](#c_tradeskilluigetcraftingtargetitems) | ✓ | ✓ | · | · | · |
+| [GetDependentReagents](#c_tradeskilluigetdependentreagents) | ✓ | ✓ | · | · | · |
+| [GetEnchantItems](#c_tradeskilluigetenchantitems) | ✓ | ✓ | · | · | · |
+| [GetFactionSpecificOutputItem](#c_tradeskilluigetfactionspecificoutputitem) | ✓ | ✓ | · | · | · |
+| [GetGatheringOperationInfo](#c_tradeskilluigetgatheringoperationinfo) | ✓ | ✓ | · | · | · |
+| [GetHideUnownedFlags](#c_tradeskilluigethideunownedflags) | ✓ | ✓ | · | · | · |
+| [GetItemCraftedQualityByItemInfo](#c_tradeskilluigetitemcraftedqualitybyiteminfo) | ✓ | ✓ | · | · | · |
+| [GetItemCraftedQualityInfo](#c_tradeskilluigetitemcraftedqualityinfo) | ✓ | ✓ | · | · | · |
+| [GetItemReagentQualityByItemInfo](#c_tradeskilluigetitemreagentqualitybyiteminfo) | ✓ | ✓ | · | · | · |
+| [GetItemReagentQualityInfo](#c_tradeskilluigetitemreagentqualityinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemSlotModifications](#c_tradeskilluigetitemslotmodifications) | ✓ | ✓ | · | · | · |
+| [GetItemSlotModificationsForOrder](#c_tradeskilluigetitemslotmodificationsfororder) | ✓ | ✓ | · | · | · |
+| [GetOriginalCraftRecipeID](#c_tradeskilluigetoriginalcraftrecipeid) | ✓ | ✓ | · | · | · |
+| [GetProfessionByInventorySlot](#c_tradeskilluigetprofessionbyinventoryslot) | ✓ | ✓ | · | · | · |
+| [GetProfessionChildSkillLineID](#c_tradeskilluigetprofessionchildskilllineid) | ✓ | ✓ | · | · | · |
+| [GetProfessionForCursorItem](#c_tradeskilluigetprofessionforcursoritem) | ✓ | ✓ | · | · | · |
+| [GetProfessionInfoByRecipeID](#c_tradeskilluigetprofessioninfobyrecipeid) | ✓ | ✓ | · | · | · |
+| [GetProfessionInfoBySkillLineID](#c_tradeskilluigetprofessioninfobyskilllineid) | ✓ | ✓ | · | · | · |
+| [GetProfessionInventorySlots](#c_tradeskilluigetprofessioninventoryslots) | ✓ | ✓ | · | · | · |
+| [GetProfessionNameForSkillLineAbility](#c_tradeskilluigetprofessionnameforskilllineability) | ✓ | ✓ | · | · | · |
+| [GetProfessionSkillLineID](#c_tradeskilluigetprofessionskilllineid) | ✓ | ✓ | · | · | · |
+| [GetProfessionSlots](#c_tradeskilluigetprofessionslots) | ✓ | ✓ | · | · | · |
+| [GetProfessionSpells](#c_tradeskilluigetprofessionspells) | ✓ | ✓ | · | · | · |
+| [GetQualitiesForRecipe](#c_tradeskilluigetqualitiesforrecipe) | ✓ | ✓ | · | · | · |
+| [GetReagentDifficultyText](#c_tradeskilluigetreagentdifficultytext) | ✓ | ✓ | · | · | · |
+| [GetReagentSlotStatus](#c_tradeskilluigetreagentslotstatus) | ✓ | ✓ | · | · | · |
+| [GetRecipeDescription](#c_tradeskilluigetrecipedescription) | ✓ | ✓ | · | · | · |
+| [GetRecipeInfo](#c_tradeskilluigetrecipeinfo) | ✓ | ✓ | · | · | · |
+| [GetRecipeInfoForSkillLineAbility](#c_tradeskilluigetrecipeinfoforskilllineability) | ✓ | ✓ | · | · | · |
+| [GetRecipeItemQualityInfo](#c_tradeskilluigetrecipeitemqualityinfo) | ✓ | ✓ | · | · | · |
+| [GetRecipeOutputItemData](#c_tradeskilluigetrecipeoutputitemdata) | ✓ | ✓ | · | · | · |
+| [GetRecipeQualityItemIDs](#c_tradeskilluigetrecipequalityitemids) | ✓ | ✓ | · | · | · |
+| [GetRecipeQualityReagentLink](#c_tradeskilluigetrecipequalityreagentlink) | ✓ | ✓ | · | · | · |
+| [GetRecipeRequirements](#c_tradeskilluigetreciperequirements) | ✓ | ✓ | · | · | · |
+| [GetRecipeSchematic](#c_tradeskilluigetrecipeschematic) | ✓ | ✓ | · | · | · |
+| [GetRecipesTracked](#c_tradeskilluigetrecipestracked) | ✓ | ✓ | · | · | · |
+| [GetRecraftItems](#c_tradeskilluigetrecraftitems) | ✓ | ✓ | · | · | · |
+| [GetRecraftRemovalWarnings](#c_tradeskilluigetrecraftremovalwarnings) | ✓ | ✓ | · | · | · |
+| [GetRemainingRecasts](#c_tradeskilluigetremainingrecasts) | ✓ | ✓ | · | · | · |
+| [GetSalvagableItemIDs](#c_tradeskilluigetsalvagableitemids) | ✓ | ✓ | · | · | · |
+| [GetShowLearned](#c_tradeskilluigetshowlearned) | ✓ | ✓ | · | · | · |
+| [GetShowUnlearned](#c_tradeskilluigetshowunlearned) | ✓ | ✓ | · | · | · |
+| [GetSkillLineForGear](#c_tradeskilluigetskilllineforgear) | ✓ | ✓ | · | · | · |
+| [GetSourceTypeFilter](#c_tradeskilluigetsourcetypefilter) | ✓ | ✓ | · | · | · |
+| [GetTradeSkillDisplayName](#c_tradeskilluigettradeskilldisplayname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTradeSkillTexture](#c_tradeskilluigettradeskilltexture) | · | · | ✓ | ✓ | ✓ |
+| [HasFavoriteOrderRecipes](#c_tradeskilluihasfavoriteorderrecipes) | ✓ | ✓ | · | · | · |
+| [HasNoReagentCost](#c_tradeskilluihasnoreagentcost) | ✓ | · | · | · | · |
+| [IsEnchantTargetValid](#c_tradeskilluiisenchanttargetvalid) | ✓ | ✓ | · | · | · |
+| [IsGuildTradeSkillsEnabled](#c_tradeskilluiisguildtradeskillsenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsNPCCrafting](#c_tradeskilluiisnpccrafting) | ✓ | ✓ | · | · | · |
+| [IsNearProfessionSpellFocus](#c_tradeskilluiisnearprofessionspellfocus) | ✓ | ✓ | · | · | · |
+| [IsOriginalCraftRecipeLearned](#c_tradeskilluiisoriginalcraftrecipelearned) | ✓ | ✓ | · | · | · |
+| [IsRecipeFirstCraft](#c_tradeskilluiisrecipefirstcraft) | ✓ | ✓ | · | · | · |
+| [IsRecipeInBaseSkillLine](#c_tradeskilluiisrecipeinbaseskillline) | ✓ | ✓ | · | · | · |
+| [IsRecipeInSkillLine](#c_tradeskilluiisrecipeinskillline) | ✓ | ✓ | · | · | · |
+| [IsRecipeProfessionLearned](#c_tradeskilluiisrecipeprofessionlearned) | ✓ | ✓ | · | · | · |
+| [IsRecipeTracked](#c_tradeskilluiisrecipetracked) | ✓ | ✓ | · | · | · |
+| [IsRecraftItemEquipped](#c_tradeskilluiisrecraftitemequipped) | ✓ | ✓ | · | · | · |
+| [IsRecraftReagentValid](#c_tradeskilluiisrecraftreagentvalid) | ✓ | ✓ | · | · | · |
+| [IsRuneforging](#c_tradeskilluiisruneforging) | ✓ | ✓ | · | · | · |
+| [OpenRecipe](#c_tradeskilluiopenrecipe) | ✓ | ✓ | · | · | · |
+| [OpenTradeSkill](#c_tradeskilluiopentradeskill) | ✓ | ✓ | · | · | · |
+| [RecraftLimitCategoryValid](#c_tradeskilluirecraftlimitcategoryvalid) | ✓ | ✓ | · | · | · |
+| [RecraftRecipe](#c_tradeskilluirecraftrecipe) | ✓ | ✓ | · | · | · |
+| [RecraftRecipeForOrder](#c_tradeskilluirecraftrecipefororder) | ✓ | ✓ | · | · | · |
+| [SetOnlyShowAvailableForOrders](#c_tradeskilluisetonlyshowavailablefororders) | ✓ | ✓ | · | · | · |
+| [SetProfessionChildSkillLineID](#c_tradeskilluisetprofessionchildskilllineid) | ✓ | ✓ | · | · | · |
+| [SetRecipeTracked](#c_tradeskilluisetrecipetracked) | ✓ | ✓ | · | · | · |
+| [SetShowLearned](#c_tradeskilluisetshowlearned) | ✓ | ✓ | · | · | · |
+| [SetShowUnlearned](#c_tradeskilluisetshowunlearned) | ✓ | ✓ | · | · | · |
+| [SetSourceTypeFilter](#c_tradeskilluisetsourcetypefilter) | ✓ | ✓ | · | · | · |
 
 ### C_TradeSkillUI.CanStoreEnchantInItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canStore = C_TradeSkillUI.CanStoreEnchantInItem(itemGUID)
@@ -119,9 +121,27 @@ canStore = C_TradeSkillUI.CanStoreEnchantInItem(itemGUID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_TradeSkillUI.CanTradeSkillShowCraftingUI
+
+**Versions:** Forever `[F----]`
+
+```lua
+canShow = C_TradeSkillUI.CanTradeSkillShowCraftingUI(tradeSkillSpellID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `tradeSkillSpellID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `canShow` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_TradeSkillUI.CancelProfessionRespec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.CancelProfessionRespec()
@@ -129,7 +149,7 @@ C_TradeSkillUI.CancelProfessionRespec()
 
 ### C_TradeSkillUI.CheckRespecNPC
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canInteract = C_TradeSkillUI.CheckRespecNPC()
@@ -141,7 +161,7 @@ canInteract = C_TradeSkillUI.CheckRespecNPC()
 
 ### C_TradeSkillUI.CloseTradeSkill
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.CloseTradeSkill()
@@ -149,7 +169,7 @@ C_TradeSkillUI.CloseTradeSkill()
 
 ### C_TradeSkillUI.ConfirmProfessionRespec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.ConfirmProfessionRespec()
@@ -157,7 +177,7 @@ C_TradeSkillUI.ConfirmProfessionRespec()
 
 ### C_TradeSkillUI.CraftEnchant
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.CraftEnchant(recipeSpellID, numCasts, craftingReagents?, itemTarget?, applyConcentration?)
@@ -175,7 +195,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.CraftRecipe
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.CraftRecipe(recipeSpellID, numCasts, craftingReagents?, recipeLevel?, orderID?, applyConcentration?)
@@ -194,7 +214,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.CraftSalvage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.CraftSalvage(recipeSpellID, numCasts, itemTarget, craftingReagents?, applyConcentration?)
@@ -212,7 +232,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.DoesRecraftingRecipeAcceptItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.DoesRecraftingRecipeAcceptItem(itemLocation, recipeID)
@@ -231,7 +251,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetAllProfessionTradeSkillLines
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineID = C_TradeSkillUI.GetAllProfessionTradeSkillLines()
@@ -243,7 +263,7 @@ skillLineID = C_TradeSkillUI.GetAllProfessionTradeSkillLines()
 
 ### C_TradeSkillUI.GetBaseProfessionInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetBaseProfessionInfo()
@@ -255,7 +275,7 @@ info = C_TradeSkillUI.GetBaseProfessionInfo()
 
 ### C_TradeSkillUI.GetChildProfessionInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetChildProfessionInfo()
@@ -267,7 +287,7 @@ info = C_TradeSkillUI.GetChildProfessionInfo()
 
 ### C_TradeSkillUI.GetChildProfessionInfos
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 infos = C_TradeSkillUI.GetChildProfessionInfos()
@@ -279,7 +299,7 @@ infos = C_TradeSkillUI.GetChildProfessionInfos()
 
 ### C_TradeSkillUI.GetConcentrationCurrencyID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyType = C_TradeSkillUI.GetConcentrationCurrencyID(skillLineID)
@@ -297,7 +317,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetCraftableCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numAvailable = C_TradeSkillUI.GetCraftableCount(recipeSpellID, recipeLevel?)
@@ -316,7 +336,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetCraftingOperationInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetCraftingOperationInfo(recipeID, craftingReagents, allocationItemGUID?, applyConcentration)
@@ -337,7 +357,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetCraftingOperationInfoForOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetCraftingOperationInfoForOrder(recipeID, craftingReagents, orderID, applyConcentration)
@@ -358,7 +378,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetCraftingReagentBonusText
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bonusText = C_TradeSkillUI.GetCraftingReagentBonusText(recipeSpellID, craftingReagentIndex, craftingReagents, allocationItemGUID?)
@@ -379,7 +399,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetCraftingTargetItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 items = C_TradeSkillUI.GetCraftingTargetItems(itemIDs)
@@ -397,7 +417,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetDependentReagents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 reagents = C_TradeSkillUI.GetDependentReagents(reagent)
@@ -415,7 +435,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetEnchantItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 items = C_TradeSkillUI.GetEnchantItems(recipeID, craftingReagents?)
@@ -434,7 +454,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetFactionSpecificOutputItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID = C_TradeSkillUI.GetFactionSpecificOutputItem(recipeSpellID)
@@ -452,7 +472,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetGatheringOperationInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetGatheringOperationInfo(recipeID)
@@ -470,7 +490,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetHideUnownedFlags
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cannotModifyHideUnowned, alwaysShowUnowned = C_TradeSkillUI.GetHideUnownedFlags(recipeID)
@@ -489,7 +509,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetItemCraftedQualityByItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 quality = C_TradeSkillUI.GetItemCraftedQualityByItemInfo(itemInfo)
@@ -507,7 +527,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetItemCraftedQualityInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetItemCraftedQualityInfo(itemInfo)
@@ -525,7 +545,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetItemReagentQualityByItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 quality = C_TradeSkillUI.GetItemReagentQualityByItemInfo(itemInfo)
@@ -543,9 +563,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetItemReagentQualityInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 info = C_TradeSkillUI.GetItemReagentQualityInfo(itemInfo)
@@ -577,7 +597,7 @@ info = C_TradeSkillUI.GetItemReagentQualityInfo(itemID)
 
 ### C_TradeSkillUI.GetItemSlotModifications
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slotMods = C_TradeSkillUI.GetItemSlotModifications(itemGUID)
@@ -595,7 +615,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetItemSlotModificationsForOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slotMods = C_TradeSkillUI.GetItemSlotModificationsForOrder(orderID)
@@ -613,7 +633,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetOriginalCraftRecipeID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recipeID, skillLineAbilityID = C_TradeSkillUI.GetOriginalCraftRecipeID(itemGUID)
@@ -632,7 +652,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionByInventorySlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 profession = C_TradeSkillUI.GetProfessionByInventorySlot(slot)
@@ -650,7 +670,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionChildSkillLineID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineID = C_TradeSkillUI.GetProfessionChildSkillLineID()
@@ -662,7 +682,7 @@ skillLineID = C_TradeSkillUI.GetProfessionChildSkillLineID()
 
 ### C_TradeSkillUI.GetProfessionForCursorItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 profession = C_TradeSkillUI.GetProfessionForCursorItem()
@@ -674,7 +694,7 @@ profession = C_TradeSkillUI.GetProfessionForCursorItem()
 
 ### C_TradeSkillUI.GetProfessionInfoByRecipeID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetProfessionInfoByRecipeID(recipeID)
@@ -692,7 +712,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionInfoBySkillLineID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetProfessionInfoBySkillLineID(skillLineID)
@@ -710,7 +730,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionInventorySlots
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 invSlots = C_TradeSkillUI.GetProfessionInventorySlots()
@@ -722,7 +742,7 @@ invSlots = C_TradeSkillUI.GetProfessionInventorySlots()
 
 ### C_TradeSkillUI.GetProfessionNameForSkillLineAbility
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 professionNmae = C_TradeSkillUI.GetProfessionNameForSkillLineAbility(skillLineAbilityID)
@@ -740,7 +760,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionSkillLineID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineID = C_TradeSkillUI.GetProfessionSkillLineID(profession)
@@ -758,7 +778,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionSlots
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slots = C_TradeSkillUI.GetProfessionSlots(profession)
@@ -776,7 +796,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetProfessionSpells
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 knownSpells = C_TradeSkillUI.GetProfessionSpells(professionID, skillLineID?)
@@ -795,7 +815,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetQualitiesForRecipe
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 qualityIDs = C_TradeSkillUI.GetQualitiesForRecipe(recipeID)
@@ -813,7 +833,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetReagentDifficultyText
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bonusText = C_TradeSkillUI.GetReagentDifficultyText(craftingReagentIndex, craftingReagents)
@@ -832,7 +852,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetReagentSlotStatus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 locked, lockedReason = C_TradeSkillUI.GetReagentSlotStatus(mcrSlotID, recipeSpellID, skillLineAbilityID)
@@ -853,7 +873,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeDescription
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_TradeSkillUI.GetRecipeDescription(recipeID, craftingReagents, allocationItemGUID?)
@@ -873,7 +893,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recipeInfo = C_TradeSkillUI.GetRecipeInfo(recipeSpellID, recipeLevel?)
@@ -892,7 +912,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeInfoForSkillLineAbility
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recipeInfo = C_TradeSkillUI.GetRecipeInfoForSkillLineAbility(skillLineAbilityID, recipeLevel?)
@@ -911,7 +931,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeItemQualityInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_TradeSkillUI.GetRecipeItemQualityInfo(recipeID, quality)
@@ -930,7 +950,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeOutputItemData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 outputInfo = C_TradeSkillUI.GetRecipeOutputItemData(recipeSpellID, reagents?, allocationItemGUID?, overrideQualityID?, recraftOrderID?)
@@ -952,7 +972,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeQualityItemIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 qualityItemIDs = C_TradeSkillUI.GetRecipeQualityItemIDs(recipeSpellID)
@@ -970,7 +990,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeQualityReagentLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 link = C_TradeSkillUI.GetRecipeQualityReagentLink(recipeID, dataSlotIndex, qualityIndex)
@@ -990,7 +1010,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeRequirements
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 requirements = C_TradeSkillUI.GetRecipeRequirements(recipeID)
@@ -1008,7 +1028,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipeSchematic
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 schematic = C_TradeSkillUI.GetRecipeSchematic(recipeSpellID, isRecraft, recipeLevel?)
@@ -1028,7 +1048,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecipesTracked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recipeIDs = C_TradeSkillUI.GetRecipesTracked(isRecraft)
@@ -1046,7 +1066,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecraftItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 items = C_TradeSkillUI.GetRecraftItems(recipeID?)
@@ -1064,7 +1084,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRecraftRemovalWarnings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warnings = C_TradeSkillUI.GetRecraftRemovalWarnings(itemGUID, replacedReagents)
@@ -1083,7 +1103,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetRemainingRecasts
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 remaining = C_TradeSkillUI.GetRemainingRecasts()
@@ -1095,7 +1115,7 @@ remaining = C_TradeSkillUI.GetRemainingRecasts()
 
 ### C_TradeSkillUI.GetSalvagableItemIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemIDs = C_TradeSkillUI.GetSalvagableItemIDs(recipeID)
@@ -1113,7 +1133,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetShowLearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 flag = C_TradeSkillUI.GetShowLearned()
@@ -1125,7 +1145,7 @@ flag = C_TradeSkillUI.GetShowLearned()
 
 ### C_TradeSkillUI.GetShowUnlearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 flag = C_TradeSkillUI.GetShowUnlearned()
@@ -1137,7 +1157,7 @@ flag = C_TradeSkillUI.GetShowUnlearned()
 
 ### C_TradeSkillUI.GetSkillLineForGear
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineID = C_TradeSkillUI.GetSkillLineForGear(itemInfo)
@@ -1155,7 +1175,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetSourceTypeFilter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sourceTypeFilter = C_TradeSkillUI.GetSourceTypeFilter()
@@ -1167,7 +1187,7 @@ sourceTypeFilter = C_TradeSkillUI.GetSourceTypeFilter()
 
 ### C_TradeSkillUI.GetTradeSkillDisplayName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 professionDisplayName = C_TradeSkillUI.GetTradeSkillDisplayName(skillLineID)
@@ -1185,7 +1205,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.GetTradeSkillTexture
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 tradeSkillTexture = C_TradeSkillUI.GetTradeSkillTexture(tradeSkillID)
@@ -1201,7 +1221,7 @@ tradeSkillTexture = C_TradeSkillUI.GetTradeSkillTexture(tradeSkillID)
 
 ### C_TradeSkillUI.HasFavoriteOrderRecipes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasFavorites = C_TradeSkillUI.HasFavoriteOrderRecipes()
@@ -1211,9 +1231,27 @@ hasFavorites = C_TradeSkillUI.HasFavoriteOrderRecipes()
 |---|---|---|
 | `hasFavorites` | `bool` |  |
 
+### C_TradeSkillUI.HasNoReagentCost
+
+**Versions:** Forever `[F----]`
+
+```lua
+hasNoReagentCost = C_TradeSkillUI.HasNoReagentCost(recipeID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `recipeID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasNoReagentCost` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_TradeSkillUI.IsEnchantTargetValid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 valid = C_TradeSkillUI.IsEnchantTargetValid(recipeID, itemGUID, craftingReagents?)
@@ -1233,7 +1271,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsGuildTradeSkillsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_TradeSkillUI.IsGuildTradeSkillsEnabled()
@@ -1245,7 +1283,7 @@ enabled = C_TradeSkillUI.IsGuildTradeSkillsEnabled()
 
 ### C_TradeSkillUI.IsNPCCrafting
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.IsNPCCrafting()
@@ -1257,7 +1295,7 @@ result = C_TradeSkillUI.IsNPCCrafting()
 
 ### C_TradeSkillUI.IsNearProfessionSpellFocus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nearFocus = C_TradeSkillUI.IsNearProfessionSpellFocus(profession)
@@ -1275,7 +1313,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsOriginalCraftRecipeLearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 learned = C_TradeSkillUI.IsOriginalCraftRecipeLearned(itemGUID)
@@ -1293,7 +1331,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecipeFirstCraft
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.IsRecipeFirstCraft(recipeID)
@@ -1311,7 +1349,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecipeInBaseSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.IsRecipeInBaseSkillLine(recipeID)
@@ -1329,7 +1367,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecipeInSkillLine
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.IsRecipeInSkillLine(recipeID, skillLineID)
@@ -1348,7 +1386,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecipeProfessionLearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recipeProfessionLearned = C_TradeSkillUI.IsRecipeProfessionLearned(recipeID)
@@ -1366,7 +1404,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecipeTracked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tracked = C_TradeSkillUI.IsRecipeTracked(recipeID, isRecraft)
@@ -1385,7 +1423,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecraftItemEquipped
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEquipped = C_TradeSkillUI.IsRecraftItemEquipped(recraftItemGUID)
@@ -1403,7 +1441,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRecraftReagentValid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 valid = C_TradeSkillUI.IsRecraftReagentValid(itemGUID, reagent)
@@ -1422,7 +1460,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.IsRuneforging
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.IsRuneforging()
@@ -1434,7 +1472,7 @@ result = C_TradeSkillUI.IsRuneforging()
 
 ### C_TradeSkillUI.OpenRecipe
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.OpenRecipe(recipeID)
@@ -1448,7 +1486,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.OpenTradeSkill
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 opened = C_TradeSkillUI.OpenTradeSkill(skillLineID)
@@ -1466,7 +1504,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.RecraftLimitCategoryValid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recraftValid = C_TradeSkillUI.RecraftLimitCategoryValid(reagent)
@@ -1484,7 +1522,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.RecraftRecipe
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.RecraftRecipe(itemGUID, craftingReagents?, removedModifications?, applyConcentration?)
@@ -1505,7 +1543,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.RecraftRecipeForOrder
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_TradeSkillUI.RecraftRecipeForOrder(orderID, itemGUID, craftingReagents?, removedModifications?, applyConcentration?)
@@ -1527,7 +1565,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.SetOnlyShowAvailableForOrders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.SetOnlyShowAvailableForOrders(flag)
@@ -1541,7 +1579,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.SetProfessionChildSkillLineID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.SetProfessionChildSkillLineID(skillLineID)
@@ -1555,7 +1593,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.SetRecipeTracked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.SetRecipeTracked(recipeID, tracked, isRecraft)
@@ -1571,7 +1609,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.SetShowLearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.SetShowLearned(flag)
@@ -1585,7 +1623,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.SetShowUnlearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.SetShowUnlearned(flag)
@@ -1599,7 +1637,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.SetSourceTypeFilter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TradeSkillUI.SetSourceTypeFilter(sourceTypeFilter)
@@ -1613,35 +1651,35 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CRAFTING_DETAILS_UPDATE](#crafting_details_update) | ✓ | · | · | · |
-| [NEW_RECIPE_LEARNED](#new_recipe_learned) | ✓ | ✓ | ✓ | ✓ |
-| [OBLITERUM_FORGE_PENDING_ITEM_CHANGED](#obliterum_forge_pending_item_changed) | ✓ | ✓ | ✓ | ✓ |
-| [OPEN_RECIPE_RESPONSE](#open_recipe_response) | ✓ | · | · | · |
-| [PROFESSION_RESPEC_CONFIRMATION](#profession_respec_confirmation) | ✓ | · | · | · |
-| [TRACKED_RECIPE_UPDATE](#tracked_recipe_update) | ✓ | · | · | · |
-| [TRADE_SKILL_CLOSE](#trade_skill_close) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED](#trade_skill_crafting_reagent_bonus_text_updated) | ✓ | · | · | · |
-| [TRADE_SKILL_CRAFT_BEGIN](#trade_skill_craft_begin) | ✓ | · | · | · |
-| [TRADE_SKILL_CURRENCY_REWARD_RESULT](#trade_skill_currency_reward_result) | ✓ | · | · | · |
-| [TRADE_SKILL_DATA_SOURCE_CHANGED](#trade_skill_data_source_changed) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_DATA_SOURCE_CHANGING](#trade_skill_data_source_changing) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_DETAILS_UPDATE](#trade_skill_details_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_FAVORITES_CHANGED](#trade_skill_favorites_changed) | ✓ | · | · | · |
-| [TRADE_SKILL_FILTER_UPDATE](#trade_skill_filter_update) | · | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_ITEM_CRAFTED_RESULT](#trade_skill_item_crafted_result) | ✓ | · | · | · |
-| [TRADE_SKILL_ITEM_UPDATE](#trade_skill_item_update) | ✓ | · | · | · |
-| [TRADE_SKILL_LIST_UPDATE](#trade_skill_list_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_NAME_UPDATE](#trade_skill_name_update) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_SHOW](#trade_skill_show) | ✓ | ✓ | ✓ | ✓ |
-| [TRADE_SKILL_UPDATE](#trade_skill_update) | · | ✓ | ✓ | ✓ |
-| [UPDATE_TRADESKILL_CAST_STOPPED](#update_tradeskill_cast_stopped) | ✓ | · | · | · |
-| [UPDATE_TRADESKILL_RECAST](#update_tradeskill_recast) | · | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CRAFTING_DETAILS_UPDATE](#crafting_details_update) | ✓ | ✓ | · | · | · |
+| [NEW_RECIPE_LEARNED](#new_recipe_learned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OBLITERUM_FORGE_PENDING_ITEM_CHANGED](#obliterum_forge_pending_item_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OPEN_RECIPE_RESPONSE](#open_recipe_response) | ✓ | ✓ | · | · | · |
+| [PROFESSION_RESPEC_CONFIRMATION](#profession_respec_confirmation) | ✓ | ✓ | · | · | · |
+| [TRACKED_RECIPE_UPDATE](#tracked_recipe_update) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_CLOSE](#trade_skill_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED](#trade_skill_crafting_reagent_bonus_text_updated) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_CRAFT_BEGIN](#trade_skill_craft_begin) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_CURRENCY_REWARD_RESULT](#trade_skill_currency_reward_result) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_DATA_SOURCE_CHANGED](#trade_skill_data_source_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_DATA_SOURCE_CHANGING](#trade_skill_data_source_changing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_DETAILS_UPDATE](#trade_skill_details_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_FAVORITES_CHANGED](#trade_skill_favorites_changed) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_FILTER_UPDATE](#trade_skill_filter_update) | · | · | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_ITEM_CRAFTED_RESULT](#trade_skill_item_crafted_result) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_ITEM_UPDATE](#trade_skill_item_update) | ✓ | ✓ | · | · | · |
+| [TRADE_SKILL_LIST_UPDATE](#trade_skill_list_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_NAME_UPDATE](#trade_skill_name_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_SHOW](#trade_skill_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TRADE_SKILL_UPDATE](#trade_skill_update) | · | · | ✓ | ✓ | ✓ |
+| [UPDATE_TRADESKILL_CAST_STOPPED](#update_tradeskill_cast_stopped) | ✓ | ✓ | · | · | · |
+| [UPDATE_TRADESKILL_RECAST](#update_tradeskill_recast) | · | · | ✓ | ✓ | ✓ |
 
 ### CRAFTING_DETAILS_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1649,7 +1687,7 @@ Flags: `SynchronousEvent`
 
 ### NEW_RECIPE_LEARNED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1661,7 +1699,7 @@ Flags: `SynchronousEvent`
 
 ### OBLITERUM_FORGE_PENDING_ITEM_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1669,7 +1707,7 @@ Flags: `SynchronousEvent`
 
 ### OPEN_RECIPE_RESPONSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1681,7 +1719,7 @@ Flags: `SynchronousEvent`
 
 ### PROFESSION_RESPEC_CONFIRMATION
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1691,7 +1729,7 @@ Flags: `SynchronousEvent`
 
 ### TRACKED_RECIPE_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1702,7 +1740,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_CLOSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1710,7 +1748,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_CRAFTING_REAGENT_BONUS_TEXT_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1720,7 +1758,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_CRAFT_BEGIN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1730,7 +1768,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_CURRENCY_REWARD_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1740,7 +1778,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_DATA_SOURCE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1748,7 +1786,7 @@ Flags: `UniqueEvent`
 
 ### TRADE_SKILL_DATA_SOURCE_CHANGING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1756,7 +1794,7 @@ Flags: `UniqueEvent`
 
 ### TRADE_SKILL_DETAILS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1764,7 +1802,7 @@ Flags: `UniqueEvent`
 
 ### TRADE_SKILL_FAVORITES_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1775,7 +1813,7 @@ Flags: `UniqueEvent`
 
 ### TRADE_SKILL_FILTER_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -1783,7 +1821,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_ITEM_CRAFTED_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1793,7 +1831,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_ITEM_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1803,7 +1841,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_LIST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1811,7 +1849,7 @@ Flags: `UniqueEvent`
 
 ### TRADE_SKILL_NAME_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1819,7 +1857,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1827,7 +1865,7 @@ Flags: `SynchronousEvent`
 
 ### TRADE_SKILL_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -1835,7 +1873,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_TRADESKILL_CAST_STOPPED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1845,7 +1883,7 @@ Flags: `UniqueEvent`
 
 ### UPDATE_TRADESKILL_RECAST
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 

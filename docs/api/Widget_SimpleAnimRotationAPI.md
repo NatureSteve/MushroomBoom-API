@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** SimpleAnimRotationAPI
 - **Source file(s):** `SimpleAnimRotationAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetDegrees](#objgetdegrees) | ✓ | ✓ | ✓ | ✓ |
-| [GetOrigin](#objgetorigin) | ✓ | ✓ | ✓ | ✓ |
-| [GetRadians](#objgetradians) | ✓ | ✓ | ✓ | ✓ |
-| [SetDegrees](#objsetdegrees) | ✓ | ✓ | ✓ | ✓ |
-| [SetOrigin](#objsetorigin) | ✓ | ✓ | ✓ | ✓ |
-| [SetRadians](#objsetradians) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetDegrees](#objgetdegrees) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOrigin](#objgetorigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRadians](#objgetradians) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDegrees](#objsetdegrees) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOrigin](#objsetorigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRadians](#objsetradians) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetDegrees
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 angle = obj:GetDegrees()
@@ -32,7 +32,7 @@ angle = obj:GetDegrees()
 
 ### GetOrigin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point, originX, originY = obj:GetOrigin()
@@ -46,7 +46,7 @@ point, originX, originY = obj:GetOrigin()
 
 ### GetRadians
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 angle = obj:GetRadians()
@@ -58,7 +58,7 @@ angle = obj:GetRadians()
 
 ### SetDegrees
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDegrees(angle)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetOrigin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetOrigin(point, originX, originY)
@@ -88,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRadians
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRadians(angle)

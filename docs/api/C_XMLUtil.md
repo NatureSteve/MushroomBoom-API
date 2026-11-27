@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** XMLUtil
 - **Source file(s):** `XMLUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetTemplateInfo](#c_xmlutilgettemplateinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTemplates](#c_xmlutilgettemplates) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetTemplateInfo](#c_xmlutilgettemplateinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTemplates](#c_xmlutilgettemplates) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_XMLUtil.GetTemplateInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_XMLUtil.GetTemplateInfo(name)
@@ -34,7 +34,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_XMLUtil.GetTemplates
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 templates = C_XMLUtil.GetTemplates()
@@ -48,7 +48,7 @@ templates = C_XMLUtil.GetTemplates()
 
 ### XMLTemplateInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -61,7 +61,7 @@ templates = C_XMLUtil.GetTemplates()
 
 ### XMLTemplateKeyValue
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -72,7 +72,7 @@ templates = C_XMLUtil.GetTemplates()
 
 ### XMLTemplateListInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

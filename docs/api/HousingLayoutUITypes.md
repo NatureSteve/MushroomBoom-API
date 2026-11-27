@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** HousingLayoutUITypes
 - **Source file(s):** `HousingLayoutUITypesDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### DoorConnectionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -23,7 +23,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.HousingLayoutCameraDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -37,7 +37,7 @@ Lua: `Enum.HousingLayoutCameraDirection`
 
 Lua: `Enum.HousingLayoutPinType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -48,7 +48,7 @@ Lua: `Enum.HousingLayoutPinType`
 
 Lua: `Enum.HousingLayoutStairDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -57,7 +57,7 @@ Lua: `Enum.HousingLayoutStairDirection`
 
 ### PinUpdatedCallback
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function()
@@ -65,7 +65,7 @@ function()
 
 ### RoomOptionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

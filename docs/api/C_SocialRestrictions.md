@@ -5,28 +5,28 @@
 - **Blizzard system name(s):** SocialRestrictions
 - **Source file(s):** `SocialRestrictionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AcknowledgeAgeVerificationRestriction](#c_socialrestrictionsacknowledgeageverificationrestriction) | ✓ | · | · | · |
-| [AcknowledgeRegionalChatDisabled](#c_socialrestrictionsacknowledgeregionalchatdisabled) | ✓ | ✓ | ✓ | ✓ |
-| [CanReceiveChat](#c_socialrestrictionscanreceivechat) | ✓ | ✓ | ✓ | ✓ |
-| [CanSendChat](#c_socialrestrictionscansendchat) | ✓ | ✓ | ✓ | ✓ |
-| [IsAgeVerificationRestricted](#c_socialrestrictionsisageverificationrestricted) | ✓ | · | · | · |
-| [IsAgeVerificationRestrictedMinor](#c_socialrestrictionsisageverificationrestrictedminor) | ✓ | · | · | · |
-| [IsChatDisabled](#c_socialrestrictionsischatdisabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsFriendsDisabled](#c_socialrestrictionsisfriendsdisabled) | ✓ | · | · | · |
-| [IsMuted](#c_socialrestrictionsismuted) | ✓ | ✓ | ✓ | ✓ |
-| [IsSilenced](#c_socialrestrictionsissilenced) | ✓ | ✓ | ✓ | ✓ |
-| [IsSquelched](#c_socialrestrictionsissquelched) | ✓ | ✓ | ✓ | ✓ |
-| [SetChatDisabled](#c_socialrestrictionssetchatdisabled) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AcknowledgeAgeVerificationRestriction](#c_socialrestrictionsacknowledgeageverificationrestriction) | ✓ | ✓ | · | · | · |
+| [AcknowledgeRegionalChatDisabled](#c_socialrestrictionsacknowledgeregionalchatdisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanReceiveChat](#c_socialrestrictionscanreceivechat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanSendChat](#c_socialrestrictionscansendchat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAgeVerificationRestricted](#c_socialrestrictionsisageverificationrestricted) | ✓ | ✓ | · | · | · |
+| [IsAgeVerificationRestrictedMinor](#c_socialrestrictionsisageverificationrestrictedminor) | ✓ | ✓ | · | · | · |
+| [IsChatDisabled](#c_socialrestrictionsischatdisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFriendsDisabled](#c_socialrestrictionsisfriendsdisabled) | ✓ | ✓ | · | · | · |
+| [IsMuted](#c_socialrestrictionsismuted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSilenced](#c_socialrestrictionsissilenced) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSquelched](#c_socialrestrictionsissquelched) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetChatDisabled](#c_socialrestrictionssetchatdisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_SocialRestrictions.AcknowledgeAgeVerificationRestriction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SocialRestrictions.AcknowledgeAgeVerificationRestriction()
@@ -34,7 +34,7 @@ C_SocialRestrictions.AcknowledgeAgeVerificationRestriction()
 
 ### C_SocialRestrictions.AcknowledgeRegionalChatDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_SocialRestrictions.AcknowledgeRegionalChatDisabled()
@@ -42,7 +42,7 @@ C_SocialRestrictions.AcknowledgeRegionalChatDisabled()
 
 ### C_SocialRestrictions.CanReceiveChat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canReceiveChat = C_SocialRestrictions.CanReceiveChat()
@@ -56,7 +56,7 @@ canReceiveChat = C_SocialRestrictions.CanReceiveChat()
 
 ### C_SocialRestrictions.CanSendChat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canSendChat = C_SocialRestrictions.CanSendChat()
@@ -70,7 +70,7 @@ canSendChat = C_SocialRestrictions.CanSendChat()
 
 ### C_SocialRestrictions.IsAgeVerificationRestricted
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 restricted = C_SocialRestrictions.IsAgeVerificationRestricted()
@@ -84,7 +84,7 @@ restricted = C_SocialRestrictions.IsAgeVerificationRestricted()
 
 ### C_SocialRestrictions.IsAgeVerificationRestrictedMinor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMinor = C_SocialRestrictions.IsAgeVerificationRestrictedMinor()
@@ -100,7 +100,7 @@ Flags: `HasRestrictions`
 
 ### C_SocialRestrictions.IsChatDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 disabled = C_SocialRestrictions.IsChatDisabled()
@@ -112,7 +112,7 @@ disabled = C_SocialRestrictions.IsChatDisabled()
 
 ### C_SocialRestrictions.IsFriendsDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 disabled = C_SocialRestrictions.IsFriendsDisabled()
@@ -124,7 +124,7 @@ disabled = C_SocialRestrictions.IsFriendsDisabled()
 
 ### C_SocialRestrictions.IsMuted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMuted = C_SocialRestrictions.IsMuted()
@@ -136,7 +136,7 @@ isMuted = C_SocialRestrictions.IsMuted()
 
 ### C_SocialRestrictions.IsSilenced
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSilenced = C_SocialRestrictions.IsSilenced()
@@ -148,7 +148,7 @@ isSilenced = C_SocialRestrictions.IsSilenced()
 
 ### C_SocialRestrictions.IsSquelched
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSquelched = C_SocialRestrictions.IsSquelched()
@@ -160,7 +160,7 @@ isSquelched = C_SocialRestrictions.IsSquelched()
 
 ### C_SocialRestrictions.SetChatDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_SocialRestrictions.SetChatDisabled(disabled)
@@ -174,16 +174,16 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ALERT_AGE_VERIFICATION_RESTRICTED](#alert_age_verification_restricted) | ✓ | · | · | · |
-| [ALERT_REGIONAL_CHAT_DISABLED](#alert_regional_chat_disabled) | ✓ | ✓ | ✓ | ✓ |
-| [CHAT_DISABLED_CHANGED](#chat_disabled_changed) | ✓ | ✓ | ✓ | ✓ |
-| [CHAT_DISABLED_CHANGE_FAILED](#chat_disabled_change_failed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ALERT_AGE_VERIFICATION_RESTRICTED](#alert_age_verification_restricted) | ✓ | ✓ | · | · | · |
+| [ALERT_REGIONAL_CHAT_DISABLED](#alert_regional_chat_disabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHAT_DISABLED_CHANGED](#chat_disabled_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CHAT_DISABLED_CHANGE_FAILED](#chat_disabled_change_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ALERT_AGE_VERIFICATION_RESTRICTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -191,7 +191,7 @@ Flags: `SynchronousEvent`
 
 ### ALERT_REGIONAL_CHAT_DISABLED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -199,7 +199,7 @@ Flags: `SynchronousEvent`
 
 ### CHAT_DISABLED_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -209,7 +209,7 @@ Flags: `SynchronousEvent`
 
 ### CHAT_DISABLED_CHANGE_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

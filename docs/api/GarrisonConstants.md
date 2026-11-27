@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** GarrisonConstants
 - **Source file(s):** `GarrisonConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.ContributionAppearanceFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -23,7 +23,7 @@ Lua: `Enum.ContributionAppearanceFlags`
 
 Lua: `Enum.ContributionState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -37,7 +37,7 @@ Lua: `Enum.ContributionState`
 
 Lua: `Enum.CovenantSkill`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -50,7 +50,7 @@ Lua: `Enum.CovenantSkill`
 
 Lua: `Enum.CovenantType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -64,7 +64,7 @@ Lua: `Enum.CovenantType`
 
 Lua: `Enum.FollowerAbilityCastResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -88,7 +88,7 @@ Lua: `Enum.FollowerAbilityCastResult`
 
 Lua: `Enum.GarrAutoBoardIndex`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -111,7 +111,7 @@ Lua: `Enum.GarrAutoBoardIndex`
 
 Lua: `Enum.GarrAutoCombatSpellTutorialFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -125,7 +125,7 @@ Lua: `Enum.GarrAutoCombatSpellTutorialFlag`
 
 Lua: `Enum.GarrAutoCombatTutorial`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -145,7 +145,7 @@ Lua: `Enum.GarrAutoCombatTutorial`
 
 Lua: `Enum.GarrAutoCombatantRole`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -160,7 +160,7 @@ Lua: `Enum.GarrAutoCombatantRole`
 
 Lua: `Enum.GarrAutoEventFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -173,7 +173,7 @@ Lua: `Enum.GarrAutoEventFlags`
 
 Lua: `Enum.GarrAutoMissionEventType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -192,7 +192,7 @@ Lua: `Enum.GarrAutoMissionEventType`
 
 Lua: `Enum.GarrAutoPreviewTargetType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -206,7 +206,7 @@ Lua: `Enum.GarrAutoPreviewTargetType`
 
 Lua: `Enum.GarrFollowerMissionCompleteState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -219,7 +219,7 @@ Lua: `Enum.GarrFollowerMissionCompleteState`
 
 Lua: `Enum.GarrFollowerQuality`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -235,7 +235,7 @@ Lua: `Enum.GarrFollowerQuality`
 
 Lua: `Enum.GarrTalentCostType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -248,7 +248,7 @@ Lua: `Enum.GarrTalentCostType`
 
 Lua: `Enum.GarrTalentFeatureSubtype`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -262,7 +262,7 @@ Lua: `Enum.GarrTalentFeatureSubtype`
 
 Lua: `Enum.GarrTalentFeatureType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -280,7 +280,7 @@ Lua: `Enum.GarrTalentFeatureType`
 
 Lua: `Enum.GarrTalentResearchCostSource`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -291,7 +291,7 @@ Lua: `Enum.GarrTalentResearchCostSource`
 
 Lua: `Enum.GarrTalentSocketType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -303,7 +303,7 @@ Lua: `Enum.GarrTalentSocketType`
 
 Lua: `Enum.GarrTalentTreeType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -314,7 +314,7 @@ Lua: `Enum.GarrTalentTreeType`
 
 Lua: `Enum.GarrTalentType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -327,7 +327,7 @@ Lua: `Enum.GarrTalentType`
 
 Lua: `Enum.GarrTalentUI`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -340,7 +340,7 @@ Lua: `Enum.GarrTalentUI`
 
 Lua: `Enum.GarrisonTalentAvailability`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

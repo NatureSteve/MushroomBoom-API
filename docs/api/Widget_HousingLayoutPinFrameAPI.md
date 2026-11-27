@@ -5,33 +5,33 @@
 - **Blizzard system name(s):** HousingLayoutPinFrameAPI
 - **Source file(s):** `HousingLayoutPinFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanMove](#objcanmove) | ✓ | ✓ | ✓ | ✓ |
-| [CanRemove](#objcanremove) | ✓ | ✓ | ✓ | ✓ |
-| [CanRotate](#objcanrotate) | ✓ | ✓ | ✓ | ✓ |
-| [Drag](#objdrag) | ✓ | ✓ | ✓ | ✓ |
-| [GetDoorConnectionInfo](#objgetdoorconnectioninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetPinType](#objgetpintype) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoomGUID](#objgetroomguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoomName](#objgetroomname) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnyPartOfRoomSelected](#objisanypartofroomselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsConnectedToDraggingRoom](#objisconnectedtodraggingroom) | ✓ | ✓ | ✓ | ✓ |
-| [IsOccupiedDoor](#objisoccupieddoor) | ✓ | ✓ | ✓ | ✓ |
-| [IsPartOfDraggingRoom](#objispartofdraggingroom) | ✓ | ✓ | ✓ | ✓ |
-| [IsSelected](#objisselected) | ✓ | ✓ | ✓ | ✓ |
-| [IsValid](#objisvalid) | ✓ | ✓ | ✓ | ✓ |
-| [IsValidForSelectedFloorplan](#objisvalidforselectedfloorplan) | ✓ | ✓ | ✓ | ✓ |
-| [Select](#objselect) | ✓ | ✓ | ✓ | ✓ |
-| [SetUpdateCallback](#objsetupdatecallback) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanMove](#objcanmove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanRemove](#objcanremove) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanRotate](#objcanrotate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Drag](#objdrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDoorConnectionInfo](#objgetdoorconnectioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPinType](#objgetpintype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoomGUID](#objgetroomguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoomName](#objgetroomname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnyPartOfRoomSelected](#objisanypartofroomselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsConnectedToDraggingRoom](#objisconnectedtodraggingroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsOccupiedDoor](#objisoccupieddoor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPartOfDraggingRoom](#objispartofdraggingroom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSelected](#objisselected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValid](#objisvalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValidForSelectedFloorplan](#objisvalidforselectedfloorplan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Select](#objselect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUpdateCallback](#objsetupdatecallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanMove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 moveRestriction = obj:CanMove()
@@ -43,7 +43,7 @@ moveRestriction = obj:CanMove()
 
 ### CanRemove
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 removalRestriction = obj:CanRemove()
@@ -55,7 +55,7 @@ removalRestriction = obj:CanRemove()
 
 ### CanRotate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rotateRestriction = obj:CanRotate()
@@ -67,7 +67,7 @@ rotateRestriction = obj:CanRotate()
 
 ### Drag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Drag(isAccessible)
@@ -81,7 +81,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetDoorConnectionInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 connectionInfo = obj:GetDoorConnectionInfo()
@@ -93,7 +93,7 @@ connectionInfo = obj:GetDoorConnectionInfo()
 
 ### GetPinType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 type = obj:GetPinType()
@@ -105,7 +105,7 @@ type = obj:GetPinType()
 
 ### GetRoomGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 roomGUID = obj:GetRoomGUID()
@@ -117,7 +117,7 @@ roomGUID = obj:GetRoomGUID()
 
 ### GetRoomName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = obj:GetRoomName()
@@ -129,7 +129,7 @@ name = obj:GetRoomName()
 
 ### IsAnyPartOfRoomSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSelected = obj:IsAnyPartOfRoomSelected()
@@ -143,7 +143,7 @@ isSelected = obj:IsAnyPartOfRoomSelected()
 
 ### IsConnectedToDraggingRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isConnectedToDraggingRoom = obj:IsConnectedToDraggingRoom()
@@ -155,7 +155,7 @@ isConnectedToDraggingRoom = obj:IsConnectedToDraggingRoom()
 
 ### IsOccupiedDoor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOccupied = obj:IsOccupiedDoor()
@@ -169,7 +169,7 @@ isOccupied = obj:IsOccupiedDoor()
 
 ### IsPartOfDraggingRoom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPartOfDraggingRoom = obj:IsPartOfDraggingRoom()
@@ -181,7 +181,7 @@ isPartOfDraggingRoom = obj:IsPartOfDraggingRoom()
 
 ### IsSelected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSelected = obj:IsSelected()
@@ -195,7 +195,7 @@ isSelected = obj:IsSelected()
 
 ### IsValid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = obj:IsValid()
@@ -207,7 +207,7 @@ isValid = obj:IsValid()
 
 ### IsValidForSelectedFloorplan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = obj:IsValidForSelectedFloorplan()
@@ -219,7 +219,7 @@ isValid = obj:IsValidForSelectedFloorplan()
 
 ### Select
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Select()
@@ -227,7 +227,7 @@ obj:Select()
 
 ### SetUpdateCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUpdateCallback(cb)

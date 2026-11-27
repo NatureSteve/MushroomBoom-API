@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** SystemTime
 - **Source file(s):** `SystemTimeDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetGameTime](#getgametime) | ✓ | · | · | · |
-| [GetLocalGameTime](#getlocalgametime) | ✓ | · | · | · |
-| [GetServerTime](#getservertime) | ✓ | · | · | · |
-| [GetSessionTime](#getsessiontime) | ✓ | · | · | · |
-| [GetTickTime](#getticktime) | ✓ | · | · | · |
-| [GetTime](#gettime) | ✓ | · | · | · |
-| [IsUsingFixedTimeStep](#isusingfixedtimestep) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetGameTime](#getgametime) | ✓ | ✓ | · | · | · |
+| [GetLocalGameTime](#getlocalgametime) | ✓ | ✓ | · | · | · |
+| [GetServerTime](#getservertime) | ✓ | ✓ | · | · | · |
+| [GetSessionTime](#getsessiontime) | ✓ | ✓ | · | · | · |
+| [GetTickTime](#getticktime) | ✓ | ✓ | · | · | · |
+| [GetTime](#gettime) | ✓ | ✓ | · | · | · |
+| [IsUsingFixedTimeStep](#isusingfixedtimestep) | ✓ | ✓ | · | · | · |
 
 ### GetGameTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hour, minute = GetGameTime()
@@ -34,7 +34,7 @@ hour, minute = GetGameTime()
 
 ### GetLocalGameTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hour, minute = GetLocalGameTime()
@@ -47,7 +47,7 @@ hour, minute = GetLocalGameTime()
 
 ### GetServerTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = GetServerTime()
@@ -59,7 +59,7 @@ time = GetServerTime()
 
 ### GetSessionTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = GetSessionTime()
@@ -71,7 +71,7 @@ time = GetSessionTime()
 
 ### GetTickTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = GetTickTime()
@@ -83,7 +83,7 @@ time = GetTickTime()
 
 ### GetTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = GetTime()
@@ -95,7 +95,7 @@ time = GetTime()
 
 ### IsUsingFixedTimeStep
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isUsingFixedTimeStep = IsUsingFixedTimeStep()

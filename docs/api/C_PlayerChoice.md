@@ -1,27 +1,27 @@
 # C_PlayerChoice
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_PlayerChoice` (functions are called as `C_PlayerChoice.Name(...)`)
 - **Blizzard system name(s):** PlayerChoice
 - **Source file(s):** `PlayerChoiceDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCurrentPlayerChoiceInfo](#c_playerchoicegetcurrentplayerchoiceinfo) | ✓ | · | · | · |
-| [GetNumRerolls](#c_playerchoicegetnumrerolls) | ✓ | · | · | · |
-| [GetRemainingTime](#c_playerchoicegetremainingtime) | ✓ | · | · | · |
-| [IsWaitingForPlayerChoiceResponse](#c_playerchoiceiswaitingforplayerchoiceresponse) | ✓ | · | · | · |
-| [OnUIClosed](#c_playerchoiceonuiclosed) | ✓ | · | · | · |
-| [RequestRerollPlayerChoice](#c_playerchoicerequestrerollplayerchoice) | ✓ | · | · | · |
-| [SendPlayerChoiceResponse](#c_playerchoicesendplayerchoiceresponse) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCurrentPlayerChoiceInfo](#c_playerchoicegetcurrentplayerchoiceinfo) | ✓ | ✓ | · | · | · |
+| [GetNumRerolls](#c_playerchoicegetnumrerolls) | ✓ | ✓ | · | · | · |
+| [GetRemainingTime](#c_playerchoicegetremainingtime) | ✓ | ✓ | · | · | · |
+| [IsWaitingForPlayerChoiceResponse](#c_playerchoiceiswaitingforplayerchoiceresponse) | ✓ | ✓ | · | · | · |
+| [OnUIClosed](#c_playerchoiceonuiclosed) | ✓ | ✓ | · | · | · |
+| [RequestRerollPlayerChoice](#c_playerchoicerequestrerollplayerchoice) | ✓ | ✓ | · | · | · |
+| [SendPlayerChoiceResponse](#c_playerchoicesendplayerchoiceresponse) | ✓ | ✓ | · | · | · |
 
 ### C_PlayerChoice.GetCurrentPlayerChoiceInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 choiceInfo = C_PlayerChoice.GetCurrentPlayerChoiceInfo()
@@ -35,7 +35,7 @@ Flags: `MayReturnNothing`
 
 ### C_PlayerChoice.GetNumRerolls
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numRerolls = C_PlayerChoice.GetNumRerolls()
@@ -47,7 +47,7 @@ numRerolls = C_PlayerChoice.GetNumRerolls()
 
 ### C_PlayerChoice.GetRemainingTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 remainingTime = C_PlayerChoice.GetRemainingTime()
@@ -59,7 +59,7 @@ remainingTime = C_PlayerChoice.GetRemainingTime()
 
 ### C_PlayerChoice.IsWaitingForPlayerChoiceResponse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWaitingForResponse = C_PlayerChoice.IsWaitingForPlayerChoiceResponse()
@@ -71,7 +71,7 @@ isWaitingForResponse = C_PlayerChoice.IsWaitingForPlayerChoiceResponse()
 
 ### C_PlayerChoice.OnUIClosed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PlayerChoice.OnUIClosed()
@@ -79,7 +79,7 @@ C_PlayerChoice.OnUIClosed()
 
 ### C_PlayerChoice.RequestRerollPlayerChoice
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PlayerChoice.RequestRerollPlayerChoice()
@@ -87,7 +87,7 @@ C_PlayerChoice.RequestRerollPlayerChoice()
 
 ### C_PlayerChoice.SendPlayerChoiceResponse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PlayerChoice.SendPlayerChoiceResponse(responseID)
@@ -101,14 +101,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PLAYER_CHOICE_CLOSE](#player_choice_close) | ✓ | · | · | · |
-| [PLAYER_CHOICE_UPDATE](#player_choice_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PLAYER_CHOICE_CLOSE](#player_choice_close) | ✓ | ✓ | · | · | · |
+| [PLAYER_CHOICE_UPDATE](#player_choice_update) | ✓ | ✓ | · | · | · |
 
 ### PLAYER_CHOICE_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -116,7 +116,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_CHOICE_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -126,7 +126,7 @@ Flags: `UniqueEvent`
 
 ### PlayerChoiceInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -146,7 +146,7 @@ Flags: `UniqueEvent`
 
 ### PlayerChoiceOptionButtonInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -164,7 +164,7 @@ Flags: `UniqueEvent`
 
 ### PlayerChoiceOptionInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -189,7 +189,7 @@ Flags: `UniqueEvent`
 
 ### PlayerChoiceOptionRewardInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -201,7 +201,7 @@ Flags: `UniqueEvent`
 
 Lua: `Enum.PlayerChoiceRarity`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -212,7 +212,7 @@ Lua: `Enum.PlayerChoiceRarity`
 
 ### PlayerChoiceRewardCurrencyInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -224,7 +224,7 @@ Lua: `Enum.PlayerChoiceRarity`
 
 ### PlayerChoiceRewardItemInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -234,7 +234,7 @@ Lua: `Enum.PlayerChoiceRarity`
 
 ### PlayerChoiceRewardReputationInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

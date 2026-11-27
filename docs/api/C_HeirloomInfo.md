@@ -5,23 +5,24 @@
 - **Blizzard system name(s):** HeirloomInfo
 - **Source file(s):** `HeirloomInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreAllCollectionFiltersChecked](#c_heirloominfoareallcollectionfilterschecked) | ✓ | · | · | · |
-| [AreAllSourceFiltersChecked](#c_heirloominfoareallsourcefilterschecked) | ✓ | · | · | · |
-| [IsHeirloomSourceValid](#c_heirloominfoisheirloomsourcevalid) | ✓ | · | · | · |
-| [IsUsingDefaultFilters](#c_heirloominfoisusingdefaultfilters) | ✓ | · | · | · |
-| [SetAllCollectionFilters](#c_heirloominfosetallcollectionfilters) | ✓ | · | · | · |
-| [SetAllSourceFilters](#c_heirloominfosetallsourcefilters) | ✓ | · | · | · |
-| [SetDefaultFilters](#c_heirloominfosetdefaultfilters) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreAllCollectionFiltersChecked](#c_heirloominfoareallcollectionfilterschecked) | ✓ | ✓ | · | · | · |
+| [AreAllSourceFiltersChecked](#c_heirloominfoareallsourcefilterschecked) | ✓ | ✓ | · | · | · |
+| [HeirloomsAvailable](#c_heirloominfoheirloomsavailable) | ✓ | · | · | · | · |
+| [IsHeirloomSourceValid](#c_heirloominfoisheirloomsourcevalid) | ✓ | ✓ | · | · | · |
+| [IsUsingDefaultFilters](#c_heirloominfoisusingdefaultfilters) | ✓ | ✓ | · | · | · |
+| [SetAllCollectionFilters](#c_heirloominfosetallcollectionfilters) | ✓ | ✓ | · | · | · |
+| [SetAllSourceFilters](#c_heirloominfosetallsourcefilters) | ✓ | ✓ | · | · | · |
+| [SetDefaultFilters](#c_heirloominfosetdefaultfilters) | ✓ | ✓ | · | · | · |
 
 ### C_HeirloomInfo.AreAllCollectionFiltersChecked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areAllCollectionFiltersChecked = C_HeirloomInfo.AreAllCollectionFiltersChecked()
@@ -33,7 +34,7 @@ areAllCollectionFiltersChecked = C_HeirloomInfo.AreAllCollectionFiltersChecked()
 
 ### C_HeirloomInfo.AreAllSourceFiltersChecked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areAllSourceFiltersChecked = C_HeirloomInfo.AreAllSourceFiltersChecked()
@@ -43,9 +44,21 @@ areAllSourceFiltersChecked = C_HeirloomInfo.AreAllSourceFiltersChecked()
 |---|---|---|
 | `areAllSourceFiltersChecked` | `bool` |  |
 
+### C_HeirloomInfo.HeirloomsAvailable
+
+**Versions:** Forever `[F----]`
+
+```lua
+areHeirloomsAvailable = C_HeirloomInfo.HeirloomsAvailable()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `areHeirloomsAvailable` | `bool` |  |
+
 ### C_HeirloomInfo.IsHeirloomSourceValid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isHeirloomSourceValid = C_HeirloomInfo.IsHeirloomSourceValid(source)
@@ -63,7 +76,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HeirloomInfo.IsUsingDefaultFilters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isUsingDefaultFilters = C_HeirloomInfo.IsUsingDefaultFilters()
@@ -75,7 +88,7 @@ isUsingDefaultFilters = C_HeirloomInfo.IsUsingDefaultFilters()
 
 ### C_HeirloomInfo.SetAllCollectionFilters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HeirloomInfo.SetAllCollectionFilters(checked)
@@ -89,7 +102,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HeirloomInfo.SetAllSourceFilters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HeirloomInfo.SetAllSourceFilters(checked)
@@ -103,7 +116,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HeirloomInfo.SetDefaultFilters
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HeirloomInfo.SetDefaultFilters()
@@ -111,14 +124,14 @@ C_HeirloomInfo.SetDefaultFilters()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HEIRLOOMS_UPDATED](#heirlooms_updated) | ✓ | ✓ | ✓ | ✓ |
-| [HEIRLOOM_UPGRADE_TARGETING_CHANGED](#heirloom_upgrade_targeting_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HEIRLOOMS_UPDATED](#heirlooms_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HEIRLOOM_UPGRADE_TARGETING_CHANGED](#heirloom_upgrade_targeting_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HEIRLOOMS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -130,7 +143,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### HEIRLOOM_UPGRADE_TARGETING_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

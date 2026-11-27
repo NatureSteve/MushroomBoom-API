@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** SimpleOffScreenFrameAPI
 - **Source file(s):** `SimpleOffScreenFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ApplySnapshot](#objapplysnapshot) | ✓ | ✓ | ✓ | ✓ |
-| [Flush](#objflush) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxSnapshots](#objgetmaxsnapshots) | ✓ | ✓ | ✓ | ✓ |
-| [IsSnapshotValid](#objissnapshotvalid) | ✓ | ✓ | ✓ | ✓ |
-| [SetMaxSnapshots](#objsetmaxsnapshots) | ✓ | ✓ | ✓ | ✓ |
-| [TakeSnapshot](#objtakesnapshot) | ✓ | ✓ | ✓ | ✓ |
-| [TestPrintToFile](#objtestprinttofile) | ✓ | ✓ | ✓ | ✓ |
-| [UsesNPOT](#objusesnpot) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ApplySnapshot](#objapplysnapshot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Flush](#objflush) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxSnapshots](#objgetmaxsnapshots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSnapshotValid](#objissnapshotvalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMaxSnapshots](#objsetmaxsnapshots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TakeSnapshot](#objtakesnapshot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TestPrintToFile](#objtestprinttofile) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UsesNPOT](#objusesnpot) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ApplySnapshot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:ApplySnapshot(texture, snapshotID)
@@ -41,7 +41,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Flush
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Flush()
@@ -49,7 +49,7 @@ obj:Flush()
 
 ### GetMaxSnapshots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxSnapshots = obj:GetMaxSnapshots()
@@ -61,7 +61,7 @@ maxSnapshots = obj:GetMaxSnapshots()
 
 ### IsSnapshotValid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = obj:IsSnapshotValid(snapshotID)
@@ -79,7 +79,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMaxSnapshots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMaxSnapshots(maxSnapshots)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TakeSnapshot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 snapshotID = obj:TakeSnapshot()
@@ -105,7 +105,7 @@ snapshotID = obj:TakeSnapshot()
 
 ### TestPrintToFile
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:TestPrintToFile(snapshotID, filename)
@@ -126,7 +126,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UsesNPOT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 usesNPOT = obj:UsesNPOT()

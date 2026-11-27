@@ -5,34 +5,34 @@
 - **Blizzard system name(s):** Instance
 - **Source file(s):** `InstanceDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanChangePlayerDifficulty](#canchangeplayerdifficulty) | ✓ | ✓ | ✓ | ✓ |
-| [CanMapChangeDifficulty](#canmapchangedifficulty) | ✓ | ✓ | ✓ | ✓ |
-| [CanShowResetInstances](#canshowresetinstances) | ✓ | ✓ | ✓ | ✓ |
-| [GetBaseDifficultyID](#getbasedifficultyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetDifficultyInfo](#getdifficultyinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetDungeonDifficultyID](#getdungeondifficultyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceBootTimeRemaining](#getinstanceboottimeremaining) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceInfo](#getinstanceinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceLockTimeRemaining](#getinstancelocktimeremaining) | ✓ | ✓ | ✓ | ✓ |
-| [GetInstanceLockTimeRemainingEncounter](#getinstancelocktimeremainingencounter) | ✓ | ✓ | ✓ | ✓ |
-| [GetLegacyRaidDifficultyID](#getlegacyraiddifficultyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetRaidDifficultyID](#getraiddifficultyid) | ✓ | ✓ | ✓ | ✓ |
-| [IsInInstance](#isininstance) | ✓ | ✓ | ✓ | ✓ |
-| [IsLegacyDifficulty](#islegacydifficulty) | ✓ | ✓ | ✓ | ✓ |
-| [ResetInstances](#resetinstances) | ✓ | ✓ | ✓ | ✓ |
-| [SetDungeonDifficultyID](#setdungeondifficultyid) | ✓ | ✓ | ✓ | ✓ |
-| [SetLegacyRaidDifficultyID](#setlegacyraiddifficultyid) | ✓ | ✓ | ✓ | ✓ |
-| [SetRaidDifficultyID](#setraiddifficultyid) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanChangePlayerDifficulty](#canchangeplayerdifficulty) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanMapChangeDifficulty](#canmapchangedifficulty) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanShowResetInstances](#canshowresetinstances) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBaseDifficultyID](#getbasedifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDifficultyInfo](#getdifficultyinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDungeonDifficultyID](#getdungeondifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceBootTimeRemaining](#getinstanceboottimeremaining) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceInfo](#getinstanceinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceLockTimeRemaining](#getinstancelocktimeremaining) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetInstanceLockTimeRemainingEncounter](#getinstancelocktimeremainingencounter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLegacyRaidDifficultyID](#getlegacyraiddifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRaidDifficultyID](#getraiddifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInInstance](#isininstance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLegacyDifficulty](#islegacydifficulty) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetInstances](#resetinstances) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDungeonDifficultyID](#setdungeondifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLegacyRaidDifficultyID](#setlegacyraiddifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRaidDifficultyID](#setraiddifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanChangePlayerDifficulty
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canChange, notOnCooldown = CanChangePlayerDifficulty()
@@ -47,7 +47,7 @@ Flags: `MayReturnNothing`
 
 ### CanMapChangeDifficulty
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canChange = CanMapChangeDifficulty(mapID?)
@@ -65,7 +65,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CanShowResetInstances
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = CanShowResetInstances()
@@ -77,7 +77,7 @@ result = CanShowResetInstances()
 
 ### GetBaseDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 baseDifficultyID = GetBaseDifficultyID(difficultyID)
@@ -95,7 +95,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetDifficultyInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, instanceType, isHeroic, isChallengeMode, displayHeroic, displayMythic, toggleDifficultyID, isLFR, minPlayers, maxPlayers, isUserSelectable = GetDifficultyInfo(difficultyID)
@@ -123,7 +123,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetDungeonDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetDungeonDifficultyID()
@@ -135,7 +135,7 @@ result = GetDungeonDifficultyID()
 
 ### GetInstanceBootTimeRemaining
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetInstanceBootTimeRemaining()
@@ -147,7 +147,7 @@ result = GetInstanceBootTimeRemaining()
 
 ### GetInstanceInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty, isDynamic, instanceID, instanceGroupSize, lfgDungeonID, hasWorldTier = GetInstanceInfo()
@@ -169,7 +169,7 @@ name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty,
 
 ### GetInstanceLockTimeRemaining
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 timeLeft, extending, encountersTotal, encountersCompleted = GetInstanceLockTimeRemaining()
@@ -184,7 +184,7 @@ timeLeft, extending, encountersTotal, encountersCompleted = GetInstanceLockTimeR
 
 ### GetInstanceLockTimeRemainingEncounter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 encounterName, texture, isKilled, ineligible = GetInstanceLockTimeRemainingEncounter(encounterIndex)
@@ -205,7 +205,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetLegacyRaidDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetLegacyRaidDifficultyID()
@@ -217,7 +217,7 @@ result = GetLegacyRaidDifficultyID()
 
 ### GetRaidDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetRaidDifficultyID()
@@ -229,7 +229,7 @@ result = GetRaidDifficultyID()
 
 ### IsInInstance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInInstance, instanceType = IsInInstance()
@@ -242,7 +242,7 @@ isInInstance, instanceType = IsInInstance()
 
 ### IsLegacyDifficulty
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsLegacyDifficulty(difficultyID)
@@ -260,7 +260,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ResetInstances
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ResetInstances()
@@ -268,7 +268,7 @@ ResetInstances()
 
 ### SetDungeonDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetDungeonDifficultyID(difficultyID)
@@ -282,7 +282,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLegacyRaidDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetLegacyRaidDifficultyID(difficultyID, force)
@@ -297,7 +297,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRaidDifficultyID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetRaidDifficultyID(difficultyID, force)
@@ -314,7 +314,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### DifficultyInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -332,7 +332,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### DungeonEncounterInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -343,7 +343,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### InstanceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

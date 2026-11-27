@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** RemixArtifactUI
 - **Source file(s):** `RemixArtifactUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearRemixArtifactItem](#c_remixartifactuiclearremixartifactitem) | ✓ | · | · | · |
-| [GetAppearanceInfoByID](#c_remixartifactuigetappearanceinfobyid) | ✓ | · | · | · |
-| [GetArtifactArtInfo](#c_remixartifactuigetartifactartinfo) | ✓ | · | · | · |
-| [GetArtifactItemInfo](#c_remixartifactuigetartifactiteminfo) | ✓ | · | · | · |
-| [GetCurrArtifactItemID](#c_remixartifactuigetcurrartifactitemid) | ✓ | · | · | · |
-| [GetCurrItemSpecIndex](#c_remixartifactuigetcurritemspecindex) | ✓ | · | · | · |
-| [GetCurrTraitTreeID](#c_remixartifactuigetcurrtraittreeid) | ✓ | · | · | · |
-| [ItemInSlotIsRemixArtifact](#c_remixartifactuiiteminslotisremixartifact) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearRemixArtifactItem](#c_remixartifactuiclearremixartifactitem) | ✓ | ✓ | · | · | · |
+| [GetAppearanceInfoByID](#c_remixartifactuigetappearanceinfobyid) | ✓ | ✓ | · | · | · |
+| [GetArtifactArtInfo](#c_remixartifactuigetartifactartinfo) | ✓ | ✓ | · | · | · |
+| [GetArtifactItemInfo](#c_remixartifactuigetartifactiteminfo) | ✓ | ✓ | · | · | · |
+| [GetCurrArtifactItemID](#c_remixartifactuigetcurrartifactitemid) | ✓ | ✓ | · | · | · |
+| [GetCurrItemSpecIndex](#c_remixartifactuigetcurritemspecindex) | ✓ | ✓ | · | · | · |
+| [GetCurrTraitTreeID](#c_remixartifactuigetcurrtraittreeid) | ✓ | ✓ | · | · | · |
+| [ItemInSlotIsRemixArtifact](#c_remixartifactuiiteminslotisremixartifact) | ✓ | ✓ | · | · | · |
 
 ### C_RemixArtifactUI.ClearRemixArtifactItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_RemixArtifactUI.ClearRemixArtifactItem()
@@ -30,7 +30,7 @@ C_RemixArtifactUI.ClearRemixArtifactItem()
 
 ### C_RemixArtifactUI.GetAppearanceInfoByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiCameraID, altHandUICameraID = C_RemixArtifactUI.GetAppearanceInfoByID(artifactAppearanceID)
@@ -49,7 +49,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RemixArtifactUI.GetArtifactArtInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 artifactArtInfo = C_RemixArtifactUI.GetArtifactArtInfo()
@@ -63,7 +63,7 @@ Flags: `MayReturnNothing`
 
 ### C_RemixArtifactUI.GetArtifactItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemID, altItemID, artifactAppearanceID, appearanceModID, itemAppearanceID, altItemAppearanceID, altOnTop = C_RemixArtifactUI.GetArtifactItemInfo()
@@ -83,7 +83,7 @@ Flags: `MayReturnNothing`
 
 ### C_RemixArtifactUI.GetCurrArtifactItemID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 reqitemID = C_RemixArtifactUI.GetCurrArtifactItemID()
@@ -95,7 +95,7 @@ reqitemID = C_RemixArtifactUI.GetCurrArtifactItemID()
 
 ### C_RemixArtifactUI.GetCurrItemSpecIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specIndex = C_RemixArtifactUI.GetCurrItemSpecIndex()
@@ -107,7 +107,7 @@ specIndex = C_RemixArtifactUI.GetCurrItemSpecIndex()
 
 ### C_RemixArtifactUI.GetCurrTraitTreeID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 traitTreeID = C_RemixArtifactUI.GetCurrTraitTreeID()
@@ -119,7 +119,7 @@ traitTreeID = C_RemixArtifactUI.GetCurrTraitTreeID()
 
 ### C_RemixArtifactUI.ItemInSlotIsRemixArtifact
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRemixArtifact = C_RemixArtifactUI.ItemInSlotIsRemixArtifact(invSlot)
@@ -137,14 +137,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [REMIX_ARTIFACT_ITEM_SPECS_LOADED](#remix_artifact_item_specs_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [REMIX_ARTIFACT_UPDATE](#remix_artifact_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [REMIX_ARTIFACT_ITEM_SPECS_LOADED](#remix_artifact_item_specs_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [REMIX_ARTIFACT_UPDATE](#remix_artifact_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### REMIX_ARTIFACT_ITEM_SPECS_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -154,7 +154,7 @@ Flags: `SynchronousEvent`
 
 ### REMIX_ARTIFACT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -164,7 +164,7 @@ Flags: `SynchronousEvent`
 
 ### RemixArtifactAppearanceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -173,7 +173,7 @@ Flags: `SynchronousEvent`
 
 ### RemixArtifactArtInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -184,7 +184,7 @@ Flags: `SynchronousEvent`
 
 ### RemixArtifactInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

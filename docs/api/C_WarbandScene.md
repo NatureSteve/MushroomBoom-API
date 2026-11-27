@@ -1,26 +1,27 @@
 # C_WarbandScene
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_WarbandScene` (functions are called as `C_WarbandScene.Name(...)`)
 - **Blizzard system name(s):** WarbandSceneInfo
 - **Source file(s):** `WarbandSceneInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetRandomEntryID](#c_warbandscenegetrandomentryid) | ✓ | · | · | · |
-| [GetWarbandSceneEntry](#c_warbandscenegetwarbandsceneentry) | ✓ | · | · | · |
-| [HasWarbandScene](#c_warbandscenehaswarbandscene) | ✓ | · | · | · |
-| [IsFavorite](#c_warbandsceneisfavorite) | ✓ | · | · | · |
-| [SearchWarbandSceneEntries](#c_warbandscenesearchwarbandsceneentries) | ✓ | · | · | · |
-| [SetFavorite](#c_warbandscenesetfavorite) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetRandomEntryID](#c_warbandscenegetrandomentryid) | ✓ | ✓ | · | · | · |
+| [GetWarbandSceneEntry](#c_warbandscenegetwarbandsceneentry) | ✓ | ✓ | · | · | · |
+| [HasWarbandScene](#c_warbandscenehaswarbandscene) | ✓ | ✓ | · | · | · |
+| [IsFavorite](#c_warbandsceneisfavorite) | ✓ | ✓ | · | · | · |
+| [SearchWarbandSceneEntries](#c_warbandscenesearchwarbandsceneentries) | ✓ | ✓ | · | · | · |
+| [SetFavorite](#c_warbandscenesetfavorite) | ✓ | ✓ | · | · | · |
+| [WarbandScenesAvailable](#c_warbandscenewarbandscenesavailable) | ✓ | · | · | · | · |
 
 ### C_WarbandScene.GetRandomEntryID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warbandSceneID = C_WarbandScene.GetRandomEntryID()
@@ -32,7 +33,7 @@ warbandSceneID = C_WarbandScene.GetRandomEntryID()
 
 ### C_WarbandScene.GetWarbandSceneEntry
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 warbandSceneEntry = C_WarbandScene.GetWarbandSceneEntry(warbandSceneID)
@@ -50,7 +51,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WarbandScene.HasWarbandScene
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 owned = C_WarbandScene.HasWarbandScene(warbandSceneID)
@@ -68,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WarbandScene.IsFavorite
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 favorite = C_WarbandScene.IsFavorite(warbandSceneID)
@@ -86,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WarbandScene.SearchWarbandSceneEntries
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 matchingEntryIDs = C_WarbandScene.SearchWarbandSceneEntries(searchParams)
@@ -104,7 +105,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WarbandScene.SetFavorite
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_WarbandScene.SetFavorite(warbandSceneID, favorite)
@@ -117,16 +118,28 @@ C_WarbandScene.SetFavorite(warbandSceneID, favorite)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_WarbandScene.WarbandScenesAvailable
+
+**Versions:** Forever `[F----]`
+
+```lua
+areWarbandScenesAvailable = C_WarbandScene.WarbandScenesAvailable()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `areWarbandScenesAvailable` | `bool` |  |
+
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [NEW_WARBAND_SCENE_ADDED](#new_warband_scene_added) | ✓ | · | · | · |
-| [WARBAND_SCENE_FAVORITES_UPDATED](#warband_scene_favorites_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [NEW_WARBAND_SCENE_ADDED](#new_warband_scene_added) | ✓ | ✓ | · | · | · |
+| [WARBAND_SCENE_FAVORITES_UPDATED](#warband_scene_favorites_updated) | ✓ | ✓ | · | · | · |
 
 ### NEW_WARBAND_SCENE_ADDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -136,7 +149,7 @@ Flags: `SynchronousEvent`
 
 ### WARBAND_SCENE_FAVORITES_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -146,7 +159,7 @@ Flags: `SynchronousEvent`
 
 ### WarbandSceneEntry
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -162,7 +175,7 @@ Flags: `SynchronousEvent`
 
 ### WarbandSceneSearchInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

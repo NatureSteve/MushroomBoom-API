@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** URL
 - **Source file(s):** `URLDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LaunchURL](#launchurl) | ✓ | ✓ | ✓ | ✓ |
-| [LoadURLIndex](#loadurlindex) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LaunchURL](#launchurl) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LoadURLIndex](#loadurlindex) | ✓ | ✓ | · | · | · |
 
 ### LaunchURL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 LaunchURL(url)
@@ -30,7 +30,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### LoadURLIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 LoadURLIndex(index, param?)

@@ -1,36 +1,36 @@
 # C_CovenantSanctumUI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_CovenantSanctumUI` (functions are called as `C_CovenantSanctumUI.Name(...)`)
 - **Blizzard system name(s):** CovenantSanctumUI
 - **Source file(s):** `CovenantSanctumDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanAccessReservoir](#c_covenantsanctumuicanaccessreservoir) | ✓ | · | · | · |
-| [CanDepositAnima](#c_covenantsanctumuicandepositanima) | ✓ | · | · | · |
-| [DepositAnima](#c_covenantsanctumuidepositanima) | ✓ | · | · | · |
-| [EndInteraction](#c_covenantsanctumuiendinteraction) | ✓ | · | · | · |
-| [GetAnimaInfo](#c_covenantsanctumuigetanimainfo) | ✓ | · | · | · |
-| [GetCurrentTalentTreeID](#c_covenantsanctumuigetcurrenttalenttreeid) | ✓ | · | · | · |
-| [GetFeatures](#c_covenantsanctumuigetfeatures) | ✓ | · | · | · |
-| [GetRenownLevel](#c_covenantsanctumuigetrenownlevel) | ✓ | · | · | · |
-| [GetRenownLevels](#c_covenantsanctumuigetrenownlevels) | ✓ | · | · | · |
-| [GetRenownRewardsForLevel](#c_covenantsanctumuigetrenownrewardsforlevel) | ✓ | · | · | · |
-| [GetSanctumType](#c_covenantsanctumuigetsanctumtype) | ✓ | · | · | · |
-| [GetSoulCurrencies](#c_covenantsanctumuigetsoulcurrencies) | ✓ | · | · | · |
-| [HasMaximumRenown](#c_covenantsanctumuihasmaximumrenown) | ✓ | · | · | · |
-| [IsPlayerInRenownCatchUpMode](#c_covenantsanctumuiisplayerinrenowncatchupmode) | ✓ | · | · | · |
-| [IsWeeklyRenownCapped](#c_covenantsanctumuiisweeklyrenowncapped) | ✓ | · | · | · |
-| [RequestCatchUpState](#c_covenantsanctumuirequestcatchupstate) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanAccessReservoir](#c_covenantsanctumuicanaccessreservoir) | ✓ | ✓ | · | · | · |
+| [CanDepositAnima](#c_covenantsanctumuicandepositanima) | ✓ | ✓ | · | · | · |
+| [DepositAnima](#c_covenantsanctumuidepositanima) | ✓ | ✓ | · | · | · |
+| [EndInteraction](#c_covenantsanctumuiendinteraction) | ✓ | ✓ | · | · | · |
+| [GetAnimaInfo](#c_covenantsanctumuigetanimainfo) | ✓ | ✓ | · | · | · |
+| [GetCurrentTalentTreeID](#c_covenantsanctumuigetcurrenttalenttreeid) | ✓ | ✓ | · | · | · |
+| [GetFeatures](#c_covenantsanctumuigetfeatures) | ✓ | ✓ | · | · | · |
+| [GetRenownLevel](#c_covenantsanctumuigetrenownlevel) | ✓ | ✓ | · | · | · |
+| [GetRenownLevels](#c_covenantsanctumuigetrenownlevels) | ✓ | ✓ | · | · | · |
+| [GetRenownRewardsForLevel](#c_covenantsanctumuigetrenownrewardsforlevel) | ✓ | ✓ | · | · | · |
+| [GetSanctumType](#c_covenantsanctumuigetsanctumtype) | ✓ | ✓ | · | · | · |
+| [GetSoulCurrencies](#c_covenantsanctumuigetsoulcurrencies) | ✓ | ✓ | · | · | · |
+| [HasMaximumRenown](#c_covenantsanctumuihasmaximumrenown) | ✓ | ✓ | · | · | · |
+| [IsPlayerInRenownCatchUpMode](#c_covenantsanctumuiisplayerinrenowncatchupmode) | ✓ | ✓ | · | · | · |
+| [IsWeeklyRenownCapped](#c_covenantsanctumuiisweeklyrenowncapped) | ✓ | ✓ | · | · | · |
+| [RequestCatchUpState](#c_covenantsanctumuirequestcatchupstate) | ✓ | ✓ | · | · | · |
 
 ### C_CovenantSanctumUI.CanAccessReservoir
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canAccess = C_CovenantSanctumUI.CanAccessReservoir()
@@ -42,7 +42,7 @@ canAccess = C_CovenantSanctumUI.CanAccessReservoir()
 
 ### C_CovenantSanctumUI.CanDepositAnima
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canDeposit = C_CovenantSanctumUI.CanDepositAnima()
@@ -54,7 +54,7 @@ canDeposit = C_CovenantSanctumUI.CanDepositAnima()
 
 ### C_CovenantSanctumUI.DepositAnima
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CovenantSanctumUI.DepositAnima()
@@ -62,7 +62,7 @@ C_CovenantSanctumUI.DepositAnima()
 
 ### C_CovenantSanctumUI.EndInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CovenantSanctumUI.EndInteraction()
@@ -70,7 +70,7 @@ C_CovenantSanctumUI.EndInteraction()
 
 ### C_CovenantSanctumUI.GetAnimaInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyID, maxDisplayableValue = C_CovenantSanctumUI.GetAnimaInfo()
@@ -83,7 +83,7 @@ currencyID, maxDisplayableValue = C_CovenantSanctumUI.GetAnimaInfo()
 
 ### C_CovenantSanctumUI.GetCurrentTalentTreeID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currentTalentTreeID = C_CovenantSanctumUI.GetCurrentTalentTreeID()
@@ -95,7 +95,7 @@ currentTalentTreeID = C_CovenantSanctumUI.GetCurrentTalentTreeID()
 
 ### C_CovenantSanctumUI.GetFeatures
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 features = C_CovenantSanctumUI.GetFeatures()
@@ -107,7 +107,7 @@ features = C_CovenantSanctumUI.GetFeatures()
 
 ### C_CovenantSanctumUI.GetRenownLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 level = C_CovenantSanctumUI.GetRenownLevel()
@@ -119,7 +119,7 @@ level = C_CovenantSanctumUI.GetRenownLevel()
 
 ### C_CovenantSanctumUI.GetRenownLevels
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 levels = C_CovenantSanctumUI.GetRenownLevels(covenantID)
@@ -137,7 +137,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CovenantSanctumUI.GetRenownRewardsForLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rewards = C_CovenantSanctumUI.GetRenownRewardsForLevel(covenantID, renownLevel)
@@ -156,7 +156,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CovenantSanctumUI.GetSanctumType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sanctumType = C_CovenantSanctumUI.GetSanctumType()
@@ -168,7 +168,7 @@ sanctumType = C_CovenantSanctumUI.GetSanctumType()
 
 ### C_CovenantSanctumUI.GetSoulCurrencies
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currencyIDs = C_CovenantSanctumUI.GetSoulCurrencies()
@@ -180,7 +180,7 @@ currencyIDs = C_CovenantSanctumUI.GetSoulCurrencies()
 
 ### C_CovenantSanctumUI.HasMaximumRenown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasMaxRenown = C_CovenantSanctumUI.HasMaximumRenown()
@@ -192,7 +192,7 @@ hasMaxRenown = C_CovenantSanctumUI.HasMaximumRenown()
 
 ### C_CovenantSanctumUI.IsPlayerInRenownCatchUpMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isInCatchUpMode = C_CovenantSanctumUI.IsPlayerInRenownCatchUpMode()
@@ -204,7 +204,7 @@ isInCatchUpMode = C_CovenantSanctumUI.IsPlayerInRenownCatchUpMode()
 
 ### C_CovenantSanctumUI.IsWeeklyRenownCapped
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWeeklyCapped = C_CovenantSanctumUI.IsWeeklyRenownCapped()
@@ -216,7 +216,7 @@ isWeeklyCapped = C_CovenantSanctumUI.IsWeeklyRenownCapped()
 
 ### C_CovenantSanctumUI.RequestCatchUpState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CovenantSanctumUI.RequestCatchUpState()
@@ -224,14 +224,14 @@ C_CovenantSanctumUI.RequestCatchUpState()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COVENANT_RENOWN_CATCH_UP_STATE_UPDATE](#covenant_renown_catch_up_state_update) | ✓ | · | · | · |
-| [COVENANT_SANCTUM_RENOWN_LEVEL_CHANGED](#covenant_sanctum_renown_level_changed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COVENANT_RENOWN_CATCH_UP_STATE_UPDATE](#covenant_renown_catch_up_state_update) | ✓ | ✓ | · | · | · |
+| [COVENANT_SANCTUM_RENOWN_LEVEL_CHANGED](#covenant_sanctum_renown_level_changed) | ✓ | ✓ | · | · | · |
 
 ### COVENANT_RENOWN_CATCH_UP_STATE_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -239,7 +239,7 @@ Flags: `SynchronousEvent`
 
 ### COVENANT_SANCTUM_RENOWN_LEVEL_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -252,7 +252,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantSanctumFeatureInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -262,7 +262,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantSanctumRenownLevelInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -273,7 +273,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantSanctumRenownRewardInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

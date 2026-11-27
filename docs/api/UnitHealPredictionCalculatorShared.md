@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** UnitHealPredictionCalculatorShared
 - **Source file(s):** `UnitHealPredictionCalculatorSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.UnitDamageAbsorbClampMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -23,7 +23,7 @@ Lua: `Enum.UnitDamageAbsorbClampMode`
 
 ### UnitDamageAbsorbInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -34,7 +34,7 @@ Lua: `Enum.UnitDamageAbsorbClampMode`
 
 Lua: `Enum.UnitHealAbsorbClampMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -43,7 +43,7 @@ Lua: `Enum.UnitHealAbsorbClampMode`
 
 ### UnitHealAbsorbInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -54,7 +54,7 @@ Lua: `Enum.UnitHealAbsorbClampMode`
 
 Lua: `Enum.UnitHealAbsorbMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -63,7 +63,7 @@ Lua: `Enum.UnitHealAbsorbMode`
 
 ### UnitHealPredictionValues
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -78,7 +78,7 @@ Lua: `Enum.UnitHealAbsorbMode`
 
 Lua: `Enum.UnitIncomingHealClampMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -87,7 +87,7 @@ Lua: `Enum.UnitIncomingHealClampMode`
 
 ### UnitIncomingHealInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -100,7 +100,7 @@ Lua: `Enum.UnitIncomingHealClampMode`
 
 Lua: `Enum.UnitMaximumHealthMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

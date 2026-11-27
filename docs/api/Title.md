@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** Title
 - **Source file(s):** `TitleDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCurrentTitle](#getcurrenttitle) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumTitles](#getnumtitles) | ✓ | ✓ | ✓ | ✓ |
-| [GetTitleName](#gettitlename) | ✓ | ✓ | ✓ | ✓ |
-| [IsTitleKnown](#istitleknown) | ✓ | ✓ | ✓ | ✓ |
-| [SetCurrentTitle](#setcurrenttitle) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCurrentTitle](#getcurrenttitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumTitles](#getnumtitles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTitleName](#gettitlename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTitleKnown](#istitleknown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCurrentTitle](#setcurrenttitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetCurrentTitle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetCurrentTitle()
@@ -31,7 +31,7 @@ result = GetCurrentTitle()
 
 ### GetNumTitles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetNumTitles()
@@ -43,7 +43,7 @@ result = GetNumTitles()
 
 ### GetTitleName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 titleString, playerTitle = GetTitleName(titleMaskID)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsTitleKnown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsTitleKnown(titleMaskID)
@@ -80,7 +80,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCurrentTitle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetCurrentTitle(titleMaskID)

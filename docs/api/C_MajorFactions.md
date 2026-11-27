@@ -1,32 +1,34 @@
 # C_MajorFactions
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_MajorFactions` (functions are called as `C_MajorFactions.Name(...)`)
 - **Blizzard system name(s):** MajorFactionsUI
 - **Source file(s):** `MajorFactionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCurrentRenownLevel](#c_majorfactionsgetcurrentrenownlevel) | ✓ | · | · | · |
-| [GetMajorFactionData](#c_majorfactionsgetmajorfactiondata) | ✓ | · | · | · |
-| [GetMajorFactionIDs](#c_majorfactionsgetmajorfactionids) | ✓ | · | · | · |
-| [GetMajorFactionRenownInfo](#c_majorfactionsgetmajorfactionrenowninfo) | ✓ | · | · | · |
-| [GetRenownLevels](#c_majorfactionsgetrenownlevels) | ✓ | · | · | · |
-| [GetRenownNPCFactionID](#c_majorfactionsgetrenownnpcfactionid) | ✓ | · | · | · |
-| [GetRenownRewardsForLevel](#c_majorfactionsgetrenownrewardsforlevel) | ✓ | · | · | · |
-| [HasMaximumRenown](#c_majorfactionshasmaximumrenown) | ✓ | · | · | · |
-| [IsMajorFactionHiddenFromExpansionPage](#c_majorfactionsismajorfactionhiddenfromexpansionpage) | ✓ | · | · | · |
-| [IsWeeklyRenownCapped](#c_majorfactionsisweeklyrenowncapped) | ✓ | · | · | · |
-| [ShouldDisplayMajorFactionAsJourney](#c_majorfactionsshoulddisplaymajorfactionasjourney) | ✓ | · | · | · |
-| [ShouldUseJourneyRewardTrack](#c_majorfactionsshouldusejourneyrewardtrack) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCurrentRenownLevel](#c_majorfactionsgetcurrentrenownlevel) | ✓ | ✓ | · | · | · |
+| [GetMajorFactionData](#c_majorfactionsgetmajorfactiondata) | ✓ | ✓ | · | · | · |
+| [GetMajorFactionIDs](#c_majorfactionsgetmajorfactionids) | ✓ | ✓ | · | · | · |
+| [GetMajorFactionProgressionInfo](#c_majorfactionsgetmajorfactionprogressioninfo) | ✓ | · | · | · | · |
+| [GetMajorFactionRenownInfo](#c_majorfactionsgetmajorfactionrenowninfo) | ✓ | ✓ | · | · | · |
+| [GetRenownLevels](#c_majorfactionsgetrenownlevels) | ✓ | ✓ | · | · | · |
+| [GetRenownNPCFactionID](#c_majorfactionsgetrenownnpcfactionid) | ✓ | ✓ | · | · | · |
+| [GetRenownRewardsForLevel](#c_majorfactionsgetrenownrewardsforlevel) | ✓ | ✓ | · | · | · |
+| [GetTotalReputationForRenownLevel](#c_majorfactionsgettotalreputationforrenownlevel) | ✓ | · | · | · | · |
+| [HasMaximumRenown](#c_majorfactionshasmaximumrenown) | ✓ | ✓ | · | · | · |
+| [IsMajorFactionHiddenFromExpansionPage](#c_majorfactionsismajorfactionhiddenfromexpansionpage) | ✓ | ✓ | · | · | · |
+| [IsWeeklyRenownCapped](#c_majorfactionsisweeklyrenowncapped) | ✓ | ✓ | · | · | · |
+| [ShouldDisplayMajorFactionAsJourney](#c_majorfactionsshoulddisplaymajorfactionasjourney) | ✓ | ✓ | · | · | · |
+| [ShouldUseJourneyRewardTrack](#c_majorfactionsshouldusejourneyrewardtrack) | ✓ | ✓ | · | · | · |
 
 ### C_MajorFactions.GetCurrentRenownLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 level = C_MajorFactions.GetCurrentRenownLevel(majorFactionID)
@@ -44,7 +46,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.GetMajorFactionData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 data = C_MajorFactions.GetMajorFactionData(majorFactionID)
@@ -62,7 +64,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.GetMajorFactionIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 majorFactionIDs = C_MajorFactions.GetMajorFactionIDs(expansionID?)
@@ -78,9 +80,27 @@ majorFactionIDs = C_MajorFactions.GetMajorFactionIDs(expansionID?)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_MajorFactions.GetMajorFactionProgressionInfo
+
+**Versions:** Forever `[F----]`
+
+```lua
+data = C_MajorFactions.GetMajorFactionProgressionInfo(majorFactionID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `majorFactionID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `data` | [`MajorFactionProgressionInfo?`](#majorfactionprogressioninfo) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_MajorFactions.GetMajorFactionRenownInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 data = C_MajorFactions.GetMajorFactionRenownInfo(majorFactionID)
@@ -98,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.GetRenownLevels
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 levels = C_MajorFactions.GetRenownLevels(majorFactionID)
@@ -116,7 +136,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.GetRenownNPCFactionID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 renownNPCFactionID = C_MajorFactions.GetRenownNPCFactionID()
@@ -128,7 +148,7 @@ renownNPCFactionID = C_MajorFactions.GetRenownNPCFactionID()
 
 ### C_MajorFactions.GetRenownRewardsForLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rewards = C_MajorFactions.GetRenownRewardsForLevel(majorFactionID, renownLevel)
@@ -145,9 +165,28 @@ rewards = C_MajorFactions.GetRenownRewardsForLevel(majorFactionID, renownLevel)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_MajorFactions.GetTotalReputationForRenownLevel
+
+**Versions:** Forever `[F----]`
+
+```lua
+totalReputation = C_MajorFactions.GetTotalReputationForRenownLevel(majorFactionID, renownLevel)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `majorFactionID` | `number` |  |
+| `renownLevel` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `totalReputation` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_MajorFactions.HasMaximumRenown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasMaxRenown = C_MajorFactions.HasMaximumRenown(majorFactionID)
@@ -165,7 +204,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.IsMajorFactionHiddenFromExpansionPage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isHidden = C_MajorFactions.IsMajorFactionHiddenFromExpansionPage(majorFactionID)
@@ -183,7 +222,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.IsWeeklyRenownCapped
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWeeklyCapped = C_MajorFactions.IsWeeklyRenownCapped(majorFactionID)
@@ -201,7 +240,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.ShouldDisplayMajorFactionAsJourney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 shouldDisplayMajorFactionAsJourney = C_MajorFactions.ShouldDisplayMajorFactionAsJourney(majorFactionID)
@@ -219,7 +258,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.ShouldUseJourneyRewardTrack
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 shouldUseJourneyRewardTrack = C_MajorFactions.ShouldUseJourneyRewardTrack(majorFactionID)
@@ -237,16 +276,16 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [MAJOR_FACTION_INTERACTION_ENDED](#major_faction_interaction_ended) | ✓ | · | · | · |
-| [MAJOR_FACTION_INTERACTION_STARTED](#major_faction_interaction_started) | ✓ | · | · | · |
-| [MAJOR_FACTION_RENOWN_LEVEL_CHANGED](#major_faction_renown_level_changed) | ✓ | · | · | · |
-| [MAJOR_FACTION_UNLOCKED](#major_faction_unlocked) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [MAJOR_FACTION_INTERACTION_ENDED](#major_faction_interaction_ended) | ✓ | ✓ | · | · | · |
+| [MAJOR_FACTION_INTERACTION_STARTED](#major_faction_interaction_started) | ✓ | ✓ | · | · | · |
+| [MAJOR_FACTION_RENOWN_LEVEL_CHANGED](#major_faction_renown_level_changed) | ✓ | ✓ | · | · | · |
+| [MAJOR_FACTION_UNLOCKED](#major_faction_unlocked) | ✓ | ✓ | · | · | · |
 
 ### MAJOR_FACTION_INTERACTION_ENDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -254,7 +293,7 @@ Flags: `SynchronousEvent`
 
 ### MAJOR_FACTION_INTERACTION_STARTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -262,7 +301,7 @@ Flags: `SynchronousEvent`
 
 ### MAJOR_FACTION_RENOWN_LEVEL_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -274,7 +313,7 @@ Flags: `SynchronousEvent`
 
 ### MAJOR_FACTION_UNLOCKED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -286,7 +325,35 @@ Flags: `SynchronousEvent`
 
 ### MajorFactionData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `description` | `cstring` |  |
+| `highlights` | [`RenownHighlightInfo[]`](#renownhighlightinfo) |  |
+| `factionID` | `number` |  |
+| `expansionID` | `number` |  |
+| `bountySetID` | `number` |  |
+| `isUnlocked` | `bool` |  |
+| `useJourneyUnlockToast` | `bool` |  |
+| `hideRenownLevelUpToast` | `bool` |  |
+| `unlockDescription` | `cstring?` |  |
+| `uiPriority` | `number` |  |
+| `renownLevel` | `number` |  |
+| `maxLevel` | `number` |  |
+| `renownReputationEarned` | `number` |  |
+| `renownLevelThreshold` | `number` |  |
+| `textureKit` | `textureKit` |  |
+| `celebrationSoundKit` | `number` |  |
+| `renownFanfareSoundKitID` | `number` |  |
+| `factionFontColor` | [`DBColorExport?`](UIColorShared.md#dbcolorexport) |  |
+| `renownTrackLevelEffectID` | `number?` |  |
+| `playerCompanionID` | `number?` |  |
+
+**In Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -311,9 +378,23 @@ Flags: `SynchronousEvent`
 | `renownTrackLevelEffectID` | `number?` |  |
 | `playerCompanionID` | `number?` |  |
 
+### MajorFactionProgressionInfo
+
+*Structure* · **Versions:** Forever `[F----]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `renownLevel` | `number` |  |
+| `previousWeekProgressiveMaxLevel` | `number` |  |
+| `currentWeekProgressiveMaxLevel` | `number` |  |
+| `maxLevel` | `number` |  |
+| `renownReputationEarned` | `number` |  |
+| `renownLevelThreshold` | `number` |  |
+| `weekNumber` | `number` |  |
+
 ### MajorFactionRenownInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -323,7 +404,7 @@ Flags: `SynchronousEvent`
 
 ### MajorFactionRenownLevelInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -335,7 +416,7 @@ Flags: `SynchronousEvent`
 
 ### MajorFactionRenownRewardInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -358,7 +439,7 @@ Flags: `SynchronousEvent`
 
 ### RenownHighlightInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

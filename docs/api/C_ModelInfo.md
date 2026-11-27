@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** ModelInfo
 - **Source file(s):** `UIModelInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddActiveModelScene](#c_modelinfoaddactivemodelscene) | ✓ | ✓ | ✓ | ✓ |
-| [AddActiveModelSceneActor](#c_modelinfoaddactivemodelsceneactor) | ✓ | ✓ | ✓ | ✓ |
-| [ClearActiveModelScene](#c_modelinfoclearactivemodelscene) | ✓ | ✓ | ✓ | ✓ |
-| [ClearActiveModelSceneActor](#c_modelinfoclearactivemodelsceneactor) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelSceneActorDisplayInfoByID](#c_modelinfogetmodelsceneactordisplayinfobyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelSceneActorInfoByID](#c_modelinfogetmodelsceneactorinfobyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelSceneCameraInfoByID](#c_modelinfogetmodelscenecamerainfobyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelSceneInfoByID](#c_modelinfogetmodelsceneinfobyid) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddActiveModelScene](#c_modelinfoaddactivemodelscene) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddActiveModelSceneActor](#c_modelinfoaddactivemodelsceneactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearActiveModelScene](#c_modelinfoclearactivemodelscene) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearActiveModelSceneActor](#c_modelinfoclearactivemodelsceneactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelSceneActorDisplayInfoByID](#c_modelinfogetmodelsceneactordisplayinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelSceneActorInfoByID](#c_modelinfogetmodelsceneactorinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelSceneCameraInfoByID](#c_modelinfogetmodelscenecamerainfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelSceneInfoByID](#c_modelinfogetmodelsceneinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ModelInfo.AddActiveModelScene
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ModelInfo.AddActiveModelScene(modelSceneFrame, modelSceneID)
@@ -39,7 +39,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.AddActiveModelSceneActor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ModelInfo.AddActiveModelSceneActor(modelSceneFrameActor, modelSceneActorID)
@@ -56,7 +56,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.ClearActiveModelScene
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ModelInfo.ClearActiveModelScene(modelSceneFrame)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.ClearActiveModelSceneActor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ModelInfo.ClearActiveModelSceneActor(modelSceneFrameActor)
@@ -88,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.GetModelSceneActorDisplayInfoByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 actorDisplayInfo = C_ModelInfo.GetModelSceneActorDisplayInfoByID(modelActorDisplayID)
@@ -106,7 +106,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.GetModelSceneActorInfoByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 actorInfo = C_ModelInfo.GetModelSceneActorInfoByID(modelActorID)
@@ -124,7 +124,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.GetModelSceneCameraInfoByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modelSceneCameraInfo = C_ModelInfo.GetModelSceneCameraInfoByID(modelSceneCameraID)
@@ -142,7 +142,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ModelInfo.GetModelSceneInfoByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modelSceneType, modelCameraIDs, modelActorsIDs, flags = C_ModelInfo.GetModelSceneInfoByID(modelSceneID)
@@ -163,13 +163,13 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [UI_MODEL_SCENE_INFO_UPDATED](#ui_model_scene_info_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [UI_MODEL_SCENE_INFO_UPDATED](#ui_model_scene_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### UI_MODEL_SCENE_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -179,7 +179,7 @@ Flags: `UniqueEvent`
 
 ### UIModelSceneActorDisplayInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -193,7 +193,7 @@ Flags: `UniqueEvent`
 
 ### UIModelSceneActorInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -211,7 +211,7 @@ Flags: `UniqueEvent`
 
 ### UIModelSceneCameraInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

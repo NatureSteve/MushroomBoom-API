@@ -1,30 +1,30 @@
 # C_CampaignInfo
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_CampaignInfo` (functions are called as `C_CampaignInfo.Name(...)`)
 - **Blizzard system name(s):** WarCampaign
 - **Source file(s):** `WarCampaignDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAvailableCampaigns](#c_campaigninfogetavailablecampaigns) | ✓ | · | · | · |
-| [GetCampaignChapterInfo](#c_campaigninfogetcampaignchapterinfo) | ✓ | · | · | · |
-| [GetCampaignID](#c_campaigninfogetcampaignid) | ✓ | · | · | · |
-| [GetCampaignInfo](#c_campaigninfogetcampaigninfo) | ✓ | · | · | · |
-| [GetChapterIDs](#c_campaigninfogetchapterids) | ✓ | · | · | · |
-| [GetCurrentChapterID](#c_campaigninfogetcurrentchapterid) | ✓ | · | · | · |
-| [GetFailureReason](#c_campaigninfogetfailurereason) | ✓ | · | · | · |
-| [GetState](#c_campaigninfogetstate) | ✓ | · | · | · |
-| [IsCampaignQuest](#c_campaigninfoiscampaignquest) | ✓ | · | · | · |
-| [SortAsNormalQuest](#c_campaigninfosortasnormalquest) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAvailableCampaigns](#c_campaigninfogetavailablecampaigns) | ✓ | ✓ | · | · | · |
+| [GetCampaignChapterInfo](#c_campaigninfogetcampaignchapterinfo) | ✓ | ✓ | · | · | · |
+| [GetCampaignID](#c_campaigninfogetcampaignid) | ✓ | ✓ | · | · | · |
+| [GetCampaignInfo](#c_campaigninfogetcampaigninfo) | ✓ | ✓ | · | · | · |
+| [GetChapterIDs](#c_campaigninfogetchapterids) | ✓ | ✓ | · | · | · |
+| [GetCurrentChapterID](#c_campaigninfogetcurrentchapterid) | ✓ | ✓ | · | · | · |
+| [GetFailureReason](#c_campaigninfogetfailurereason) | ✓ | ✓ | · | · | · |
+| [GetState](#c_campaigninfogetstate) | ✓ | ✓ | · | · | · |
+| [IsCampaignQuest](#c_campaigninfoiscampaignquest) | ✓ | ✓ | · | · | · |
+| [SortAsNormalQuest](#c_campaigninfosortasnormalquest) | ✓ | ✓ | · | · | · |
 
 ### C_CampaignInfo.GetAvailableCampaigns
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 campaignIDs = C_CampaignInfo.GetAvailableCampaigns()
@@ -36,7 +36,7 @@ campaignIDs = C_CampaignInfo.GetAvailableCampaigns()
 
 ### C_CampaignInfo.GetCampaignChapterInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 campaignChapterInfo = C_CampaignInfo.GetCampaignChapterInfo(campaignChapterID)
@@ -54,7 +54,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.GetCampaignID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 campaignID = C_CampaignInfo.GetCampaignID(questID)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.GetCampaignInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 campaignInfo = C_CampaignInfo.GetCampaignInfo(campaignID)
@@ -90,7 +90,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.GetChapterIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 chapterIDs = C_CampaignInfo.GetChapterIDs(campaignID)
@@ -108,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.GetCurrentChapterID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 currentChapterID = C_CampaignInfo.GetCurrentChapterID(campaignID)
@@ -126,7 +126,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.GetFailureReason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 failureReason = C_CampaignInfo.GetFailureReason(campaignID)
@@ -144,7 +144,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.GetState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 state = C_CampaignInfo.GetState(campaignID)
@@ -162,7 +162,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.IsCampaignQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCampaignQuest = C_CampaignInfo.IsCampaignQuest(questID)
@@ -180,7 +180,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CampaignInfo.SortAsNormalQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sortAsNormalQuest = C_CampaignInfo.SortAsNormalQuest(campaignID)
@@ -200,7 +200,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CampaignChapterInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -210,7 +210,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CampaignFailureReason
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -220,7 +220,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CampaignInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -237,7 +237,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 Lua: `Enum.CampaignState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

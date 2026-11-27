@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** ItemConstants_Classic
 - **Source file(s):** `ItemConstants_ClassicDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### InventoryConstants
 
-*Constants* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Constants* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -23,7 +23,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.ItemGemSubclass`
 
-*Enumeration* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -41,7 +41,7 @@ Lua: `Enum.ItemGemSubclass`
 
 Lua: `Enum.ReforgeFailedReason`
 
-*Enumeration* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -55,7 +55,7 @@ Lua: `Enum.ReforgeFailedReason`
 
 Lua: `Enum.ScalingArmorType`
 
-*Enumeration* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|

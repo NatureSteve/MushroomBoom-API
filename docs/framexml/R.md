@@ -2,184 +2,192 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `RafRewardDeliveredAlertFrame_SetUp` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:673` (Retail) |
-| `RAFUtil.DoesRAFVersionUseLegacyArt` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/RAFUtil.lua:24` (Retail) |
-| `RAFUtil.GetColorForRAFVersion` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/RAFUtil.lua:7` (Retail) |
-| `RAFUtil.GetTextureKitForRAFVersion` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/RAFUtil.lua:16` (Retail) |
-| `RaidBossEmoteFrame_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:143` (Era) |
-| `RaidBossEmoteFrame_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:130` (Era) |
-| `RaidBrowser_IsEmpowered` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:691` (Era) |
-| `RaidFinder_UpdateRoleButton` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:352` (Retail) |
-| `RaidFinderFrame_OnEvent` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:11` (Retail) |
-| `RaidFinderFrame_OnHide` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:41` (Retail) |
-| `RaidFinderFrame_OnLoad` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:2` (Retail) |
-| `RaidFinderFrame_OnShow` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:32` (Retail) |
-| `RaidFinderFrame_UpdateAvailability` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:47` (Retail) |
-| `RaidFinderFrameFindRaidButton_Update` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:383` (Retail) |
-| `RaidFinderFrameRoleCheckButton_OnClick` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:366` (Retail) |
-| `RaidFinderQueueFrame_Join` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:312` (Retail) |
-| `RaidFinderQueueFrame_OnLoad` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:187` (Retail) |
-| `RaidFinderQueueFrame_OnShow` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:195` (Retail) |
-| `RaidFinderQueueFrame_SetRaid` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:307` (Retail) |
-| `RaidFinderQueueFrame_SetRaidInternal` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:299` (Retail) |
-| `RaidFinderQueueFrame_SetRoles` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:371` (Retail) |
-| `RaidFinderQueueFrame_UpdateRoles` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:321` (Retail) |
-| `RaidFinderQueueFrameCooldownAdditionalPlayers_OnEnter` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:592` (Retail) |
-| `RaidFinderQueueFrameCooldownFrame_OnEvent` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:473` (Retail) |
-| `RaidFinderQueueFrameCooldownFrame_OnLoad` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:466` (Retail) |
-| `RaidFinderQueueFrameCooldownFrame_OnUpdate` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:477` (Retail) |
-| `RaidFinderQueueFrameCooldownFrame_Update` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:486` (Retail) |
-| `RaidFinderQueueFrameIneligibleFrame_SetIneligibility` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:111` (Retail) |
-| `RaidFinderQueueFrameIneligibleFrame_SetQueueRestriction` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:127` (Retail) |
-| `RaidFinderQueueFrameIneligibleFrame_UpdateFrame` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:132` (Retail) |
-| `RaidFinderQueueFrameRewards_UpdateFrame` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:378` (Retail) |
-| `RaidFinderRoleButton_OnEnter` | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:437` (Retail) |
-| `RaidFrame_ConvertToRaid` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:125` (Retail) |
-| `RaidFrame_LoadUI` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RaidUI/Blizzard_RaidUI_Bootstrap.lua:2` (Retail) |
-| `RaidFrame_OnEvent` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:52` (Retail) |
-| `RaidFrame_OnLoad` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:7` (Retail) |
-| `RaidFrame_OnShow` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:39` (Retail) |
-| `RaidFrame_Update` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:100` (Retail) |
-| `RaidFrameAllAssistCheckButton_UpdateAvailable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:273` (Retail) |
-| `RaidInfoExtendButton_OnClick` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:265` (Retail) |
-| `RaidInfoFrame_InitButton` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:139` (Retail) |
-| `RaidInfoFrame_SetButtonSelected` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:170` (Retail) |
-| `RaidInfoFrame_Update` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:178` (Retail) |
-| `RaidInfoFrame_UpdateButtons` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:244` (Retail) |
-| `RaidInfoInstance_OnClick` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:203` (Retail) |
-| `RaidInfoInstance_OnEnter` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:231` (Retail) |
-| `RaidInfoInstance_OnMouseDown` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:193` (Retail) |
-| `RaidInfoInstance_OnMouseUp` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:198` (Retail) |
-| `RaidNotice_AddMessage` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:12` (Era) |
-| `RaidNotice_Clear` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:70` (Era) |
-| `RaidNotice_ClearSlot` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:75` (Era) |
-| `RaidNotice_FadeInit` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:4` (Era) |
-| `RaidNotice_OnUpdate` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:53` (Era) |
-| `RaidNotice_SetSlot` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:45` (Era) |
-| `RaidNotice_UpdateSlot` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:80` (Era) |
-| `RaidParentFrame_OnLoad` | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:1` (Retail) |
-| `RaidParentFrame_SetView` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:86` (Retail) |
-| `RaidUtil_GetUsedGroups` | ✓ | ✓ | ✓ | ✓ | `Blizzard_CompactRaidFrames/Blizzard_CompactRaidFrameContainer.lua:409` (Retail) |
-| `RaidWarningFrame_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:116` (Era) |
-| `RaidWarningFrame_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:103` (Era) |
-| `RaidWarningUtil.AddMessage` | ✓ | · | · | · | `Blizzard_RaidWarning/RaidWarningUtil.lua:27` (Retail) |
-| `RaidWarningUtil.ClearBossEmotes` | ✓ | · | · | · | `Blizzard_RaidWarning/RaidWarningUtil.lua:31` (Retail) |
-| `RaidWarningUtil.UpdateCenterScreenAnchors` | ✓ | · | · | · | `Blizzard_RaidWarning/RaidWarningUtil.lua:39` (Retail) |
-| `RaiseFrameLevel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:184` (Retail) |
-| `RaiseFrameLevelByTwo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:188` (Retail) |
-| `RandomFloatInRange` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:68` (Retail) |
-| `RangedHitChance_OnEnter` | · | · | · | ✓ | `Blizzard_CharacterFrame/Cata/PaperDollFrame.lua:1724` (MoP) |
-| `ReadyCheck_Confirm` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:110` (Retail) |
-| `ReadyCheck_Finish` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:124` (Retail) |
-| `ReadyCheck_OnUpdate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:149` (Retail) |
-| `ReadyCheck_Start` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:101` (Retail) |
-| `ReadyCheckFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:62` (Retail) |
-| `ReadyCheckFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:77` (Retail) |
-| `ReadyCheckFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:53` (Retail) |
-| `RealPartyIsFull` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:1568` (Era) |
-| `RecentAlliesUtil.GenerateContextStringForInteraction` | ✓ | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:118` (Retail) |
-| `RecentAlliesUtil.GetBestSocialUIPresenceTypeForStateData` | ✓ | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:123` (Retail) |
-| `RecentAlliesUtil.GetFormattedTime` | ✓ | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:8` (Retail) |
-| `RecentTimeDate` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:353` (Era) |
-| `RecruitAFriend_TryCancelAutoClaim` | ✓ | · | · | · | `Blizzard_RecruitAFriend/RecruitAFriendFrame.lua:889` (Retail) |
-| `RecruitAFriend_TryPlayClaimRewardFanfare` | ✓ | · | · | · | `Blizzard_RecruitAFriend/RecruitAFriendFrame.lua:1410` (Retail) |
-| `RecruitAFriendFrameSocialViewInitializeAADC` | ✓ | · | · | · | `Blizzard_RecruitAFriend/RecruitAFriendSocialView.lua:320` (Retail) |
-| `RedeemFailed` | ✓ | ✓ | ✓ | ✓ | `Blizzard_WowTokenUI/Blizzard_WowTokenUIInsecure.lua:4` (Retail) |
-| `Reforging_LoadUI` | · | · | · | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:254` (MoP) |
-| `RefreshAuras` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:655` (Era) |
-| `RefreshRuneFrameControlButton` | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:930` (Era) |
-| `RegionUtil.ApplyRegionPoints` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:95` (Retail) |
-| `RegionUtil.CalculateAngleBetween` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:50` (Retail) |
-| `RegionUtil.CalculateDistanceBetween` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:46` (Retail) |
-| `RegionUtil.CalculateDistanceSqBetween` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:37` (Retail) |
-| `RegionUtil.GetBounds` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:106` (Retail) |
-| `RegionUtil.GetPointsArray` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:86` (Retail) |
-| `RegionUtil.GetRegionPoint` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:61` (Retail) |
-| `RegionUtil.GetRegionPointFromCursor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:81` (Retail) |
-| `RegionUtil.GetSides` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:56` (Retail) |
-| `RegionUtil.GetTopLeftMost` | ✓ | · | · | · | `Blizzard_SharedXML/RegionUtil.lua:151` (Retail) |
-| `RegionUtil.IsAnyDescendantOfOrSame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:27` (Retail) |
-| `RegionUtil.IsDescendantOf` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:3` (Retail) |
-| `RegionUtil.IsDescendantOfOrSame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:19` (Retail) |
-| `RegionUtil.RunStandardKeybind` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:177` (Retail) |
-| `RegionUtil.SortByTopLeft` | ✓ | · | · | · | `Blizzard_SharedXML/RegionUtil.lua:127` (Retail) |
-| `RegisterAttributeDriver` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureStateDriver.lua:8` (Retail) |
-| `RegisterAutoHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureHoverDriver.lua:261` (Retail) |
-| `RegisterCVar` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/CvarUtil.lua:1` (Retail) |
-| `RegisterGameMenuEscHandler` | ✓ | · | · | · | `Blizzard_GameMenuEsc/Blizzard_GameMenuEsc.lua:75` (Retail) |
-| `RegisterMacSettings` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Shared/Mac.lua:1` (Retail) |
-| `RegisterNewSlashCommand` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/SlashCommandsRegistry.lua:41` (Retail) |
-| `RegisterPlayerInteraction` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Shared/PlayerInteractionFrameManager.lua:73` (Retail) |
-| `RegisterStateDriver` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureStateDriver.lua:26` (Retail) |
-| `RegisterUIPanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:91` (Retail) |
-| `RegisterUnitWatch` | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureStateDriver.lua:38` (Retail) |
-| `ReloadUI` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/InterfaceUtil.lua:1` (Retail) |
-| `RemixArtifactTutorialUI_LoadUI` | ✓ | · | · | · | `Blizzard_RemixArtifactTutorialUI/Blizzard_RemixArtifactTutorialUI_Bootstrap.lua:2` (Retail) |
-| `RemixArtifactUI_LoadUI` | ✓ | · | · | · | `Blizzard_RemixArtifactUI/Blizzard_RemixArtifactUI_Bootstrap.lua:3` (Retail) |
-| `RemoveExtraSpaces` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua:1187` (Retail) |
-| `RemoveFrameLock` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/Classic/FrameLocks.lua:176` (Era) |
-| `RemoveNewlines` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua:1191` (Retail) |
-| `RenownRewardUtil.AddMajorFactionLandingPageSummaryToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:92` (Retail) |
-| `RenownRewardUtil.AddMajorFactionToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:115` (Retail) |
-| `RenownRewardUtil.AddRenownRewardsToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:73` (Retail) |
-| `RenownRewardUtil.GetRenownRewardDisplayData` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:2` (Retail) |
-| `RenownRewardUtil.GetRenownRewardInfo` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:64` (Retail) |
-| `RenownRewardUtil.GetUnformattedRenownRewardInfo` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:55` (Retail) |
-| `ReplaceGenderTokens` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:267` (Retail) |
-| `ReportFrame_EscapePressed` | ✓ | · | · | · | `Blizzard_ReportFrame/ReportFrame.lua:36` (Retail) |
-| `ReputationBar_DrawHorizontalLine` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:238` (MoP) |
-| `ReputationBar_DrawVerticalLine` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:227` (MoP) |
-| `ReputationBar_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:245` (Era) |
-| `ReputationFrame_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:23` (Era) |
-| `ReputationFrame_OnHide` | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/Vanilla/ReputationFrame.lua:11` (Era) |
-| `ReputationFrame_OnLoad` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:13` (MoP) |
-| `ReputationFrame_OnShow` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/ReputationFrame.lua:1` (Era) |
-| `ReputationFrame_SetRowType` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/ReputationFrame.lua:5` (MoP) |
-| `ReputationFrame_Update` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:31` (Era) |
-| `ReputationParagonFrame_SetupParagonTooltip` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ReputationFrame.lua:679` (Retail) |
-| `ReputationParagonWatchBar_OnEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ReputationFrame.lua:685` (Retail) |
-| `ReputationParagonWatchBar_OnLeave` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ReputationFrame.lua:696` (Retail) |
-| `ReputationUtil.AddParagonRewardsToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/ReputationUtil.lua:11` (Retail) |
-| `ReputationUtil.TryAppendAccountReputationLineToTooltip` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/ReputationUtil.lua:2` (Retail) |
-| `ResetDiscordSettings` | ✓ | · | · | · | `Blizzard_GuildControlUI/Blizzard_GuildControlUI.lua:6` (Retail) |
-| `ResetTestCvars` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/CvarUtil.lua:4` (Retail) |
-| `RestoreGMChatFrameSession` | ✓ | · | · | · | `Blizzard_GMChatUI/Blizzard_GMChatUI_Bootstrap.lua:14` (Retail) |
-| `RestoreUIPanelArea` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:1177` (Retail) |
-| `ReverseQuestObjective` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:106` (Era) |
-| `RGBTableToColorCode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/ColorUtil.lua:93` (Retail) |
-| `RGBToColorCode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/ColorUtil.lua:89` (Retail) |
-| `RoleChangedFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:93` (Retail) |
-| `RoleChangedFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:89` (Retail) |
-| `RolePollPopup_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:4` (Retail) |
-| `RolePollPopup_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:1` (Retail) |
-| `RolePollPopup_Show` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:12` (Retail) |
-| `RolePollPopup_UpdateChecked` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:39` (Retail) |
-| `RolePollPopupAccept_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:83` (Retail) |
-| `RolePollPopupRoleButton_Disable` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:61` (Retail) |
-| `RolePollPopupRoleButton_Enable` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:51` (Retail) |
-| `RolePollPopupRoleButton_SetNotRecommended` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/RolePoll.lua:58` (Era) |
-| `RolePollPopupRoleButton_SetRecommended` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/RolePoll.lua:51` (Era) |
-| `RolePollPopupRoleButtonCheckButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:71` (Retail) |
-| `Round` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:79` (Era) |
-| `RoundToNearestMultiple` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:75` (Retail) |
-| `RoundToSignificantDigits` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:86` (Era) |
-| `RuneButton_OnEnter` | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:43` (MoP) |
-| `RuneButton_OnLeave` | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:51` (MoP) |
-| `RuneButton_OnLoad` | · | · | · | ✓ | `Blizzard_UnitFrame/Cata/RuneFrame.lua:1` (MoP) |
-| `RuneButton_ShineFadeIn` | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:78` (MoP) |
-| `RuneButton_ShineFadeOut` | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:92` (MoP) |
-| `RuneButton_Update` | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:55` (MoP) |
-| `RuneforgeFrame_LoadUI` | ✓ | · | · | · | `Blizzard_RuneforgeUI/Blizzard_RuneforgeUI_Bootstrap.lua:2` (Retail) |
-| `RuneforgeUtil.GetPreviewClassAndSpec` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:301` (Retail) |
-| `RuneforgeUtil.GetRuneforgeFilterText` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:289` (Retail) |
-| `RuneforgeUtil.GetSigilInfoForCovenant` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:315` (Retail) |
-| `RuneforgeUtil.IsUpgradeableRuneforgeLegendary` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:285` (Retail) |
-| `RuneforgeUtil.SetCurrencyCosts` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:319` (Retail) |
-| `RuneFrame_OnEvent` | · | · | · | ✓ | `Blizzard_UnitFrame/Cata/RuneFrame.lua:23` (MoP) |
-| `RuneFrame_OnLoad` | · | · | · | ✓ | `Blizzard_UnitFrame/Cata/RuneFrame.lua:7` (MoP) |
-| `RuneFrameControlButton_OnClick` | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:959` (Era) |
-| `RuneFrameControlButton_OnLoad` | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:949` (Era) |
-| `RuneFrameControlButton_OnShow` | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:955` (Era) |
-| `RunNextFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:125` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `RafRewardDeliveredAlertFrame_SetUp` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:673` (Forever) |
+| `RAFUtil.DoesRAFVersionUseLegacyArt` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/RAFUtil.lua:24` (Forever) |
+| `RAFUtil.GetColorForRAFVersion` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/RAFUtil.lua:7` (Forever) |
+| `RAFUtil.GetTextureKitForRAFVersion` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/RAFUtil.lua:16` (Forever) |
+| `RaidBossEmoteFrame_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:143` (Era) |
+| `RaidBossEmoteFrame_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:130` (Era) |
+| `RaidBrowser_IsEmpowered` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:691` (Era) |
+| `RaidFinder_UpdateRoleButton` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:352` (Retail) |
+| `RaidFinderFrame_OnEvent` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:11` (Retail) |
+| `RaidFinderFrame_OnHide` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:41` (Retail) |
+| `RaidFinderFrame_OnLoad` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:2` (Retail) |
+| `RaidFinderFrame_OnShow` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:32` (Retail) |
+| `RaidFinderFrame_UpdateAvailability` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:47` (Retail) |
+| `RaidFinderFrameFindRaidButton_Update` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:383` (Retail) |
+| `RaidFinderFrameRoleCheckButton_OnClick` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:366` (Retail) |
+| `RaidFinderQueueFrame_Join` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:312` (Retail) |
+| `RaidFinderQueueFrame_OnLoad` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:187` (Retail) |
+| `RaidFinderQueueFrame_OnShow` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:195` (Retail) |
+| `RaidFinderQueueFrame_SetRaid` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:307` (Retail) |
+| `RaidFinderQueueFrame_SetRaidInternal` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:299` (Retail) |
+| `RaidFinderQueueFrame_SetRoles` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:371` (Retail) |
+| `RaidFinderQueueFrame_UpdateRoles` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:321` (Retail) |
+| `RaidFinderQueueFrameCooldownAdditionalPlayers_OnEnter` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:592` (Retail) |
+| `RaidFinderQueueFrameCooldownFrame_OnEvent` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:473` (Retail) |
+| `RaidFinderQueueFrameCooldownFrame_OnLoad` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:466` (Retail) |
+| `RaidFinderQueueFrameCooldownFrame_OnUpdate` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:477` (Retail) |
+| `RaidFinderQueueFrameCooldownFrame_Update` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:486` (Retail) |
+| `RaidFinderQueueFrameIneligibleFrame_SetIneligibility` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:111` (Retail) |
+| `RaidFinderQueueFrameIneligibleFrame_SetQueueRestriction` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:127` (Retail) |
+| `RaidFinderQueueFrameIneligibleFrame_UpdateFrame` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:132` (Retail) |
+| `RaidFinderQueueFrameRewards_UpdateFrame` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:378` (Retail) |
+| `RaidFinderRoleButton_OnEnter` | · | ✓ | · | · | ✓ | `Blizzard_GroupFinder/Shared/RaidFinder.lua:437` (Retail) |
+| `RaidFrame_ConvertToRaid` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:127` (Forever) |
+| `RaidFrame_LoadUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RaidUI/Blizzard_RaidUI_Bootstrap.lua:2` (Forever) |
+| `RaidFrame_OnEvent` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:54` (Forever) |
+| `RaidFrame_OnLoad` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:7` (Forever) |
+| `RaidFrame_OnShow` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:39` (Forever) |
+| `RaidFrame_Update` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:102` (Forever) |
+| `RaidFrameAllAssistCheckButton_UpdateAvailable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:277` (Forever) |
+| `RaidInfoExtendButton_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:269` (Forever) |
+| `RaidInfoFrame_InitButton` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:141` (Forever) |
+| `RaidInfoFrame_SetButtonSelected` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:172` (Forever) |
+| `RaidInfoFrame_Update` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:180` (Forever) |
+| `RaidInfoFrame_UpdateButtons` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:246` (Forever) |
+| `RaidInfoInstance_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:205` (Forever) |
+| `RaidInfoInstance_OnEnter` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:233` (Forever) |
+| `RaidInfoInstance_OnMouseDown` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:195` (Forever) |
+| `RaidInfoInstance_OnMouseUp` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:200` (Forever) |
+| `RaidNotice_AddMessage` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:12` (Era) |
+| `RaidNotice_Clear` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:70` (Era) |
+| `RaidNotice_ClearSlot` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:75` (Era) |
+| `RaidNotice_FadeInit` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:4` (Era) |
+| `RaidNotice_OnUpdate` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:53` (Era) |
+| `RaidNotice_SetSlot` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:45` (Era) |
+| `RaidNotice_UpdateSlot` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:80` (Era) |
+| `RaidParentFrame_OnLoad` | ✓ | ✓ | · | · | · | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:1` (Forever) |
+| `RaidParentFrame_SetView` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RaidFrame/Mainline/RaidFrame.lua:88` (Forever) |
+| `RaidUtil_GetUsedGroups` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_CompactRaidFrames/Blizzard_CompactRaidFrameContainer.lua:465` (Forever) |
+| `RaidWarningFrame_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:116` (Era) |
+| `RaidWarningFrame_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/Classic/RaidWarning.lua:103` (Era) |
+| `RaidWarningUtil.AddMessage` | ✓ | ✓ | · | · | · | `Blizzard_RaidWarning/RaidWarningUtil.lua:27` (Forever) |
+| `RaidWarningUtil.ClearBossEmotes` | ✓ | ✓ | · | · | · | `Blizzard_RaidWarning/RaidWarningUtil.lua:31` (Forever) |
+| `RaidWarningUtil.UpdateCenterScreenAnchors` | ✓ | ✓ | · | · | · | `Blizzard_RaidWarning/RaidWarningUtil.lua:39` (Forever) |
+| `RaiseFrameLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:184` (Forever) |
+| `RaiseFrameLevelByTwo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FrameUtil.lua:188` (Forever) |
+| `RandomFloatInRange` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:68` (Forever) |
+| `RangedHitChance_OnEnter` | · | · | · | · | ✓ | `Blizzard_CharacterFrame/Cata/PaperDollFrame.lua:1724` (MoP) |
+| `ReadyCheck_Confirm` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:190` (Forever) |
+| `ReadyCheck_Finish` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:204` (Forever) |
+| `ReadyCheck_OnUpdate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:229` (Forever) |
+| `ReadyCheck_Start` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:181` (Forever) |
+| `ReadyCheckFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:43` (Forever) |
+| `ReadyCheckFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:58` (Forever) |
+| `ReadyCheckFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/ReadyCheck.lua:34` (Forever) |
+| `RealPartyIsFull` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:1568` (Era) |
+| `RecentAlliesUtil.GenerateContextStringForInteraction` | ✓ | ✓ | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:159` (Forever) |
+| `RecentAlliesUtil.GetBestDisplayNameForCharacter` | ✓ | · | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:39` (Forever) |
+| `RecentAlliesUtil.GetBestSocialUIPresenceTypeForStateData` | ✓ | ✓ | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:164` (Forever) |
+| `RecentAlliesUtil.GetFormattedTime` | ✓ | ✓ | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:49` (Forever) |
+| `RecentAlliesUtil.GetLabelForInteractionCategoryFilter` | ✓ | · | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:13` (Forever) |
+| `RecentAlliesUtil.GetSupportedInteractionCategoryFiltersForCurrentGameType` | ✓ | · | · | · | · | `Blizzard_RecentAllies/Blizzard_RecentAlliesUtil.lua:28` (Forever) |
+| `RecentTimeDate` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:353` (Era) |
+| `RecruitAFriend_TryCancelAutoClaim` | ✓ | ✓ | · | · | · | `Blizzard_RecruitAFriend/RecruitAFriendFrame.lua:890` (Forever) |
+| `RecruitAFriend_TryPlayClaimRewardFanfare` | ✓ | ✓ | · | · | · | `Blizzard_RecruitAFriend/RecruitAFriendFrame.lua:1411` (Forever) |
+| `RecruitAFriendFrameSocialViewInitializeAADC` | ✓ | ✓ | · | · | · | `Blizzard_RecruitAFriend/RecruitAFriendSocialView.lua:320` (Forever) |
+| `RedeemFailed` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_WowTokenUI/Blizzard_WowTokenUIInsecure.lua:4` (Forever) |
+| `Reforging_LoadUI` | · | · | · | · | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:254` (MoP) |
+| `RefreshAuras` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:655` (Era) |
+| `RefreshRuneFrameControlButton` | · | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:930` (Era) |
+| `RegionUtil.ApplyRegionPoints` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:95` (Forever) |
+| `RegionUtil.CalculateAngleBetween` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:50` (Forever) |
+| `RegionUtil.CalculateDistanceBetween` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:46` (Forever) |
+| `RegionUtil.CalculateDistanceSqBetween` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:37` (Forever) |
+| `RegionUtil.GetBounds` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:106` (Forever) |
+| `RegionUtil.GetPointsArray` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:86` (Forever) |
+| `RegionUtil.GetRegionPoint` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:61` (Forever) |
+| `RegionUtil.GetRegionPointFromCursor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:81` (Forever) |
+| `RegionUtil.GetSides` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:56` (Forever) |
+| `RegionUtil.GetTopLeftMost` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/RegionUtil.lua:151` (Forever) |
+| `RegionUtil.IsAnyDescendantOfOrSame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:27` (Forever) |
+| `RegionUtil.IsDescendantOf` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:3` (Forever) |
+| `RegionUtil.IsDescendantOfOrSame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:19` (Forever) |
+| `RegionUtil.RunStandardKeybind` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:177` (Forever) |
+| `RegionUtil.SortByTopLeft` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/RegionUtil.lua:127` (Forever) |
+| `RegisterAttributeDriver` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureStateDriver.lua:8` (Forever) |
+| `RegisterAutoHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureHoverDriver.lua:261` (Forever) |
+| `RegisterCVar` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/CvarUtil.lua:1` (Forever) |
+| `RegisterGameMenuEscHandler` | ✓ | ✓ | · | · | · | `Blizzard_GameMenuEsc/Blizzard_GameMenuEsc.lua:75` (Forever) |
+| `RegisterMacSettings` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Shared/Mac.lua:1` (Forever) |
+| `RegisterNewSlashCommand` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/SlashCommandsRegistry.lua:41` (Forever) |
+| `RegisterPlayerInteraction` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Shared/PlayerInteractionFrameManager.lua:73` (Forever) |
+| `RegisterStateDriver` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureStateDriver.lua:26` (Forever) |
+| `RegisterUIPanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:91` (Forever) |
+| `RegisterUnitWatch` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_RestrictedAddOnEnvironment/SecureStateDriver.lua:38` (Forever) |
+| `ReloadUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/InterfaceUtil.lua:1` (Forever) |
+| `RemixArtifactTutorialUI_LoadUI` | · | ✓ | · | · | · | `Blizzard_RemixArtifactTutorialUI/Blizzard_RemixArtifactTutorialUI_Bootstrap.lua:2` (Retail) |
+| `RemixArtifactUI_LoadUI` | · | ✓ | · | · | · | `Blizzard_RemixArtifactUI/Blizzard_RemixArtifactUI_Bootstrap.lua:3` (Retail) |
+| `RemoveExtraSpaces` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua:1203` (Forever) |
+| `RemoveFrameLock` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/Classic/FrameLocks.lua:176` (Era) |
+| `RemoveNewlines` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Shared/ChatFrameUtil.lua:1207` (Forever) |
+| `RenownRewardUtil.AddMajorFactionLandingPageSummaryToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:92` (Forever) |
+| `RenownRewardUtil.AddMajorFactionToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:115` (Forever) |
+| `RenownRewardUtil.AddRenownRewardsToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:73` (Forever) |
+| `RenownRewardUtil.GetRenownRewardDisplayData` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:2` (Forever) |
+| `RenownRewardUtil.GetRenownRewardInfo` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:64` (Forever) |
+| `RenownRewardUtil.GetUnformattedRenownRewardInfo` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RenownRewardUtil.lua:55` (Forever) |
+| `ReplaceGenderTokens` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/FormattingUtil.lua:267` (Forever) |
+| `ReportFrame_EscapePressed` | ✓ | ✓ | · | · | · | `Blizzard_ReportFrame/ReportFrame.lua:36` (Forever) |
+| `ReputationBar_DrawHorizontalLine` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:238` (MoP) |
+| `ReputationBar_DrawVerticalLine` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:227` (MoP) |
+| `ReputationBar_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:245` (Era) |
+| `ReputationFrame_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:23` (Era) |
+| `ReputationFrame_OnHide` | · | · | ✓ | ✓ | · | `Blizzard_UIPanels_Game/Vanilla/ReputationFrame.lua:11` (Era) |
+| `ReputationFrame_OnLoad` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:13` (MoP) |
+| `ReputationFrame_OnShow` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/ReputationFrame.lua:1` (Era) |
+| `ReputationFrame_SetRowType` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/ReputationFrame.lua:5` (MoP) |
+| `ReputationFrame_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/ReputationFrame.lua:31` (Era) |
+| `ReputationParagonFrame_SetupParagonTooltip` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Camelot/ReputationFrame.lua:710` (Forever) |
+| `ReputationParagonWatchBar_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Camelot/ReputationFrame.lua:716` (Forever) |
+| `ReputationParagonWatchBar_OnLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Camelot/ReputationFrame.lua:727` (Forever) |
+| `ReputationUtil.AddParagonRewardsToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/ReputationUtil.lua:11` (Forever) |
+| `ReputationUtil.TryAppendAccountReputationLineToTooltip` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/ReputationUtil.lua:2` (Forever) |
+| `ResetDiscordSettings` | ✓ | ✓ | · | · | · | `Blizzard_GuildControlUI/Blizzard_GuildControlUI.lua:6` (Forever) |
+| `ResetTestCvars` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/CvarUtil.lua:4` (Forever) |
+| `ResolveAnchor` | ✓ | · | · | · | · | `Blizzard_GamepadSmartNavigation/SmartNavigation.lua:1202` (Forever) |
+| `RestoreGMChatFrameSession` | ✓ | ✓ | · | · | · | `Blizzard_GMChatUI/Blizzard_GMChatUI_Bootstrap.lua:15` (Forever) |
+| `RestoreUIPanelArea` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:1205` (Forever) |
+| `ReverseQuestObjective` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:106` (Era) |
+| `RGBTableToColorCode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/ColorUtil.lua:93` (Forever) |
+| `RGBToColorCode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/ColorUtil.lua:89` (Forever) |
+| `RoleChangedFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:146` (Forever) |
+| `RoleChangedFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:142` (Forever) |
+| `RolePollPopup_InitializeGamepad` | ✓ | · | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:82` (Forever) |
+| `RolePollPopup_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:6` (Forever) |
+| `RolePollPopup_OnHide` | ✓ | · | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:136` (Forever) |
+| `RolePollPopup_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:1` (Forever) |
+| `RolePollPopup_RegisterForTransitions` | ✓ | · | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:90` (Forever) |
+| `RolePollPopup_SetupGamepad` | ✓ | · | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:58` (Forever) |
+| `RolePollPopup_Show` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:14` (Forever) |
+| `RolePollPopup_UpdateChecked` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:46` (Forever) |
+| `RolePollPopupAccept_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:130` (Forever) |
+| `RolePollPopupRoleButton_Disable` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:107` (Forever) |
+| `RolePollPopupRoleButton_Enable` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/RolePoll.lua:96` (Forever) |
+| `RolePollPopupRoleButton_SetNotRecommended` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/RolePoll.lua:58` (Era) |
+| `RolePollPopupRoleButton_SetRecommended` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/RolePoll.lua:51` (Era) |
+| `RolePollPopupRoleButtonCheckButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/RolePoll.lua:118` (Forever) |
+| `Round` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:79` (Era) |
+| `RoundToNearestMultiple` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:75` (Forever) |
+| `RoundToSignificantDigits` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/MathUtil.lua:86` (Era) |
+| `RuneButton_OnEnter` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:43` (MoP) |
+| `RuneButton_OnLeave` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:51` (MoP) |
+| `RuneButton_OnLoad` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Cata/RuneFrame.lua:1` (MoP) |
+| `RuneButton_ShineFadeIn` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:78` (MoP) |
+| `RuneButton_ShineFadeOut` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:92` (MoP) |
+| `RuneButton_Update` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Classic/RuneFrame_Shared.lua:55` (MoP) |
+| `RuneforgeFrame_LoadUI` | ✓ | ✓ | · | · | · | `Blizzard_RuneforgeUI/Blizzard_RuneforgeUI_Bootstrap.lua:2` (Forever) |
+| `RuneforgeUtil.GetPreviewClassAndSpec` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:301` (Forever) |
+| `RuneforgeUtil.GetRuneforgeFilterText` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:289` (Forever) |
+| `RuneforgeUtil.GetSigilInfoForCovenant` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:315` (Forever) |
+| `RuneforgeUtil.IsUpgradeableRuneforgeLegendary` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:285` (Forever) |
+| `RuneforgeUtil.SetCurrencyCosts` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/RuneforgeUtil.lua:319` (Forever) |
+| `RuneFrame_OnEvent` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Cata/RuneFrame.lua:23` (MoP) |
+| `RuneFrame_OnLoad` | · | · | · | · | ✓ | `Blizzard_UnitFrame/Cata/RuneFrame.lua:7` (MoP) |
+| `RuneFrameControlButton_OnClick` | · | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:959` (Era) |
+| `RuneFrameControlButton_OnLoad` | · | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:949` (Era) |
+| `RuneFrameControlButton_OnShow` | · | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:955` (Era) |
+| `RunNextFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:125` (Forever) |

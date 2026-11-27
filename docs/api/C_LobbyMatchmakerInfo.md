@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** LobbyMatchmakerInfo
 - **Source file(s):** `LobbyMatchmakerInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AbandonQueue](#c_lobbymatchmakerinfoabandonqueue) | ✓ | · | · | · |
-| [EnterQueue](#c_lobbymatchmakerinfoenterqueue) | ✓ | · | · | · |
-| [GetCurrQueuePlaylistEntry](#c_lobbymatchmakerinfogetcurrqueueplaylistentry) | ✓ | · | · | · |
-| [GetCurrQueueState](#c_lobbymatchmakerinfogetcurrqueuestate) | ✓ | · | · | · |
-| [GetQueueFromMainlineEnabled](#c_lobbymatchmakerinfogetqueuefrommainlineenabled) | ✓ | · | · | · |
-| [GetQueueStartTime](#c_lobbymatchmakerinfogetqueuestarttime) | ✓ | · | · | · |
-| [IsInQueue](#c_lobbymatchmakerinfoisinqueue) | ✓ | ✓ | ✓ | ✓ |
-| [RespondToQueuePop](#c_lobbymatchmakerinforespondtoqueuepop) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AbandonQueue](#c_lobbymatchmakerinfoabandonqueue) | ✓ | ✓ | · | · | · |
+| [EnterQueue](#c_lobbymatchmakerinfoenterqueue) | ✓ | ✓ | · | · | · |
+| [GetCurrQueuePlaylistEntry](#c_lobbymatchmakerinfogetcurrqueueplaylistentry) | ✓ | ✓ | · | · | · |
+| [GetCurrQueueState](#c_lobbymatchmakerinfogetcurrqueuestate) | ✓ | ✓ | · | · | · |
+| [GetQueueFromMainlineEnabled](#c_lobbymatchmakerinfogetqueuefrommainlineenabled) | ✓ | ✓ | · | · | · |
+| [GetQueueStartTime](#c_lobbymatchmakerinfogetqueuestarttime) | ✓ | ✓ | · | · | · |
+| [IsInQueue](#c_lobbymatchmakerinfoisinqueue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RespondToQueuePop](#c_lobbymatchmakerinforespondtoqueuepop) | ✓ | ✓ | · | · | · |
 
 ### C_LobbyMatchmakerInfo.AbandonQueue
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LobbyMatchmakerInfo.AbandonQueue()
@@ -30,7 +30,7 @@ C_LobbyMatchmakerInfo.AbandonQueue()
 
 ### C_LobbyMatchmakerInfo.EnterQueue
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LobbyMatchmakerInfo.EnterQueue(playlistEntry)
@@ -44,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LobbyMatchmakerInfo.GetCurrQueuePlaylistEntry
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 playlistEntry = C_LobbyMatchmakerInfo.GetCurrQueuePlaylistEntry()
@@ -56,7 +56,7 @@ playlistEntry = C_LobbyMatchmakerInfo.GetCurrQueuePlaylistEntry()
 
 ### C_LobbyMatchmakerInfo.GetCurrQueueState
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 queueState = C_LobbyMatchmakerInfo.GetCurrQueueState()
@@ -68,7 +68,7 @@ queueState = C_LobbyMatchmakerInfo.GetCurrQueueState()
 
 ### C_LobbyMatchmakerInfo.GetQueueFromMainlineEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 queueFromMainlineEnabled = C_LobbyMatchmakerInfo.GetQueueFromMainlineEnabled()
@@ -80,7 +80,7 @@ queueFromMainlineEnabled = C_LobbyMatchmakerInfo.GetQueueFromMainlineEnabled()
 
 ### C_LobbyMatchmakerInfo.GetQueueStartTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 queueStartTime = C_LobbyMatchmakerInfo.GetQueueStartTime()
@@ -92,7 +92,7 @@ queueStartTime = C_LobbyMatchmakerInfo.GetQueueStartTime()
 
 ### C_LobbyMatchmakerInfo.IsInQueue
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInQueue = C_LobbyMatchmakerInfo.IsInQueue()
@@ -104,7 +104,7 @@ isInQueue = C_LobbyMatchmakerInfo.IsInQueue()
 
 ### C_LobbyMatchmakerInfo.RespondToQueuePop
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LobbyMatchmakerInfo.RespondToQueuePop(acceptQueue)
@@ -118,17 +118,17 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LOBBY_MATCHMAKER_QUEUE_ABANDONED](#lobby_matchmaker_queue_abandoned) | ✓ | ✓ | ✓ | ✓ |
-| [LOBBY_MATCHMAKER_QUEUE_ERROR](#lobby_matchmaker_queue_error) | ✓ | ✓ | ✓ | ✓ |
-| [LOBBY_MATCHMAKER_QUEUE_EXPIRED](#lobby_matchmaker_queue_expired) | ✓ | ✓ | ✓ | ✓ |
-| [LOBBY_MATCHMAKER_QUEUE_POPPED](#lobby_matchmaker_queue_popped) | ✓ | ✓ | ✓ | ✓ |
-| [LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE](#lobby_matchmaker_queue_status_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LOBBY_MATCHMAKER_QUEUE_ABANDONED](#lobby_matchmaker_queue_abandoned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOBBY_MATCHMAKER_QUEUE_ERROR](#lobby_matchmaker_queue_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOBBY_MATCHMAKER_QUEUE_EXPIRED](#lobby_matchmaker_queue_expired) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOBBY_MATCHMAKER_QUEUE_POPPED](#lobby_matchmaker_queue_popped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE](#lobby_matchmaker_queue_status_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### LOBBY_MATCHMAKER_QUEUE_ABANDONED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -136,7 +136,7 @@ Flags: `SynchronousEvent`
 
 ### LOBBY_MATCHMAKER_QUEUE_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -144,7 +144,7 @@ Flags: `SynchronousEvent`
 
 ### LOBBY_MATCHMAKER_QUEUE_EXPIRED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -152,7 +152,7 @@ Flags: `SynchronousEvent`
 
 ### LOBBY_MATCHMAKER_QUEUE_POPPED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -160,7 +160,7 @@ Flags: `SynchronousEvent`
 
 ### LOBBY_MATCHMAKER_QUEUE_STATUS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -170,7 +170,7 @@ Flags: `SynchronousEvent`
 
 ### LobbyMatchmakerQueueInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -183,7 +183,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.PlunderstormQueueState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

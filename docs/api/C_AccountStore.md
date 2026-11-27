@@ -5,27 +5,27 @@
 - **Blizzard system name(s):** AccountStore
 - **Source file(s):** `AccountStoreDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BeginPurchase](#c_accountstorebeginpurchase) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategories](#c_accountstoregetcategories) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategoryInfo](#c_accountstoregetcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCategoryItems](#c_accountstoregetcategoryitems) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyAvailable](#c_accountstoregetcurrencyavailable) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyIDForStore](#c_accountstoregetcurrencyidforstore) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrencyInfo](#c_accountstoregetcurrencyinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemInfo](#c_accountstoregetiteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetStoreFrontState](#c_accountstoregetstorefrontstate) | ✓ | ✓ | ✓ | ✓ |
-| [RefundItem](#c_accountstorerefunditem) | ✓ | ✓ | ✓ | ✓ |
-| [RequestStoreFrontInfoUpdate](#c_accountstorerequeststorefrontinfoupdate) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BeginPurchase](#c_accountstorebeginpurchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategories](#c_accountstoregetcategories) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategoryInfo](#c_accountstoregetcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCategoryItems](#c_accountstoregetcategoryitems) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyAvailable](#c_accountstoregetcurrencyavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyIDForStore](#c_accountstoregetcurrencyidforstore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrencyInfo](#c_accountstoregetcurrencyinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemInfo](#c_accountstoregetiteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStoreFrontState](#c_accountstoregetstorefrontstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefundItem](#c_accountstorerefunditem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestStoreFrontInfoUpdate](#c_accountstorerequeststorefrontinfoupdate) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AccountStore.BeginPurchase
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 purchaseStarted = C_AccountStore.BeginPurchase(itemID)
@@ -43,7 +43,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetCategories
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categories = C_AccountStore.GetCategories(storeFrontID)
@@ -61,7 +61,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetCategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_AccountStore.GetCategoryInfo(categoryID)
@@ -79,7 +79,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetCategoryItems
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemIDs = C_AccountStore.GetCategoryItems(categoryID)
@@ -97,7 +97,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetCurrencyAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 amount = C_AccountStore.GetCurrencyAvailable(currencyID)
@@ -115,7 +115,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetCurrencyIDForStore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currencyID = C_AccountStore.GetCurrencyIDForStore(storeFrontID)
@@ -133,7 +133,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetCurrencyInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_AccountStore.GetCurrencyInfo(currencyID)
@@ -151,7 +151,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetItemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_AccountStore.GetItemInfo(itemID)
@@ -169,7 +169,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.GetStoreFrontState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 state = C_AccountStore.GetStoreFrontState(storeFrontID)
@@ -187,7 +187,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.RefundItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 refundStarted = C_AccountStore.RefundItem(itemID)
@@ -205,7 +205,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AccountStore.RequestStoreFrontInfoUpdate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AccountStore.RequestStoreFrontInfoUpdate(storeFrontID)
@@ -219,17 +219,17 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACCOUNT_STORE_CURRENCY_AVAILABLE_UPDATED](#account_store_currency_available_updated) | ✓ | ✓ | ✓ | ✓ |
-| [ACCOUNT_STORE_FRONT_UPDATED](#account_store_front_updated) | ✓ | ✓ | ✓ | ✓ |
-| [ACCOUNT_STORE_ITEM_INFO_UPDATED](#account_store_item_info_updated) | ✓ | ✓ | ✓ | ✓ |
-| [ACCOUNT_STORE_TRANSACTION_ERROR](#account_store_transaction_error) | ✓ | ✓ | ✓ | ✓ |
-| [STORE_FRONT_STATE_UPDATED](#store_front_state_updated) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACCOUNT_STORE_CURRENCY_AVAILABLE_UPDATED](#account_store_currency_available_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACCOUNT_STORE_FRONT_UPDATED](#account_store_front_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACCOUNT_STORE_ITEM_INFO_UPDATED](#account_store_item_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACCOUNT_STORE_TRANSACTION_ERROR](#account_store_transaction_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [STORE_FRONT_STATE_UPDATED](#store_front_state_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACCOUNT_STORE_CURRENCY_AVAILABLE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -239,7 +239,7 @@ Flags: `SynchronousEvent`
 
 ### ACCOUNT_STORE_FRONT_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -249,7 +249,7 @@ Flags: `SynchronousEvent`
 
 ### ACCOUNT_STORE_ITEM_INFO_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -259,7 +259,7 @@ Flags: `SynchronousEvent`
 
 ### ACCOUNT_STORE_TRANSACTION_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -269,7 +269,7 @@ Flags: `SynchronousEvent`
 
 ### STORE_FRONT_STATE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -281,7 +281,7 @@ Flags: `SynchronousEvent`
 
 ### AccountStoreCategoryInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -292,7 +292,7 @@ Flags: `SynchronousEvent`
 
 ### AccountStoreCurrencyInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -304,7 +304,7 @@ Flags: `SynchronousEvent`
 
 ### AccountStoreItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

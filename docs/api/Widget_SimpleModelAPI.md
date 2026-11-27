@@ -5,81 +5,81 @@
 - **Blizzard system name(s):** SimpleModelAPI
 - **Source file(s):** `SimpleModelAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AdvanceTime](#objadvancetime) | ✓ | ✓ | ✓ | ✓ |
-| [ClearFog](#objclearfog) | ✓ | ✓ | ✓ | ✓ |
-| [ClearModel](#objclearmodel) | ✓ | ✓ | ✓ | ✓ |
-| [ClearTransform](#objcleartransform) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraDistance](#objgetcameradistance) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraFacing](#objgetcamerafacing) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraPosition](#objgetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraRoll](#objgetcameraroll) | ✓ | ✓ | ✓ | ✓ |
-| [GetCameraTarget](#objgetcameratarget) | ✓ | ✓ | ✓ | ✓ |
-| [GetDesaturation](#objgetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [GetFacing](#objgetfacing) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogColor](#objgetfogcolor) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogFar](#objgetfogfar) | ✓ | ✓ | ✓ | ✓ |
-| [GetFogNear](#objgetfognear) | ✓ | ✓ | ✓ | ✓ |
-| [GetLight](#objgetlight) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelAlpha](#objgetmodelalpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelDrawLayer](#objgetmodeldrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelFileID](#objgetmodelfileid) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelScale](#objgetmodelscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetPaused](#objgetpaused) | ✓ | ✓ | ✓ | ✓ |
-| [GetPitch](#objgetpitch) | ✓ | ✓ | ✓ | ✓ |
-| [GetPosition](#objgetposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoll](#objgetroll) | ✓ | ✓ | ✓ | ✓ |
-| [GetShadowEffect](#objgetshadoweffect) | ✓ | ✓ | ✓ | ✓ |
-| [GetViewInsets](#objgetviewinsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetViewTranslation](#objgetviewtranslation) | ✓ | ✓ | ✓ | ✓ |
-| [GetWorldScale](#objgetworldscale) | ✓ | ✓ | ✓ | ✓ |
-| [HasAttachmentPoints](#objhasattachmentpoints) | ✓ | ✓ | ✓ | ✓ |
-| [HasCustomCamera](#objhascustomcamera) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingModelCenterToTransform](#objisusingmodelcentertotransform) | ✓ | ✓ | ✓ | ✓ |
-| [MakeCurrentCameraCustom](#objmakecurrentcameracustom) | ✓ | ✓ | ✓ | ✓ |
-| [ReplaceIconTexture](#objreplaceicontexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetCamera](#objsetcamera) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraDistance](#objsetcameradistance) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraFacing](#objsetcamerafacing) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraPosition](#objsetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraRoll](#objsetcameraroll) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraTarget](#objsetcameratarget) | ✓ | ✓ | ✓ | ✓ |
-| [SetCustomCamera](#objsetcustomcamera) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [SetFacing](#objsetfacing) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogColor](#objsetfogcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogFar](#objsetfogfar) | ✓ | ✓ | ✓ | ✓ |
-| [SetFogNear](#objsetfognear) | ✓ | ✓ | ✓ | ✓ |
-| [SetGlow](#objsetglow) | ✓ | ✓ | ✓ | ✓ |
-| [SetGradientMask](#objsetgradientmask) | ✓ | ✓ | ✓ | ✓ |
-| [SetLight](#objsetlight) | ✓ | ✓ | ✓ | ✓ |
-| [SetModel](#objsetmodel) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelAlpha](#objsetmodelalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelDrawLayer](#objsetmodeldrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelScale](#objsetmodelscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetParticlesEnabled](#objsetparticlesenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ |
-| [SetPitch](#objsetpitch) | ✓ | ✓ | ✓ | ✓ |
-| [SetPosition](#objsetposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetRoll](#objsetroll) | ✓ | ✓ | ✓ | ✓ |
-| [SetSequence](#objsetsequence) | ✓ | ✓ | ✓ | ✓ |
-| [SetSequenceTime](#objsetsequencetime) | ✓ | ✓ | ✓ | ✓ |
-| [SetShadowEffect](#objsetshadoweffect) | ✓ | ✓ | ✓ | ✓ |
-| [SetTransform](#objsettransform) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseGBuffer](#objsetusegbuffer) | ✓ | ✓ | ✓ | ✓ |
-| [SetViewInsets](#objsetviewinsets) | ✓ | ✓ | ✓ | ✓ |
-| [SetViewTranslation](#objsetviewtranslation) | ✓ | ✓ | ✓ | ✓ |
-| [TransformCameraSpaceToModelSpace](#objtransformcameraspacetomodelspace) | ✓ | ✓ | ✓ | ✓ |
-| [UseModelCenterToTransform](#objusemodelcentertotransform) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AdvanceTime](#objadvancetime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearFog](#objclearfog) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearModel](#objclearmodel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearTransform](#objcleartransform) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraDistance](#objgetcameradistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraFacing](#objgetcamerafacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraPosition](#objgetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraRoll](#objgetcameraroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCameraTarget](#objgetcameratarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDesaturation](#objgetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFacing](#objgetfacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogColor](#objgetfogcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogFar](#objgetfogfar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFogNear](#objgetfognear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLight](#objgetlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelAlpha](#objgetmodelalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelDrawLayer](#objgetmodeldrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelFileID](#objgetmodelfileid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelScale](#objgetmodelscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPaused](#objgetpaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPitch](#objgetpitch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPosition](#objgetposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoll](#objgetroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetShadowEffect](#objgetshadoweffect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetViewInsets](#objgetviewinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetViewTranslation](#objgetviewtranslation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWorldScale](#objgetworldscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAttachmentPoints](#objhasattachmentpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasCustomCamera](#objhascustomcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingModelCenterToTransform](#objisusingmodelcentertotransform) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MakeCurrentCameraCustom](#objmakecurrentcameracustom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReplaceIconTexture](#objreplaceicontexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCamera](#objsetcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraDistance](#objsetcameradistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraFacing](#objsetcamerafacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraPosition](#objsetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraRoll](#objsetcameraroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraTarget](#objsetcameratarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCustomCamera](#objsetcustomcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFacing](#objsetfacing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogColor](#objsetfogcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogFar](#objsetfogfar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFogNear](#objsetfognear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGlow](#objsetglow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGradientMask](#objsetgradientmask) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLight](#objsetlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModel](#objsetmodel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelAlpha](#objsetmodelalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelDrawLayer](#objsetmodeldrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelScale](#objsetmodelscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetParticlesEnabled](#objsetparticlesenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPitch](#objsetpitch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPosition](#objsetposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRoll](#objsetroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSequence](#objsetsequence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSequenceTime](#objsetsequencetime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShadowEffect](#objsetshadoweffect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTransform](#objsettransform) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseGBuffer](#objsetusegbuffer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetViewInsets](#objsetviewinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetViewTranslation](#objsetviewtranslation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TransformCameraSpaceToModelSpace](#objtransformcameraspacetomodelspace) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UseModelCenterToTransform](#objusemodelcentertotransform) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AdvanceTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AdvanceTime()
@@ -87,7 +87,7 @@ obj:AdvanceTime()
 
 ### ClearFog
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearFog()
@@ -95,7 +95,7 @@ obj:ClearFog()
 
 ### ClearModel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearModel()
@@ -103,7 +103,7 @@ obj:ClearModel()
 
 ### ClearTransform
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearTransform()
@@ -111,7 +111,7 @@ obj:ClearTransform()
 
 ### GetCameraDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 distance = obj:GetCameraDistance()
@@ -123,7 +123,7 @@ distance = obj:GetCameraDistance()
 
 ### GetCameraFacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 radians = obj:GetCameraFacing()
@@ -135,7 +135,7 @@ radians = obj:GetCameraFacing()
 
 ### GetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 positionX, positionY, positionZ = obj:GetCameraPosition()
@@ -149,7 +149,7 @@ positionX, positionY, positionZ = obj:GetCameraPosition()
 
 ### GetCameraRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 radians = obj:GetCameraRoll()
@@ -161,7 +161,7 @@ radians = obj:GetCameraRoll()
 
 ### GetCameraTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 targetX, targetY, targetZ = obj:GetCameraTarget()
@@ -175,7 +175,7 @@ targetX, targetY, targetZ = obj:GetCameraTarget()
 
 ### GetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 strength = obj:GetDesaturation()
@@ -187,7 +187,7 @@ strength = obj:GetDesaturation()
 
 ### GetFacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 facing = obj:GetFacing()
@@ -199,7 +199,7 @@ facing = obj:GetFacing()
 
 ### GetFogColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetFogColor()
@@ -214,7 +214,7 @@ colorR, colorG, colorB, colorA = obj:GetFogColor()
 
 ### GetFogFar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fogFar = obj:GetFogFar()
@@ -226,7 +226,7 @@ fogFar = obj:GetFogFar()
 
 ### GetFogNear
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fogNear = obj:GetFogNear()
@@ -238,7 +238,7 @@ fogNear = obj:GetFogNear()
 
 ### GetLight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled, light = obj:GetLight()
@@ -251,7 +251,7 @@ enabled, light = obj:GetLight()
 
 ### GetModelAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 alpha = obj:GetModelAlpha()
@@ -263,7 +263,7 @@ alpha = obj:GetModelAlpha()
 
 ### GetModelDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layer, sublayer = obj:GetModelDrawLayer()
@@ -276,7 +276,7 @@ layer, sublayer = obj:GetModelDrawLayer()
 
 ### GetModelFileID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modelFileID = obj:GetModelFileID()
@@ -288,7 +288,7 @@ modelFileID = obj:GetModelFileID()
 
 ### GetModelScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = obj:GetModelScale()
@@ -300,7 +300,7 @@ scale = obj:GetModelScale()
 
 ### GetPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 paused = obj:GetPaused()
@@ -312,7 +312,7 @@ paused = obj:GetPaused()
 
 ### GetPitch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 pitch = obj:GetPitch()
@@ -324,7 +324,7 @@ pitch = obj:GetPitch()
 
 ### GetPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 positionX, positionY, positionZ = obj:GetPosition()
@@ -338,7 +338,7 @@ positionX, positionY, positionZ = obj:GetPosition()
 
 ### GetRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 roll = obj:GetRoll()
@@ -350,7 +350,7 @@ roll = obj:GetRoll()
 
 ### GetShadowEffect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 strength = obj:GetShadowEffect()
@@ -362,7 +362,7 @@ strength = obj:GetShadowEffect()
 
 ### GetViewInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = obj:GetViewInsets()
@@ -377,7 +377,7 @@ left, right, top, bottom = obj:GetViewInsets()
 
 ### GetViewTranslation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 x, y = obj:GetViewTranslation()
@@ -390,7 +390,7 @@ x, y = obj:GetViewTranslation()
 
 ### GetWorldScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 worldScale = obj:GetWorldScale()
@@ -402,7 +402,7 @@ worldScale = obj:GetWorldScale()
 
 ### HasAttachmentPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAttachmentPoints = obj:HasAttachmentPoints()
@@ -414,7 +414,7 @@ hasAttachmentPoints = obj:HasAttachmentPoints()
 
 ### HasCustomCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasCustomCamera = obj:HasCustomCamera()
@@ -426,7 +426,7 @@ hasCustomCamera = obj:HasCustomCamera()
 
 ### IsUsingModelCenterToTransform
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 useCenter = obj:IsUsingModelCenterToTransform()
@@ -438,7 +438,7 @@ useCenter = obj:IsUsingModelCenterToTransform()
 
 ### MakeCurrentCameraCustom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:MakeCurrentCameraCustom()
@@ -446,7 +446,7 @@ obj:MakeCurrentCameraCustom()
 
 ### ReplaceIconTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ReplaceIconTexture(asset)
@@ -460,7 +460,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCamera(cameraIndex)
@@ -474,7 +474,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraDistance(distance)
@@ -488,7 +488,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraFacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraFacing(radians)
@@ -502,7 +502,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraPosition(positionX, positionY, positionZ)
@@ -518,7 +518,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraRoll(radians)
@@ -532,7 +532,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraTarget(targetX, targetY, targetZ)
@@ -548,7 +548,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCustomCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCustomCamera(cameraIndex)
@@ -562,7 +562,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesaturation(strength)
@@ -576,7 +576,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFacing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFacing(facing)
@@ -590,7 +590,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogColor(colorR, colorG, colorB, a?)
@@ -607,7 +607,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogFar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogFar(fogFar)
@@ -621,7 +621,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFogNear
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFogNear(fogNear)
@@ -635,7 +635,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetGlow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetGlow(glow)
@@ -649,7 +649,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetGradientMask
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetGradientMask(grad0, grad1, grad2, grad3)
@@ -666,7 +666,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLight(enabled, light)
@@ -681,7 +681,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetModel(asset, noMip)
@@ -696,7 +696,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetModelAlpha(alpha)
@@ -710,7 +710,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetModelDrawLayer(layer)
@@ -724,7 +724,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetModelScale(scale)
@@ -738,7 +738,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetParticlesEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetParticlesEnabled(enabled)
@@ -752,7 +752,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPaused(paused)
@@ -766,7 +766,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPitch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPitch(pitch)
@@ -780,7 +780,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPosition(positionX, positionY, positionZ)
@@ -796,7 +796,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRoll(roll)
@@ -810,7 +810,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSequence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSequence(sequence)
@@ -824,7 +824,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSequenceTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSequenceTime(sequence, timeOffset)
@@ -839,7 +839,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShadowEffect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShadowEffect(strength)
@@ -853,7 +853,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTransform
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTransform(translation?, rotation?, scale?)
@@ -869,7 +869,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseGBuffer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseGBuffer(useGBuffer)
@@ -883,7 +883,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetViewInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetViewInsets(left, right, top, bottom)
@@ -900,7 +900,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetViewTranslation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetViewTranslation(x, y)
@@ -915,7 +915,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TransformCameraSpaceToModelSpace
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modelPosition = obj:TransformCameraSpaceToModelSpace(cameraPosition)
@@ -933,7 +933,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UseModelCenterToTransform
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UseModelCenterToTransform(useCenter)

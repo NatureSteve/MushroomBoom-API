@@ -1,25 +1,25 @@
 # C_SplashScreen
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_SplashScreen` (functions are called as `C_SplashScreen.Name(...)`)
 - **Blizzard system name(s):** SplashScreen
 - **Source file(s):** `SplashScreenDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AcknowledgeSplash](#c_splashscreenacknowledgesplash) | ✓ | · | · | · |
-| [CanViewSplashScreen](#c_splashscreencanviewsplashscreen) | ✓ | · | · | · |
-| [RequestLatestSplashScreen](#c_splashscreenrequestlatestsplashscreen) | ✓ | · | · | · |
-| [SendSplashScreenActionLaunchedTelem](#c_splashscreensendsplashscreenactionlaunchedtelem) | ✓ | · | · | · |
-| [SendSplashScreenCloseTelem](#c_splashscreensendsplashscreenclosetelem) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AcknowledgeSplash](#c_splashscreenacknowledgesplash) | ✓ | ✓ | · | · | · |
+| [CanViewSplashScreen](#c_splashscreencanviewsplashscreen) | ✓ | ✓ | · | · | · |
+| [RequestLatestSplashScreen](#c_splashscreenrequestlatestsplashscreen) | ✓ | ✓ | · | · | · |
+| [SendSplashScreenActionLaunchedTelem](#c_splashscreensendsplashscreenactionlaunchedtelem) | ✓ | ✓ | · | · | · |
+| [SendSplashScreenCloseTelem](#c_splashscreensendsplashscreenclosetelem) | ✓ | ✓ | · | · | · |
 
 ### C_SplashScreen.AcknowledgeSplash
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SplashScreen.AcknowledgeSplash()
@@ -27,7 +27,7 @@ C_SplashScreen.AcknowledgeSplash()
 
 ### C_SplashScreen.CanViewSplashScreen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canView = C_SplashScreen.CanViewSplashScreen()
@@ -39,7 +39,7 @@ canView = C_SplashScreen.CanViewSplashScreen()
 
 ### C_SplashScreen.RequestLatestSplashScreen
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SplashScreen.RequestLatestSplashScreen(fromGameMenu)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SplashScreen.SendSplashScreenActionLaunchedTelem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SplashScreen.SendSplashScreenActionLaunchedTelem()
@@ -63,7 +63,7 @@ Flags: `HasRestrictions`
 
 ### C_SplashScreen.SendSplashScreenCloseTelem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SplashScreen.SendSplashScreenCloseTelem()
@@ -73,13 +73,13 @@ Flags: `HasRestrictions`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [OPEN_SPLASH_SCREEN](#open_splash_screen) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [OPEN_SPLASH_SCREEN](#open_splash_screen) | ✓ | ✓ | · | · | · |
 
 ### OPEN_SPLASH_SCREEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -91,7 +91,7 @@ Flags: `SynchronousEvent`
 
 ### SplashScreenInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

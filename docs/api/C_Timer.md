@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** UITimer
 - **Source file(s):** `UITimerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [After](#c_timerafter) | ✓ | ✓ | ✓ | ✓ |
-| [NewTicker](#c_timernewticker) | ✓ | ✓ | ✓ | ✓ |
-| [NewTimedSignalMap](#c_timernewtimedsignalmap) | ✓ | · | · | · |
-| [NewTimer](#c_timernewtimer) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [After](#c_timerafter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NewTicker](#c_timernewticker) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NewTimedSignalMap](#c_timernewtimedsignalmap) | ✓ | ✓ | · | · | · |
+| [NewTimer](#c_timernewtimer) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Timer.After
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Timer.After(seconds, callback)
@@ -33,7 +33,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Timer.NewTicker
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cbObject = C_Timer.NewTicker(seconds, callback, iterations?)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Timer.NewTimedSignalMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 signalMap = C_Timer.NewTimedSignalMap(callback)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Timer.NewTimer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cbObject = C_Timer.NewTimer(seconds, callback)
@@ -94,7 +94,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TickerCallback
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function(cb: TimerCallback)
@@ -102,7 +102,7 @@ function(cb: TimerCallback)
 
 ### TimerCallback
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function()

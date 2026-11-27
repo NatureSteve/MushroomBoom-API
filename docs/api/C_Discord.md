@@ -1,40 +1,41 @@
 # C_Discord
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Discord` (functions are called as `C_Discord.Name(...)`)
 - **Blizzard system name(s):** Discord
 - **Source file(s):** `DiscordDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Authorize](#c_discordauthorize) | ✓ | · | · | · |
-| [GetDiscordChannelName](#c_discordgetdiscordchannelname) | ✓ | · | · | · |
-| [GetDiscordUserID](#c_discordgetdiscorduserid) | ✓ | · | · | · |
-| [GetDiscordUserName](#c_discordgetdiscordusername) | ✓ | · | · | · |
-| [GetDisplayNameType](#c_discordgetdisplaynametype) | ✓ | · | · | · |
-| [GetGuildLinkStatus](#c_discordgetguildlinkstatus) | ✓ | · | · | · |
-| [GetNumDiscordChannels](#c_discordgetnumdiscordchannels) | ✓ | · | · | · |
-| [GetNumDiscordServers](#c_discordgetnumdiscordservers) | ✓ | · | · | · |
-| [GetServerLinkableChannels](#c_discordgetserverlinkablechannels) | ✓ | · | · | · |
-| [GetServerName](#c_discordgetservername) | ✓ | · | · | · |
-| [GuildLink](#c_discordguildlink) | ✓ | · | · | · |
-| [GuildUnlink](#c_discordguildunlink) | ✓ | · | · | · |
-| [IsEnabled](#c_discordisenabled) | ✓ | · | · | · |
-| [IsGuildChannelLinked](#c_discordisguildchannellinked) | ✓ | · | · | · |
-| [IsGuildSettingSet](#c_discordisguildsettingset) | ✓ | · | · | · |
-| [IsUserOAuthed](#c_discordisuseroauthed) | ✓ | · | · | · |
-| [RefreshAuth](#c_discordrefreshauth) | ✓ | · | · | · |
-| [SetGuildSetting](#c_discordsetguildsetting) | ✓ | · | · | · |
-| [UpdateDiscordServers](#c_discordupdatediscordservers) | ✓ | · | · | · |
-| [UpdateGuildLobby](#c_discordupdateguildlobby) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Authorize](#c_discordauthorize) | ✓ | ✓ | · | · | · |
+| [GetDiscordChannelName](#c_discordgetdiscordchannelname) | ✓ | ✓ | · | · | · |
+| [GetDiscordUserID](#c_discordgetdiscorduserid) | ✓ | ✓ | · | · | · |
+| [GetDiscordUserName](#c_discordgetdiscordusername) | ✓ | ✓ | · | · | · |
+| [GetDisplayNameType](#c_discordgetdisplaynametype) | ✓ | ✓ | · | · | · |
+| [GetGuildLinkStatus](#c_discordgetguildlinkstatus) | ✓ | ✓ | · | · | · |
+| [GetNumDiscordChannels](#c_discordgetnumdiscordchannels) | ✓ | ✓ | · | · | · |
+| [GetNumDiscordServers](#c_discordgetnumdiscordservers) | ✓ | ✓ | · | · | · |
+| [GetServerLinkableChannels](#c_discordgetserverlinkablechannels) | ✓ | ✓ | · | · | · |
+| [GetServerName](#c_discordgetservername) | ✓ | ✓ | · | · | · |
+| [GuildLink](#c_discordguildlink) | ✓ | ✓ | · | · | · |
+| [GuildUnlink](#c_discordguildunlink) | ✓ | ✓ | · | · | · |
+| [IsEnabled](#c_discordisenabled) | ✓ | ✓ | · | · | · |
+| [IsGuildChannelLinked](#c_discordisguildchannellinked) | ✓ | ✓ | · | · | · |
+| [IsGuildSettingSet](#c_discordisguildsettingset) | ✓ | ✓ | · | · | · |
+| [IsUserOAuthed](#c_discordisuseroauthed) | ✓ | ✓ | · | · | · |
+| [IsVoiceEnabled](#c_discordisvoiceenabled) | ✓ | · | · | · | · |
+| [RefreshAuth](#c_discordrefreshauth) | ✓ | ✓ | · | · | · |
+| [SetGuildSetting](#c_discordsetguildsetting) | ✓ | ✓ | · | · | · |
+| [UpdateDiscordServers](#c_discordupdatediscordservers) | ✓ | ✓ | · | · | · |
+| [UpdateGuildLobby](#c_discordupdateguildlobby) | ✓ | ✓ | · | · | · |
 
 ### C_Discord.Authorize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.Authorize()
@@ -44,7 +45,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.GetDiscordChannelName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_Discord.GetDiscordChannelName(serverIndex, channelIndex)
@@ -63,7 +64,9 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.GetDiscordUserID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
 
 ```lua
 userID = C_Discord.GetDiscordUserID()
@@ -71,13 +74,27 @@ userID = C_Discord.GetDiscordUserID()
 
 | Return | Type | Notes |
 |---|---|---|
-| `userID` | `DiscordID` |  |
+| `userID` | `DiscordMemberOpaqueID` |  |
+
+Flags: `HasRestrictions`
+
+**Signature in Retail:**
+
+```lua
+userID = C_Discord.GetDiscordUserID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `userID` | [`DiscordID`](DiscordConstants.md#discordid) |  |
 
 Flags: `HasRestrictions`
 
 ### C_Discord.GetDiscordUserName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
 
 ```lua
 userName = C_Discord.GetDiscordUserName(userID)
@@ -85,7 +102,23 @@ userName = C_Discord.GetDiscordUserName(userID)
 
 | Argument | Type | Notes |
 |---|---|---|
-| `userID` | `DiscordID` |  |
+| `userID` | `DiscordMemberOpaqueID` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `userName` | `KStringDiscordUserName` |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
+
+```lua
+userName = C_Discord.GetDiscordUserName(userID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `userID` | [`DiscordID`](DiscordConstants.md#discordid) |  |
 
 | Return | Type | Notes |
 |---|---|---|
@@ -95,7 +128,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.GetDisplayNameType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 type = C_Discord.GetDisplayNameType()
@@ -109,7 +142,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.GetGuildLinkStatus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFullyLinked, linkedChannelName, linkedServerName = C_Discord.GetGuildLinkStatus()
@@ -125,7 +158,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.GetNumDiscordChannels
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 count, valid = C_Discord.GetNumDiscordChannels(serverIndex)
@@ -144,7 +177,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.GetNumDiscordServers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 count = C_Discord.GetNumDiscordServers()
@@ -158,7 +191,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.GetServerLinkableChannels
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.GetServerLinkableChannels(index)
@@ -172,7 +205,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.GetServerName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_Discord.GetServerName(index)
@@ -190,7 +223,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.GuildLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.GuildLink(serverIndex, channelIndex)
@@ -205,7 +238,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.GuildUnlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.GuildUnlink()
@@ -215,7 +248,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.IsEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enabled = C_Discord.IsEnabled()
@@ -227,7 +260,7 @@ enabled = C_Discord.IsEnabled()
 
 ### C_Discord.IsGuildChannelLinked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isLinked = C_Discord.IsGuildChannelLinked()
@@ -241,7 +274,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.IsGuildSettingSet
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSet = C_Discord.IsGuildSettingSet(setting)
@@ -259,7 +292,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.IsUserOAuthed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasOAuth = C_Discord.IsUserOAuthed()
@@ -271,9 +304,21 @@ hasOAuth = C_Discord.IsUserOAuthed()
 
 Flags: `HasRestrictions`
 
+### C_Discord.IsVoiceEnabled
+
+**Versions:** Forever `[F----]`
+
+```lua
+enabled = C_Discord.IsVoiceEnabled()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
 ### C_Discord.RefreshAuth
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.RefreshAuth()
@@ -283,7 +328,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.SetGuildSetting
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.SetGuildSetting(setting, set)
@@ -298,7 +343,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Discord.UpdateDiscordServers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.UpdateDiscordServers()
@@ -308,7 +353,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.UpdateGuildLobby
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Discord.UpdateGuildLobby()
@@ -318,18 +363,18 @@ Flags: `HasRestrictions`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DISCORD_GUILD_ACHIEVEMENT](#discord_guild_achievement) | ✓ | · | · | · |
-| [DISCORD_GUILD_LOBBY_UPDATE](#discord_guild_lobby_update) | ✓ | · | · | · |
-| [DISCORD_GUILD_SETTINGS_UPDATE](#discord_guild_settings_update) | ✓ | · | · | · |
-| [DISCORD_LINK_UPDATE](#discord_link_update) | ✓ | · | · | · |
-| [DISCORD_SERVER_LIST_UPDATE](#discord_server_list_update) | ✓ | · | · | · |
-| [DISCORD_STATUS_UPDATE](#discord_status_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DISCORD_GUILD_ACHIEVEMENT](#discord_guild_achievement) | ✓ | ✓ | · | · | · |
+| [DISCORD_GUILD_LOBBY_UPDATE](#discord_guild_lobby_update) | ✓ | ✓ | · | · | · |
+| [DISCORD_GUILD_SETTINGS_UPDATE](#discord_guild_settings_update) | ✓ | ✓ | · | · | · |
+| [DISCORD_LINK_UPDATE](#discord_link_update) | ✓ | ✓ | · | · | · |
+| [DISCORD_SERVER_LIST_UPDATE](#discord_server_list_update) | ✓ | ✓ | · | · | · |
+| [DISCORD_STATUS_UPDATE](#discord_status_update) | ✓ | ✓ | · | · | · |
 
 ### DISCORD_GUILD_ACHIEVEMENT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -339,7 +384,7 @@ Flags: `SynchronousEvent`
 
 ### DISCORD_GUILD_LOBBY_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -347,7 +392,7 @@ Flags: `SynchronousEvent`
 
 ### DISCORD_GUILD_SETTINGS_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -355,7 +400,7 @@ Flags: `SynchronousEvent`
 
 ### DISCORD_LINK_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -363,7 +408,7 @@ Flags: `SynchronousEvent`
 
 ### DISCORD_SERVER_LIST_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -371,7 +416,7 @@ Flags: `SynchronousEvent`
 
 ### DISCORD_STATUS_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

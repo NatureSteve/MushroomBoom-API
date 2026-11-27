@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** UIWidgetManagerShared
 - **Source file(s):** `UIWidgetManagerSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.MapIconUIWidgetSetType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +25,7 @@ Lua: `Enum.MapIconUIWidgetSetType`
 
 Lua: `Enum.SpellDisplayBorderColor`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -43,7 +43,7 @@ Lua: `Enum.SpellDisplayBorderColor`
 
 Lua: `Enum.UIWidgetFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -53,7 +53,7 @@ Lua: `Enum.UIWidgetFlag`
 
 Lua: `Enum.UIWidgetHorizontalDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -64,7 +64,7 @@ Lua: `Enum.UIWidgetHorizontalDirection`
 
 Lua: `Enum.UIWidgetLayoutDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -78,7 +78,7 @@ Lua: `Enum.UIWidgetLayoutDirection`
 
 Lua: `Enum.UIWidgetModelSceneLayer`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -90,7 +90,7 @@ Lua: `Enum.UIWidgetModelSceneLayer`
 
 Lua: `Enum.UIWidgetScale`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -115,7 +115,7 @@ Lua: `Enum.UIWidgetScale`
 
 Lua: `Enum.UIWidgetSetLayoutDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -127,7 +127,7 @@ Lua: `Enum.UIWidgetSetLayoutDirection`
 
 Lua: `Enum.UIWidgetVisualizationType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

@@ -5,65 +5,66 @@
 - **Blizzard system name(s):** FrameAPIModelSceneFrameActorBase
 - **Source file(s):** `FrameAPIModelSceneFrameActorBaseDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearModel](#objclearmodel) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveBoundingBox](#objgetactiveboundingbox) | ✓ | ✓ | ✓ | ✓ |
-| [GetAlpha](#objgetalpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetAnimation](#objgetanimation) | ✓ | ✓ | ✓ | ✓ |
-| [GetAnimationBlendOperation](#objgetanimationblendoperation) | ✓ | ✓ | ✓ | ✓ |
-| [GetAnimationVariation](#objgetanimationvariation) | ✓ | ✓ | ✓ | ✓ |
-| [GetDesaturation](#objgetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxBoundingBox](#objgetmaxboundingbox) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelFileID](#objgetmodelfileid) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelPath](#objgetmodelpath) | ✓ | ✓ | ✓ | ✓ |
-| [GetModelUnitGUID](#objgetmodelunitguid) | ✓ | ✓ | ✓ | ✓ |
-| [GetParticleOverrideScale](#objgetparticleoverridescale) | ✓ | ✓ | ✓ | ✓ |
-| [GetPitch](#objgetpitch) | ✓ | ✓ | ✓ | ✓ |
-| [GetPosition](#objgetposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoll](#objgetroll) | ✓ | ✓ | ✓ | ✓ |
-| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellVisualKit](#objgetspellvisualkit) | ✓ | ✓ | ✓ | ✓ |
-| [GetYaw](#objgetyaw) | ✓ | ✓ | ✓ | ✓ |
-| [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ |
-| [IsLoaded](#objisloaded) | ✓ | ✓ | ✓ | ✓ |
-| [IsPreferringModelCollisionBounds](#objispreferringmodelcollisionbounds) | ✓ | ✓ | ✓ | ✓ |
-| [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingCenterForOrigin](#objisusingcenterfororigin) | ✓ | ✓ | ✓ | ✓ |
-| [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ |
-| [PlayAnimationKit](#objplayanimationkit) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlpha](#objsetalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetAnimation](#objsetanimation) | ✓ | ✓ | ✓ | ✓ |
-| [SetAnimationBlendOperation](#objsetanimationblendoperation) | ✓ | ✓ | ✓ | ✓ |
-| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ |
-| [SetGradientMask](#objsetgradientmask) | ✓ | ✓ | ✓ | ✓ |
-| [SetGradientMaskWithDyes](#objsetgradientmaskwithdyes) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelByCreatureDisplayID](#objsetmodelbycreaturedisplayid) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelByFileID](#objsetmodelbyfileid) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelByPath](#objsetmodelbypath) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelByUnit](#objsetmodelbyunit) | ✓ | ✓ | ✓ | ✓ |
-| [SetParticleOverrideScale](#objsetparticleoverridescale) | ✓ | ✓ | ✓ | ✓ |
-| [SetPitch](#objsetpitch) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlayerModelFromGlues](#objsetplayermodelfromglues) | ✓ | ✓ | ✓ | ✓ |
-| [SetPosition](#objsetposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetPreferModelCollisionBounds](#objsetprefermodelcollisionbounds) | ✓ | ✓ | ✓ | ✓ |
-| [SetRoll](#objsetroll) | ✓ | ✓ | ✓ | ✓ |
-| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpellVisualKit](#objsetspellvisualkit) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseCenterForOrigin](#objsetusecenterfororigin) | ✓ | ✓ | ✓ | ✓ |
-| [SetYaw](#objsetyaw) | ✓ | ✓ | ✓ | ✓ |
-| [Show](#objshow) | ✓ | ✓ | ✓ | ✓ |
-| [StopAnimationKit](#objstopanimationkit) | ✓ | ✓ | ✓ | ✓ |
-| [TryOn](#objtryon) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearModel](#objclearmodel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveBoundingBox](#objgetactiveboundingbox) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAlpha](#objgetalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAnimation](#objgetanimation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAnimationBlendOperation](#objgetanimationblendoperation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAnimationVariation](#objgetanimationvariation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDesaturation](#objgetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxBoundingBox](#objgetmaxboundingbox) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelFileID](#objgetmodelfileid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelPath](#objgetmodelpath) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetModelUnitGUID](#objgetmodelunitguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetParticleOverrideScale](#objgetparticleoverridescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPitch](#objgetpitch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPosition](#objgetposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoll](#objgetroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellVisualKit](#objgetspellvisualkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetYaw](#objgetyaw) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLoaded](#objisloaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPreferringModelCollisionBounds](#objispreferringmodelcollisionbounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingCenterForOrigin](#objisusingcenterfororigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayAnimationKit](#objplayanimationkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlpha](#objsetalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAnimation](#objsetanimation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAnimationBlendOperation](#objsetanimationblendoperation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDesaturation](#objsetdesaturation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGradientMask](#objsetgradientmask) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetGradientMaskWithDyes](#objsetgradientmaskwithdyes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelByCreatureDisplayID](#objsetmodelbycreaturedisplayid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelByFileID](#objsetmodelbyfileid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelByPath](#objsetmodelbypath) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelByUnit](#objsetmodelbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelByUnitCreatureDisplayID](#objsetmodelbyunitcreaturedisplayid) | ✓ | · | · | · | · |
+| [SetParticleOverrideScale](#objsetparticleoverridescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPitch](#objsetpitch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlayerModelFromGlues](#objsetplayermodelfromglues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPosition](#objsetposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPreferModelCollisionBounds](#objsetprefermodelcollisionbounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRoll](#objsetroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpellVisualKit](#objsetspellvisualkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseCenterForOrigin](#objsetusecenterfororigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetYaw](#objsetyaw) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Show](#objshow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopAnimationKit](#objstopanimationkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TryOn](#objtryon) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearModel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearModel()
@@ -71,7 +72,7 @@ obj:ClearModel()
 
 ### GetActiveBoundingBox
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 boxBottom, boxTop = obj:GetActiveBoundingBox()
@@ -84,7 +85,7 @@ boxBottom, boxTop = obj:GetActiveBoundingBox()
 
 ### GetAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 alpha = obj:GetAlpha()
@@ -98,7 +99,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Alpha']`
 
 ### GetAnimation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 animation = obj:GetAnimation()
@@ -110,7 +111,7 @@ animation = obj:GetAnimation()
 
 ### GetAnimationBlendOperation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 blendOp = obj:GetAnimationBlendOperation()
@@ -122,7 +123,7 @@ blendOp = obj:GetAnimationBlendOperation()
 
 ### GetAnimationVariation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 variation = obj:GetAnimationVariation()
@@ -134,7 +135,7 @@ variation = obj:GetAnimationVariation()
 
 ### GetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 strength = obj:GetDesaturation()
@@ -146,7 +147,7 @@ strength = obj:GetDesaturation()
 
 ### GetMaxBoundingBox
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 boxBottom, boxTop = obj:GetMaxBoundingBox()
@@ -159,7 +160,7 @@ boxBottom, boxTop = obj:GetMaxBoundingBox()
 
 ### GetModelFileID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 file = obj:GetModelFileID()
@@ -171,7 +172,7 @@ file = obj:GetModelFileID()
 
 ### GetModelPath
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 path = obj:GetModelPath()
@@ -183,7 +184,7 @@ path = obj:GetModelPath()
 
 ### GetModelUnitGUID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 guid = obj:GetModelUnitGUID()
@@ -195,7 +196,7 @@ guid = obj:GetModelUnitGUID()
 
 ### GetParticleOverrideScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = obj:GetParticleOverrideScale()
@@ -207,7 +208,7 @@ scale = obj:GetParticleOverrideScale()
 
 ### GetPitch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 pitch = obj:GetPitch()
@@ -219,7 +220,7 @@ pitch = obj:GetPitch()
 
 ### GetPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 positionX, positionY, positionZ = obj:GetPosition()
@@ -233,7 +234,7 @@ positionX, positionY, positionZ = obj:GetPosition()
 
 ### GetRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 roll = obj:GetRoll()
@@ -245,7 +246,7 @@ roll = obj:GetRoll()
 
 ### GetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = obj:GetScale()
@@ -257,7 +258,7 @@ scale = obj:GetScale()
 
 ### GetSpellVisualKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellVisualKitID = obj:GetSpellVisualKit()
@@ -269,7 +270,7 @@ spellVisualKitID = obj:GetSpellVisualKit()
 
 ### GetYaw
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 yaw = obj:GetYaw()
@@ -281,7 +282,7 @@ yaw = obj:GetYaw()
 
 ### Hide
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Hide()
@@ -289,7 +290,7 @@ obj:Hide()
 
 ### IsLoaded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLoaded = obj:IsLoaded()
@@ -301,7 +302,7 @@ isLoaded = obj:IsLoaded()
 
 ### IsPreferringModelCollisionBounds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 preferringCollisionBounds = obj:IsPreferringModelCollisionBounds()
@@ -313,7 +314,7 @@ preferringCollisionBounds = obj:IsPreferringModelCollisionBounds()
 
 ### IsShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isShown = obj:IsShown()
@@ -325,7 +326,7 @@ isShown = obj:IsShown()
 
 ### IsUsingCenterForOrigin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 x, y, z = obj:IsUsingCenterForOrigin()
@@ -339,7 +340,7 @@ x, y, z = obj:IsUsingCenterForOrigin()
 
 ### IsVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVisible = obj:IsVisible()
@@ -351,7 +352,7 @@ isVisible = obj:IsVisible()
 
 ### PlayAnimationKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:PlayAnimationKit(animationKit, isLooping)
@@ -366,7 +367,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlpha(alpha)
@@ -380,7 +381,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Alpha']`, `SecretArguments=
 
 ### SetAnimation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAnimation(animation, variation?, animSpeed, animOffsetSeconds)
@@ -397,7 +398,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAnimationBlendOperation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAnimationBlendOperation(blendOp)
@@ -411,7 +412,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDesaturation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDesaturation(strength)
@@ -425,7 +426,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetGradientMask
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetGradientMask(gradientIndex0, gradientIndex1, gradientIndex2, gradientIndex3)
@@ -442,7 +443,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetGradientMaskWithDyes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetGradientMaskWithDyes(grad0DyeColorID?, grad1DyeColorID?, grad2DyeColorID?)
@@ -458,7 +459,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelByCreatureDisplayID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetModelByCreatureDisplayID(creatureDisplayID, useActivePlayerCustomizations)
@@ -477,7 +478,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelByFileID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetModelByFileID(asset, useMips)
@@ -496,7 +497,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelByPath
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetModelByPath(asset, useMips)
@@ -515,7 +516,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelByUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetModelByUnit(unit, sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, holdBowString, customRaceID?)
@@ -537,9 +538,27 @@ success = obj:SetModelByUnit(unit, sheatheWeapons, autoDress, hideWeapons, usePl
 
 Flags: `RequiresDeclassifiedUnitIdentity`, `SecretArguments=AllowedWhenUntainted`
 
+### SetModelByUnitCreatureDisplayID
+
+**Versions:** Forever `[F----]`
+
+```lua
+success = obj:SetModelByUnitCreatureDisplayID(unit)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `unit` | `UnitToken` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `success` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### SetParticleOverrideScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetParticleOverrideScale(scale?)
@@ -553,7 +572,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPitch
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPitch(pitch)
@@ -567,7 +586,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPlayerModelFromGlues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:SetPlayerModelFromGlues(characterIndex?, sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, customRaceID?)
@@ -590,7 +609,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPosition(positionX, positionY, positionZ)
@@ -606,7 +625,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPreferModelCollisionBounds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPreferModelCollisionBounds(preferCollisionBounds)
@@ -622,7 +641,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRoll
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRoll(roll)
@@ -636,7 +655,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScale(scale)
@@ -650,7 +669,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShown(show)
@@ -664,7 +683,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpellVisualKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpellVisualKit(spellVisualKitID, oneShot)
@@ -679,7 +698,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseCenterForOrigin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseCenterForOrigin(x, y, z)
@@ -695,7 +714,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetYaw
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetYaw(yaw)
@@ -709,7 +728,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Show
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Show()
@@ -717,7 +736,7 @@ obj:Show()
 
 ### StopAnimationKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopAnimationKit()
@@ -725,7 +744,7 @@ obj:StopAnimationKit()
 
 ### TryOn
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 reason = obj:TryOn(itemLinkOrItemModifiedAppearanceID, handSlotName?, spellEnchantmentID)

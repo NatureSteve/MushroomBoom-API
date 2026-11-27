@@ -5,15 +5,25 @@
 - **Blizzard system name(s):** ItemConstants
 - **Source file(s):** `ItemConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
+
+### BankTabFlags
+
+Lua: `Enum.BankTabFlags`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `AllowMissingBag` | 1 |
 
 ### BankType
 
 Lua: `Enum.BankType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +35,154 @@ Lua: `Enum.BankType`
 
 Lua: `Enum.BonusStatIndex`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Mana` | 0 |
+| `Health` | 1 |
+| `Endurance` | 2 |
+| `Agility` | 3 |
+| `Strength` | 4 |
+| `Intellect` | 5 |
+| `Spirit` | 6 |
+| `Stamina` | 7 |
+| `Energy` | 8 |
+| `Rage` | 9 |
+| `Focus` | 10 |
+| `WeaponSkillRating` | 11 |
+| `DefenseSkillRating` | 12 |
+| `DodgeRating` | 13 |
+| `ParryRating` | 14 |
+| `BlockRating` | 15 |
+| `HitMeleeRating` | 16 |
+| `HitRangedRating` | 17 |
+| `HitSpellRating` | 18 |
+| `CritMeleeRating` | 19 |
+| `CritRangedRating` | 20 |
+| `CritSpellRating` | 21 |
+| `Corruption` | 22 |
+| `CorruptionResistance` | 23 |
+| `ModifiedCraftingStat_1` | 24 |
+| `ModifiedCraftingStat_2` | 25 |
+| `CritTakenRangedRatingObsolete` | 26 |
+| `CritTakenSpellRatingObsolete` | 27 |
+| `HasteMeleeRatingObsolete` | 28 |
+| `HasteRangedRatingObsolete` | 29 |
+| `HasteSpellRatingObsolete` | 30 |
+| `HitRating` | 31 |
+| `CritRating` | 32 |
+| `HitTakenRatingObsolete` | 33 |
+| `CritTakenRatingObsolete` | 34 |
+| `ResilienceRating` | 35 |
+| `HasteRating` | 36 |
+| `ExpertiseRating` | 37 |
+| `AttackPower` | 38 |
+| `RangedAttackPower` | 39 |
+| `Versatility` | 40 |
+| `SpellHealingDone` | 41 |
+| `SpellDamageDone` | 42 |
+| `ManaRegeneration` | 43 |
+| `ArmorPenetrationRating` | 44 |
+| `SpellPower` | 45 |
+| `HealthRegen` | 46 |
+| `SpellPenetration` | 47 |
+| `BlockValue` | 48 |
+| `MasteryRating` | 49 |
+| `ExtraArmor` | 50 |
+| `FireResistance` | 51 |
+| `FrostResistance` | 52 |
+| `HolyResistance` | 53 |
+| `ShadowResistance` | 54 |
+| `NatureResistance` | 55 |
+| `ArcaneResistance` | 56 |
+| `PvPPower` | 57 |
+| `CombatRatingUnused_0` | 58 |
+| `CombatRatingUnused_2` | 59 |
+| `CombatRatingUnused_3` | 60 |
+| `CombatRatingSpeed` | 61 |
+| `CombatRatingLifesteal` | 62 |
+| `CombatRatingAvoidance` | 63 |
+| `CombatRatingSturdiness` | 64 |
+| `CombatRatingUnused_7` | 65 |
+| `CombatRatingUnused_27` | 66 |
+| `CombatRatingUnused_9` | 67 |
+| `CombatRatingUnused_10` | 68 |
+| `CombatRatingUnused_11` | 69 |
+| `CombatRatingUnused_12` | 70 |
+| `AgilityOrStrengthOrIntellect` | 71 |
+| `AgilityOrStrength` | 72 |
+| `AgilityOrIntellect` | 73 |
+| `StrengthOrIntellect` | 74 |
+| `ProfessionInspiration` | 75 |
+| `ProfessionResourcefulness` | 76 |
+| `ProfessionFinesse` | 77 |
+| `ProfessionDeftness` | 78 |
+| `ProfessionPerception` | 79 |
+| `ProfessionCraftingSpeed` | 80 |
+| `ProfessionMulticraft` | 81 |
+| `ProfessionIngenuity` | 82 |
+| `PhysicalDamageDone` | 83 |
+| `HolyDamageDone` | 84 |
+| `FireDamageDone` | 85 |
+| `NatureDamageDone` | 86 |
+| `FrostDamageDone` | 87 |
+| `ShadowDamageDone` | 88 |
+| `ArcaneDamageDone` | 89 |
+| `TwohandedAxesSkill` | 90 |
+| `TwohandedMacesSkill` | 91 |
+| `TwohandedSwordsSkill` | 92 |
+| `AxesSkill` | 93 |
+| `BowsSkill` | 94 |
+| `CrossbowsSkill` | 95 |
+| `DaggersSkill` | 96 |
+| `DualWieldSkill` | 97 |
+| `FistWeaponsSkill` | 98 |
+| `GunsSkill` | 99 |
+| `MacesSkill` | 100 |
+| `PolearmsSkill` | 101 |
+| `StavesSkill` | 102 |
+| `SwordsSkill` | 103 |
+| `ThrownSkill` | 104 |
+| `WandsSkill` | 105 |
+| `AlchemySkill` | 106 |
+| `BlacksmithingSkill` | 107 |
+| `EnchantingSkill` | 108 |
+| `EngineeringSkill` | 109 |
+| `JewelcraftingSkill` | 110 |
+| `LeatherworkingSkill` | 111 |
+| `HerbalismSkill` | 112 |
+| `MiningSkill` | 113 |
+| `SkinningSkill` | 114 |
+| `CookingSkill` | 115 |
+| `FirstAidSkill` | 116 |
+| `FishingSkill` | 117 |
+| `TailoringSkill` | 118 |
+| `FirePenetration` | 119 |
+| `NaturePenetration` | 120 |
+| `FrostPenetration` | 121 |
+| `ShadowPenetration` | 122 |
+| `ArcanePenetration` | 123 |
+| `SpellResistanceAllSchools` | 124 |
+| `AttackPowerVsHumanoid` | 125 |
+| `AttackPowerVsElemental` | 126 |
+| `AttackPowerVsDemon` | 127 |
+| `AttackPowerVsUndead` | 128 |
+| `AttackPowerVsDragonkin` | 129 |
+| `AttackPowerVsGiant` | 130 |
+| `AttackPowerVsBeast` | 131 |
+| `AttackPowerVsMechanical` | 132 |
+| `SpellDamageVsHumanoid` | 133 |
+| `SpellDamageVsElemental` | 134 |
+| `SpellDamageVsDemon` | 135 |
+| `SpellDamageVsUndead` | 136 |
+| `SpellDamageVsDragonkin` | 137 |
+| `SpellDamageVsGiant` | 138 |
+| `SpellDamageVsBeast` | 139 |
+| `SpellDamageVsMechanical` | 140 |
+| `Reserved_141` | 141 |
 
 **In Retail:**
 
@@ -264,7 +421,7 @@ Lua: `Enum.BonusStatIndex`
 
 ### ITEM_WEAPON_SUBCLASSConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -278,7 +435,7 @@ Lua: `Enum.BonusStatIndex`
 
 ### ITEM_WEAPON_SUBCLASSConstants_PostMists
 
-*Constants* · **Versions:** Retail, MoP `[R--M]`
+*Constants* · **Versions:** Forever, Retail, MoP `[FR--M]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -286,7 +443,7 @@ Lua: `Enum.BonusStatIndex`
 
 ### ITEM_WEAPON_SUBCLASSConstants_PreMists
 
-*Constants* · **Versions:** Era, TBC `[-ET-]`
+*Constants* · **Versions:** Era, TBC `[--ET-]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -294,7 +451,7 @@ Lua: `Enum.BonusStatIndex`
 
 ### ITEM_WEAPON_SUBCLASS_CLASSIC
 
-*Constants* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Constants* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -306,7 +463,7 @@ Lua: `Enum.BonusStatIndex`
 
 Lua: `Enum.InventoryType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -350,7 +507,7 @@ Lua: `Enum.InventoryType`
 
 Lua: `Enum.ItemArmorSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -371,9 +528,9 @@ Lua: `Enum.ItemArmorSubclass`
 
 Lua: `Enum.ItemBind`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -407,7 +564,7 @@ Lua: `Enum.ItemBind`
 
 Lua: `Enum.ItemClass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -435,7 +592,29 @@ Lua: `Enum.ItemClass`
 
 ### ItemConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Type | Value |
+|---|---|---|
+| `NUM_ITEM_ENCHANTMENT_SOCKETS` | `number` | `3` |
+| `MAX_LOOT_OBJECT_ITEMS` | `number` | `31` |
+| `INVALID_BANK_TAB_SLOT` | `number` | `255` |
+| `DEFAULT_ITEM_SAVE_VERSION` | `number` | `2` |
+| `CURRENT_ITEM_SAVE_VERSION` | `number` | `DEFAULT_ITEM_SAVE_VERSION` |
+| `DEFAULT_ARTIFACT_POWERS_VERSION` | `number` | `1` |
+| `CURRENT_ARTIFACT_POWERS_VERSION` | `number` | `DEFAULT_ARTIFACT_POWERS_VERSION` |
+| `DEFAULT_RETENTION` | `number` | `7` |
+| `MAXIMUM_QUEST_ITEM_LOOT_PRIORITY_VALUES` | `number` | `16` |
+| `NUM_RAND_PROP_POINTS_CATEGORIES` | `number` | `5` |
+| `NUM_PROFESSION_PROP_POINTS_CATEGORIES` | `number` | `2` |
+| `CASTER_WEAPON_DAMAGE_REDUCTION_DIVISOR_WITH_FLAG` | `number` | `3` |
+| `CASTER_WEAPON_SPELL_POWER_MULT_WITH_FLAG` | `number` | `2` |
+| `CASTER_WEAPON_SPELL_HEALING_MULT_WITH_FLAG` | `number` | `3.76` |
+| `CASTER_WEAPON_SPELL_HEALING_DAMAGE_MULT_WITH_FLAG` | `number` | `1.253` |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -452,7 +631,30 @@ Lua: `Enum.ItemClass`
 
 Lua: `Enum.ItemConsumableSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Generic` | 0 |
+| `Potion` | 1 |
+| `Elixir` | 2 |
+| `Flasksphials` | 3 |
+| `Scroll` | 4 |
+| `Fooddrink` | 5 |
+| `Itemenhancement` | 6 |
+| `Bandage` | 7 |
+| `Other` | 8 |
+| `VantusRune` | 9 |
+| `UtilityCurio` | 10 |
+| `CombatCurio` | 11 |
+| `Relic` | 12 |
+| `Draught` | 13 |
+| `Device` | 14 |
+| `ItemenhancementTemporary` | 15 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -470,21 +672,77 @@ Lua: `Enum.ItemConsumableSubclass`
 | `CombatCurio` | 11 |
 | `Relic` | 12 |
 
+### ItemContainerSubclass
+
+Lua: `Enum.ItemContainerSubclass`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Bag` | 0 |
+| `Soul` | 1 |
+| `Herb` | 2 |
+| `Enchanting` | 3 |
+| `Engineering` | 4 |
+| `Gem` | 5 |
+| `Mining` | 6 |
+| `Leatherworking` | 7 |
+| `Inscription` | 8 |
+| `Tacklebox` | 9 |
+| `Cooking` | 10 |
+| `Reagent` | 11 |
+
 ### ItemConversionFlags
 
 Lua: `Enum.ItemConversionFlags`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
 | `UseInputItemStats` | 1 |
 
+### ItemDiscoverySource
+
+Lua: `Enum.ItemDiscoverySource`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Unknown` | -1 |
+| `ItemCreated` | 1 |
+| `SpellVisualKit` | 2 |
+| `Quest` | 3 |
+| `LootItem` | 4 |
+| `VendorItem` | 5 |
+| `MailItem` | 6 |
+| `GameObjectKey` | 7 |
+| `PlayerCollection` | 8 |
+| `GuildReward` | 9 |
+| `SpellLearned` | 10 |
+| `SpellTrainer` | 11 |
+| `Miscellaneous` | 12 |
+
+### ItemEnchantType
+
+Lua: `Enum.ItemEnchantType`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Permanent` | 1 |
+| `Temporary` | 2 |
+| `Imbue` | 3 |
+
 ### ItemGemColor
 
 Lua: `Enum.ItemGemColor`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -524,7 +782,7 @@ Lua: `Enum.ItemGemColor`
 
 Lua: `Enum.ItemHousingSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -539,7 +797,7 @@ Lua: `Enum.ItemHousingSubclass`
 
 Lua: `Enum.ItemMiscellaneousSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -555,7 +813,7 @@ Lua: `Enum.ItemMiscellaneousSubclass`
 
 Lua: `Enum.ItemProfessionSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -574,11 +832,24 @@ Lua: `Enum.ItemProfessionSubclass`
 | `Inscription` | 12 |
 | `Archaeology` | 13 |
 
+### ItemQuiverSubclass
+
+Lua: `Enum.ItemQuiverSubclass`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `ObsoleteQuiver` | 0 |
+| `ObsoleteBolts` | 1 |
+| `Quiver` | 2 |
+| `Ammopouch` | 3 |
+
 ### ItemReagentSubclass
 
 Lua: `Enum.ItemReagentSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -590,7 +861,7 @@ Lua: `Enum.ItemReagentSubclass`
 
 Lua: `Enum.ItemRecipeSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -611,7 +882,7 @@ Lua: `Enum.ItemRecipeSubclass`
 
 Lua: `Enum.ItemSocketType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -651,7 +922,7 @@ Lua: `Enum.ItemSocketType`
 
 Lua: `Enum.ItemSubclassDisplay`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -663,7 +934,7 @@ Lua: `Enum.ItemSubclassDisplay`
 
 Lua: `Enum.ItemSubclassFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -683,7 +954,7 @@ Lua: `Enum.ItemSubclassFlag`
 
 Lua: `Enum.ItemWeaponSubclass`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -713,7 +984,7 @@ Lua: `Enum.ItemWeaponSubclass`
 
 Lua: `Enum.Itemclassfilterflags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -740,7 +1011,7 @@ Lua: `Enum.Itemclassfilterflags`
 
 Lua: `Enum.Itemsetflags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -752,7 +1023,7 @@ Lua: `Enum.Itemsetflags`
 
 Lua: `Enum.SleevesGeoRange`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -766,7 +1037,7 @@ Lua: `Enum.SleevesGeoRange`
 
 Lua: `Enum.SlotRegion`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -781,7 +1052,7 @@ Lua: `Enum.SlotRegion`
 
 Lua: `Enum.SlotRegionMask`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -796,9 +1067,9 @@ Lua: `Enum.SlotRegionMask`
 
 Lua: `Enum.SubcontainerType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -893,7 +1164,7 @@ Lua: `Enum.SubcontainerType`
 
 Lua: `Enum.UIItemInteractionFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -908,7 +1179,7 @@ Lua: `Enum.UIItemInteractionFlags`
 
 Lua: `Enum.UIItemInteractionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -922,7 +1193,17 @@ Lua: `Enum.UIItemInteractionType`
 
 Lua: `Enum.WeaponSlot`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `MainHand` | 0 |
+| `OffHand` | 1 |
+| `Ranged` | 2 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

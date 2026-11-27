@@ -5,23 +5,24 @@
 - **Blizzard system name(s):** PlayerInteractionManager
 - **Source file(s):** `PlayerInteractionManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearInteraction](#c_playerinteractionmanagerclearinteraction) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmationInteraction](#c_playerinteractionmanagerconfirmationinteraction) | ✓ | ✓ | ✓ | ✓ |
-| [InteractUnit](#c_playerinteractionmanagerinteractunit) | ✓ | ✓ | ✓ | ✓ |
-| [IsInteractingWithNpcOfType](#c_playerinteractionmanagerisinteractingwithnpcoftype) | ✓ | ✓ | ✓ | ✓ |
-| [IsReplacingUnit](#c_playerinteractionmanagerisreplacingunit) | ✓ | ✓ | ✓ | ✓ |
-| [IsValidNPCInteraction](#c_playerinteractionmanagerisvalidnpcinteraction) | ✓ | ✓ | ✓ | ✓ |
-| [ReopenInteraction](#c_playerinteractionmanagerreopeninteraction) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearInteraction](#c_playerinteractionmanagerclearinteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmationInteraction](#c_playerinteractionmanagerconfirmationinteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InteractUnit](#c_playerinteractionmanagerinteractunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInteractingWithNpcOfType](#c_playerinteractionmanagerisinteractingwithnpcoftype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsReplacingUnit](#c_playerinteractionmanagerisreplacingunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsValidNPCInteraction](#c_playerinteractionmanagerisvalidnpcinteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReopenInteraction](#c_playerinteractionmanagerreopeninteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShardTransferConfirm](#c_playerinteractionmanagershardtransferconfirm) | ✓ | · | · | · | · |
 
 ### C_PlayerInteractionManager.ClearInteraction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PlayerInteractionManager.ClearInteraction(type?)
@@ -35,7 +36,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInteractionManager.ConfirmationInteraction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PlayerInteractionManager.ConfirmationInteraction(type?)
@@ -49,7 +50,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInteractionManager.InteractUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_PlayerInteractionManager.InteractUnit(unit, exactMatch, looseTargeting)
@@ -69,7 +70,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInteractionManager.IsInteractingWithNpcOfType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 interacting = C_PlayerInteractionManager.IsInteractingWithNpcOfType(type)
@@ -87,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInteractionManager.IsReplacingUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 replacing = C_PlayerInteractionManager.IsReplacingUnit()
@@ -99,7 +100,7 @@ replacing = C_PlayerInteractionManager.IsReplacingUnit()
 
 ### C_PlayerInteractionManager.IsValidNPCInteraction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValidInteraction = C_PlayerInteractionManager.IsValidNPCInteraction(type)
@@ -117,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInteractionManager.ReopenInteraction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PlayerInteractionManager.ReopenInteraction()
@@ -125,16 +126,24 @@ C_PlayerInteractionManager.ReopenInteraction()
 
 Flags: `HasRestrictions`
 
+### C_PlayerInteractionManager.ShardTransferConfirm
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_PlayerInteractionManager.ShardTransferConfirm()
+```
+
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PLAYER_INTERACTION_MANAGER_FRAME_HIDE](#player_interaction_manager_frame_hide) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_INTERACTION_MANAGER_FRAME_SHOW](#player_interaction_manager_frame_show) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PLAYER_INTERACTION_MANAGER_FRAME_HIDE](#player_interaction_manager_frame_hide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_INTERACTION_MANAGER_FRAME_SHOW](#player_interaction_manager_frame_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### PLAYER_INTERACTION_MANAGER_FRAME_HIDE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -144,7 +153,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_INTERACTION_MANAGER_FRAME_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

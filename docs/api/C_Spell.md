@@ -5,81 +5,120 @@
 - **Blizzard system name(s):** Spell
 - **Source file(s):** `SpellDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CancelSpellByID](#c_spellcancelspellbyid) | ✓ | ✓ | ✓ | ✓ |
-| [DoesSpellExist](#c_spelldoesspellexist) | ✓ | ✓ | ✓ | ✓ |
-| [EnableSpellRangeCheck](#c_spellenablespellrangecheck) | ✓ | ✓ | ✓ | ✓ |
-| [GetAuraStatChanges](#c_spellgetaurastatchanges) | ✓ | · | · | · |
-| [GetBaseSpell](#c_spellgetbasespell) | ✓ | · | · | · |
-| [GetDeadlyDebuffInfo](#c_spellgetdeadlydebuffinfo) | ✓ | · | · | · |
-| [GetItemModifiedAppearancesApplied](#c_spellgetitemmodifiedappearancesapplied) | ✓ | · | · | · |
-| [GetLastCategoryCooldownSource](#c_spellgetlastcategorycooldownsource) | ✓ | · | · | · |
-| [GetMawPowerLinkBySpellID](#c_spellgetmawpowerlinkbyspellid) | ✓ | · | · | · |
-| [GetMawPowerRarityInfoBySpellID](#c_spellgetmawpowerrarityinfobyspellid) | ✓ | · | · | · |
-| [GetOverrideSpell](#c_spellgetoverridespell) | ✓ | · | · | · |
-| [GetSchoolString](#c_spellgetschoolstring) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellAutoCast](#c_spellgetspellautocast) | ✓ | · | · | · |
-| [GetSpellCastCount](#c_spellgetspellcastcount) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellChargeDuration](#c_spellgetspellchargeduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellCharges](#c_spellgetspellcharges) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellCooldown](#c_spellgetspellcooldown) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellCooldownDuration](#c_spellgetspellcooldownduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellDescription](#c_spellgetspelldescription) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellDescriptionForItemLocation](#c_spellgetspelldescriptionforitemlocation) | ✓ | · | · | · |
-| [GetSpellDisplayCount](#c_spellgetspelldisplaycount) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellIDForSpellIdentifier](#c_spellgetspellidforspellidentifier) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellInfo](#c_spellgetspellinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellLevelLearned](#c_spellgetspelllevellearned) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellLink](#c_spellgetspelllink) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellLossOfControlCooldownDuration](#c_spellgetspelllossofcontrolcooldownduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellLossOfControlCooldownInfo](#c_spellgetspelllossofcontrolcooldowninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellMaxCumulativeAuraApplications](#c_spellgetspellmaxcumulativeauraapplications) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellName](#c_spellgetspellname) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellPowerCost](#c_spellgetspellpowercost) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellQueueWindow](#c_spellgetspellqueuewindow) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellSkillLineAbilityRank](#c_spellgetspellskilllineabilityrank) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellSubtext](#c_spellgetspellsubtext) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellTexture](#c_spellgetspelltexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpellTradeSkillLink](#c_spellgetspelltradeskilllink) | ✓ | · | · | · |
-| [GetVisibilityInfo](#c_spellgetvisibilityinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsAutoAttackSpell](#c_spellisautoattackspell) | ✓ | ✓ | ✓ | ✓ |
-| [IsAutoRepeatSpell](#c_spellisautorepeatspell) | ✓ | ✓ | ✓ | ✓ |
-| [IsClassTalentSpell](#c_spellisclasstalentspell) | ✓ | · | · | · |
-| [IsConsumableSpell](#c_spellisconsumablespell) | ✓ | ✓ | ✓ | ✓ |
-| [IsCurrentSpell](#c_spelliscurrentspell) | ✓ | ✓ | ✓ | ✓ |
-| [IsExternalDefensive](#c_spellisexternaldefensive) | ✓ | ✓ | ✓ | ✓ |
-| [IsPressHoldReleaseSpell](#c_spellispressholdreleasespell) | ✓ | ✓ | ✓ | ✓ |
-| [IsPriorityAura](#c_spellispriorityaura) | ✓ | ✓ | ✓ | ✓ |
-| [IsPvPTalentSpell](#c_spellispvptalentspell) | ✓ | · | · | · |
-| [IsRangedAutoAttackSpell](#c_spellisrangedautoattackspell) | ✓ | ✓ | ✓ | ✓ |
-| [IsSelfBuff](#c_spellisselfbuff) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellCrowdControl](#c_spellisspellcrowdcontrol) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellDataCached](#c_spellisspelldatacached) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellDisabled](#c_spellisspelldisabled) | ✓ | · | · | · |
-| [IsSpellHarmful](#c_spellisspellharmful) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellHelpful](#c_spellisspellhelpful) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellImportant](#c_spellisspellimportant) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellInRange](#c_spellisspellinrange) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellPassive](#c_spellisspellpassive) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellUsable](#c_spellisspellusable) | ✓ | ✓ | ✓ | ✓ |
-| [PickupSpell](#c_spellpickupspell) | ✓ | ✓ | ✓ | ✓ |
-| [RequestLoadSpellData](#c_spellrequestloadspelldata) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpellAutoCastEnabled](#c_spellsetspellautocastenabled) | ✓ | · | · | · |
-| [SpellHasRange](#c_spellspellhasrange) | ✓ | ✓ | ✓ | ✓ |
-| [TargetSpellChecksItemCondition](#c_spelltargetspellchecksitemcondition) | ✓ | · | · | · |
-| [TargetSpellIsEnchanting](#c_spelltargetspellisenchanting) | ✓ | ✓ | ✓ | ✓ |
-| [TargetSpellJumpsUpgradeTrack](#c_spelltargetspelljumpsupgradetrack) | ✓ | ✓ | ✓ | ✓ |
-| [TargetSpellReplacesBonusTree](#c_spelltargetspellreplacesbonustree) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleSpellAutoCast](#c_spelltogglespellautocast) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CancelAutoRepeatSpell](#c_spellcancelautorepeatspell) | ✓ | · | · | · | · |
+| [CancelItemTempEnchantment](#c_spellcancelitemtempenchantment) | ✓ | · | · | · | · |
+| [CancelSpellByID](#c_spellcancelspellbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesSpellExist](#c_spelldoesspellexist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableSpellRangeCheck](#c_spellenablespellrangecheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAuraStatChanges](#c_spellgetaurastatchanges) | ✓ | ✓ | · | · | · |
+| [GetBaseSpell](#c_spellgetbasespell) | ✓ | ✓ | · | · | · |
+| [GetDeadlyDebuffInfo](#c_spellgetdeadlydebuffinfo) | ✓ | ✓ | · | · | · |
+| [GetItemCooldown](#c_spellgetitemcooldown) | ✓ | · | · | · | · |
+| [GetItemModifiedAppearancesApplied](#c_spellgetitemmodifiedappearancesapplied) | ✓ | ✓ | · | · | · |
+| [GetLastCategoryCooldownSource](#c_spellgetlastcategorycooldownsource) | ✓ | ✓ | · | · | · |
+| [GetMawPowerLinkBySpellID](#c_spellgetmawpowerlinkbyspellid) | ✓ | ✓ | · | · | · |
+| [GetMawPowerRarityInfoBySpellID](#c_spellgetmawpowerrarityinfobyspellid) | ✓ | ✓ | · | · | · |
+| [GetOverrideSpell](#c_spellgetoverridespell) | ✓ | ✓ | · | · | · |
+| [GetSchoolString](#c_spellgetschoolstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellAutoCast](#c_spellgetspellautocast) | ✓ | ✓ | · | · | · |
+| [GetSpellCastCount](#c_spellgetspellcastcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellChargeDuration](#c_spellgetspellchargeduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellCharges](#c_spellgetspellcharges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellCooldown](#c_spellgetspellcooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellCooldownDuration](#c_spellgetspellcooldownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellDescription](#c_spellgetspelldescription) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellDescriptionForItemLocation](#c_spellgetspelldescriptionforitemlocation) | ✓ | ✓ | · | · | · |
+| [GetSpellDisplayCount](#c_spellgetspelldisplaycount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellIDForSpellIdentifier](#c_spellgetspellidforspellidentifier) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellInfo](#c_spellgetspellinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellLevelLearned](#c_spellgetspelllevellearned) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellLink](#c_spellgetspelllink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellLossOfControlCooldownDuration](#c_spellgetspelllossofcontrolcooldownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellLossOfControlCooldownInfo](#c_spellgetspelllossofcontrolcooldowninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellMaxCumulativeAuraApplications](#c_spellgetspellmaxcumulativeauraapplications) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellName](#c_spellgetspellname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellPowerCost](#c_spellgetspellpowercost) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellQueueWindow](#c_spellgetspellqueuewindow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellSkillLineAbilityRank](#c_spellgetspellskilllineabilityrank) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellSubtext](#c_spellgetspellsubtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellTexture](#c_spellgetspelltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellTradeSkillLink](#c_spellgetspelltradeskilllink) | ✓ | ✓ | · | · | · |
+| [GetTargetSpellID](#c_spellgettargetspellid) | ✓ | · | · | · | · |
+| [GetVisibilityInfo](#c_spellgetvisibilityinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsActiveSpell](#c_spellisactivespell) | ✓ | · | · | · | · |
+| [IsAutoAttackSpell](#c_spellisautoattackspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAutoRepeatSpell](#c_spellisautorepeatspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsClassTalentSpell](#c_spellisclasstalentspell) | ✓ | ✓ | · | · | · |
+| [IsConsumableSpell](#c_spellisconsumablespell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCurrentSpell](#c_spelliscurrentspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsExternalDefensive](#c_spellisexternaldefensive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPressHoldReleaseSpell](#c_spellispressholdreleasespell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPriorityAura](#c_spellispriorityaura) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPvPTalentSpell](#c_spellispvptalentspell) | ✓ | ✓ | · | · | · |
+| [IsRangedAutoAttackSpell](#c_spellisrangedautoattackspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSelfBuff](#c_spellisselfbuff) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellCrowdControl](#c_spellisspellcrowdcontrol) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellDataCached](#c_spellisspelldatacached) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellDisabled](#c_spellisspelldisabled) | ✓ | ✓ | · | · | · |
+| [IsSpellHarmful](#c_spellisspellharmful) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellHelpful](#c_spellisspellhelpful) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellImportant](#c_spellisspellimportant) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellInRange](#c_spellisspellinrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellPassive](#c_spellisspellpassive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellUsable](#c_spellisspellusable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupSpell](#c_spellpickupspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlaceTargetingSpellAtCursor](#c_spellplacetargetingspellatcursor) | ✓ | · | · | · | · |
+| [RequestLoadSpellData](#c_spellrequestloadspelldata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpellAutoCastEnabled](#c_spellsetspellautocastenabled) | ✓ | ✓ | · | · | · |
+| [SpellHasRange](#c_spellspellhasrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TargetSpellChecksItemCondition](#c_spelltargetspellchecksitemcondition) | ✓ | ✓ | · | · | · |
+| [TargetSpellIsEnchanting](#c_spelltargetspellisenchanting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TargetSpellJumpsUpgradeTrack](#c_spelltargetspelljumpsupgradetrack) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TargetSpellReplacesBonusTree](#c_spelltargetspellreplacesbonustree) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ToggleSpellAutoCast](#c_spelltogglespellautocast) | ✓ | ✓ | · | · | · |
+
+### C_Spell.CancelAutoRepeatSpell
+
+**Versions:** Forever `[F----]`
+
+```lua
+wasCancelled = C_Spell.CancelAutoRepeatSpell()
+```
+
+> Cancels the player's active auto repeat spell, if any
+
+| Return | Type | Notes |
+|---|---|---|
+| `wasCancelled` | `bool` |  |
+
+Flags: `HasRestrictions`
+
+### C_Spell.CancelItemTempEnchantment
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_Spell.CancelItemTempEnchantment(weaponSlot, enchantmentType)
+```
+
+> Cancel a temporary enchantment on an item
+
+| Argument | Type | Notes |
+|---|---|---|
+| `weaponSlot` | [`WeaponSlot`](ItemConstants.md#weaponslot) |  |
+| `enchantmentType` | [`ItemEnchantType`](ItemConstants.md#itemenchanttype) |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.CancelSpellByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Spell.CancelSpellByID(spellID)
@@ -93,7 +132,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.DoesSpellExist
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellExists = C_Spell.DoesSpellExist(spellIdentifier)
@@ -113,7 +152,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.EnableSpellRangeCheck
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Spell.EnableSpellRangeCheck(spellIdentifier, enable)
@@ -130,7 +169,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.GetAuraStatChanges
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 healthChange, powerTypeChanges = C_Spell.GetAuraStatChanges(spellID)
@@ -149,7 +188,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.GetBaseSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 baseSpellID = C_Spell.GetBaseSpell(spellIdentifier, spec)
@@ -168,7 +207,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetDeadlyDebuffInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 deadlyDebuffInfo = C_Spell.GetDeadlyDebuffInfo(spellIdentifier)
@@ -184,9 +223,29 @@ deadlyDebuffInfo = C_Spell.GetDeadlyDebuffInfo(spellIdentifier)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
+### C_Spell.GetItemCooldown
+
+**Versions:** Forever `[F----]`
+
+```lua
+spellCooldownInfo = C_Spell.GetItemCooldown(itemID)
+```
+
+> Returns nil if the item is not found or on cooldown
+
+| Argument | Type | Notes |
+|---|---|---|
+| `itemID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `spellCooldownInfo` | [`SpellCooldownInfo`](SpellShared.md#spellcooldowninfo) |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
+
 ### C_Spell.GetItemModifiedAppearancesApplied
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemModifiedAppearanceIDs = C_Spell.GetItemModifiedAppearancesApplied(spellID)
@@ -204,7 +263,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.GetLastCategoryCooldownSource
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID, itemID = C_Spell.GetLastCategoryCooldownSource(spellCategory)
@@ -225,7 +284,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_Spell.GetMawPowerLinkBySpellID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 link = C_Spell.GetMawPowerLinkBySpellID(spellID)
@@ -243,7 +302,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetMawPowerRarityInfoBySpellID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rarityID, rarityBorderAtlas = C_Spell.GetMawPowerRarityInfoBySpellID(spellID)
@@ -262,7 +321,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetOverrideSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 overrideSpellID = C_Spell.GetOverrideSpell(spellIdentifier, spec, onlyKnown, ignoreOverrideSpellID)
@@ -283,7 +342,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.GetSchoolString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Spell.GetSchoolString(schoolMask)
@@ -301,7 +360,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellAutoCast
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 autoCastAllowed, autoCastEnabled = C_Spell.GetSpellAutoCast(spellIdentifier)
@@ -322,7 +381,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellCastCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 castCount = C_Spell.GetSpellCastCount(spellIdentifier)
@@ -342,7 +401,7 @@ Flags: `SecretWhenCooldownsRestricted`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellChargeDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_Spell.GetSpellChargeDuration(spellIdentifier)
@@ -362,7 +421,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellCharges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 chargeInfo = C_Spell.GetSpellCharges(spellIdentifier)
@@ -382,7 +441,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_Spell.GetSpellCooldown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellCooldownInfo = C_Spell.GetSpellCooldown(spellIdentifier)
@@ -402,7 +461,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_Spell.GetSpellCooldownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_Spell.GetSpellCooldownDuration(spellIdentifier, ignoreGCD)
@@ -423,7 +482,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellDescription
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 description = C_Spell.GetSpellDescription(spellIdentifier)
@@ -443,7 +502,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellDescriptionForItemLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_Spell.GetSpellDescriptionForItemLocation(spellIdentifier, itemLocation)
@@ -464,7 +523,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellDisplayCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displayCount = C_Spell.GetSpellDisplayCount(spellIdentifier, maxDisplayCount, replacementString)
@@ -486,7 +545,7 @@ Flags: `SecretWhenCooldownsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.GetSpellIDForSpellIdentifier
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID = C_Spell.GetSpellIDForSpellIdentifier(spellIdentifier)
@@ -506,7 +565,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellInfo = C_Spell.GetSpellInfo(spellIdentifier)
@@ -526,7 +585,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellLevelLearned
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 levelLearned = C_Spell.GetSpellLevelLearned(spellIdentifier)
@@ -546,7 +605,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellLink = C_Spell.GetSpellLink(spellIdentifier, glyphID?)
@@ -567,7 +626,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellLossOfControlCooldownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_Spell.GetSpellLossOfControlCooldownDuration(spellIdentifier)
@@ -587,7 +646,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellLossOfControlCooldownInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lossOfControlInfo = C_Spell.GetSpellLossOfControlCooldownInfo(spellIdentifier)
@@ -607,7 +666,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_Spell.GetSpellMaxCumulativeAuraApplications
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cumulativeAura = C_Spell.GetSpellMaxCumulativeAuraApplications(spellID)
@@ -625,9 +684,9 @@ Flags: `SecretWhenUnitAuraRestricted`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 name = C_Spell.GetSpellName(spellIdentifier)
@@ -665,7 +724,7 @@ Flags: `MayReturnNothing`
 
 ### C_Spell.GetSpellPowerCost
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 powerCosts = C_Spell.GetSpellPowerCost(spellIdentifier)
@@ -685,7 +744,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellQueueWindow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Spell.GetSpellQueueWindow()
@@ -697,7 +756,7 @@ result = C_Spell.GetSpellQueueWindow()
 
 ### C_Spell.GetSpellSkillLineAbilityRank
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rank = C_Spell.GetSpellSkillLineAbilityRank(spellIdentifier)
@@ -717,7 +776,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellSubtext
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 subtext = C_Spell.GetSpellSubtext(spellIdentifier)
@@ -737,9 +796,9 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetSpellTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 iconID, originalIconID, conditionalIconID = C_Spell.GetSpellTexture(spellIdentifier)
@@ -780,7 +839,7 @@ Flags: `MayReturnNothing`
 
 ### C_Spell.GetSpellTradeSkillLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellLink = C_Spell.GetSpellTradeSkillLink(spellIdentifier)
@@ -798,9 +857,21 @@ spellLink = C_Spell.GetSpellTradeSkillLink(spellIdentifier)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
+### C_Spell.GetTargetSpellID
+
+**Versions:** Forever `[F----]`
+
+```lua
+spellID = C_Spell.GetTargetSpellID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+
 ### C_Spell.GetVisibilityInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasCustom, alwaysShowMine, showForMySpec = C_Spell.GetVisibilityInfo(spellID, visibilityType)
@@ -819,9 +890,30 @@ hasCustom, alwaysShowMine, showForMySpec = C_Spell.GetVisibilityInfo(spellID, vi
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
+### C_Spell.IsActiveSpell
+
+**Versions:** Forever `[F----]`
+
+```lua
+isActiveSpell = C_Spell.IsActiveSpell(spellIdentifier, targetUnit?)
+```
+
+> Returns true if the spell is a currently active toggled spell
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellIdentifier` | `SpellIdentifier` |  |
+| `targetUnit` | `UnitToken?` | Optional specific target; If not supplied, the player will be used, or their pet if the spell is a pet spell |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isActiveSpell` | `bool` |  |
+
+Flags: `SecretWhenUnitAuraRestricted`, `SecretWhenUnitIdentityRestricted`, `SecretArguments=AllowedWhenTainted`
+
 ### C_Spell.IsAutoAttackSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAutoAttack = C_Spell.IsAutoAttackSpell(spellIdentifier)
@@ -841,7 +933,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsAutoRepeatSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAutoRepeat = C_Spell.IsAutoRepeatSpell(spellIdentifier)
@@ -861,7 +953,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsClassTalentSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAutoRepeat = C_Spell.IsClassTalentSpell(spellIdentifier)
@@ -881,7 +973,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsConsumableSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 consumable = C_Spell.IsConsumableSpell(spellIdentifier)
@@ -899,7 +991,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsCurrentSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCurrentSpell = C_Spell.IsCurrentSpell(spellIdentifier)
@@ -919,7 +1011,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsExternalDefensive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isExternalDefensive = C_Spell.IsExternalDefensive(spellID)
@@ -939,7 +1031,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.IsPressHoldReleaseSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPressHoldRelease = C_Spell.IsPressHoldReleaseSpell(spellIdentifier)
@@ -959,7 +1051,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsPriorityAura
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHighPriority = C_Spell.IsPriorityAura(spellID)
@@ -979,7 +1071,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.IsPvPTalentSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAutoRepeat = C_Spell.IsPvPTalentSpell(spellIdentifier)
@@ -999,7 +1091,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsRangedAutoAttackSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRangedAutoAttack = C_Spell.IsRangedAutoAttackSpell(spellIdentifier)
@@ -1019,7 +1111,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSelfBuff
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSelfEffectsOnly = C_Spell.IsSelfBuff(spellID)
@@ -1039,7 +1131,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.IsSpellCrowdControl
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCrowdControl = C_Spell.IsSpellCrowdControl(spellIdentifier)
@@ -1055,11 +1147,11 @@ isCrowdControl = C_Spell.IsSpellCrowdControl(spellIdentifier)
 |---|---|---|
 | `isCrowdControl` | `bool` |  |
 
-Flags: `SecretArguments=AllowedWhenTainted`
+Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.IsSpellDataCached
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCached = C_Spell.IsSpellDataCached(spellIdentifier)
@@ -1079,7 +1171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.IsSpellDisabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 disabled = C_Spell.IsSpellDisabled(spellIdentifier)
@@ -1097,7 +1189,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSpellHarmful
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHarmful = C_Spell.IsSpellHarmful(spellIdentifier)
@@ -1117,7 +1209,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSpellHelpful
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHelpful = C_Spell.IsSpellHelpful(spellIdentifier)
@@ -1137,7 +1229,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSpellImportant
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isImportant = C_Spell.IsSpellImportant(spellIdentifier)
@@ -1157,7 +1249,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSpellInRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inRange = C_Spell.IsSpellInRange(spellIdentifier, targetUnit?)
@@ -1178,7 +1270,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSpellPassive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPassive = C_Spell.IsSpellPassive(spellIdentifier)
@@ -1196,7 +1288,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.IsSpellUsable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsable, insufficientPower = C_Spell.IsSpellUsable(spellIdentifier)
@@ -1217,7 +1309,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.PickupSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Spell.PickupSpell(spellIdentifier)
@@ -1229,9 +1321,19 @@ C_Spell.PickupSpell(spellIdentifier)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_Spell.PlaceTargetingSpellAtCursor
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_Spell.PlaceTargetingSpellAtCursor()
+```
+
+Flags: `HasRestrictions`
+
 ### C_Spell.RequestLoadSpellData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Spell.RequestLoadSpellData(spellIdentifier)
@@ -1247,7 +1349,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.SetSpellAutoCastEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Spell.SetSpellAutoCastEnabled(spellIdentifier, enabled)
@@ -1262,7 +1364,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.SpellHasRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasRange = C_Spell.SpellHasRange(spellIdentifier)
@@ -1282,7 +1384,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.TargetSpellChecksItemCondition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Spell.TargetSpellChecksItemCondition()
@@ -1294,7 +1396,7 @@ result = C_Spell.TargetSpellChecksItemCondition()
 
 ### C_Spell.TargetSpellIsEnchanting
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnchanting = C_Spell.TargetSpellIsEnchanting()
@@ -1306,7 +1408,7 @@ isEnchanting = C_Spell.TargetSpellIsEnchanting()
 
 ### C_Spell.TargetSpellJumpsUpgradeTrack
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 jumpsUpgradeTrack = C_Spell.TargetSpellJumpsUpgradeTrack()
@@ -1318,7 +1420,7 @@ jumpsUpgradeTrack = C_Spell.TargetSpellJumpsUpgradeTrack()
 
 ### C_Spell.TargetSpellReplacesBonusTree
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_Spell.TargetSpellReplacesBonusTree()
@@ -1330,7 +1432,7 @@ result = C_Spell.TargetSpellReplacesBonusTree()
 
 ### C_Spell.ToggleSpellAutoCast
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Spell.ToggleSpellAutoCast(spellIdentifier)
@@ -1346,18 +1448,18 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ENCHANT_SPELL_COMPLETED](#enchant_spell_completed) | ✓ | ✓ | ✓ | ✓ |
-| [ENCHANT_SPELL_SELECTED](#enchant_spell_selected) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_DATA_LOAD_RESULT](#spell_data_load_result) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_RANGE_CHECK_UPDATE](#spell_range_check_update) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_TEXT_UPDATE](#spell_text_update) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_SPELL_TARGET_ITEM_CONTEXT](#update_spell_target_item_context) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ENCHANT_SPELL_COMPLETED](#enchant_spell_completed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ENCHANT_SPELL_SELECTED](#enchant_spell_selected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_DATA_LOAD_RESULT](#spell_data_load_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_RANGE_CHECK_UPDATE](#spell_range_check_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_TEXT_UPDATE](#spell_text_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_SPELL_TARGET_ITEM_CONTEXT](#update_spell_target_item_context) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ENCHANT_SPELL_COMPLETED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1368,7 +1470,7 @@ Flags: `SynchronousEvent`
 
 ### ENCHANT_SPELL_SELECTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1376,7 +1478,7 @@ Flags: `SynchronousEvent`
 
 ### SPELL_DATA_LOAD_RESULT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1387,7 +1489,7 @@ Flags: `SynchronousEvent`
 
 ### SPELL_RANGE_CHECK_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1400,7 +1502,7 @@ Flags: `SynchronousEvent`
 
 ### SPELL_TEXT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1410,7 +1512,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_SPELL_TARGET_ITEM_CONTEXT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1420,7 +1522,7 @@ Flags: `SynchronousEvent`
 
 ### DeadlyDebuffInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1432,7 +1534,7 @@ Flags: `SynchronousEvent`
 
 ### PowerTypeChange
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1441,7 +1543,7 @@ Flags: `SynchronousEvent`
 
 ### SpellInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

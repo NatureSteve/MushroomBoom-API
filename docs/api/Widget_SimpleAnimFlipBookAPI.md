@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** SimpleAnimFlipBookAPI
 - **Source file(s):** `SimpleAnimFlipBookAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFlipBookColumns](#objgetflipbookcolumns) | ✓ | ✓ | ✓ | ✓ |
-| [GetFlipBookFrameHeight](#objgetflipbookframeheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetFlipBookFrameWidth](#objgetflipbookframewidth) | ✓ | ✓ | ✓ | ✓ |
-| [GetFlipBookFrames](#objgetflipbookframes) | ✓ | ✓ | ✓ | ✓ |
-| [GetFlipBookRows](#objgetflipbookrows) | ✓ | ✓ | ✓ | ✓ |
-| [SetFlipBookColumns](#objsetflipbookcolumns) | ✓ | ✓ | ✓ | ✓ |
-| [SetFlipBookFrameHeight](#objsetflipbookframeheight) | ✓ | ✓ | ✓ | ✓ |
-| [SetFlipBookFrameWidth](#objsetflipbookframewidth) | ✓ | ✓ | ✓ | ✓ |
-| [SetFlipBookFrames](#objsetflipbookframes) | ✓ | ✓ | ✓ | ✓ |
-| [SetFlipBookRows](#objsetflipbookrows) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFlipBookColumns](#objgetflipbookcolumns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFlipBookFrameHeight](#objgetflipbookframeheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFlipBookFrameWidth](#objgetflipbookframewidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFlipBookFrames](#objgetflipbookframes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFlipBookRows](#objgetflipbookrows) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFlipBookColumns](#objsetflipbookcolumns) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFlipBookFrameHeight](#objsetflipbookframeheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFlipBookFrameWidth](#objsetflipbookframewidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFlipBookFrames](#objsetflipbookframes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFlipBookRows](#objsetflipbookrows) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetFlipBookColumns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 columns = obj:GetFlipBookColumns()
@@ -36,7 +36,7 @@ columns = obj:GetFlipBookColumns()
 
 ### GetFlipBookFrameHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = obj:GetFlipBookFrameHeight()
@@ -48,7 +48,7 @@ height = obj:GetFlipBookFrameHeight()
 
 ### GetFlipBookFrameWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetFlipBookFrameWidth()
@@ -60,7 +60,7 @@ width = obj:GetFlipBookFrameWidth()
 
 ### GetFlipBookFrames
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 frames = obj:GetFlipBookFrames()
@@ -72,7 +72,7 @@ frames = obj:GetFlipBookFrames()
 
 ### GetFlipBookRows
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rows = obj:GetFlipBookRows()
@@ -84,7 +84,7 @@ rows = obj:GetFlipBookRows()
 
 ### SetFlipBookColumns
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFlipBookColumns(columns)
@@ -98,7 +98,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFlipBookFrameHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFlipBookFrameHeight(height)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFlipBookFrameWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFlipBookFrameWidth(width)
@@ -126,7 +126,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFlipBookFrames
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFlipBookFrames(frames)
@@ -140,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFlipBookRows
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFlipBookRows(rows)

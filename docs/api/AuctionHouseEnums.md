@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** AuctionHouseEnums
 - **Source file(s):** `AuctionHouseEnumsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.AuctionHouseCommoditySortOrder`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -24,7 +24,7 @@ Lua: `Enum.AuctionHouseCommoditySortOrder`
 
 Lua: `Enum.AuctionHouseError`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -60,7 +60,7 @@ Lua: `Enum.AuctionHouseError`
 
 Lua: `Enum.AuctionHouseExtraColumn`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -74,7 +74,7 @@ Lua: `Enum.AuctionHouseExtraColumn`
 
 Lua: `Enum.AuctionHouseFilter`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -97,7 +97,7 @@ Lua: `Enum.AuctionHouseFilter`
 
 Lua: `Enum.AuctionHouseItemSortOrder`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -108,7 +108,7 @@ Lua: `Enum.AuctionHouseItemSortOrder`
 
 Lua: `Enum.AuctionHouseNotification`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -123,7 +123,7 @@ Lua: `Enum.AuctionHouseNotification`
 
 Lua: `Enum.AuctionHouseSortOrder`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -138,7 +138,7 @@ Lua: `Enum.AuctionHouseSortOrder`
 
 Lua: `Enum.AuctionHouseTimeLeftBand`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

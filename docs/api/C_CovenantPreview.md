@@ -1,22 +1,22 @@
 # C_CovenantPreview
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_CovenantPreview` (functions are called as `C_CovenantPreview.Name(...)`)
 - **Blizzard system name(s):** CovenantPreview
 - **Source file(s):** `CovenantPreviewDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseFromUI](#c_covenantpreviewclosefromui) | ✓ | · | · | · |
-| [GetCovenantInfoForPlayerChoiceResponseID](#c_covenantpreviewgetcovenantinfoforplayerchoiceresponseid) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseFromUI](#c_covenantpreviewclosefromui) | ✓ | ✓ | · | · | · |
+| [GetCovenantInfoForPlayerChoiceResponseID](#c_covenantpreviewgetcovenantinfoforplayerchoiceresponseid) | ✓ | ✓ | · | · | · |
 
 ### C_CovenantPreview.CloseFromUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CovenantPreview.CloseFromUI()
@@ -24,7 +24,7 @@ C_CovenantPreview.CloseFromUI()
 
 ### C_CovenantPreview.GetCovenantInfoForPlayerChoiceResponseID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 previewInfo = C_CovenantPreview.GetCovenantInfoForPlayerChoiceResponseID(playerChoiceResponseID)
@@ -42,14 +42,14 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COVENANT_PREVIEW_CLOSE](#covenant_preview_close) | ✓ | · | · | · |
-| [COVENANT_PREVIEW_OPEN](#covenant_preview_open) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COVENANT_PREVIEW_CLOSE](#covenant_preview_close) | ✓ | ✓ | · | · | · |
+| [COVENANT_PREVIEW_OPEN](#covenant_preview_open) | ✓ | ✓ | · | · | · |
 
 ### COVENANT_PREVIEW_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -57,7 +57,7 @@ Flags: `SynchronousEvent`
 
 ### COVENANT_PREVIEW_OPEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -69,7 +69,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantAbilityInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -78,7 +78,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantFeatureInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -88,7 +88,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantPreviewInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -106,7 +106,7 @@ Flags: `SynchronousEvent`
 
 ### CovenantSoulbindInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

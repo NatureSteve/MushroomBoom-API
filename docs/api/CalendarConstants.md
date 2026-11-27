@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** CalendarConstants
 - **Source file(s):** `CalendarConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CalendarCommandType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -34,7 +34,7 @@ Lua: `Enum.CalendarCommandType`
 
 Lua: `Enum.CalendarErrorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -94,9 +94,9 @@ Lua: `Enum.CalendarErrorType`
 
 Lua: `Enum.CalendarEventBits`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -140,7 +140,7 @@ Lua: `Enum.CalendarEventBits`
 
 Lua: `Enum.CalendarEventRepeatOptions`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -153,7 +153,7 @@ Lua: `Enum.CalendarEventRepeatOptions`
 
 Lua: `Enum.CalendarEventType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -168,7 +168,7 @@ Lua: `Enum.CalendarEventType`
 
 Lua: `Enum.CalendarFilterFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -182,7 +182,7 @@ Lua: `Enum.CalendarFilterFlags`
 
 Lua: `Enum.CalendarGetEventType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -192,7 +192,7 @@ Lua: `Enum.CalendarGetEventType`
 
 ### CalendarGetEventTypeConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -202,7 +202,7 @@ Lua: `Enum.CalendarGetEventType`
 
 Lua: `Enum.CalendarHolidayFilterType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -214,7 +214,7 @@ Lua: `Enum.CalendarHolidayFilterType`
 
 Lua: `Enum.CalendarInviteBits`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -228,7 +228,7 @@ Lua: `Enum.CalendarInviteBits`
 
 Lua: `Enum.CalendarInviteSortType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -243,7 +243,7 @@ Lua: `Enum.CalendarInviteSortType`
 
 Lua: `Enum.CalendarInviteType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -254,7 +254,7 @@ Lua: `Enum.CalendarInviteType`
 
 Lua: `Enum.CalendarModeratorStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -266,7 +266,7 @@ Lua: `Enum.CalendarModeratorStatus`
 
 Lua: `Enum.CalendarStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -284,7 +284,7 @@ Lua: `Enum.CalendarStatus`
 
 Lua: `Enum.CalendarTexturesType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -295,9 +295,9 @@ Lua: `Enum.CalendarTexturesType`
 
 Lua: `Enum.CalendarType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -327,7 +327,7 @@ Lua: `Enum.CalendarType`
 
 Lua: `Enum.CalendarWebActionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -343,7 +343,7 @@ Lua: `Enum.CalendarWebActionType`
 
 Lua: `Enum.HolidayCalendarFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -354,7 +354,22 @@ Lua: `Enum.HolidayCalendarFlags`
 
 Lua: `Enum.HolidayFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `IsRegionwide` | 1 |
+| `DontShowInCalendar` | 2 |
+| `DontDisplayEnd` | 4 |
+| `DontDisplayBanner` | 8 |
+| `NotAvailableClientSide` | 16 |
+| `DurationUseMinutes` | 32 |
+| `BeginEventOnlyOnStageChange` | 64 |
+| `StagesUseDatetimes` | 128 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

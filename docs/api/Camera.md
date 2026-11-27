@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** Camera
 - **Source file(s):** `CameraDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCameraFOVDefaults](#getcamerafovdefaults) | ✓ | ✓ | ✓ | ✓ |
-| [GetUICameraInfo](#getuicamerainfo) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCameraFOVDefaults](#getcamerafovdefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUICameraInfo](#getuicamerainfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetCameraFOVDefaults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fieldOfViewDegreesDefault, fieldOfViewDegreesPlayerMin, fieldOfViewDegreesPlayerMax = GetCameraFOVDefaults()
@@ -30,7 +30,7 @@ fieldOfViewDegreesDefault, fieldOfViewDegreesPlayerMin, fieldOfViewDegreesPlayer
 
 ### GetUICameraInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 posX, posY, posZ, lookAtX, lookAtY, lookAtZ, animID, animVariation, animFrame, useModelCenter = GetUICameraInfo(uiCameraID)

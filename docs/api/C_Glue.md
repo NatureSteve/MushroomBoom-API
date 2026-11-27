@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** Glue
 - **Source file(s):** `GlueDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsFirstLoadThisSession](#c_glueisfirstloadthissession) | ✓ | ✓ | ✓ | ✓ |
-| [IsOnGlueScreen](#c_glueisongluescreen) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsFirstLoadThisSession](#c_glueisfirstloadthissession) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsOnGlueScreen](#c_glueisongluescreen) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Glue.IsFirstLoadThisSession
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 IsFirstLoadThisSession = C_Glue.IsFirstLoadThisSession()
@@ -28,7 +28,7 @@ IsFirstLoadThisSession = C_Glue.IsFirstLoadThisSession()
 
 ### C_Glue.IsOnGlueScreen
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOnGlueScreen = C_Glue.IsOnGlueScreen()
@@ -40,13 +40,13 @@ isOnGlueScreen = C_Glue.IsOnGlueScreen()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACCOUNT_CVARS_LOADED](#account_cvars_loaded) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACCOUNT_CVARS_LOADED](#account_cvars_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACCOUNT_CVARS_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

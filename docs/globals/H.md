@@ -2,35 +2,35 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Signature | Source |
-|---|---|---|---|---|---|---|
-| `HandleAtlasMemberCommand` | ✓ | ✓ | ✓ | ✓ | `HandleAtlasMemberCommand()` | [wiki](https://warcraft.wiki.gg/wiki/API_HandleAtlasMemberCommand) |
-| `hasanysecretvalues` | ✓ | ✓ | ✓ | ✓ | `isAnyValueSecret = hasanysecretvalues(values)` | [Blizzard docs](../api/FrameScript.md#hasanysecretvalues) |
-| `HasAPEffectsSpellPower` | ✓ | · | · | · | `result = HasAPEffectsSpellPower()` | [Blizzard docs](../api/PlayerScript.md#hasapeffectsspellpower) |
-| `HasArtifactEquipped` | ✓ | · | · | · | `HasArtifactEquipped()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasArtifactEquipped) |
-| `HasAttachedGlyph` | ✓ | · | · | ✓ | `HasAttachedGlyph(spellID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HasAttachedGlyph) |
-| `HasCompletedAnyAchievement` | ✓ | ✓ | ✓ | ✓ | `HasCompletedAnyAchievement(achievementID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HasCompletedAnyAchievement) |
-| `HasDualWieldPenalty` | ✓ | ✓ | ✓ | ✓ | `result = HasDualWieldPenalty()` | [Blizzard docs](../api/PlayerScript.md#hasdualwieldpenalty) |
-| `HasFilledPetition` | · | ✓ | ✓ | ✓ | `if ( HasFilledPetition() ) then` | inferred from Blizzard UI (Era `Blizzard_UIPanels_Game/Classic/ArenaRegistrarFrame.lua:22`) · [wiki](https://warcraft.wiki.gg/wiki/API_HasFilledPetition) |
-| `HasFullControl` | ✓ | ✓ | ✓ | ✓ | `result = HasFullControl()` | [Blizzard docs](../api/PlayerScript.md#hasfullcontrol) |
-| `HasIgnoreDualWieldWeapon` | ✓ | ✓ | ✓ | ✓ | `result = HasIgnoreDualWieldWeapon()` | [Blizzard docs](../api/PlayerScript.md#hasignoredualwieldweapon) |
-| `HasInboxItem` | ✓ | ✓ | ✓ | ✓ | `HasInboxItem()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasInboxItem) |
-| `HasInspectHonorData` | · | ✓ | ✓ | ✓ | `if ( not HasInspectHonorData() ) then` | inferred from Blizzard UI (Era `Blizzard_InspectUI/Classic/InspectPVPFrame.lua:17`) · [wiki](https://warcraft.wiki.gg/wiki/API_HasInspectHonorData) |
-| `HasKey` | ✓ | ✓ | ✓ | ✓ | `hasKey = HasKey()` | [Blizzard docs](../api/PlayerScript.md#haskey) |
-| `HasLFGRestrictions` | ✓ | ✓ | ✓ | ✓ | `isRestricted = HasLFGRestrictions()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasLFGRestrictions) |
-| `HasLoadedCUFProfiles` | ✓ | ✓ | ✓ | ✓ | `HasLoadedCUFProfiles()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasLoadedCUFProfiles) |
-| `HasLootSpecializations` | ✓ | ✓ | ✓ | ✓ | `hasLootSpecializations = HasLootSpecializations()` | [Blizzard docs](../api/SpecializationShared.md#haslootspecializations) |
-| `HasNewMail` | ✓ | ✓ | ✓ | ✓ | `HasNewMail()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasNewMail) |
-| `HasNoReleaseAura` | ✓ | ✓ | ✓ | ✓ | `hasCannotReleaseEffect, longestDuration, hasUntilCancelledDuration = HasNoReleaseAura()` | [Blizzard docs](../api/PlayerScript.md#hasnoreleaseaura) |
-| `HasPendingGlyphCast` | ✓ | · | · | ✓ | `HasPendingGlyphCast()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasPendingGlyphCast) |
-| `HasPetSpells` | · | ✓ | ✓ | ✓ | `local hasPetSpells, petToken = HasPetSpells();` | inferred from Blizzard UI (Era `Blizzard_UIPanels_Game/Cata/SpellBookFrame.lua:95`) · [wiki](https://warcraft.wiki.gg/wiki/API_HasPetSpells) |
-| `HasPetUI` | ✓ | ✓ | ✓ | ✓ | `hasUI, isHunterPet = HasPetUI()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasPetUI) |
-| `HasSendMailItem` | ✓ | ✓ | ✓ | ✓ | `HasSendMailItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_HasSendMailItem) |
-| `HasSPEffectsAttackPower` | ✓ | · | · | · | `result = HasSPEffectsAttackPower()` | [Blizzard docs](../api/PlayerScript.md#hasspeffectsattackpower) |
-| `HasWandEquipped` | ✓ | ✓ | ✓ | ✓ | `wandEquipped = HasWandEquipped()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasWandEquipped) |
-| `HaveQuestData` | ✓ | ✓ | ✓ | ✓ | `HaveQuestData(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HaveQuestData) |
-| `HaveQuestRewardData` | ✓ | ✓ | ✓ | ✓ | `HaveQuestRewardData(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HaveQuestRewardData) |
-| `HearthAndResurrectFromArea` | ✓ | ✓ | ✓ | ✓ | `HearthAndResurrectFromArea()` | [wiki](https://warcraft.wiki.gg/wiki/API_HearthAndResurrectFromArea) |
-| `HideRepairCursor` | ✓ | ✓ | ✓ | ✓ | `HideRepairCursor()` | [wiki](https://warcraft.wiki.gg/wiki/API_HideRepairCursor) |
-| `HonorSystemEnabled` | · | ✓ | ✓ | ✓ | `if ( tab == "HonorFrame" and not HonorSystemEnabled() and not HonorFrame:IsVisible() ) then` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/Vanilla/CharacterFrame.lua:11`) · [wiki](https://warcraft.wiki.gg/wiki/API_HonorSystemEnabled) |
-| `hooksecurefunc` | ✓ | ✓ | ✓ | ✓ | `hooksecurefunc(tbl, name, hook)` | [wiki](https://warcraft.wiki.gg/wiki/API_hooksecurefunc) |
+| Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
+|---|---|---|---|---|---|---|---|
+| `HandleAtlasMemberCommand` | ✓ | ✓ | ✓ | ✓ | ✓ | `HandleAtlasMemberCommand()` | [wiki](https://warcraft.wiki.gg/wiki/API_HandleAtlasMemberCommand) |
+| `hasanysecretvalues` | ✓ | ✓ | ✓ | ✓ | ✓ | `isAnyValueSecret = hasanysecretvalues(values)` | [Blizzard docs](../api/FrameScript.md#hasanysecretvalues) |
+| `HasAPEffectsSpellPower` | ✓ | ✓ | · | · | · | `result = HasAPEffectsSpellPower()` | [Blizzard docs](../api/PlayerScript.md#hasapeffectsspellpower) |
+| `HasArtifactEquipped` | ✓ | ✓ | · | · | · | `HasArtifactEquipped()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasArtifactEquipped) |
+| `HasAttachedGlyph` | ✓ | ✓ | · | · | ✓ | `HasAttachedGlyph(spellID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HasAttachedGlyph) |
+| `HasCompletedAnyAchievement` | ✓ | ✓ | ✓ | ✓ | ✓ | `HasCompletedAnyAchievement(achievementID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HasCompletedAnyAchievement) |
+| `HasDualWieldPenalty` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = HasDualWieldPenalty()` | [Blizzard docs](../api/PlayerScript.md#hasdualwieldpenalty) |
+| `HasFilledPetition` | · | · | ✓ | ✓ | ✓ | `if ( HasFilledPetition() ) then` | inferred from Blizzard UI (Era `Blizzard_UIPanels_Game/Classic/ArenaRegistrarFrame.lua:22`) · [wiki](https://warcraft.wiki.gg/wiki/API_HasFilledPetition) |
+| `HasFullControl` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = HasFullControl()` | [Blizzard docs](../api/PlayerScript.md#hasfullcontrol) |
+| `HasIgnoreDualWieldWeapon` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = HasIgnoreDualWieldWeapon()` | [Blizzard docs](../api/PlayerScript.md#hasignoredualwieldweapon) |
+| `HasInboxItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `HasInboxItem()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasInboxItem) |
+| `HasInspectHonorData` | · | · | ✓ | ✓ | ✓ | `if ( not HasInspectHonorData() ) then` | inferred from Blizzard UI (Era `Blizzard_InspectUI/Classic/InspectPVPFrame.lua:17`) · [wiki](https://warcraft.wiki.gg/wiki/API_HasInspectHonorData) |
+| `HasKey` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasKey = HasKey()` | [Blizzard docs](../api/PlayerScript.md#haskey) |
+| `HasLFGRestrictions` | ✓ | ✓ | ✓ | ✓ | ✓ | `isRestricted = HasLFGRestrictions()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasLFGRestrictions) |
+| `HasLoadedCUFProfiles` | ✓ | ✓ | ✓ | ✓ | ✓ | `HasLoadedCUFProfiles()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasLoadedCUFProfiles) |
+| `HasLootSpecializations` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasLootSpecializations = HasLootSpecializations()` | [Blizzard docs](../api/SpecializationShared.md#haslootspecializations) |
+| `HasNewMail` | ✓ | ✓ | ✓ | ✓ | ✓ | `HasNewMail()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasNewMail) |
+| `HasNoReleaseAura` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasCannotReleaseEffect, longestDuration, hasUntilCancelledDuration = HasNoReleaseAura()` | [Blizzard docs](../api/PlayerScript.md#hasnoreleaseaura) |
+| `HasPendingGlyphCast` | ✓ | ✓ | · | · | ✓ | `HasPendingGlyphCast()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasPendingGlyphCast) |
+| `HasPetSpells` | · | · | ✓ | ✓ | ✓ | `local hasPetSpells, petToken = HasPetSpells();` | inferred from Blizzard UI (Forever `Blizzard_UIPanels_Game/Cata/SpellBookFrame.lua:95`) · [wiki](https://warcraft.wiki.gg/wiki/API_HasPetSpells) |
+| `HasPetUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasUI, isHunterPet = HasPetUI()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasPetUI) |
+| `HasSendMailItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `HasSendMailItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_HasSendMailItem) |
+| `HasSPEffectsAttackPower` | ✓ | ✓ | · | · | · | `result = HasSPEffectsAttackPower()` | [Blizzard docs](../api/PlayerScript.md#hasspeffectsattackpower) |
+| `HasWandEquipped` | ✓ | ✓ | ✓ | ✓ | ✓ | `wandEquipped = HasWandEquipped()` | [wiki](https://warcraft.wiki.gg/wiki/API_HasWandEquipped) |
+| `HaveQuestData` | ✓ | ✓ | ✓ | ✓ | ✓ | `HaveQuestData(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HaveQuestData) |
+| `HaveQuestRewardData` | ✓ | ✓ | ✓ | ✓ | ✓ | `HaveQuestRewardData(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_HaveQuestRewardData) |
+| `HearthAndResurrectFromArea` | ✓ | ✓ | ✓ | ✓ | ✓ | `HearthAndResurrectFromArea()` | [wiki](https://warcraft.wiki.gg/wiki/API_HearthAndResurrectFromArea) |
+| `HideRepairCursor` | ✓ | ✓ | ✓ | ✓ | ✓ | `HideRepairCursor()` | [wiki](https://warcraft.wiki.gg/wiki/API_HideRepairCursor) |
+| `HonorSystemEnabled` | · | · | ✓ | ✓ | ✓ | `if ( tab == "HonorFrame" and not HonorSystemEnabled() and not HonorFrame:IsVisible() ) then` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/Vanilla/CharacterFrame.lua:11`) · [wiki](https://warcraft.wiki.gg/wiki/API_HonorSystemEnabled) |
+| `hooksecurefunc` | ✓ | ✓ | ✓ | ✓ | ✓ | `hooksecurefunc(tbl, name, hook)` | [wiki](https://warcraft.wiki.gg/wiki/API_hooksecurefunc) |

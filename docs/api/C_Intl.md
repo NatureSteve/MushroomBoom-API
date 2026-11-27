@@ -1,47 +1,47 @@
 # C_Intl
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Intl` (functions are called as `C_Intl.Name(...)`)
 - **Blizzard system name(s):** Intl
 - **Source file(s):** `IntlDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CompareStrings](#c_intlcomparestrings) | ✓ | · | · | · |
-| [CreateLocaleContext](#c_intlcreatelocalecontext) | ✓ | · | · | · |
-| [FindBreaks](#c_intlfindbreaks) | ✓ | · | · | · |
-| [FindStringMatches](#c_intlfindstringmatches) | ✓ | · | · | · |
-| [FoldCase](#c_intlfoldcase) | ✓ | · | · | · |
-| [FormatCurrency](#c_intlformatcurrency) | ✓ | · | · | · |
-| [FormatDate](#c_intlformatdate) | ✓ | · | · | · |
-| [FormatDateTime](#c_intlformatdatetime) | ✓ | · | · | · |
-| [FormatNumber](#c_intlformatnumber) | ✓ | · | · | · |
-| [FormatTime](#c_intlformattime) | ✓ | · | · | · |
-| [GetCharacterProperties](#c_intlgetcharacterproperties) | ✓ | · | · | · |
-| [GetCurrencyFractionDigits](#c_intlgetcurrencyfractiondigits) | ✓ | · | · | · |
-| [GetCurrencyName](#c_intlgetcurrencyname) | ✓ | · | · | · |
-| [GetCurrentLocale](#c_intlgetcurrentlocale) | ✓ | · | · | · |
-| [GetDisplayName](#c_intlgetdisplayname) | ✓ | · | · | · |
-| [GetSortKey](#c_intlgetsortkey) | ✓ | · | · | · |
-| [IsNormalized](#c_intlisnormalized) | ✓ | · | · | · |
-| [Length](#c_intllength) | ✓ | · | · | · |
-| [Normalize](#c_intlnormalize) | ✓ | · | · | · |
-| [ParseCurrency](#c_intlparsecurrency) | ✓ | · | · | · |
-| [ParseNumber](#c_intlparsenumber) | ✓ | · | · | · |
-| [SelectPlural](#c_intlselectplural) | ✓ | · | · | · |
-| [ToLower](#c_intltolower) | ✓ | · | · | · |
-| [ToTitle](#c_intltotitle) | ✓ | · | · | · |
-| [ToUpper](#c_intltoupper) | ✓ | · | · | · |
-| [TransformLocale](#c_intltransformlocale) | ✓ | · | · | · |
-| [Transliterate](#c_intltransliterate) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CompareStrings](#c_intlcomparestrings) | ✓ | ✓ | · | · | · |
+| [CreateLocaleContext](#c_intlcreatelocalecontext) | ✓ | ✓ | · | · | · |
+| [FindBreaks](#c_intlfindbreaks) | ✓ | ✓ | · | · | · |
+| [FindStringMatches](#c_intlfindstringmatches) | ✓ | ✓ | · | · | · |
+| [FoldCase](#c_intlfoldcase) | ✓ | ✓ | · | · | · |
+| [FormatCurrency](#c_intlformatcurrency) | ✓ | ✓ | · | · | · |
+| [FormatDate](#c_intlformatdate) | ✓ | ✓ | · | · | · |
+| [FormatDateTime](#c_intlformatdatetime) | ✓ | ✓ | · | · | · |
+| [FormatNumber](#c_intlformatnumber) | ✓ | ✓ | · | · | · |
+| [FormatTime](#c_intlformattime) | ✓ | ✓ | · | · | · |
+| [GetCharacterProperties](#c_intlgetcharacterproperties) | ✓ | ✓ | · | · | · |
+| [GetCurrencyFractionDigits](#c_intlgetcurrencyfractiondigits) | ✓ | ✓ | · | · | · |
+| [GetCurrencyName](#c_intlgetcurrencyname) | ✓ | ✓ | · | · | · |
+| [GetCurrentLocale](#c_intlgetcurrentlocale) | ✓ | ✓ | · | · | · |
+| [GetDisplayName](#c_intlgetdisplayname) | ✓ | ✓ | · | · | · |
+| [GetSortKey](#c_intlgetsortkey) | ✓ | ✓ | · | · | · |
+| [IsNormalized](#c_intlisnormalized) | ✓ | ✓ | · | · | · |
+| [Length](#c_intllength) | ✓ | ✓ | · | · | · |
+| [Normalize](#c_intlnormalize) | ✓ | ✓ | · | · | · |
+| [ParseCurrency](#c_intlparsecurrency) | ✓ | ✓ | · | · | · |
+| [ParseNumber](#c_intlparsenumber) | ✓ | ✓ | · | · | · |
+| [SelectPlural](#c_intlselectplural) | ✓ | ✓ | · | · | · |
+| [ToLower](#c_intltolower) | ✓ | ✓ | · | · | · |
+| [ToTitle](#c_intltotitle) | ✓ | ✓ | · | · | · |
+| [ToUpper](#c_intltoupper) | ✓ | ✓ | · | · | · |
+| [TransformLocale](#c_intltransformlocale) | ✓ | ✓ | · | · | · |
+| [Transliterate](#c_intltransliterate) | ✓ | ✓ | · | · | · |
 
 ### C_Intl.CompareStrings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.CompareStrings(left, right, strength)
@@ -63,7 +63,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.CreateLocaleContext
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 context = C_Intl.CreateLocaleContext(locale)
@@ -83,7 +83,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Intl.FindBreaks
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 byteOffsets = C_Intl.FindBreaks(text, breakType)
@@ -104,7 +104,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FindStringMatches
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 byteOffsets = C_Intl.FindStringMatches(text, pattern, strength)
@@ -126,7 +126,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FoldCase
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.FoldCase(text)
@@ -146,7 +146,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FormatCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.FormatCurrency(number, currencyCode)
@@ -167,7 +167,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FormatDate
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.FormatDate(unixTimeSeconds, style, timeZone)
@@ -189,7 +189,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FormatDateTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.FormatDateTime(unixTimeSeconds, dateStyle, timeStyle, timeZone)
@@ -212,7 +212,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FormatNumber
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.FormatNumber(number, style)
@@ -233,7 +233,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.FormatTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.FormatTime(unixTimeSeconds, style, timeZone)
@@ -255,7 +255,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.GetCharacterProperties
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.GetCharacterProperties(text)
@@ -275,7 +275,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.GetCurrencyFractionDigits
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.GetCurrencyFractionDigits(currencyCode)
@@ -295,7 +295,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.GetCurrencyName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.GetCurrencyName(currencyCode, nameStyle)
@@ -316,7 +316,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.GetCurrentLocale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.GetCurrentLocale()
@@ -330,7 +330,7 @@ result = C_Intl.GetCurrentLocale()
 
 ### C_Intl.GetDisplayName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.GetDisplayName(displayLocale)
@@ -350,7 +350,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.GetSortKey
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sortKey = C_Intl.GetSortKey(text, strength)
@@ -371,7 +371,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.IsNormalized
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isNormalized = C_Intl.IsNormalized(text, form)
@@ -392,7 +392,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.Length
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.Length(text)
@@ -412,7 +412,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.Normalize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.Normalize(text, form)
@@ -433,7 +433,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.ParseCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.ParseCurrency(text)
@@ -453,7 +453,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.ParseNumber
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.ParseNumber(text, style)
@@ -474,7 +474,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.SelectPlural
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.SelectPlural(number, pluralType)
@@ -495,7 +495,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.ToLower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.ToLower(text)
@@ -515,7 +515,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.ToTitle
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.ToTitle(text)
@@ -535,7 +535,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.ToUpper
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.ToUpper(text)
@@ -555,7 +555,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.TransformLocale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.TransformLocale(transform)
@@ -575,7 +575,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Intl.Transliterate
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Intl.Transliterate(text, transliteratorID)
@@ -598,6 +598,6 @@ Flags: `MayReturnNothing`, `TransliteratorAllowed`, `SecretArguments=AllowedWhen
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `TransliteratorAllowed` | Precondition | ReturnNothing | ✓ | · | · | · |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `TransliteratorAllowed` | Precondition | ReturnNothing | ✓ | ✓ | · | · | · |

@@ -1,42 +1,42 @@
 # LuaLocaleContextAPI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Kind:** script object / widget API (methods called as `object:Name(...)`)
 - **Blizzard system name(s):** LuaLocaleContextAPI
 - **Source file(s):** `LuaLocaleContextAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CompareStrings](#objcomparestrings) | ✓ | · | · | · |
-| [FindBreaks](#objfindbreaks) | ✓ | · | · | · |
-| [FindStringMatches](#objfindstringmatches) | ✓ | · | · | · |
-| [FoldCase](#objfoldcase) | ✓ | · | · | · |
-| [FormatCurrency](#objformatcurrency) | ✓ | · | · | · |
-| [FormatDate](#objformatdate) | ✓ | · | · | · |
-| [FormatDateTime](#objformatdatetime) | ✓ | · | · | · |
-| [FormatNumber](#objformatnumber) | ✓ | · | · | · |
-| [FormatTime](#objformattime) | ✓ | · | · | · |
-| [GetCurrencyName](#objgetcurrencyname) | ✓ | · | · | · |
-| [GetDisplayName](#objgetdisplayname) | ✓ | · | · | · |
-| [GetLocale](#objgetlocale) | ✓ | · | · | · |
-| [GetSortKey](#objgetsortkey) | ✓ | · | · | · |
-| [Length](#objlength) | ✓ | · | · | · |
-| [ParseCurrency](#objparsecurrency) | ✓ | · | · | · |
-| [ParseNumber](#objparsenumber) | ✓ | · | · | · |
-| [SelectPlural](#objselectplural) | ✓ | · | · | · |
-| [SetLocale](#objsetlocale) | ✓ | · | · | · |
-| [ToLower](#objtolower) | ✓ | · | · | · |
-| [ToTitle](#objtotitle) | ✓ | · | · | · |
-| [ToUpper](#objtoupper) | ✓ | · | · | · |
-| [TransformLocale](#objtransformlocale) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CompareStrings](#objcomparestrings) | ✓ | ✓ | · | · | · |
+| [FindBreaks](#objfindbreaks) | ✓ | ✓ | · | · | · |
+| [FindStringMatches](#objfindstringmatches) | ✓ | ✓ | · | · | · |
+| [FoldCase](#objfoldcase) | ✓ | ✓ | · | · | · |
+| [FormatCurrency](#objformatcurrency) | ✓ | ✓ | · | · | · |
+| [FormatDate](#objformatdate) | ✓ | ✓ | · | · | · |
+| [FormatDateTime](#objformatdatetime) | ✓ | ✓ | · | · | · |
+| [FormatNumber](#objformatnumber) | ✓ | ✓ | · | · | · |
+| [FormatTime](#objformattime) | ✓ | ✓ | · | · | · |
+| [GetCurrencyName](#objgetcurrencyname) | ✓ | ✓ | · | · | · |
+| [GetDisplayName](#objgetdisplayname) | ✓ | ✓ | · | · | · |
+| [GetLocale](#objgetlocale) | ✓ | ✓ | · | · | · |
+| [GetSortKey](#objgetsortkey) | ✓ | ✓ | · | · | · |
+| [Length](#objlength) | ✓ | ✓ | · | · | · |
+| [ParseCurrency](#objparsecurrency) | ✓ | ✓ | · | · | · |
+| [ParseNumber](#objparsenumber) | ✓ | ✓ | · | · | · |
+| [SelectPlural](#objselectplural) | ✓ | ✓ | · | · | · |
+| [SetLocale](#objsetlocale) | ✓ | ✓ | · | · | · |
+| [ToLower](#objtolower) | ✓ | ✓ | · | · | · |
+| [ToTitle](#objtotitle) | ✓ | ✓ | · | · | · |
+| [ToUpper](#objtoupper) | ✓ | ✓ | · | · | · |
+| [TransformLocale](#objtransformlocale) | ✓ | ✓ | · | · | · |
 
 ### CompareStrings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:CompareStrings(left, right, strength)
@@ -58,7 +58,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FindBreaks
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 byteOffsets = obj:FindBreaks(text, breakType)
@@ -79,7 +79,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FindStringMatches
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 byteOffsets = obj:FindStringMatches(text, pattern, strength)
@@ -101,7 +101,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FoldCase
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:FoldCase(text)
@@ -121,7 +121,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FormatCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:FormatCurrency(number, currencyCode)
@@ -142,7 +142,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FormatDate
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:FormatDate(unixTimeSeconds, style, timeZone)
@@ -164,7 +164,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FormatDateTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:FormatDateTime(unixTimeSeconds, dateStyle, timeStyle, timeZone)
@@ -187,7 +187,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FormatNumber
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:FormatNumber(number, style)
@@ -208,7 +208,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### FormatTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:FormatTime(unixTimeSeconds, style, timeZone)
@@ -230,7 +230,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### GetCurrencyName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:GetCurrencyName(currencyCode, style)
@@ -251,7 +251,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### GetDisplayName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:GetDisplayName(displayLocale)
@@ -271,7 +271,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### GetLocale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:GetLocale()
@@ -285,7 +285,7 @@ result = obj:GetLocale()
 
 ### GetSortKey
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:GetSortKey(text, strength)
@@ -306,7 +306,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### Length
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:Length(text)
@@ -326,7 +326,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### ParseCurrency
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:ParseCurrency(text)
@@ -346,7 +346,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### ParseNumber
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:ParseNumber(text, style)
@@ -367,7 +367,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### SelectPlural
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:SelectPlural(number, pluralType)
@@ -388,7 +388,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### SetLocale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:SetLocale(locale)
@@ -408,7 +408,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ToLower
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:ToLower(text)
@@ -428,7 +428,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### ToTitle
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:ToTitle(text)
@@ -448,7 +448,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### ToUpper
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:ToUpper(text)
@@ -468,7 +468,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### TransformLocale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = obj:TransformLocale(transform)

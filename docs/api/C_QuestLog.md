@@ -5,107 +5,110 @@
 - **Blizzard system name(s):** QuestLog
 - **Source file(s):** `QuestLogDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AbandonQuest](#c_questlogabandonquest) | ✓ | · | · | · |
-| [AddQuestWatch](#c_questlogaddquestwatch) | ✓ | · | · | · |
-| [AddWorldQuestWatch](#c_questlogaddworldquestwatch) | ✓ | · | · | · |
-| [CanAbandonQuest](#c_questlogcanabandonquest) | ✓ | · | · | · |
-| [DoesQuestAwardReputationWithFaction](#c_questlogdoesquestawardreputationwithfaction) | ✓ | · | · | · |
-| [GetAbandonQuest](#c_questloggetabandonquest) | ✓ | · | · | · |
-| [GetAbandonQuestItems](#c_questloggetabandonquestitems) | ✓ | · | · | · |
-| [GetActivePreyQuest](#c_questloggetactivepreyquest) | ✓ | · | · | · |
-| [GetActiveThreatMaps](#c_questloggetactivethreatmaps) | ✓ | · | · | · |
-| [GetAllCompletedQuestIDs](#c_questloggetallcompletedquestids) | ✓ | · | · | · |
-| [GetBountiesForMapID](#c_questloggetbountiesformapid) | ✓ | · | · | · |
-| [GetBountySetInfoForMapID](#c_questloggetbountysetinfoformapid) | ✓ | · | · | · |
-| [GetDistanceSqToQuest](#c_questloggetdistancesqtoquest) | ✓ | · | · | · |
-| [GetHeaderIndexForQuest](#c_questloggetheaderindexforquest) | ✓ | · | · | · |
-| [GetInfo](#c_questloggetinfo) | ✓ | · | · | · |
-| [GetLogIndexForQuestID](#c_questloggetlogindexforquestid) | ✓ | · | · | · |
-| [GetMapForQuestPOIs](#c_questloggetmapforquestpois) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxNumQuests](#c_questloggetmaxnumquests) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxNumQuestsCanAccept](#c_questloggetmaxnumquestscanaccept) | ✓ | ✓ | ✓ | ✓ |
-| [GetNextWaypoint](#c_questloggetnextwaypoint) | ✓ | · | · | · |
-| [GetNextWaypointForMap](#c_questloggetnextwaypointformap) | ✓ | · | · | · |
-| [GetNextWaypointText](#c_questloggetnextwaypointtext) | ✓ | · | · | · |
-| [GetNumQuestLogEntries](#c_questloggetnumquestlogentries) | ✓ | · | · | · |
-| [GetNumQuestObjectives](#c_questloggetnumquestobjectives) | ✓ | · | · | · |
-| [GetNumQuestWatches](#c_questloggetnumquestwatches) | ✓ | · | · | · |
-| [GetNumWorldQuestWatches](#c_questloggetnumworldquestwatches) | ✓ | · | · | · |
-| [GetQuestAdditionalHighlights](#c_questloggetquestadditionalhighlights) | ✓ | · | · | · |
-| [GetQuestDetailsTheme](#c_questloggetquestdetailstheme) | ✓ | · | · | · |
-| [GetQuestDifficultyLevel](#c_questloggetquestdifficultylevel) | ✓ | · | · | · |
-| [GetQuestIDForLogIndex](#c_questloggetquestidforlogindex) | ✓ | · | · | · |
-| [GetQuestIDForQuestWatchIndex](#c_questloggetquestidforquestwatchindex) | ✓ | · | · | · |
-| [GetQuestIDForWorldQuestWatchIndex](#c_questloggetquestidforworldquestwatchindex) | ✓ | · | · | · |
-| [GetQuestInfo](#c_questloggetquestinfo) | · | ✓ | ✓ | ✓ |
-| [GetQuestLogMajorFactionReputationRewards](#c_questloggetquestlogmajorfactionreputationrewards) | ✓ | · | · | · |
-| [GetQuestLogPortraitGiver](#c_questloggetquestlogportraitgiver) | ✓ | · | · | · |
-| [GetQuestObjectives](#c_questloggetquestobjectives) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestRewardCurrencies](#c_questloggetquestrewardcurrencies) | ✓ | · | · | · |
-| [GetQuestRewardCurrencyInfo](#c_questloggetquestrewardcurrencyinfo) | ✓ | · | · | · |
-| [GetQuestTagInfo](#c_questloggetquesttaginfo) | ✓ | · | · | · |
-| [GetQuestType](#c_questloggetquesttype) | ✓ | · | · | · |
-| [GetQuestWatchType](#c_questloggetquestwatchtype) | ✓ | · | · | · |
-| [GetQuestsOnMap](#c_questloggetquestsonmap) | ✓ | ✓ | ✓ | ✓ |
-| [GetRequiredMoney](#c_questloggetrequiredmoney) | ✓ | · | · | · |
-| [GetSelectedQuest](#c_questloggetselectedquest) | ✓ | · | · | · |
-| [GetSuggestedGroupSize](#c_questloggetsuggestedgroupsize) | ✓ | · | · | · |
-| [GetTimeAllowed](#c_questloggettimeallowed) | ✓ | · | · | · |
-| [GetTitleForLogIndex](#c_questloggettitleforlogindex) | ✓ | · | · | · |
-| [GetTitleForQuestID](#c_questloggettitleforquestid) | ✓ | · | · | · |
-| [GetZoneStoryInfo](#c_questloggetzonestoryinfo) | ✓ | · | · | · |
-| [HasActiveThreats](#c_questloghasactivethreats) | ✓ | · | · | · |
-| [IsAccountQuest](#c_questlogisaccountquest) | ✓ | · | · | · |
-| [IsComplete](#c_questlogiscomplete) | ✓ | · | · | · |
-| [IsFailed](#c_questlogisfailed) | ✓ | · | · | · |
-| [IsImportantQuest](#c_questlogisimportantquest) | ✓ | · | · | · |
-| [IsMetaQuest](#c_questlogismetaquest) | ✓ | · | · | · |
-| [IsOnMap](#c_questlogisonmap) | ✓ | · | · | · |
-| [IsOnQuest](#c_questlogisonquest) | ✓ | ✓ | ✓ | ✓ |
-| [IsPushableQuest](#c_questlogispushablequest) | ✓ | · | · | · |
-| [IsQuestBounty](#c_questlogisquestbounty) | ✓ | · | · | · |
-| [IsQuestCalling](#c_questlogisquestcalling) | ✓ | · | · | · |
-| [IsQuestCriteriaForBounty](#c_questlogisquestcriteriaforbounty) | ✓ | · | · | · |
-| [IsQuestDisabledForSession](#c_questlogisquestdisabledforsession) | ✓ | · | · | · |
-| [IsQuestFlaggedCompleted](#c_questlogisquestflaggedcompleted) | ✓ | ✓ | ✓ | ✓ |
-| [IsQuestFlaggedCompletedOnAccount](#c_questlogisquestflaggedcompletedonaccount) | ✓ | · | · | · |
-| [IsQuestFromContentPush](#c_questlogisquestfromcontentpush) | ✓ | ✓ | ✓ | ✓ |
-| [IsQuestInvasion](#c_questlogisquestinvasion) | ✓ | · | · | · |
-| [IsQuestReplayable](#c_questlogisquestreplayable) | ✓ | · | · | · |
-| [IsQuestReplayedRecently](#c_questlogisquestreplayedrecently) | ✓ | · | · | · |
-| [IsQuestTask](#c_questlogisquesttask) | ✓ | · | · | · |
-| [IsQuestTrivial](#c_questlogisquesttrivial) | ✓ | · | · | · |
-| [IsRepeatableQuest](#c_questlogisrepeatablequest) | ✓ | · | · | · |
-| [IsThreatQuest](#c_questlogisthreatquest) | ✓ | · | · | · |
-| [IsUnitOnQuest](#c_questlogisunitonquest) | ✓ | · | · | · |
-| [IsWorldQuest](#c_questlogisworldquest) | ✓ | · | · | · |
-| [QuestCanHaveWarModeBonus](#c_questlogquestcanhavewarmodebonus) | ✓ | · | · | · |
-| [QuestContainsFirstTimeRepBonusForPlayer](#c_questlogquestcontainsfirsttimerepbonusforplayer) | ✓ | · | · | · |
-| [QuestHasQuestSessionBonus](#c_questlogquesthasquestsessionbonus) | ✓ | · | · | · |
-| [QuestHasWarModeBonus](#c_questlogquesthaswarmodebonus) | ✓ | · | · | · |
-| [QuestIgnoresAccountCompletedFiltering](#c_questlogquestignoresaccountcompletedfiltering) | ✓ | · | · | · |
-| [ReadyForTurnIn](#c_questlogreadyforturnin) | ✓ | · | · | · |
-| [RemoveQuestWatch](#c_questlogremovequestwatch) | ✓ | · | · | · |
-| [RemoveWorldQuestWatch](#c_questlogremoveworldquestwatch) | ✓ | · | · | · |
-| [RequestLoadQuestByID](#c_questlogrequestloadquestbyid) | ✓ | · | · | · |
-| [SetAbandonQuest](#c_questlogsetabandonquest) | ✓ | · | · | · |
-| [SetMapForQuestPOIs](#c_questlogsetmapforquestpois) | ✓ | ✓ | ✓ | ✓ |
-| [SetSelectedQuest](#c_questlogsetselectedquest) | ✓ | · | · | · |
-| [ShouldDisplayTimeRemaining](#c_questlogshoulddisplaytimeremaining) | ✓ | · | · | · |
-| [ShouldShowQuestRewards](#c_questlogshouldshowquestrewards) | ✓ | ✓ | ✓ | ✓ |
-| [SortQuestWatches](#c_questlogsortquestwatches) | ✓ | · | · | · |
-| [UnitIsRelatedToActiveQuest](#c_questlogunitisrelatedtoactivequest) | ✓ | · | · | · |
-| [UpdateCampaignHeaders](#c_questlogupdatecampaignheaders) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AbandonQuest](#c_questlogabandonquest) | ✓ | ✓ | · | · | · |
+| [AddQuestWatch](#c_questlogaddquestwatch) | ✓ | ✓ | · | · | · |
+| [AddWorldQuestWatch](#c_questlogaddworldquestwatch) | ✓ | ✓ | · | · | · |
+| [CanAbandonQuest](#c_questlogcanabandonquest) | ✓ | ✓ | · | · | · |
+| [DoesQuestAwardReputationWithFaction](#c_questlogdoesquestawardreputationwithfaction) | ✓ | ✓ | · | · | · |
+| [GetAbandonQuest](#c_questloggetabandonquest) | ✓ | ✓ | · | · | · |
+| [GetAbandonQuestItems](#c_questloggetabandonquestitems) | ✓ | ✓ | · | · | · |
+| [GetActivePreyQuest](#c_questloggetactivepreyquest) | ✓ | ✓ | · | · | · |
+| [GetActiveThreatMaps](#c_questloggetactivethreatmaps) | ✓ | ✓ | · | · | · |
+| [GetAllCompletedQuestIDs](#c_questloggetallcompletedquestids) | ✓ | ✓ | · | · | · |
+| [GetBountiesForMapID](#c_questloggetbountiesformapid) | ✓ | ✓ | · | · | · |
+| [GetBountySetInfoForMapID](#c_questloggetbountysetinfoformapid) | ✓ | ✓ | · | · | · |
+| [GetDistanceSqToQuest](#c_questloggetdistancesqtoquest) | ✓ | ✓ | · | · | · |
+| [GetHeaderIndexForQuest](#c_questloggetheaderindexforquest) | ✓ | ✓ | · | · | · |
+| [GetInfo](#c_questloggetinfo) | ✓ | ✓ | · | · | · |
+| [GetLogIndexForQuestID](#c_questloggetlogindexforquestid) | ✓ | ✓ | · | · | · |
+| [GetMapForQuestPOIs](#c_questloggetmapforquestpois) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxNumQuests](#c_questloggetmaxnumquests) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxNumQuestsCanAccept](#c_questloggetmaxnumquestscanaccept) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNextWaypoint](#c_questloggetnextwaypoint) | ✓ | ✓ | · | · | · |
+| [GetNextWaypointForMap](#c_questloggetnextwaypointformap) | ✓ | ✓ | · | · | · |
+| [GetNextWaypointText](#c_questloggetnextwaypointtext) | ✓ | ✓ | · | · | · |
+| [GetNumQuestLogEntries](#c_questloggetnumquestlogentries) | ✓ | ✓ | · | · | · |
+| [GetNumQuestObjectives](#c_questloggetnumquestobjectives) | ✓ | ✓ | · | · | · |
+| [GetNumQuestWatches](#c_questloggetnumquestwatches) | ✓ | ✓ | · | · | · |
+| [GetNumWorldQuestWatches](#c_questloggetnumworldquestwatches) | ✓ | ✓ | · | · | · |
+| [GetQuestAdditionalHighlights](#c_questloggetquestadditionalhighlights) | ✓ | ✓ | · | · | · |
+| [GetQuestDetailsTheme](#c_questloggetquestdetailstheme) | ✓ | ✓ | · | · | · |
+| [GetQuestDifficultyLevel](#c_questloggetquestdifficultylevel) | ✓ | ✓ | · | · | · |
+| [GetQuestIDForLogIndex](#c_questloggetquestidforlogindex) | ✓ | ✓ | · | · | · |
+| [GetQuestIDForQuestWatchIndex](#c_questloggetquestidforquestwatchindex) | ✓ | ✓ | · | · | · |
+| [GetQuestIDForWorldQuestWatchIndex](#c_questloggetquestidforworldquestwatchindex) | ✓ | ✓ | · | · | · |
+| [GetQuestInfo](#c_questloggetquestinfo) | · | · | ✓ | ✓ | ✓ |
+| [GetQuestLogMajorFactionReputationRewards](#c_questloggetquestlogmajorfactionreputationrewards) | ✓ | ✓ | · | · | · |
+| [GetQuestLogPortraitGiver](#c_questloggetquestlogportraitgiver) | ✓ | ✓ | · | · | · |
+| [GetQuestObjectives](#c_questloggetquestobjectives) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestRewardCurrencies](#c_questloggetquestrewardcurrencies) | ✓ | ✓ | · | · | · |
+| [GetQuestRewardCurrencyInfo](#c_questloggetquestrewardcurrencyinfo) | ✓ | ✓ | · | · | · |
+| [GetQuestTagInfo](#c_questloggetquesttaginfo) | ✓ | ✓ | · | · | · |
+| [GetQuestTimers](#c_questloggetquesttimers) | ✓ | · | · | · | · |
+| [GetQuestType](#c_questloggetquesttype) | ✓ | ✓ | · | · | · |
+| [GetQuestWatchType](#c_questloggetquestwatchtype) | ✓ | ✓ | · | · | · |
+| [GetQuestsOnMap](#c_questloggetquestsonmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRequiredMoney](#c_questloggetrequiredmoney) | ✓ | ✓ | · | · | · |
+| [GetSelectedQuest](#c_questloggetselectedquest) | ✓ | ✓ | · | · | · |
+| [GetSuggestedGroupSize](#c_questloggetsuggestedgroupsize) | ✓ | ✓ | · | · | · |
+| [GetTimeAllowed](#c_questloggettimeallowed) | ✓ | ✓ | · | · | · |
+| [GetTitleForLogIndex](#c_questloggettitleforlogindex) | ✓ | ✓ | · | · | · |
+| [GetTitleForQuestID](#c_questloggettitleforquestid) | ✓ | ✓ | · | · | · |
+| [GetTrivialRange](#c_questloggettrivialrange) | ✓ | · | · | · | · |
+| [GetZoneStoryInfo](#c_questloggetzonestoryinfo) | ✓ | ✓ | · | · | · |
+| [HasActiveThreats](#c_questloghasactivethreats) | ✓ | ✓ | · | · | · |
+| [IsAccountQuest](#c_questlogisaccountquest) | ✓ | ✓ | · | · | · |
+| [IsComplete](#c_questlogiscomplete) | ✓ | ✓ | · | · | · |
+| [IsEliteQuest](#c_questlogiselitequest) | ✓ | · | · | · | · |
+| [IsFailed](#c_questlogisfailed) | ✓ | ✓ | · | · | · |
+| [IsImportantQuest](#c_questlogisimportantquest) | ✓ | ✓ | · | · | · |
+| [IsMetaQuest](#c_questlogismetaquest) | ✓ | ✓ | · | · | · |
+| [IsOnMap](#c_questlogisonmap) | ✓ | ✓ | · | · | · |
+| [IsOnQuest](#c_questlogisonquest) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPushableQuest](#c_questlogispushablequest) | ✓ | ✓ | · | · | · |
+| [IsQuestBounty](#c_questlogisquestbounty) | ✓ | ✓ | · | · | · |
+| [IsQuestCalling](#c_questlogisquestcalling) | ✓ | ✓ | · | · | · |
+| [IsQuestCriteriaForBounty](#c_questlogisquestcriteriaforbounty) | ✓ | ✓ | · | · | · |
+| [IsQuestDisabledForSession](#c_questlogisquestdisabledforsession) | ✓ | ✓ | · | · | · |
+| [IsQuestFlaggedCompleted](#c_questlogisquestflaggedcompleted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsQuestFlaggedCompletedOnAccount](#c_questlogisquestflaggedcompletedonaccount) | ✓ | ✓ | · | · | · |
+| [IsQuestFromContentPush](#c_questlogisquestfromcontentpush) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsQuestInvasion](#c_questlogisquestinvasion) | ✓ | ✓ | · | · | · |
+| [IsQuestReplayable](#c_questlogisquestreplayable) | ✓ | ✓ | · | · | · |
+| [IsQuestReplayedRecently](#c_questlogisquestreplayedrecently) | ✓ | ✓ | · | · | · |
+| [IsQuestTask](#c_questlogisquesttask) | ✓ | ✓ | · | · | · |
+| [IsQuestTrivial](#c_questlogisquesttrivial) | ✓ | ✓ | · | · | · |
+| [IsRepeatableQuest](#c_questlogisrepeatablequest) | ✓ | ✓ | · | · | · |
+| [IsThreatQuest](#c_questlogisthreatquest) | ✓ | ✓ | · | · | · |
+| [IsUnitOnQuest](#c_questlogisunitonquest) | ✓ | ✓ | · | · | · |
+| [IsWorldQuest](#c_questlogisworldquest) | ✓ | ✓ | · | · | · |
+| [QuestCanHaveWarModeBonus](#c_questlogquestcanhavewarmodebonus) | ✓ | ✓ | · | · | · |
+| [QuestContainsFirstTimeRepBonusForPlayer](#c_questlogquestcontainsfirsttimerepbonusforplayer) | ✓ | ✓ | · | · | · |
+| [QuestHasQuestSessionBonus](#c_questlogquesthasquestsessionbonus) | ✓ | ✓ | · | · | · |
+| [QuestHasWarModeBonus](#c_questlogquesthaswarmodebonus) | ✓ | ✓ | · | · | · |
+| [QuestIgnoresAccountCompletedFiltering](#c_questlogquestignoresaccountcompletedfiltering) | ✓ | ✓ | · | · | · |
+| [ReadyForTurnIn](#c_questlogreadyforturnin) | ✓ | ✓ | · | · | · |
+| [RemoveQuestWatch](#c_questlogremovequestwatch) | ✓ | ✓ | · | · | · |
+| [RemoveWorldQuestWatch](#c_questlogremoveworldquestwatch) | ✓ | ✓ | · | · | · |
+| [RequestLoadQuestByID](#c_questlogrequestloadquestbyid) | ✓ | ✓ | · | · | · |
+| [SetAbandonQuest](#c_questlogsetabandonquest) | ✓ | ✓ | · | · | · |
+| [SetMapForQuestPOIs](#c_questlogsetmapforquestpois) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSelectedQuest](#c_questlogsetselectedquest) | ✓ | ✓ | · | · | · |
+| [ShouldDisplayTimeRemaining](#c_questlogshoulddisplaytimeremaining) | ✓ | ✓ | · | · | · |
+| [ShouldShowQuestRewards](#c_questlogshouldshowquestrewards) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SortQuestWatches](#c_questlogsortquestwatches) | ✓ | ✓ | · | · | · |
+| [UnitIsRelatedToActiveQuest](#c_questlogunitisrelatedtoactivequest) | ✓ | ✓ | · | · | · |
+| [UpdateCampaignHeaders](#c_questlogupdatecampaignheaders) | ✓ | ✓ | · | · | · |
 
 ### C_QuestLog.AbandonQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLog.AbandonQuest()
@@ -113,7 +116,7 @@ C_QuestLog.AbandonQuest()
 
 ### C_QuestLog.AddQuestWatch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasWatched = C_QuestLog.AddQuestWatch(questID)
@@ -131,7 +134,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.AddWorldQuestWatch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasWatched = C_QuestLog.AddWorldQuestWatch(questID, watchType?)
@@ -150,7 +153,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.CanAbandonQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canAbandon = C_QuestLog.CanAbandonQuest(questID)
@@ -168,7 +171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.DoesQuestAwardReputationWithFaction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 awardsReputation = C_QuestLog.DoesQuestAwardReputationWithFaction(questID, targetFactionID)
@@ -187,7 +190,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetAbandonQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_QuestLog.GetAbandonQuest()
@@ -199,7 +202,7 @@ questID = C_QuestLog.GetAbandonQuest()
 
 ### C_QuestLog.GetAbandonQuestItems
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemIDs = C_QuestLog.GetAbandonQuestItems()
@@ -213,7 +216,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestLog.GetActivePreyQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_QuestLog.GetActivePreyQuest()
@@ -227,7 +230,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestLog.GetActiveThreatMaps
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiMapIDs = C_QuestLog.GetActiveThreatMaps()
@@ -241,7 +244,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestLog.GetAllCompletedQuestIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 quests = C_QuestLog.GetAllCompletedQuestIDs()
@@ -253,7 +256,7 @@ quests = C_QuestLog.GetAllCompletedQuestIDs()
 
 ### C_QuestLog.GetBountiesForMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bounties = C_QuestLog.GetBountiesForMapID(uiMapID)
@@ -271,7 +274,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetBountySetInfoForMapID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 displayLocation, lockQuestID, bountySetID, isActivitySet = C_QuestLog.GetBountySetInfoForMapID(uiMapID)
@@ -292,7 +295,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetDistanceSqToQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 distanceSq, onContinent = C_QuestLog.GetDistanceSqToQuest(questID)
@@ -311,7 +314,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetHeaderIndexForQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 index = C_QuestLog.GetHeaderIndexForQuest(questID)
@@ -329,7 +332,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_QuestLog.GetInfo(questLogIndex)
@@ -347,7 +350,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetLogIndexForQuestID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questLogIndex = C_QuestLog.GetLogIndexForQuestID(questID)
@@ -367,7 +370,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetMapForQuestPOIs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID = C_QuestLog.GetMapForQuestPOIs()
@@ -379,7 +382,7 @@ uiMapID = C_QuestLog.GetMapForQuestPOIs()
 
 ### C_QuestLog.GetMaxNumQuests
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxNumQuests = C_QuestLog.GetMaxNumQuests()
@@ -393,7 +396,7 @@ maxNumQuests = C_QuestLog.GetMaxNumQuests()
 
 ### C_QuestLog.GetMaxNumQuestsCanAccept
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxNumQuestsCanAccept = C_QuestLog.GetMaxNumQuestsCanAccept()
@@ -407,7 +410,7 @@ maxNumQuestsCanAccept = C_QuestLog.GetMaxNumQuestsCanAccept()
 
 ### C_QuestLog.GetNextWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 mapID, x, y = C_QuestLog.GetNextWaypoint(questID)
@@ -427,7 +430,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetNextWaypointForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 x, y = C_QuestLog.GetNextWaypointForMap(questID, uiMapID)
@@ -447,7 +450,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetNextWaypointText
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 waypointText = C_QuestLog.GetNextWaypointText(questID)
@@ -465,7 +468,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetNumQuestLogEntries
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numShownEntries, numQuests = C_QuestLog.GetNumQuestLogEntries()
@@ -478,7 +481,7 @@ numShownEntries, numQuests = C_QuestLog.GetNumQuestLogEntries()
 
 ### C_QuestLog.GetNumQuestObjectives
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 leaderboardCount = C_QuestLog.GetNumQuestObjectives(questID)
@@ -496,7 +499,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetNumQuestWatches
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numQuestWatches = C_QuestLog.GetNumQuestWatches()
@@ -508,7 +511,7 @@ numQuestWatches = C_QuestLog.GetNumQuestWatches()
 
 ### C_QuestLog.GetNumWorldQuestWatches
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numQuestWatches = C_QuestLog.GetNumWorldQuestWatches()
@@ -520,7 +523,7 @@ numQuestWatches = C_QuestLog.GetNumWorldQuestWatches()
 
 ### C_QuestLog.GetQuestAdditionalHighlights
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiMapID, worldQuests, worldQuestsElite, dungeons, treasures = C_QuestLog.GetQuestAdditionalHighlights(questID)
@@ -542,7 +545,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestDetailsTheme
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 theme = C_QuestLog.GetQuestDetailsTheme(questID)
@@ -560,7 +563,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestDifficultyLevel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 level = C_QuestLog.GetQuestDifficultyLevel(questID)
@@ -578,7 +581,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestIDForLogIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_QuestLog.GetQuestIDForLogIndex(questLogIndex)
@@ -598,7 +601,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestIDForQuestWatchIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_QuestLog.GetQuestIDForQuestWatchIndex(questWatchIndex)
@@ -616,7 +619,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestIDForWorldQuestWatchIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_QuestLog.GetQuestIDForWorldQuestWatchIndex(questWatchIndex)
@@ -634,7 +637,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestInfo
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 title = C_QuestLog.GetQuestInfo(questID)
@@ -652,7 +655,7 @@ Flags: `MayReturnNothing`
 
 ### C_QuestLog.GetQuestLogMajorFactionReputationRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 reputationRewards = C_QuestLog.GetQuestLogMajorFactionReputationRewards(questID)
@@ -670,7 +673,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestLogPortraitGiver
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 portraitGiver, portraitGiverText, portraitGiverName, portraitGiverMount, portraitGiverModelSceneID = C_QuestLog.GetQuestLogPortraitGiver(questLogIndex?)
@@ -692,7 +695,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestObjectives
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 objectives = C_QuestLog.GetQuestObjectives(questID)
@@ -710,7 +713,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestRewardCurrencies
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questRewardCurrencies = C_QuestLog.GetQuestRewardCurrencies(questID)
@@ -728,7 +731,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestRewardCurrencyInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questRewardCurrencyInfo = C_QuestLog.GetQuestRewardCurrencyInfo(questID, currencyIndex, isChoice)
@@ -748,7 +751,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestTagInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_QuestLog.GetQuestTagInfo(questID)
@@ -764,9 +767,21 @@ info = C_QuestLog.GetQuestTagInfo(questID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_QuestLog.GetQuestTimers
+
+**Versions:** Forever `[F----]`
+
+```lua
+questTimers = C_QuestLog.GetQuestTimers()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `questTimers` | [`QuestTimerInfo[]`](#questtimerinfo) |  |
+
 ### C_QuestLog.GetQuestType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questType = C_QuestLog.GetQuestType(questID)
@@ -784,7 +799,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestWatchType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 watchType = C_QuestLog.GetQuestWatchType(questID)
@@ -802,7 +817,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestsOnMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 quests = C_QuestLog.GetQuestsOnMap(uiMapID)
@@ -820,7 +835,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetRequiredMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 requiredMoney = C_QuestLog.GetRequiredMoney(questID?)
@@ -840,7 +855,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetSelectedQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_QuestLog.GetSelectedQuest()
@@ -852,7 +867,7 @@ questID = C_QuestLog.GetSelectedQuest()
 
 ### C_QuestLog.GetSuggestedGroupSize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 suggestedGroupSize = C_QuestLog.GetSuggestedGroupSize(questID)
@@ -870,7 +885,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetTimeAllowed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalTime, elapsedTime = C_QuestLog.GetTimeAllowed(questID)
@@ -889,7 +904,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetTitleForLogIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 title = C_QuestLog.GetTitleForLogIndex(questLogIndex)
@@ -909,7 +924,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetTitleForQuestID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 title = C_QuestLog.GetTitleForQuestID(questID)
@@ -927,9 +942,21 @@ title = C_QuestLog.GetTitleForQuestID(questID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_QuestLog.GetTrivialRange
+
+**Versions:** Forever `[F----]`
+
+```lua
+range = C_QuestLog.GetTrivialRange()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `range` | `number` |  |
+
 ### C_QuestLog.GetZoneStoryInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 achievementID, storyMapID = C_QuestLog.GetZoneStoryInfo(uiMapID)
@@ -948,7 +975,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.HasActiveThreats
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasActiveThreats = C_QuestLog.HasActiveThreats()
@@ -960,7 +987,7 @@ hasActiveThreats = C_QuestLog.HasActiveThreats()
 
 ### C_QuestLog.IsAccountQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAccountQuest = C_QuestLog.IsAccountQuest(questID)
@@ -978,7 +1005,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsComplete
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isComplete = C_QuestLog.IsComplete(questID)
@@ -994,9 +1021,27 @@ isComplete = C_QuestLog.IsComplete(questID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_QuestLog.IsEliteQuest
+
+**Versions:** Forever `[F----]`
+
+```lua
+isEliteQuest = C_QuestLog.IsEliteQuest(questID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `questID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isEliteQuest` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_QuestLog.IsFailed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFailed = C_QuestLog.IsFailed(questID)
@@ -1014,7 +1059,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsImportantQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isImportant = C_QuestLog.IsImportantQuest(questID)
@@ -1032,7 +1077,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsMetaQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMeta = C_QuestLog.IsMetaQuest(questID)
@@ -1050,7 +1095,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsOnMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 onMap, hasLocalPOI = C_QuestLog.IsOnMap(questID)
@@ -1069,7 +1114,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsOnQuest
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isOnQuest = C_QuestLog.IsOnQuest(questID)
@@ -1087,7 +1132,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsPushableQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPushable = C_QuestLog.IsPushableQuest(questID)
@@ -1105,7 +1150,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestBounty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isBounty = C_QuestLog.IsQuestBounty(questID)
@@ -1123,7 +1168,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestCalling
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCalling = C_QuestLog.IsQuestCalling(questID)
@@ -1141,7 +1186,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestCriteriaForBounty
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCriteriaForBounty = C_QuestLog.IsQuestCriteriaForBounty(questID, bountyQuestID)
@@ -1160,7 +1205,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestDisabledForSession
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDisabled = C_QuestLog.IsQuestDisabledForSession(questID)
@@ -1178,7 +1223,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestFlaggedCompleted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCompleted = C_QuestLog.IsQuestFlaggedCompleted(questID)
@@ -1196,7 +1241,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestFlaggedCompletedOnAccount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCompletedOnAccount = C_QuestLog.IsQuestFlaggedCompletedOnAccount(questID)
@@ -1214,7 +1259,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestFromContentPush
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFromContentPush = C_QuestLog.IsQuestFromContentPush(questID)
@@ -1232,7 +1277,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestInvasion
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isInvasion = C_QuestLog.IsQuestInvasion(questID)
@@ -1250,7 +1295,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestReplayable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isReplayable = C_QuestLog.IsQuestReplayable(questID)
@@ -1268,7 +1313,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestReplayedRecently
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 recentlyReplayed = C_QuestLog.IsQuestReplayedRecently(questID)
@@ -1286,7 +1331,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestTask
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTask = C_QuestLog.IsQuestTask(questID)
@@ -1304,7 +1349,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsQuestTrivial
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTrivial = C_QuestLog.IsQuestTrivial(questID)
@@ -1322,7 +1367,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsRepeatableQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRepeatable = C_QuestLog.IsRepeatableQuest(questID)
@@ -1340,7 +1385,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsThreatQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isThreat = C_QuestLog.IsThreatQuest(questID)
@@ -1358,7 +1403,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsUnitOnQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isOnQuest = C_QuestLog.IsUnitOnQuest(unit, questID)
@@ -1377,7 +1422,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsWorldQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWorldQuest = C_QuestLog.IsWorldQuest(questID)
@@ -1395,7 +1440,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.QuestCanHaveWarModeBonus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasBonus = C_QuestLog.QuestCanHaveWarModeBonus(questID)
@@ -1415,7 +1460,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.QuestContainsFirstTimeRepBonusForPlayer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questContainsFirstTimeRepBonusForPlayer = C_QuestLog.QuestContainsFirstTimeRepBonusForPlayer(questID)
@@ -1433,7 +1478,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.QuestHasQuestSessionBonus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasBonus = C_QuestLog.QuestHasQuestSessionBonus(questID)
@@ -1451,7 +1496,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.QuestHasWarModeBonus
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasBonus = C_QuestLog.QuestHasWarModeBonus(questID)
@@ -1471,7 +1516,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.QuestIgnoresAccountCompletedFiltering
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questIgnoresAccountCompletedFiltering = C_QuestLog.QuestIgnoresAccountCompletedFiltering(questID)
@@ -1489,7 +1534,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.ReadyForTurnIn
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 readyForTurnIn = C_QuestLog.ReadyForTurnIn(questID)
@@ -1507,7 +1552,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.RemoveQuestWatch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasRemoved = C_QuestLog.RemoveQuestWatch(questID)
@@ -1525,7 +1570,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.RemoveWorldQuestWatch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasRemoved = C_QuestLog.RemoveWorldQuestWatch(questID)
@@ -1543,7 +1588,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.RequestLoadQuestByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLog.RequestLoadQuestByID(questID)
@@ -1557,7 +1602,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.SetAbandonQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLog.SetAbandonQuest()
@@ -1565,7 +1610,7 @@ C_QuestLog.SetAbandonQuest()
 
 ### C_QuestLog.SetMapForQuestPOIs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_QuestLog.SetMapForQuestPOIs(uiMapID)
@@ -1579,7 +1624,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.SetSelectedQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLog.SetSelectedQuest(questID)
@@ -1593,7 +1638,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.ShouldDisplayTimeRemaining
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 displayTimeRemaining = C_QuestLog.ShouldDisplayTimeRemaining(questID)
@@ -1611,7 +1656,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.ShouldShowQuestRewards
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldShow = C_QuestLog.ShouldShowQuestRewards(questID)
@@ -1629,7 +1674,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.SortQuestWatches
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLog.SortQuestWatches()
@@ -1637,7 +1682,7 @@ C_QuestLog.SortQuestWatches()
 
 ### C_QuestLog.UnitIsRelatedToActiveQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRelatedToActiveQuest = C_QuestLog.UnitIsRelatedToActiveQuest(unit)
@@ -1655,7 +1700,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.UpdateCampaignHeaders
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLog.UpdateCampaignHeaders()
@@ -1663,30 +1708,30 @@ C_QuestLog.UpdateCampaignHeaders()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [QUESTLINE_UPDATE](#questline_update) | ✓ | · | · | · |
-| [QUEST_ACCEPTED](#quest_accepted) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_AUTOCOMPLETE](#quest_autocomplete) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_COMPLETE](#quest_complete) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_DATA_LOAD_RESULT](#quest_data_load_result) | ✓ | · | · | · |
-| [QUEST_DETAIL](#quest_detail) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_LOG_CRITERIA_UPDATE](#quest_log_criteria_update) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_LOG_UPDATE](#quest_log_update) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_POI_UPDATE](#quest_poi_update) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_REMOVED](#quest_removed) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_TURNED_IN](#quest_turned_in) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_WATCH_LIST_CHANGED](#quest_watch_list_changed) | ✓ | ✓ | ✓ | ✓ |
-| [QUEST_WATCH_UPDATE](#quest_watch_update) | ✓ | ✓ | ✓ | ✓ |
-| [SUPER_TRACKED_QUEST_CHANGED](#super_tracked_quest_changed) | · | ✓ | ✓ | ✓ |
-| [TASK_PROGRESS_UPDATE](#task_progress_update) | ✓ | ✓ | ✓ | ✓ |
-| [TREASURE_PICKER_CACHE_FLUSH](#treasure_picker_cache_flush) | ✓ | · | · | · |
-| [WAYPOINT_UPDATE](#waypoint_update) | ✓ | · | · | · |
-| [WORLD_QUEST_COMPLETED_BY_SPELL](#world_quest_completed_by_spell) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [QUESTLINE_UPDATE](#questline_update) | ✓ | ✓ | · | · | · |
+| [QUEST_ACCEPTED](#quest_accepted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_AUTOCOMPLETE](#quest_autocomplete) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_COMPLETE](#quest_complete) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_DATA_LOAD_RESULT](#quest_data_load_result) | ✓ | ✓ | · | · | · |
+| [QUEST_DETAIL](#quest_detail) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_LOG_CRITERIA_UPDATE](#quest_log_criteria_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_LOG_UPDATE](#quest_log_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_POI_UPDATE](#quest_poi_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_REMOVED](#quest_removed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_TURNED_IN](#quest_turned_in) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_WATCH_LIST_CHANGED](#quest_watch_list_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [QUEST_WATCH_UPDATE](#quest_watch_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SUPER_TRACKED_QUEST_CHANGED](#super_tracked_quest_changed) | · | · | ✓ | ✓ | ✓ |
+| [TASK_PROGRESS_UPDATE](#task_progress_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TREASURE_PICKER_CACHE_FLUSH](#treasure_picker_cache_flush) | ✓ | ✓ | · | · | · |
+| [WAYPOINT_UPDATE](#waypoint_update) | ✓ | ✓ | · | · | · |
+| [WORLD_QUEST_COMPLETED_BY_SPELL](#world_quest_completed_by_spell) | ✓ | ✓ | · | · | · |
 
 ### QUESTLINE_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1696,9 +1741,9 @@ Flags: `SynchronousEvent`
 
 ### QUEST_ACCEPTED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1717,7 +1762,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_AUTOCOMPLETE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1727,7 +1772,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_COMPLETE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1735,7 +1780,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_DATA_LOAD_RESULT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1746,7 +1791,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_DETAIL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1756,7 +1801,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_LOG_CRITERIA_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1770,7 +1815,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_LOG_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1778,7 +1823,7 @@ Flags: `UniqueEvent`
 
 ### QUEST_POI_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1786,9 +1831,9 @@ Flags: `UniqueEvent`
 
 ### QUEST_REMOVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1807,7 +1852,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_TURNED_IN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1819,7 +1864,7 @@ Flags: `SynchronousEvent`
 
 ### QUEST_WATCH_LIST_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1830,7 +1875,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### QUEST_WATCH_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1840,7 +1885,7 @@ Flags: `SynchronousEvent`
 
 ### SUPER_TRACKED_QUEST_CHANGED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1850,7 +1895,7 @@ Flags: `SynchronousEvent`
 
 ### TASK_PROGRESS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1858,7 +1903,7 @@ Flags: `SynchronousEvent`
 
 ### TREASURE_PICKER_CACHE_FLUSH
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1866,7 +1911,7 @@ Flags: `SynchronousEvent`
 
 ### WAYPOINT_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1874,7 +1919,7 @@ Flags: `SynchronousEvent`
 
 ### WORLD_QUEST_COMPLETED_BY_SPELL
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1888,7 +1933,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.MapOverlayDisplayLocation`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -1903,7 +1948,7 @@ Lua: `Enum.MapOverlayDisplayLocation`
 
 Lua: `Enum.QuestFrequency`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1914,7 +1959,7 @@ Lua: `Enum.QuestFrequency`
 
 ### QuestInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1948,7 +1993,7 @@ Lua: `Enum.QuestFrequency`
 
 ### QuestObjectiveInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1963,9 +2008,9 @@ Lua: `Enum.QuestFrequency`
 
 Lua: `Enum.QuestTag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -2000,7 +2045,7 @@ Lua: `Enum.QuestTag`
 
 ### QuestTagInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2014,7 +2059,7 @@ Lua: `Enum.QuestTag`
 
 ### QuestTheme
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2024,11 +2069,20 @@ Lua: `Enum.QuestTag`
 | `poiIcon` | `textureAtlas` |  |
 | `mapPinInfo` | [`UIMapPinInfo?`](UIMapPinShared.md#uimappininfo) |  |
 
+### QuestTimerInfo
+
+*Structure* · **Versions:** Forever `[F----]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `questID` | `number` |  |
+| `questTimer` | `number` |  |
+
 ### QuestWatchType
 
 Lua: `Enum.QuestWatchType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -2039,7 +2093,7 @@ Lua: `Enum.QuestWatchType`
 
 Lua: `Enum.WorldQuestQuality`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** RestrictedActions
 - **Source file(s):** `RestrictedActionsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CheckAllowProtectedFunctions](#c_restrictedactionscheckallowprotectedfunctions) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnRestrictionState](#c_restrictedactionsgetaddonrestrictionstate) | ✓ | ✓ | ✓ | ✓ |
-| [InCombatLockdown](#c_restrictedactionsincombatlockdown) | ◦ | ◦ | ◦ | ◦ |
-| [IsAddOnRestrictionActive](#c_restrictedactionsisaddonrestrictionactive) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CheckAllowProtectedFunctions](#c_restrictedactionscheckallowprotectedfunctions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnRestrictionState](#c_restrictedactionsgetaddonrestrictionstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InCombatLockdown](#c_restrictedactionsincombatlockdown) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [IsAddOnRestrictionActive](#c_restrictedactionsisaddonrestrictionactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_RestrictedActions.CheckAllowProtectedFunctions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 protectedFunctionsAllowed = C_RestrictedActions.CheckAllowProtectedFunctions(object, silent)
@@ -39,7 +39,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RestrictedActions.GetAddOnRestrictionState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 state = C_RestrictedActions.GetAddOnRestrictionState(type)
@@ -59,7 +59,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_RestrictedActions.InCombatLockdown
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 inCombatLockdown = C_RestrictedActions.InCombatLockdown()
@@ -73,7 +73,7 @@ Flags: `Namespace=`
 
 ### C_RestrictedActions.IsAddOnRestrictionActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active = C_RestrictedActions.IsAddOnRestrictionActive(type)
@@ -93,17 +93,17 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ADDON_ACTION_BLOCKED](#addon_action_blocked) | ✓ | ✓ | ✓ | ✓ |
-| [ADDON_ACTION_FORBIDDEN](#addon_action_forbidden) | ✓ | ✓ | ✓ | ✓ |
-| [ADDON_RESTRICTION_STATE_CHANGED](#addon_restriction_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [MACRO_ACTION_BLOCKED](#macro_action_blocked) | ✓ | ✓ | ✓ | ✓ |
-| [MACRO_ACTION_FORBIDDEN](#macro_action_forbidden) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ADDON_ACTION_BLOCKED](#addon_action_blocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADDON_ACTION_FORBIDDEN](#addon_action_forbidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ADDON_RESTRICTION_STATE_CHANGED](#addon_restriction_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MACRO_ACTION_BLOCKED](#macro_action_blocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MACRO_ACTION_FORBIDDEN](#macro_action_forbidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ADDON_ACTION_BLOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -114,7 +114,7 @@ Flags: `SynchronousEvent`
 
 ### ADDON_ACTION_FORBIDDEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -125,7 +125,7 @@ Flags: `SynchronousEvent`
 
 ### ADDON_RESTRICTION_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -137,7 +137,7 @@ Flags: `SynchronousEvent`
 
 ### MACRO_ACTION_BLOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -147,7 +147,7 @@ Flags: `SynchronousEvent`
 
 ### MACRO_ACTION_FORBIDDEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|

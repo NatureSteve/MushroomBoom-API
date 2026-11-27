@@ -3,5 +3,5 @@
 - **Present in:** all flavors
 - **Inherits:** [TextureBase](TextureBase.md)
 
-| Method | Retail | Era | TBC | MoP | Signature |
-|---|---|---|---|---|---|
+| Method | Forever | Retail | Era | TBC | MoP | Signature |
+|---|---|---|---|---|---|---|

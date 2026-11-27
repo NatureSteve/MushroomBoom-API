@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** SimpleMovieAPI
 - **Source file(s):** `SimpleMovieAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EnableSubtitles](#objenablesubtitles) | ✓ | ✓ | ✓ | ✓ |
-| [StartMovie](#objstartmovie) | ✓ | ✓ | ✓ | ✓ |
-| [StartMovieByName](#objstartmoviebyname) | ✓ | ✓ | ✓ | ✓ |
-| [StopMovie](#objstopmovie) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EnableSubtitles](#objenablesubtitles) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartMovie](#objstartmovie) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartMovieByName](#objstartmoviebyname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopMovie](#objstopmovie) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### EnableSubtitles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableSubtitles(enable)
@@ -32,7 +32,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StartMovie
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success, returnCode = obj:StartMovie(movieID, looping)
@@ -52,7 +52,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StartMovieByName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success, returnCode = obj:StartMovieByName(movieName, looping, resolution)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StopMovie
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopMovie()

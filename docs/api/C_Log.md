@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** Log
 - **Source file(s):** `LogDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LogErrorMessage](#c_loglogerrormessage) | ✓ | ✓ | ✓ | ✓ |
-| [LogMessage](#c_loglogmessage) | ✓ | ✓ | ✓ | ✓ |
-| [LogMessageWithPriority](#c_loglogmessagewithpriority) | ✓ | ✓ | ✓ | ✓ |
-| [LogWarningMessage](#c_loglogwarningmessage) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LogErrorMessage](#c_loglogerrormessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LogMessage](#c_loglogmessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LogMessageWithPriority](#c_loglogmessagewithpriority) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LogWarningMessage](#c_loglogwarningmessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Log.LogErrorMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Log.LogErrorMessage(message)
@@ -32,7 +32,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Log.LogMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Log.LogMessage(message)
@@ -46,7 +46,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Log.LogMessageWithPriority
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Log.LogMessageWithPriority(priority, message)
@@ -61,7 +61,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Log.LogWarningMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Log.LogWarningMessage(message)

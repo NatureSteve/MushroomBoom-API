@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** Sound
 - **Source file(s):** `SoundDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetSoundScaledVolume](#c_soundgetsoundscaledvolume) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlaying](#c_soundisplaying) | ✓ | ✓ | ✓ | ✓ |
-| [PlayItemSound](#c_soundplayitemsound) | ✓ | ✓ | ✓ | ✓ |
-| [PlaySound](#c_soundplaysound) | ✓ | ✓ | ✓ | ✓ |
-| [PlaySoundWithOptions](#c_soundplaysoundwithoptions) | ✓ | · | · | · |
-| [PlayVocalErrorSound](#c_soundplayvocalerrorsound) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetSoundScaledVolume](#c_soundgetsoundscaledvolume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlaying](#c_soundisplaying) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlayItemSound](#c_soundplayitemsound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlaySound](#c_soundplaysound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlaySoundWithOptions](#c_soundplaysoundwithoptions) | ✓ | ✓ | · | · | · |
+| [PlayVocalErrorSound](#c_soundplayvocalerrorsound) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_Sound.GetSoundScaledVolume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scaledVolume = C_Sound.GetSoundScaledVolume(soundHandle)
@@ -38,7 +38,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Sound.IsPlaying
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPlaying = C_Sound.IsPlaying(soundHandle)
@@ -56,7 +56,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Sound.PlayItemSound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Sound.PlayItemSound(soundType, itemLocation)
@@ -71,9 +71,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Sound.PlaySound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success, soundHandle = C_Sound.PlaySound(soundKitID, uiSoundSubType, forceNoDuplicates, runFinishCallback, overridePriority?, volumeOverride?)
@@ -118,7 +118,7 @@ Flags: `MayReturnNothing`
 
 ### C_Sound.PlaySoundWithOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success, soundHandle = C_Sound.PlaySoundWithOptions(params)
@@ -137,7 +137,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Sound.PlayVocalErrorSound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_Sound.PlayVocalErrorSound(vocalErrorSoundID)
@@ -151,14 +151,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SOUNDKIT_FINISHED](#soundkit_finished) | ✓ | ✓ | ✓ | ✓ |
-| [SOUND_DEVICE_UPDATE](#sound_device_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SOUNDKIT_FINISHED](#soundkit_finished) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOUND_DEVICE_UPDATE](#sound_device_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SOUNDKIT_FINISHED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -168,7 +168,7 @@ Flags: `SynchronousEvent`
 
 ### SOUND_DEVICE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -178,9 +178,9 @@ Flags: `SynchronousEvent`
 
 ### PlaySoundParams
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -203,7 +203,7 @@ Flags: `SynchronousEvent`
 
 ### PlaySoundResult
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

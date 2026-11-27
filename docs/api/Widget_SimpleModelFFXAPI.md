@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** SimpleModelFFXAPI
 - **Source file(s):** `SimpleModelFFXAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddCharacterLight](#objaddcharacterlight) | ✓ | ✓ | ✓ | ✓ |
-| [AddLight](#objaddlight) | ✓ | ✓ | ✓ | ✓ |
-| [AddPetLight](#objaddpetlight) | ✓ | ✓ | ✓ | ✓ |
-| [ResetLights](#objresetlights) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddCharacterLight](#objaddcharacterlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddLight](#objaddlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddPetLight](#objaddpetlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetLights](#objresetlights) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddCharacterLight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddCharacterLight(index?, light)
@@ -33,7 +33,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AddLight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddLight(index?, light)
@@ -48,7 +48,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AddPetLight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddPetLight(index?, light)
@@ -63,7 +63,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ResetLights
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetLights()

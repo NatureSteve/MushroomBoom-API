@@ -5,67 +5,71 @@
 - **Blizzard system name(s):** SimpleScriptRegionAPI
 - **Source file(s):** `SimpleScriptRegionAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanChangeProtectedState](#objcanchangeprotectedstate) | ✓ | ✓ | ✓ | ✓ |
-| [CanPropagateMouseClicks](#objcanpropagatemouseclicks) | ✓ | ✓ | ✓ | ✓ |
-| [CanPropagateMouseMotion](#objcanpropagatemousemotion) | ✓ | ✓ | ✓ | ✓ |
-| [ClearScripts](#objclearscripts) | ✓ | ✓ | ✓ | ✓ |
-| [CollapsesLayout](#objcollapseslayout) | ✓ | ✓ | ✓ | ✓ |
-| [EnableMouse](#objenablemouse) | ✓ | ✓ | ✓ | ✓ |
-| [EnableMouseMotion](#objenablemousemotion) | ✓ | ✓ | ✓ | ✓ |
-| [EnableMouseWheel](#objenablemousewheel) | ✓ | ✓ | ✓ | ✓ |
-| [GetBottom](#objgetbottom) | ✓ | ✓ | ✓ | ✓ |
-| [GetCenter](#objgetcenter) | ✓ | ✓ | ✓ | ✓ |
-| [GetHeight](#objgetheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetLeft](#objgetleft) | ✓ | ✓ | ✓ | ✓ |
-| [GetRect](#objgetrect) | ✓ | ✓ | ✓ | ✓ |
-| [GetRight](#objgetright) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoundLayoutToNearestPixel](#objgetroundlayouttonearestpixel) | ✓ | · | · | · |
-| [GetScaledRect](#objgetscaledrect) | ✓ | ✓ | ✓ | ✓ |
-| [GetScript](#objgetscript) | ✓ | ✓ | ✓ | ✓ |
-| [GetSize](#objgetsize) | ✓ | ✓ | ✓ | ✓ |
-| [GetSourceLocation](#objgetsourcelocation) | ✓ | ✓ | ✓ | ✓ |
-| [GetTop](#objgettop) | ✓ | ✓ | ✓ | ✓ |
-| [GetWidth](#objgetwidth) | ✓ | ✓ | ✓ | ✓ |
-| [HasScript](#objhasscript) | ✓ | ✓ | ✓ | ✓ |
-| [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ |
-| [HookScript](#objhookscript) | ✓ | ✓ | ✓ | ✓ |
-| [Intersects](#objintersects) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnchoringRestricted](#objisanchoringrestricted) | ✓ | ✓ | ✓ | ✓ |
-| [IsAnchoringSecret](#objisanchoringsecret) | ✓ | ✓ | ✓ | ✓ |
-| [IsCollapsed](#objiscollapsed) | ✓ | ✓ | ✓ | ✓ |
-| [IsDragging](#objisdragging) | ✓ | ✓ | ✓ | ✓ |
-| [IsMouseClickEnabled](#objismouseclickenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsMouseEnabled](#objismouseenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsMouseMotionEnabled](#objismousemotionenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsMouseMotionFocus](#objismousemotionfocus) | ✓ | ✓ | ✓ | ✓ |
-| [IsMouseOver](#objismouseover) | ✓ | ✓ | ✓ | ✓ |
-| [IsMouseWheelEnabled](#objismousewheelenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsProtected](#objisprotected) | ✓ | ✓ | ✓ | ✓ |
-| [IsRectValid](#objisrectvalid) | ✓ | ✓ | ✓ | ✓ |
-| [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ |
-| [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ |
-| [SetCollapsesLayout](#objsetcollapseslayout) | ✓ | ✓ | ✓ | ✓ |
-| [SetMouseClickEnabled](#objsetmouseclickenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetMouseMotionEnabled](#objsetmousemotionenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetParent](#objsetparent) | ✓ | ✓ | ✓ | ✓ |
-| [SetPassThroughButtons](#objsetpassthroughbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [SetPropagateMouseClicks](#objsetpropagatemouseclicks) | ✓ | ✓ | ✓ | ✓ |
-| [SetPropagateMouseMotion](#objsetpropagatemousemotion) | ✓ | ✓ | ✓ | ✓ |
-| [SetRoundLayoutToNearestPixel](#objsetroundlayouttonearestpixel) | ✓ | · | · | · |
-| [SetScript](#objsetscript) | ✓ | ✓ | ✓ | ✓ |
-| [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldButtonPassThrough](#objshouldbuttonpassthrough) | ✓ | ✓ | ✓ | ✓ |
-| [Show](#objshow) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanChangeProtectedState](#objcanchangeprotectedstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPropagateMouseClicks](#objcanpropagatemouseclicks) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPropagateMouseMotion](#objcanpropagatemousemotion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearScripts](#objclearscripts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CollapsesLayout](#objcollapseslayout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableMouse](#objenablemouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableMouseMotion](#objenablemousemotion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableMouseWheel](#objenablemousewheel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FocusEnter](#objfocusenter) | ✓ | · | · | · | · |
+| [FocusExit](#objfocusexit) | ✓ | · | · | · | · |
+| [GetBottom](#objgetbottom) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCenter](#objgetcenter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHeight](#objgetheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLeft](#objgetleft) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRect](#objgetrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRight](#objgetright) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoundLayoutToNearestPixel](#objgetroundlayouttonearestpixel) | ✓ | ✓ | · | · | · |
+| [GetScaledRect](#objgetscaledrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScript](#objgetscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSize](#objgetsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSourceLocation](#objgetsourcelocation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTop](#objgettop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWidth](#objgetwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasScript](#objhasscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HookScript](#objhookscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Intersects](#objintersects) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnchoringRestricted](#objisanchoringrestricted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAnchoringSecret](#objisanchoringsecret) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCollapsed](#objiscollapsed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDragging](#objisdragging) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMouseClickEnabled](#objismouseclickenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMouseEnabled](#objismouseenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMouseMotionEnabled](#objismousemotionenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMouseMotionFocus](#objismousemotionfocus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMouseOver](#objismouseover) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMouseWheelEnabled](#objismousewheelenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsProtected](#objisprotected) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRectValid](#objisrectvalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MouseDown](#objmousedown) | ✓ | · | · | · | · |
+| [MouseUp](#objmouseup) | ✓ | · | · | · | · |
+| [SetCollapsesLayout](#objsetcollapseslayout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMouseClickEnabled](#objsetmouseclickenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMouseMotionEnabled](#objsetmousemotionenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetParent](#objsetparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPassThroughButtons](#objsetpassthroughbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPropagateMouseClicks](#objsetpropagatemouseclicks) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPropagateMouseMotion](#objsetpropagatemousemotion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRoundLayoutToNearestPixel](#objsetroundlayouttonearestpixel) | ✓ | ✓ | · | · | · |
+| [SetScript](#objsetscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldButtonPassThrough](#objshouldbuttonpassthrough) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Show](#objshow) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CanChangeProtectedState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canChange = obj:CanChangeProtectedState()
@@ -79,7 +83,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### CanPropagateMouseClicks
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canPropagate = obj:CanPropagateMouseClicks()
@@ -91,7 +95,7 @@ canPropagate = obj:CanPropagateMouseClicks()
 
 ### CanPropagateMouseMotion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canPropagate = obj:CanPropagateMouseMotion()
@@ -103,7 +107,7 @@ canPropagate = obj:CanPropagateMouseMotion()
 
 ### ClearScripts
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearScripts()
@@ -115,7 +119,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### CollapsesLayout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 collapsesLayout = obj:CollapsesLayout()
@@ -127,7 +131,7 @@ collapsesLayout = obj:CollapsesLayout()
 
 ### EnableMouse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableMouse(enable)
@@ -141,7 +145,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### EnableMouseMotion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableMouseMotion(enable)
@@ -155,7 +159,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### EnableMouseWheel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableMouseWheel(enable)
@@ -167,9 +171,37 @@ obj:EnableMouseWheel(enable)
 
 Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
+### FocusEnter
+
+**Versions:** Forever `[F----]`
+
+```lua
+obj:FocusEnter(fromMouseMotion)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `fromMouseMotion` | `bool` | default `True` |
+
+Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`, `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAspect.ScriptedInput'}]`
+
+### FocusExit
+
+**Versions:** Forever `[F----]`
+
+```lua
+obj:FocusExit(fromMouseMotion)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `fromMouseMotion` | `bool` | default `True` |
+
+Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`, `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAspect.ScriptedInput'}]`
+
 ### GetBottom
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bottom = obj:GetBottom()
@@ -183,7 +215,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetCenter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 x, y = obj:GetCenter()
@@ -198,7 +230,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = obj:GetHeight(ignoreRect)
@@ -216,7 +248,7 @@ Flags: `SecretWhenAnchoringSecret`, `ConstSecretAccessor`, `SecretArguments=Allo
 
 ### GetLeft
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left = obj:GetLeft()
@@ -230,7 +262,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetRect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, bottom, width, height = obj:GetRect()
@@ -247,7 +279,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetRight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 right = obj:GetRight()
@@ -261,7 +293,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetRoundLayoutToNearestPixel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enabled = obj:GetRoundLayoutToNearestPixel()
@@ -273,7 +305,7 @@ enabled = obj:GetRoundLayoutToNearestPixel()
 
 ### GetScaledRect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, bottom, width, height = obj:GetScaledRect()
@@ -290,9 +322,9 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 script = obj:GetScript(scriptTypeName, bindingType)
@@ -326,7 +358,7 @@ script = obj:GetScript(scriptTypeName, bindingType?)
 
 ### GetSize
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width, height = obj:GetSize(ignoreRect)
@@ -345,7 +377,7 @@ Flags: `SecretWhenAnchoringSecret`, `ConstSecretAccessor`, `SecretArguments=Allo
 
 ### GetSourceLocation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 location = obj:GetSourceLocation()
@@ -359,7 +391,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectDebug']`
 
 ### GetTop
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 top = obj:GetTop()
@@ -373,7 +405,7 @@ Flags: `MayReturnNothing`, `SecretWhenAnchoringSecret`
 
 ### GetWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetWidth(ignoreRect)
@@ -391,7 +423,7 @@ Flags: `SecretWhenAnchoringSecret`, `ConstSecretAccessor`, `SecretArguments=Allo
 
 ### HasScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasScript = obj:HasScript(scriptName)
@@ -409,7 +441,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectType']`, `ConstSecretAc
 
 ### Hide
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Hide()
@@ -417,9 +449,9 @@ obj:Hide()
 
 ### HookScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success = obj:HookScript(scriptTypeName, script, bindingType)
@@ -451,7 +483,7 @@ obj:HookScript(scriptTypeName, script, bindingType?)
 
 ### Intersects
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 intersects = obj:Intersects(region)
@@ -469,7 +501,7 @@ Flags: `SecretWhenAnchoringSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### IsAnchoringRestricted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRestricted = obj:IsAnchoringRestricted()
@@ -483,7 +515,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### IsAnchoringSecret
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSecret = obj:IsAnchoringSecret()
@@ -497,7 +529,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecrets']`
 
 ### IsCollapsed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCollapsed = obj:IsCollapsed()
@@ -509,7 +541,7 @@ isCollapsed = obj:IsCollapsed()
 
 ### IsDragging
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDragging = obj:IsDragging()
@@ -521,7 +553,7 @@ isDragging = obj:IsDragging()
 
 ### IsMouseClickEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsMouseClickEnabled()
@@ -533,7 +565,7 @@ enabled = obj:IsMouseClickEnabled()
 
 ### IsMouseEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsMouseEnabled()
@@ -545,7 +577,7 @@ enabled = obj:IsMouseEnabled()
 
 ### IsMouseMotionEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsMouseMotionEnabled()
@@ -557,7 +589,7 @@ enabled = obj:IsMouseMotionEnabled()
 
 ### IsMouseMotionFocus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMouseMotionFocus = obj:IsMouseMotionFocus()
@@ -571,7 +603,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsMouseOver
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMouseOver = obj:IsMouseOver(offsetTop, offsetBottom, offsetLeft, offsetRight)
@@ -592,7 +624,7 @@ Flags: `SecretWhenAnchoringSecret`, `ConstSecretAccessor`, `SecretArguments=Allo
 
 ### IsMouseWheelEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsMouseWheelEnabled()
@@ -604,7 +636,7 @@ enabled = obj:IsMouseWheelEnabled()
 
 ### IsProtected
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isProtected, isProtectedExplicitly = obj:IsProtected()
@@ -619,7 +651,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### IsRectValid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = obj:IsRectValid()
@@ -631,7 +663,7 @@ isValid = obj:IsRectValid()
 
 ### IsShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isShown = obj:IsShown()
@@ -645,7 +677,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Shown']`
 
 ### IsVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVisible = obj:IsVisible()
@@ -657,9 +689,37 @@ isVisible = obj:IsVisible()
 
 Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Shown']`
 
+### MouseDown
+
+**Versions:** Forever `[F----]`
+
+```lua
+obj:MouseDown(button)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `button` | `cstring` | default `LeftButton` |
+
+Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`, `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAspect.ScriptedInput'}]`
+
+### MouseUp
+
+**Versions:** Forever `[F----]`
+
+```lua
+obj:MouseUp(button)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `button` | `cstring` | default `LeftButton` |
+
+Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`, `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAspect.ScriptedInput'}]`
+
 ### SetCollapsesLayout
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCollapsesLayout(collapsesLayout)
@@ -673,7 +733,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetMouseClickEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMouseClickEnabled(enabled)
@@ -687,7 +747,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetMouseMotionEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMouseMotionEnabled(enabled)
@@ -701,7 +761,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetParent(parent?)
@@ -715,7 +775,7 @@ Flags: `IsProtectedFunction`, `CheckAllowChangeParent`, `SecretArguments=NotAllo
 
 ### SetPassThroughButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPassThroughButtons(buttons)
@@ -729,7 +789,7 @@ Flags: `IsProtectedFunction`, `HasRestrictions`, `SecretArguments=NotAllowed`
 
 ### SetPropagateMouseClicks
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPropagateMouseClicks(propagate)
@@ -743,7 +803,7 @@ Flags: `IsProtectedFunction`, `HasRestrictions`, `SecretArguments=NotAllowed`
 
 ### SetPropagateMouseMotion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPropagateMouseMotion(propagate)
@@ -757,7 +817,7 @@ Flags: `IsProtectedFunction`, `HasRestrictions`, `SecretArguments=NotAllowed`
 
 ### SetRoundLayoutToNearestPixel
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRoundLayoutToNearestPixel(enabled)
@@ -771,9 +831,9 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetScript(scriptTypeName, script?)
@@ -799,7 +859,7 @@ obj:SetScript(scriptTypeName, script?)
 
 ### SetShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShown(show)
@@ -813,7 +873,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Shown']`, `SecretArguments=
 
 ### ShouldButtonPassThrough
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldPassThrough = obj:ShouldButtonPassThrough(button)
@@ -831,7 +891,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Show
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Show()

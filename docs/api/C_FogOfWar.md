@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** FogOfWar
 - **Source file(s):** `FogOfWarDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetFogOfWarForMap](#c_fogofwargetfogofwarformap) | ✓ | · | · | · |
-| [GetFogOfWarInfo](#c_fogofwargetfogofwarinfo) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetFogOfWarForMap](#c_fogofwargetfogofwarformap) | ✓ | ✓ | · | · | · |
+| [GetFogOfWarInfo](#c_fogofwargetfogofwarinfo) | ✓ | ✓ | · | · | · |
 
 ### C_FogOfWar.GetFogOfWarForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 fogOfWarID = C_FogOfWar.GetFogOfWarForMap(uiMapID)
@@ -34,7 +34,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_FogOfWar.GetFogOfWarInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 fogOfWarInfo = C_FogOfWar.GetFogOfWarInfo(fogOfWarID)
@@ -52,13 +52,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FOG_OF_WAR_UPDATED](#fog_of_war_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FOG_OF_WAR_UPDATED](#fog_of_war_updated) | ✓ | ✓ | · | · | · |
 
 ### FOG_OF_WAR_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -68,7 +68,7 @@ Flags: `UniqueEvent`
 
 ### FogOfWarInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

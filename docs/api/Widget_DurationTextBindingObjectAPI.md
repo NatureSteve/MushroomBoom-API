@@ -5,46 +5,46 @@
 - **Blizzard system name(s):** DurationTextBindingObjectAPI
 - **Source file(s):** `DurationTextBindingObjectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Assign](#objassign) | ✓ | · | · | · |
-| [CanFormatText](#objcanformattext) | ✓ | ✓ | ✓ | ✓ |
-| [CanUpdateFontString](#objcanupdatefontstring) | ✓ | ✓ | ✓ | ✓ |
-| [ClearTextColorCurve](#objcleartextcolorcurve) | ✓ | · | · | · |
-| [Copy](#objcopy) | ✓ | · | · | · |
-| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ |
-| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ |
-| [GetDuration](#objgetduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetExpiredText](#objgetexpiredtext) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontString](#objgetfontstring) | ✓ | ✓ | ✓ | ✓ |
-| [GetFormattedText](#objgetformattedtext) | ✓ | ✓ | ✓ | ✓ |
-| [GetFormattedTextColor](#objgetformattedtextcolor) | ✓ | · | · | · |
-| [GetTextColorCurve](#objgettextcolorcurve) | ✓ | · | · | · |
-| [GetTimeModifier](#objgettimemodifier) | ✓ | ✓ | ✓ | ✓ |
-| [GetUpdateInterval](#objgetupdateinterval) | ✓ | ✓ | ✓ | ✓ |
-| [GetZeroDurationText](#objgetzerodurationtext) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetDuration](#objsetduration) | ✓ | ✓ | ✓ | ✓ |
-| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetExpiredText](#objsetexpiredtext) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontString](#objsetfontstring) | ✓ | ✓ | ✓ | ✓ |
-| [SetFormatter](#objsetformatter) | ✓ | ✓ | ✓ | ✓ |
-| [SetTextColorCurve](#objsettextcolorcurve) | ✓ | · | · | · |
-| [SetTextFormat](#objsettextformat) | ✓ | ✓ | ✓ | ✓ |
-| [SetTimeModifier](#objsettimemodifier) | ✓ | ✓ | ✓ | ✓ |
-| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ |
-| [SetUpdateInterval](#objsetupdateinterval) | ✓ | ✓ | ✓ | ✓ |
-| [SetZeroDurationText](#objsetzerodurationtext) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateFontString](#objupdatefontstring) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Assign](#objassign) | ✓ | ✓ | · | · | · |
+| [CanFormatText](#objcanformattext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanUpdateFontString](#objcanupdatefontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearTextColorCurve](#objcleartextcolorcurve) | ✓ | ✓ | · | · | · |
+| [Copy](#objcopy) | ✓ | ✓ | · | · | · |
+| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDuration](#objgetduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExpiredText](#objgetexpiredtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontString](#objgetfontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFormattedText](#objgetformattedtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFormattedTextColor](#objgetformattedtextcolor) | ✓ | ✓ | · | · | · |
+| [GetTextColorCurve](#objgettextcolorcurve) | ✓ | ✓ | · | · | · |
+| [GetTimeModifier](#objgettimemodifier) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUpdateInterval](#objgetupdateinterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetZeroDurationText](#objgetzerodurationtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDuration](#objsetduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetExpiredText](#objsetexpiredtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontString](#objsetfontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFormatter](#objsetformatter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTextColorCurve](#objsettextcolorcurve) | ✓ | ✓ | · | · | · |
+| [SetTextFormat](#objsettextformat) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTimeModifier](#objsettimemodifier) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUpdateInterval](#objsetupdateinterval) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetZeroDurationText](#objsetzerodurationtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateFontString](#objupdatefontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### Assign
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:Assign(other)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CanFormatText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canFormatText = obj:CanFormatText()
@@ -74,7 +74,7 @@ canFormatText = obj:CanFormatText()
 
 ### CanUpdateFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUpdateText = obj:CanUpdateFontString()
@@ -88,7 +88,7 @@ canUpdateText = obj:CanUpdateFontString()
 
 ### ClearTextColorCurve
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:ClearTextColorCurve()
@@ -98,7 +98,7 @@ obj:ClearTextColorCurve()
 
 ### Copy
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 copy = obj:Copy()
@@ -114,7 +114,7 @@ Flags: `ReturnsNeverSecret`
 
 ### Disable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Disable()
@@ -124,7 +124,7 @@ obj:Disable()
 
 ### Enable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Enable()
@@ -134,7 +134,7 @@ obj:Enable()
 
 ### GetDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = obj:GetDuration()
@@ -148,7 +148,7 @@ duration = obj:GetDuration()
 
 ### GetExpiredText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = obj:GetExpiredText()
@@ -162,7 +162,7 @@ text = obj:GetExpiredText()
 
 ### GetFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontString = obj:GetFontString()
@@ -176,7 +176,7 @@ fontString = obj:GetFontString()
 
 ### GetFormattedText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = obj:GetFormattedText()
@@ -190,7 +190,7 @@ text = obj:GetFormattedText()
 
 ### GetFormattedTextColor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 color = obj:GetFormattedTextColor()
@@ -206,7 +206,7 @@ Flags: `MayReturnNothing`
 
 ### GetTextColorCurve
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 curve, property = obj:GetTextColorCurve()
@@ -223,7 +223,7 @@ Flags: `MayReturnNothing`
 
 ### GetTimeModifier
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modifier = obj:GetTimeModifier()
@@ -237,7 +237,7 @@ modifier = obj:GetTimeModifier()
 
 ### GetUpdateInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 updateInterval = obj:GetUpdateInterval()
@@ -251,7 +251,7 @@ updateInterval = obj:GetUpdateInterval()
 
 ### GetZeroDurationText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = obj:GetZeroDurationText()
@@ -265,7 +265,7 @@ text = obj:GetZeroDurationText()
 
 ### HasSecretValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretValues = obj:HasSecretValues()
@@ -281,7 +281,7 @@ Flags: `ReturnsNeverSecret`
 
 ### IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsEnabled()
@@ -295,7 +295,7 @@ enabled = obj:IsEnabled()
 
 ### SetDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDuration(duration)
@@ -311,7 +311,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEnabled(enabled)
@@ -327,7 +327,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetExpiredText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetExpiredText(text?)
@@ -343,7 +343,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontString(fontString)
@@ -359,7 +359,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFormatter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFormatter(formatter)
@@ -375,7 +375,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextColorCurve
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetTextColorCurve(curve, property)
@@ -392,9 +392,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTextFormat
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetTextFormat(formatString, components)
@@ -424,7 +424,7 @@ obj:SetTextFormat(format, components)
 
 ### SetTimeModifier
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTimeModifier(modifier)
@@ -440,7 +440,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetToDefaults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToDefaults()
@@ -450,7 +450,7 @@ obj:SetToDefaults()
 
 ### SetUpdateInterval
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUpdateInterval(updateInterval)
@@ -466,7 +466,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetZeroDurationText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetZeroDurationText(text?)
@@ -482,7 +482,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UpdateFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UpdateFontString()

@@ -2,79 +2,80 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `ValidateActionBarTransition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBarController/ActionBarController.lua:204` (Retail) |
-| `ValidateFramePosition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:1196` (Retail) |
-| `ValidateIsDropdownButtonIntrinsic` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Menu/DropdownButton.lua:8` (Retail) |
-| `ValueToBoolean` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/TypeUtil.lua:2` (Retail) |
-| `VASAssignErrorData_GetMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:390` (Retail) |
-| `VASErrorData_GetCombinedMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:364` (Retail) |
-| `VASErrorData_GetMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:351` (Retail) |
-| `VASErrorData_HasError` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:338` (Retail) |
-| `VASErrorData_IsUserFixableError` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:342` (Retail) |
-| `Vector2D_Add` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:14` (Retail) |
-| `Vector2D_CalculateAngleBetween` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:42` (Retail) |
-| `Vector2D_Cross` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:22` (Retail) |
-| `Vector2D_DivideBy` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:10` (Retail) |
-| `Vector2D_Dot` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:26` (Retail) |
-| `Vector2D_GetLength` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:34` (Retail) |
-| `Vector2D_GetLengthSquared` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:30` (Retail) |
-| `Vector2D_Normalize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:38` (Retail) |
-| `Vector2D_RotateDirection` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:46` (Retail) |
-| `Vector2D_ScaleBy` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:6` (Retail) |
-| `Vector2D_Subtract` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:18` (Retail) |
-| `Vector3D_Add` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:15` (Retail) |
-| `Vector3D_AddVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:43` (Retail) |
-| `Vector3D_CalculateNormalFromYawPitch` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:67` (Retail) |
-| `Vector3D_CalculateYawPitchFromNormal` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:73` (Retail) |
-| `Vector3D_CalculateYawPitchFromNormalVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:81` (Retail) |
-| `Vector3D_CreateNormalVectorFromYawPitch` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:85` (Retail) |
-| `Vector3D_Cross` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:23` (Retail) |
-| `Vector3D_DivideBy` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:11` (Retail) |
-| `Vector3D_Dot` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:27` (Retail) |
-| `Vector3D_GetLength` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:35` (Retail) |
-| `Vector3D_GetLengthSquared` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:31` (Retail) |
-| `Vector3D_Normalize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:39` (Retail) |
-| `Vector3D_NormalizeVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:55` (Retail) |
-| `Vector3D_ScaleBy` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:7` (Retail) |
-| `Vector3D_ScaleVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:61` (Retail) |
-| `Vector3D_Subtract` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:19` (Retail) |
-| `Vector3D_SubtractVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:49` (Retail) |
-| `Vector4D_Add` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:15` (Retail) |
-| `Vector4D_AddVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:39` (Retail) |
-| `Vector4D_DivideBy` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:11` (Retail) |
-| `Vector4D_Dot` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:23` (Retail) |
-| `Vector4D_GetLength` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:31` (Retail) |
-| `Vector4D_GetLengthSquared` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:27` (Retail) |
-| `Vector4D_Normalize` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:35` (Retail) |
-| `Vector4D_NormalizeVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:51` (Retail) |
-| `Vector4D_ScaleBy` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:7` (Retail) |
-| `Vector4D_ScaleVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:57` (Retail) |
-| `Vector4D_Subtract` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:19` (Retail) |
-| `Vector4D_SubtractVector` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:45` (Retail) |
-| `ViewInDebugWindow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/InterfaceUtil.lua:10` (Retail) |
-| `VisualAlert_GetTypeTemplate` | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:107` (Retail) |
-| `VisualAlert_GetTypeText` | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:102` (Retail) |
-| `VisualAlertData_ForEach` | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:112` (Retail) |
-| `VisualAlerts_RegisterAll` | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:118` (Retail) |
-| `Voice_FormatChannelNotification` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceChatPrompt.lua:38` (Retail) |
-| `Voice_FormatTextForChannel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:37` (Retail) |
-| `Voice_FormatTextForChannelID` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:42` (Retail) |
-| `Voice_GetChannelActivatedNotification` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceChatPrompt.lua:29` (Retail) |
-| `Voice_GetChannelActivatePrompt` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceChatPrompt.lua:24` (Retail) |
-| `Voice_GetChatInfoForChannelType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:12` (Retail) |
-| `Voice_GetCommunicationModeNotification` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceChatPrompt.lua:47` (Retail) |
-| `Voice_GetGameAlertStringFromStatusCode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:104` (Retail) |
-| `Voice_GetGameErrorFromStatusCode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:69` (Retail) |
-| `Voice_GetGameErrorStringFromStatusCode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:78` (Retail) |
-| `Voice_GetVoiceChannelNotificationColor` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:33` (Retail) |
-| `Voice_IsConnectionError` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/VoiceUtils.lua:90` (Retail) |
-| `VoiceChat_ToggleDeafenedFromUserAction` | ✓ | ✓ | ✓ | ✓ | `Blizzard_VoiceToggleButton/VoiceToggleButton.lua:42` (Retail) |
-| `VoiceChat_ToggleMutedFromUserAction` | ✓ | ✓ | ✓ | ✓ | `Blizzard_VoiceToggleButton/VoiceToggleButton.lua:32` (Retail) |
-| `VoiceTranscription_GetChatTypeAndInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:45` (Retail) |
-| `VoiceTranscriptionFrame_CustomEventHandler` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:143` (Retail) |
-| `VoiceTranscriptionFrame_Init` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:180` (Retail) |
-| `VoiceTranscriptionFrame_UpdateEditBox` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:122` (Retail) |
-| `VoiceTranscriptionFrame_UpdateVisibility` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:4` (Retail) |
-| `VoiceTranscriptionFrame_UpdateVoiceTab` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:104` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `ValidateActionBarTransition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBarController/ActionBarController.lua:210` (Forever) |
+| `ValidateFramePosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:1224` (Forever) |
+| `ValidateIsDropdownButtonIntrinsic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Menu/DropdownButton.lua:8` (Forever) |
+| `ValueToBoolean` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/TypeUtil.lua:2` (Forever) |
+| `VASAssignErrorData_GetMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:390` (Forever) |
+| `VASErrorData_GetCombinedMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:364` (Forever) |
+| `VASErrorData_GetMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:351` (Forever) |
+| `VASErrorData_HasError` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:338` (Forever) |
+| `VASErrorData_IsUserFixableError` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/VASErrorLookup.lua:342` (Forever) |
+| `Vector2D_Add` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:14` (Forever) |
+| `Vector2D_CalculateAngleBetween` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:42` (Forever) |
+| `Vector2D_Cross` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:22` (Forever) |
+| `Vector2D_DivideBy` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:10` (Forever) |
+| `Vector2D_Dot` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:26` (Forever) |
+| `Vector2D_GetLength` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:34` (Forever) |
+| `Vector2D_GetLengthSquared` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:30` (Forever) |
+| `Vector2D_Normalize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:38` (Forever) |
+| `Vector2D_RotateDirection` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:46` (Forever) |
+| `Vector2D_ScaleBy` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:6` (Forever) |
+| `Vector2D_Subtract` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector2D.lua:18` (Forever) |
+| `Vector3D_Add` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:15` (Forever) |
+| `Vector3D_AddVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:43` (Forever) |
+| `Vector3D_CalculateNormalFromYawPitch` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:67` (Forever) |
+| `Vector3D_CalculateYawPitchFromNormal` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:73` (Forever) |
+| `Vector3D_CalculateYawPitchFromNormalVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:81` (Forever) |
+| `Vector3D_CreateNormalVectorFromYawPitch` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:85` (Forever) |
+| `Vector3D_Cross` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:23` (Forever) |
+| `Vector3D_DivideBy` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:11` (Forever) |
+| `Vector3D_Dot` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:27` (Forever) |
+| `Vector3D_GetLength` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:35` (Forever) |
+| `Vector3D_GetLengthSquared` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:31` (Forever) |
+| `Vector3D_Normalize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:39` (Forever) |
+| `Vector3D_NormalizeVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:55` (Forever) |
+| `Vector3D_ScaleBy` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:7` (Forever) |
+| `Vector3D_ScaleVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:61` (Forever) |
+| `Vector3D_Subtract` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:19` (Forever) |
+| `Vector3D_SubtractVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector3D.lua:49` (Forever) |
+| `Vector4D_Add` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:15` (Forever) |
+| `Vector4D_AddVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:39` (Forever) |
+| `Vector4D_DivideBy` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:11` (Forever) |
+| `Vector4D_Dot` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:23` (Forever) |
+| `Vector4D_GetLength` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:31` (Forever) |
+| `Vector4D_GetLengthSquared` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:27` (Forever) |
+| `Vector4D_Normalize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:35` (Forever) |
+| `Vector4D_NormalizeVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:51` (Forever) |
+| `Vector4D_ScaleBy` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:7` (Forever) |
+| `Vector4D_ScaleVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:57` (Forever) |
+| `Vector4D_Subtract` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:19` (Forever) |
+| `Vector4D_SubtractVector` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Vector4D.lua:45` (Forever) |
+| `ViewInDebugWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/InterfaceUtil.lua:10` (Forever) |
+| `VisualAlert_GetTypeTemplate` | ✓ | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:107` (Forever) |
+| `VisualAlert_GetTypeText` | ✓ | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:102` (Forever) |
+| `VisualAlertData_ForEach` | ✓ | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:112` (Forever) |
+| `VisualAlerts_RegisterAll` | ✓ | ✓ | · | · | · | `Blizzard_VisualAlerts/VisualAlertTemplates.lua:118` (Forever) |
+| `Voice_FormatChannelNotification` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:38` (Forever) |
+| `Voice_FormatTextForChannel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:37` (Forever) |
+| `Voice_FormatTextForChannelID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:42` (Forever) |
+| `Voice_GetChannelActivatedNotification` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:29` (Forever) |
+| `Voice_GetChannelActivatePrompt` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:24` (Forever) |
+| `Voice_GetChatChannelType` | ✓ | · | · | · | · | `Blizzard_Channels/Mainline/VoiceUtils.lua:14` (Forever) |
+| `Voice_GetChatInfoForChannelType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:12` (Forever) |
+| `Voice_GetCommunicationModeNotification` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:47` (Forever) |
+| `Voice_GetGameAlertStringFromStatusCode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:107` (Forever) |
+| `Voice_GetGameErrorFromStatusCode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:69` (Forever) |
+| `Voice_GetGameErrorStringFromStatusCode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:78` (Forever) |
+| `Voice_GetVoiceChannelNotificationColor` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:33` (Forever) |
+| `Voice_IsConnectionError` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:90` (Forever) |
+| `VoiceChat_ToggleDeafenedFromUserAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_VoiceToggleButton/VoiceToggleButton.lua:42` (Forever) |
+| `VoiceChat_ToggleMutedFromUserAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_VoiceToggleButton/VoiceToggleButton.lua:32` (Forever) |
+| `VoiceTranscription_GetChatTypeAndInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:46` (Forever) |
+| `VoiceTranscriptionFrame_CustomEventHandler` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:144` (Forever) |
+| `VoiceTranscriptionFrame_Init` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:183` (Forever) |
+| `VoiceTranscriptionFrame_UpdateEditBox` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:123` (Forever) |
+| `VoiceTranscriptionFrame_UpdateVisibility` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:4` (Forever) |
+| `VoiceTranscriptionFrame_UpdateVoiceTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/VoiceChatTranscriptionFrame.lua:105` (Forever) |

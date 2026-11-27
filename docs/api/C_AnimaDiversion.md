@@ -1,27 +1,27 @@
 # C_AnimaDiversion
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_AnimaDiversion` (functions are called as `C_AnimaDiversion.Name(...)`)
 - **Blizzard system name(s):** AnimaDiversionInfo
 - **Source file(s):** `AnimaDiversionUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CloseUI](#c_animadiversioncloseui) | ✓ | · | · | · |
-| [GetAnimaDiversionNodes](#c_animadiversiongetanimadiversionnodes) | ✓ | · | · | · |
-| [GetOriginPosition](#c_animadiversiongetoriginposition) | ✓ | · | · | · |
-| [GetReinforceProgress](#c_animadiversiongetreinforceprogress) | ✓ | · | · | · |
-| [GetTextureKit](#c_animadiversiongettexturekit) | ✓ | · | · | · |
-| [OpenAnimaDiversionUI](#c_animadiversionopenanimadiversionui) | ✓ | · | · | · |
-| [SelectAnimaNode](#c_animadiversionselectanimanode) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CloseUI](#c_animadiversioncloseui) | ✓ | ✓ | · | · | · |
+| [GetAnimaDiversionNodes](#c_animadiversiongetanimadiversionnodes) | ✓ | ✓ | · | · | · |
+| [GetOriginPosition](#c_animadiversiongetoriginposition) | ✓ | ✓ | · | · | · |
+| [GetReinforceProgress](#c_animadiversiongetreinforceprogress) | ✓ | ✓ | · | · | · |
+| [GetTextureKit](#c_animadiversiongettexturekit) | ✓ | ✓ | · | · | · |
+| [OpenAnimaDiversionUI](#c_animadiversionopenanimadiversionui) | ✓ | ✓ | · | · | · |
+| [SelectAnimaNode](#c_animadiversionselectanimanode) | ✓ | ✓ | · | · | · |
 
 ### C_AnimaDiversion.CloseUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_AnimaDiversion.CloseUI()
@@ -29,7 +29,7 @@ C_AnimaDiversion.CloseUI()
 
 ### C_AnimaDiversion.GetAnimaDiversionNodes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 animaNodes = C_AnimaDiversion.GetAnimaDiversionNodes()
@@ -43,7 +43,7 @@ Flags: `MayReturnNothing`
 
 ### C_AnimaDiversion.GetOriginPosition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 normalizedPosition = C_AnimaDiversion.GetOriginPosition()
@@ -55,7 +55,7 @@ normalizedPosition = C_AnimaDiversion.GetOriginPosition()
 
 ### C_AnimaDiversion.GetReinforceProgress
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 progress = C_AnimaDiversion.GetReinforceProgress()
@@ -67,7 +67,7 @@ progress = C_AnimaDiversion.GetReinforceProgress()
 
 ### C_AnimaDiversion.GetTextureKit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 textureKit = C_AnimaDiversion.GetTextureKit()
@@ -79,7 +79,7 @@ textureKit = C_AnimaDiversion.GetTextureKit()
 
 ### C_AnimaDiversion.OpenAnimaDiversionUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_AnimaDiversion.OpenAnimaDiversionUI()
@@ -87,7 +87,7 @@ C_AnimaDiversion.OpenAnimaDiversionUI()
 
 ### C_AnimaDiversion.SelectAnimaNode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_AnimaDiversion.SelectAnimaNode(talentID, temporary)
@@ -102,15 +102,15 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ANIMA_DIVERSION_CLOSE](#anima_diversion_close) | ✓ | · | · | · |
-| [ANIMA_DIVERSION_OPEN](#anima_diversion_open) | ✓ | · | · | · |
-| [ANIMA_DIVERSION_TALENT_UPDATED](#anima_diversion_talent_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ANIMA_DIVERSION_CLOSE](#anima_diversion_close) | ✓ | ✓ | · | · | · |
+| [ANIMA_DIVERSION_OPEN](#anima_diversion_open) | ✓ | ✓ | · | · | · |
+| [ANIMA_DIVERSION_TALENT_UPDATED](#anima_diversion_talent_updated) | ✓ | ✓ | · | · | · |
 
 ### ANIMA_DIVERSION_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -118,7 +118,7 @@ Flags: `SynchronousEvent`
 
 ### ANIMA_DIVERSION_OPEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -128,7 +128,7 @@ Flags: `SynchronousEvent`
 
 ### ANIMA_DIVERSION_TALENT_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -138,7 +138,7 @@ Flags: `SynchronousEvent`
 
 ### AnimaDiversionCostInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -147,7 +147,7 @@ Flags: `SynchronousEvent`
 
 ### AnimaDiversionFrameInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -157,7 +157,7 @@ Flags: `SynchronousEvent`
 
 ### AnimaDiversionNodeInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -174,7 +174,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.AnimaDiversionNodeState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** AddOnProfiler
 - **Source file(s):** `AddOnProfilerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddMeasuredCallEvent](#c_addonprofileraddmeasuredcallevent) | ✓ | ✓ | ✓ | ✓ |
-| [AddPerformanceMessageShown](#c_addonprofileraddperformancemessageshown) | ✓ | ✓ | ✓ | ✓ |
-| [CheckForPerformanceMessage](#c_addonprofilercheckforperformancemessage) | ✓ | ✓ | ✓ | ✓ |
-| [GetAddOnMetric](#c_addonprofilergetaddonmetric) | ✓ | ✓ | ✓ | ✓ |
-| [GetApplicationMetric](#c_addonprofilergetapplicationmetric) | ✓ | ✓ | ✓ | ✓ |
-| [GetOverallMetric](#c_addonprofilergetoverallmetric) | ✓ | ✓ | ✓ | ✓ |
-| [GetTicksPerSecond](#c_addonprofilergettickspersecond) | ✓ | ✓ | ✓ | ✓ |
-| [GetTopKAddOnsForMetric](#c_addonprofilergettopkaddonsformetric) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#c_addonprofilerisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [MeasureCall](#c_addonprofilermeasurecall) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddMeasuredCallEvent](#c_addonprofileraddmeasuredcallevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddPerformanceMessageShown](#c_addonprofileraddperformancemessageshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CheckForPerformanceMessage](#c_addonprofilercheckforperformancemessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAddOnMetric](#c_addonprofilergetaddonmetric) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetApplicationMetric](#c_addonprofilergetapplicationmetric) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOverallMetric](#c_addonprofilergetoverallmetric) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTicksPerSecond](#c_addonprofilergettickspersecond) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTopKAddOnsForMetric](#c_addonprofilergettopkaddonsformetric) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#c_addonprofilerisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MeasureCall](#c_addonprofilermeasurecall) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AddOnProfiler.AddMeasuredCallEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOnProfiler.AddMeasuredCallEvent(name)
@@ -40,7 +40,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOnProfiler.AddPerformanceMessageShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AddOnProfiler.AddPerformanceMessageShown(msg)
@@ -56,7 +56,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOnProfiler.CheckForPerformanceMessage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 msg = C_AddOnProfiler.CheckForPerformanceMessage()
@@ -72,7 +72,7 @@ Flags: `MayReturnNothing`
 
 ### C_AddOnProfiler.GetAddOnMetric
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_AddOnProfiler.GetAddOnMetric(name, metric)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOnProfiler.GetApplicationMetric
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_AddOnProfiler.GetApplicationMetric(metric)
@@ -113,7 +113,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOnProfiler.GetOverallMetric
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_AddOnProfiler.GetOverallMetric(metric)
@@ -133,7 +133,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOnProfiler.GetTicksPerSecond
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 frequency = C_AddOnProfiler.GetTicksPerSecond()
@@ -147,7 +147,7 @@ frequency = C_AddOnProfiler.GetTicksPerSecond()
 
 ### C_AddOnProfiler.GetTopKAddOnsForMetric
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 results = C_AddOnProfiler.GetTopKAddOnsForMetric(metric, k)
@@ -168,7 +168,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AddOnProfiler.IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_AddOnProfiler.IsEnabled()
@@ -182,7 +182,7 @@ enabled = C_AddOnProfiler.IsEnabled()
 
 ### C_AddOnProfiler.MeasureCall
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 results, returns = C_AddOnProfiler.MeasureCall(func, arguments)
@@ -206,7 +206,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AddOnPerformanceMessage
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -218,7 +218,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AddOnProfilerCallEvent
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -230,7 +230,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AddOnProfilerCallResults
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -242,7 +242,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### AddOnProfilerResult
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

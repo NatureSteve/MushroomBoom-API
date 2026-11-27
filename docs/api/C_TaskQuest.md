@@ -5,28 +5,28 @@
 - **Blizzard system name(s):** QuestTaskInfo
 - **Source file(s):** `QuestTaskInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DoesMapShowTaskQuestObjectives](#c_taskquestdoesmapshowtaskquestobjectives) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestInfoByQuestID](#c_taskquestgetquestinfobyquestid) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestLocation](#c_taskquestgetquestlocation) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestProgressBarInfo](#c_taskquestgetquestprogressbarinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestTimeLeftMinutes](#c_taskquestgetquesttimeleftminutes) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestTimeLeftSeconds](#c_taskquestgetquesttimeleftseconds) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestUIWidgetSetByType](#c_taskquestgetquestuiwidgetsetbytype) | ✓ | · | · | · |
-| [GetQuestZoneID](#c_taskquestgetquestzoneid) | ✓ | ✓ | ✓ | ✓ |
-| [GetQuestsOnMap](#c_taskquestgetquestsonmap) | ✓ | ✓ | ✓ | ✓ |
-| [GetThreatQuests](#c_taskquestgetthreatquests) | ✓ | ✓ | ✓ | ✓ |
-| [IsActive](#c_taskquestisactive) | ✓ | ✓ | ✓ | ✓ |
-| [RequestPreloadRewardData](#c_taskquestrequestpreloadrewarddata) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DoesMapShowTaskQuestObjectives](#c_taskquestdoesmapshowtaskquestobjectives) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestInfoByQuestID](#c_taskquestgetquestinfobyquestid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestLocation](#c_taskquestgetquestlocation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestProgressBarInfo](#c_taskquestgetquestprogressbarinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestTimeLeftMinutes](#c_taskquestgetquesttimeleftminutes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestTimeLeftSeconds](#c_taskquestgetquesttimeleftseconds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestUIWidgetSetByType](#c_taskquestgetquestuiwidgetsetbytype) | ✓ | ✓ | · | · | · |
+| [GetQuestZoneID](#c_taskquestgetquestzoneid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetQuestsOnMap](#c_taskquestgetquestsonmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetThreatQuests](#c_taskquestgetthreatquests) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsActive](#c_taskquestisactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RequestPreloadRewardData](#c_taskquestrequestpreloadrewarddata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_TaskQuest.DoesMapShowTaskQuestObjectives
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 showsTaskQuestObjectives = C_TaskQuest.DoesMapShowTaskQuestObjectives(uiMapID)
@@ -44,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestInfoByQuestID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 questTitle, factionID, capped, displayAsObjective = C_TaskQuest.GetQuestInfoByQuestID(questID)
@@ -65,7 +65,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestLocation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 locationX, locationY = C_TaskQuest.GetQuestLocation(questID, uiMapID)
@@ -85,7 +85,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestProgressBarInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 progress = C_TaskQuest.GetQuestProgressBarInfo(questID)
@@ -103,7 +103,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestTimeLeftMinutes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minutesLeft = C_TaskQuest.GetQuestTimeLeftMinutes(questID)
@@ -121,7 +121,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestTimeLeftSeconds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 secondsLeft = C_TaskQuest.GetQuestTimeLeftSeconds(questID)
@@ -139,7 +139,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestUIWidgetSetByType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 widgetSet = C_TaskQuest.GetQuestUIWidgetSetByType(questID, type)
@@ -158,7 +158,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestZoneID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 uiMapID = C_TaskQuest.GetQuestZoneID(questID)
@@ -176,7 +176,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetQuestsOnMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 taskPOIs = C_TaskQuest.GetQuestsOnMap(uiMapID)
@@ -194,7 +194,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.GetThreatQuests
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 quests = C_TaskQuest.GetThreatQuests()
@@ -206,7 +206,7 @@ quests = C_TaskQuest.GetThreatQuests()
 
 ### C_TaskQuest.IsActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active = C_TaskQuest.IsActive(questID)
@@ -224,7 +224,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaskQuest.RequestPreloadRewardData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_TaskQuest.RequestPreloadRewardData(questID)

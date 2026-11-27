@@ -1,41 +1,41 @@
 # C_WeeklyRewards
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_WeeklyRewards` (functions are called as `C_WeeklyRewards.Name(...)`)
 - **Blizzard system name(s):** WeeklyRewards
 - **Source file(s):** `WeeklyRewardsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreRewardsForCurrentRewardPeriod](#c_weeklyrewardsarerewardsforcurrentrewardperiod) | ✓ | · | · | · |
-| [CanClaimRewards](#c_weeklyrewardscanclaimrewards) | ✓ | · | · | · |
-| [ClaimReward](#c_weeklyrewardsclaimreward) | ✓ | · | · | · |
-| [CloseInteraction](#c_weeklyrewardscloseinteraction) | ✓ | · | · | · |
-| [GetActivities](#c_weeklyrewardsgetactivities) | ✓ | · | · | · |
-| [GetActivityEncounterInfo](#c_weeklyrewardsgetactivityencounterinfo) | ✓ | · | · | · |
-| [GetConquestWeeklyProgress](#c_weeklyrewardsgetconquestweeklyprogress) | ✓ | · | · | · |
-| [GetDifficultyIDForActivityTier](#c_weeklyrewardsgetdifficultyidforactivitytier) | ✓ | · | · | · |
-| [GetExampleRewardItemHyperlinks](#c_weeklyrewardsgetexamplerewarditemhyperlinks) | ✓ | · | · | · |
-| [GetItemHyperlink](#c_weeklyrewardsgetitemhyperlink) | ✓ | · | · | · |
-| [GetNextActivitiesIncrease](#c_weeklyrewardsgetnextactivitiesincrease) | ✓ | · | · | · |
-| [GetNextMythicPlusIncrease](#c_weeklyrewardsgetnextmythicplusincrease) | ✓ | · | · | · |
-| [GetNumCompletedDungeonRuns](#c_weeklyrewardsgetnumcompleteddungeonruns) | ✓ | · | · | · |
-| [GetSortedProgressForActivity](#c_weeklyrewardsgetsortedprogressforactivity) | ✓ | · | · | · |
-| [HasAvailableRewards](#c_weeklyrewardshasavailablerewards) | ✓ | · | · | · |
-| [HasGeneratedRewards](#c_weeklyrewardshasgeneratedrewards) | ✓ | · | · | · |
-| [HasInteraction](#c_weeklyrewardshasinteraction) | ✓ | · | · | · |
-| [IsWeeklyChestRetired](#c_weeklyrewardsisweeklychestretired) | ✓ | · | · | · |
-| [OnUIInteract](#c_weeklyrewardsonuiinteract) | ✓ | · | · | · |
-| [ShouldShowFinalRetirementMessage](#c_weeklyrewardsshouldshowfinalretirementmessage) | ✓ | · | · | · |
-| [ShouldShowRetirementMessage](#c_weeklyrewardsshouldshowretirementmessage) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreRewardsForCurrentRewardPeriod](#c_weeklyrewardsarerewardsforcurrentrewardperiod) | ✓ | ✓ | · | · | · |
+| [CanClaimRewards](#c_weeklyrewardscanclaimrewards) | ✓ | ✓ | · | · | · |
+| [ClaimReward](#c_weeklyrewardsclaimreward) | ✓ | ✓ | · | · | · |
+| [CloseInteraction](#c_weeklyrewardscloseinteraction) | ✓ | ✓ | · | · | · |
+| [GetActivities](#c_weeklyrewardsgetactivities) | ✓ | ✓ | · | · | · |
+| [GetActivityEncounterInfo](#c_weeklyrewardsgetactivityencounterinfo) | ✓ | ✓ | · | · | · |
+| [GetConquestWeeklyProgress](#c_weeklyrewardsgetconquestweeklyprogress) | ✓ | ✓ | · | · | · |
+| [GetDifficultyIDForActivityTier](#c_weeklyrewardsgetdifficultyidforactivitytier) | ✓ | ✓ | · | · | · |
+| [GetExampleRewardItemHyperlinks](#c_weeklyrewardsgetexamplerewarditemhyperlinks) | ✓ | ✓ | · | · | · |
+| [GetItemHyperlink](#c_weeklyrewardsgetitemhyperlink) | ✓ | ✓ | · | · | · |
+| [GetNextActivitiesIncrease](#c_weeklyrewardsgetnextactivitiesincrease) | ✓ | ✓ | · | · | · |
+| [GetNextMythicPlusIncrease](#c_weeklyrewardsgetnextmythicplusincrease) | ✓ | ✓ | · | · | · |
+| [GetNumCompletedDungeonRuns](#c_weeklyrewardsgetnumcompleteddungeonruns) | ✓ | ✓ | · | · | · |
+| [GetSortedProgressForActivity](#c_weeklyrewardsgetsortedprogressforactivity) | ✓ | ✓ | · | · | · |
+| [HasAvailableRewards](#c_weeklyrewardshasavailablerewards) | ✓ | ✓ | · | · | · |
+| [HasGeneratedRewards](#c_weeklyrewardshasgeneratedrewards) | ✓ | ✓ | · | · | · |
+| [HasInteraction](#c_weeklyrewardshasinteraction) | ✓ | ✓ | · | · | · |
+| [IsWeeklyChestRetired](#c_weeklyrewardsisweeklychestretired) | ✓ | ✓ | · | · | · |
+| [OnUIInteract](#c_weeklyrewardsonuiinteract) | ✓ | ✓ | · | · | · |
+| [ShouldShowFinalRetirementMessage](#c_weeklyrewardsshouldshowfinalretirementmessage) | ✓ | ✓ | · | · | · |
+| [ShouldShowRetirementMessage](#c_weeklyrewardsshouldshowretirementmessage) | ✓ | ✓ | · | · | · |
 
 ### C_WeeklyRewards.AreRewardsForCurrentRewardPeriod
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCurrentPeriod = C_WeeklyRewards.AreRewardsForCurrentRewardPeriod()
@@ -47,7 +47,7 @@ isCurrentPeriod = C_WeeklyRewards.AreRewardsForCurrentRewardPeriod()
 
 ### C_WeeklyRewards.CanClaimRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canClaimRewards = C_WeeklyRewards.CanClaimRewards()
@@ -59,7 +59,7 @@ canClaimRewards = C_WeeklyRewards.CanClaimRewards()
 
 ### C_WeeklyRewards.ClaimReward
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_WeeklyRewards.ClaimReward(id)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.CloseInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_WeeklyRewards.CloseInteraction()
@@ -81,7 +81,7 @@ C_WeeklyRewards.CloseInteraction()
 
 ### C_WeeklyRewards.GetActivities
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activities = C_WeeklyRewards.GetActivities(type?)
@@ -99,7 +99,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetActivityEncounterInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_WeeklyRewards.GetActivityEncounterInfo(type, index)
@@ -118,7 +118,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetConquestWeeklyProgress
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 weeklyProgress = C_WeeklyRewards.GetConquestWeeklyProgress()
@@ -130,7 +130,7 @@ weeklyProgress = C_WeeklyRewards.GetConquestWeeklyProgress()
 
 ### C_WeeklyRewards.GetDifficultyIDForActivityTier
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 difficultyID = C_WeeklyRewards.GetDifficultyIDForActivityTier(activityTierID)
@@ -148,7 +148,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetExampleRewardItemHyperlinks
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hyperlink, upgradeHyperlink = C_WeeklyRewards.GetExampleRewardItemHyperlinks(id)
@@ -167,7 +167,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetItemHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hyperlink = C_WeeklyRewards.GetItemHyperlink(itemDBID)
@@ -185,7 +185,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetNextActivitiesIncrease
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSeasonData, nextActivityTierID, nextLevel, itemLevel = C_WeeklyRewards.GetNextActivitiesIncrease(activityTierID, level)
@@ -207,7 +207,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetNextMythicPlusIncrease
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSeasonData, nextMythicPlusLevel, itemLevel = C_WeeklyRewards.GetNextMythicPlusIncrease(mythicPlusLevel)
@@ -227,7 +227,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.GetNumCompletedDungeonRuns
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numHeroic, numMythic, numMythicPlus = C_WeeklyRewards.GetNumCompletedDungeonRuns()
@@ -241,7 +241,7 @@ numHeroic, numMythic, numMythicPlus = C_WeeklyRewards.GetNumCompletedDungeonRuns
 
 ### C_WeeklyRewards.GetSortedProgressForActivity
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 progress = C_WeeklyRewards.GetSortedProgressForActivity(type, combineSharedDifficulty)
@@ -260,7 +260,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WeeklyRewards.HasAvailableRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAvailableRewards = C_WeeklyRewards.HasAvailableRewards()
@@ -272,7 +272,7 @@ hasAvailableRewards = C_WeeklyRewards.HasAvailableRewards()
 
 ### C_WeeklyRewards.HasGeneratedRewards
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasGeneratedRewards = C_WeeklyRewards.HasGeneratedRewards()
@@ -284,7 +284,7 @@ hasGeneratedRewards = C_WeeklyRewards.HasGeneratedRewards()
 
 ### C_WeeklyRewards.HasInteraction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isInteracting = C_WeeklyRewards.HasInteraction()
@@ -296,7 +296,7 @@ isInteracting = C_WeeklyRewards.HasInteraction()
 
 ### C_WeeklyRewards.IsWeeklyChestRetired
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRetired = C_WeeklyRewards.IsWeeklyChestRetired()
@@ -308,7 +308,7 @@ isRetired = C_WeeklyRewards.IsWeeklyChestRetired()
 
 ### C_WeeklyRewards.OnUIInteract
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_WeeklyRewards.OnUIInteract()
@@ -316,7 +316,7 @@ C_WeeklyRewards.OnUIInteract()
 
 ### C_WeeklyRewards.ShouldShowFinalRetirementMessage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showRetirementMessage = C_WeeklyRewards.ShouldShowFinalRetirementMessage()
@@ -328,7 +328,7 @@ showRetirementMessage = C_WeeklyRewards.ShouldShowFinalRetirementMessage()
 
 ### C_WeeklyRewards.ShouldShowRetirementMessage
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 showRetirementMessage = C_WeeklyRewards.ShouldShowRetirementMessage()
@@ -340,14 +340,14 @@ showRetirementMessage = C_WeeklyRewards.ShouldShowRetirementMessage()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [WEEKLY_REWARDS_ITEM_CHANGED](#weekly_rewards_item_changed) | ✓ | · | · | · |
-| [WEEKLY_REWARDS_UPDATE](#weekly_rewards_update) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [WEEKLY_REWARDS_ITEM_CHANGED](#weekly_rewards_item_changed) | ✓ | ✓ | · | · | · |
+| [WEEKLY_REWARDS_UPDATE](#weekly_rewards_update) | ✓ | ✓ | · | · | · |
 
 ### WEEKLY_REWARDS_ITEM_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -355,7 +355,7 @@ Flags: `SynchronousEvent`
 
 ### WEEKLY_REWARDS_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -367,7 +367,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ConquestProgressBarDisplayType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -377,7 +377,7 @@ Lua: `Enum.ConquestProgressBarDisplayType`
 
 ### ConquestWeeklyProgress
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -390,7 +390,7 @@ Lua: `Enum.ConquestProgressBarDisplayType`
 
 ### WeeklyRewardActivityEncounterInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -401,7 +401,7 @@ Lua: `Enum.ConquestProgressBarDisplayType`
 
 ### WeeklyRewardActivityInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -418,7 +418,7 @@ Lua: `Enum.ConquestProgressBarDisplayType`
 
 ### WeeklyRewardActivityRewardInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -429,7 +429,7 @@ Lua: `Enum.ConquestProgressBarDisplayType`
 
 ### WeeklyRewardActivityTierProgress
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

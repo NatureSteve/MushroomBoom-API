@@ -5,34 +5,34 @@
 - **Blizzard system name(s):** FrameAPICinematicModel
 - **Source file(s):** `FrameAPICinematicModelDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EquipItem](#objequipitem) | ✓ | ✓ | ✓ | ✓ |
-| [InitializeCamera](#objinitializecamera) | ✓ | ✓ | ✓ | ✓ |
-| [InitializePanCamera](#objinitializepancamera) | ✓ | ✓ | ✓ | ✓ |
-| [RefreshCamera](#objrefreshcamera) | ✓ | ✓ | ✓ | ✓ |
-| [SetAnimOffset](#objsetanimoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraPosition](#objsetcameraposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetCameraTarget](#objsetcameratarget) | ✓ | ✓ | ✓ | ✓ |
-| [SetCreatureData](#objsetcreaturedata) | ✓ | ✓ | ✓ | ✓ |
-| [SetFacingLeft](#objsetfacingleft) | ✓ | ✓ | ✓ | ✓ |
-| [SetFadeTimes](#objsetfadetimes) | ✓ | ✓ | ✓ | ✓ |
-| [SetHeightFactor](#objsetheightfactor) | ✓ | ✓ | ✓ | ✓ |
-| [SetJumpInfo](#objsetjumpinfo) | ✓ | ✓ | ✓ | ✓ |
-| [SetPanDistance](#objsetpandistance) | ✓ | ✓ | ✓ | ✓ |
-| [SetSpellVisualKit](#objsetspellvisualkit) | ✓ | ✓ | ✓ | ✓ |
-| [SetTargetDistance](#objsettargetdistance) | ✓ | ✓ | ✓ | ✓ |
-| [StartPan](#objstartpan) | ✓ | ✓ | ✓ | ✓ |
-| [StopPan](#objstoppan) | ✓ | ✓ | ✓ | ✓ |
-| [UnequipItems](#objunequipitems) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EquipItem](#objequipitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InitializeCamera](#objinitializecamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InitializePanCamera](#objinitializepancamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RefreshCamera](#objrefreshcamera) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAnimOffset](#objsetanimoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraPosition](#objsetcameraposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCameraTarget](#objsetcameratarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCreatureData](#objsetcreaturedata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFacingLeft](#objsetfacingleft) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFadeTimes](#objsetfadetimes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHeightFactor](#objsetheightfactor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetJumpInfo](#objsetjumpinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPanDistance](#objsetpandistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSpellVisualKit](#objsetspellvisualkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTargetDistance](#objsettargetdistance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartPan](#objstartpan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopPan](#objstoppan) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnequipItems](#objunequipitems) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### EquipItem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EquipItem(itemID)
@@ -46,7 +46,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### InitializeCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:InitializeCamera(scaleFactor)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### InitializePanCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:InitializePanCamera(scaleFactor)
@@ -74,7 +74,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### RefreshCamera
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RefreshCamera()
@@ -82,7 +82,7 @@ obj:RefreshCamera()
 
 ### SetAnimOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAnimOffset(offset)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraPosition(positionX, positionY, positionZ)
@@ -112,7 +112,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCameraTarget
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCameraTarget(positionX, positionY, positionZ)
@@ -128,7 +128,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCreatureData
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCreatureData(creatureID)
@@ -142,7 +142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFacingLeft
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFacingLeft(isFacingLeft)
@@ -156,7 +156,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFadeTimes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFadeTimes(fadeInSeconds, fadeOutSeconds)
@@ -171,7 +171,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHeightFactor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHeightFactor(factor)
@@ -185,7 +185,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetJumpInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetJumpInfo(jumpLength, jumpHeight)
@@ -200,7 +200,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPanDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPanDistance(scale)
@@ -214,7 +214,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSpellVisualKit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSpellVisualKit(visualKitID)
@@ -228,7 +228,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTargetDistance
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTargetDistance(scale)
@@ -242,7 +242,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StartPan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StartPan(panType, durationSeconds, doFade, visKitID, startPositionScale, speedMultiplier)
@@ -261,7 +261,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StopPan
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopPan()
@@ -269,7 +269,7 @@ obj:StopPan()
 
 ### UnequipItems
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UnequipItems()

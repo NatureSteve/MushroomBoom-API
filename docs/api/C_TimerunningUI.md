@@ -1,21 +1,21 @@
 # C_TimerunningUI
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_TimerunningUI` (functions are called as `C_TimerunningUI.Name(...)`)
 - **Blizzard system name(s):** TimerunningUI
 - **Source file(s):** `TimerunningUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetActiveTimerunningSeasonID](#c_timerunninguigetactivetimerunningseasonid) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetActiveTimerunningSeasonID](#c_timerunninguigetactivetimerunningseasonid) | ✓ | ✓ | · | · | · |
 
 ### C_TimerunningUI.GetActiveTimerunningSeasonID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activeTimerunningSeasonID = C_TimerunningUI.GetActiveTimerunningSeasonID()
@@ -27,13 +27,13 @@ activeTimerunningSeasonID = C_TimerunningUI.GetActiveTimerunningSeasonID()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [REMIX_END_OF_EVENT](#remix_end_of_event) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [REMIX_END_OF_EVENT](#remix_end_of_event) | ✓ | ✓ | · | · | · |
 
 ### REMIX_END_OF_EVENT
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

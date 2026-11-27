@@ -5,32 +5,32 @@
 - **Blizzard system name(s):** ItemSocketInfo
 - **Source file(s):** `ItemSocketInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AcceptSockets](#c_itemsocketinfoacceptsockets) | ✓ | ✓ | ✓ | ✓ |
-| [ClickSocketButton](#c_itemsocketinfoclicksocketbutton) | ✓ | ✓ | ✓ | ✓ |
-| [CloseSocketInfo](#c_itemsocketinfoclosesocketinfo) | ✓ | ✓ | ✓ | ✓ |
-| [CompleteSocketing](#c_itemsocketinfocompletesocketing) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrUIType](#c_itemsocketinfogetcurruitype) | ✓ | · | · | · |
-| [GetExistingSocketInfo](#c_itemsocketinfogetexistingsocketinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetExistingSocketLink](#c_itemsocketinfogetexistingsocketlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetNewSocketInfo](#c_itemsocketinfogetnewsocketinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetNewSocketLink](#c_itemsocketinfogetnewsocketlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumSockets](#c_itemsocketinfogetnumsockets) | ✓ | ✓ | ✓ | ✓ |
-| [GetSocketItemBoundTradeable](#c_itemsocketinfogetsocketitemboundtradeable) | ✓ | ✓ | ✓ | ✓ |
-| [GetSocketItemInfo](#c_itemsocketinfogetsocketiteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSocketItemRefundable](#c_itemsocketinfogetsocketitemrefundable) | ✓ | ✓ | ✓ | ✓ |
-| [GetSocketTypes](#c_itemsocketinfogetsockettypes) | ✓ | ✓ | ✓ | ✓ |
-| [HasBoundGemProposed](#c_itemsocketinfohasboundgemproposed) | ✓ | ✓ | ✓ | ✓ |
-| [IsArtifactRelicItem](#c_itemsocketinfoisartifactrelicitem) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AcceptSockets](#c_itemsocketinfoacceptsockets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClickSocketButton](#c_itemsocketinfoclicksocketbutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CloseSocketInfo](#c_itemsocketinfoclosesocketinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CompleteSocketing](#c_itemsocketinfocompletesocketing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrUIType](#c_itemsocketinfogetcurruitype) | ✓ | ✓ | · | · | · |
+| [GetExistingSocketInfo](#c_itemsocketinfogetexistingsocketinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExistingSocketLink](#c_itemsocketinfogetexistingsocketlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNewSocketInfo](#c_itemsocketinfogetnewsocketinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNewSocketLink](#c_itemsocketinfogetnewsocketlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumSockets](#c_itemsocketinfogetnumsockets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSocketItemBoundTradeable](#c_itemsocketinfogetsocketitemboundtradeable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSocketItemInfo](#c_itemsocketinfogetsocketiteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSocketItemRefundable](#c_itemsocketinfogetsocketitemrefundable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSocketTypes](#c_itemsocketinfogetsockettypes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasBoundGemProposed](#c_itemsocketinfohasboundgemproposed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsArtifactRelicItem](#c_itemsocketinfoisartifactrelicitem) | ✓ | ✓ | · | · | · |
 
 ### C_ItemSocketInfo.AcceptSockets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemSocketInfo.AcceptSockets()
@@ -38,7 +38,7 @@ C_ItemSocketInfo.AcceptSockets()
 
 ### C_ItemSocketInfo.ClickSocketButton
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemSocketInfo.ClickSocketButton(index)
@@ -52,7 +52,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemSocketInfo.CloseSocketInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemSocketInfo.CloseSocketInfo()
@@ -60,7 +60,7 @@ C_ItemSocketInfo.CloseSocketInfo()
 
 ### C_ItemSocketInfo.CompleteSocketing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ItemSocketInfo.CompleteSocketing()
@@ -68,7 +68,7 @@ C_ItemSocketInfo.CompleteSocketing()
 
 ### C_ItemSocketInfo.GetCurrUIType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiType = C_ItemSocketInfo.GetCurrUIType()
@@ -80,7 +80,7 @@ uiType = C_ItemSocketInfo.GetCurrUIType()
 
 ### C_ItemSocketInfo.GetExistingSocketInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, icon, gemMatchesSocket = C_ItemSocketInfo.GetExistingSocketInfo(index)
@@ -100,7 +100,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemSocketInfo.GetExistingSocketLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 existingSocketLink = C_ItemSocketInfo.GetExistingSocketLink(index)
@@ -118,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemSocketInfo.GetNewSocketInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, icon, gemMatchesSocket = C_ItemSocketInfo.GetNewSocketInfo(index)
@@ -138,7 +138,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemSocketInfo.GetNewSocketLink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 newSocketLink = C_ItemSocketInfo.GetNewSocketLink(index)
@@ -156,7 +156,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemSocketInfo.GetNumSockets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numSockets = C_ItemSocketInfo.GetNumSockets()
@@ -168,7 +168,7 @@ numSockets = C_ItemSocketInfo.GetNumSockets()
 
 ### C_ItemSocketInfo.GetSocketItemBoundTradeable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 socketItemTradeable = C_ItemSocketInfo.GetSocketItemBoundTradeable()
@@ -180,7 +180,7 @@ socketItemTradeable = C_ItemSocketInfo.GetSocketItemBoundTradeable()
 
 ### C_ItemSocketInfo.GetSocketItemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, icon, quality = C_ItemSocketInfo.GetSocketItemInfo()
@@ -194,7 +194,7 @@ name, icon, quality = C_ItemSocketInfo.GetSocketItemInfo()
 
 ### C_ItemSocketInfo.GetSocketItemRefundable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 socketItemRefundable = C_ItemSocketInfo.GetSocketItemRefundable()
@@ -206,7 +206,7 @@ socketItemRefundable = C_ItemSocketInfo.GetSocketItemRefundable()
 
 ### C_ItemSocketInfo.GetSocketTypes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 socketType = C_ItemSocketInfo.GetSocketTypes(index)
@@ -224,7 +224,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ItemSocketInfo.HasBoundGemProposed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasBoundGemProposed = C_ItemSocketInfo.HasBoundGemProposed()
@@ -236,7 +236,7 @@ hasBoundGemProposed = C_ItemSocketInfo.HasBoundGemProposed()
 
 ### C_ItemSocketInfo.IsArtifactRelicItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isArtifactRelicItem = C_ItemSocketInfo.IsArtifactRelicItem(info)
@@ -254,20 +254,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SOCKET_INFO_ACCEPT](#socket_info_accept) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_BIND_CONFIRM](#socket_info_bind_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_CLOSE](#socket_info_close) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_FAILURE](#socket_info_failure) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_REFUNDABLE_CONFIRM](#socket_info_refundable_confirm) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_SUCCESS](#socket_info_success) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_UI_EVENT_REGISTRATION_UPDATE](#socket_info_ui_event_registration_update) | ✓ | ✓ | ✓ | ✓ |
-| [SOCKET_INFO_UPDATE](#socket_info_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SOCKET_INFO_ACCEPT](#socket_info_accept) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_BIND_CONFIRM](#socket_info_bind_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_CLOSE](#socket_info_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_FAILURE](#socket_info_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_REFUNDABLE_CONFIRM](#socket_info_refundable_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_SUCCESS](#socket_info_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_UI_EVENT_REGISTRATION_UPDATE](#socket_info_ui_event_registration_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SOCKET_INFO_UPDATE](#socket_info_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SOCKET_INFO_ACCEPT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -275,7 +275,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_BIND_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -283,7 +283,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_CLOSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -291,7 +291,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -299,7 +299,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_REFUNDABLE_CONFIRM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -307,7 +307,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_SUCCESS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -315,7 +315,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_UI_EVENT_REGISTRATION_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -325,7 +325,7 @@ Flags: `SynchronousEvent`
 
 ### SOCKET_INFO_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -337,7 +337,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ItemSocketInfoUIType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -345,7 +345,7 @@ Lua: `Enum.ItemSocketInfoUIType`
 
 ### SocketInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -355,7 +355,7 @@ Lua: `Enum.ItemSocketInfoUIType`
 
 ### SocketItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

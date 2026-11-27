@@ -5,101 +5,102 @@
 - **Blizzard system name(s):** AuctionHouse
 - **Source file(s):** `AuctionHouseDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CalculateCommodityDeposit](#c_auctionhousecalculatecommoditydeposit) | ✓ | ◦ | ◦ | ✓ |
-| [CalculateItemDeposit](#c_auctionhousecalculateitemdeposit) | ✓ | ◦ | ◦ | ✓ |
-| [CanCancelAuction](#c_auctionhousecancancelauction) | ✓ | ◦ | ◦ | ✓ |
-| [CancelAuction](#c_auctionhousecancelauction) | ✓ | ◦ | ◦ | ✓ |
-| [CancelCommoditiesPurchase](#c_auctionhousecancelcommoditiespurchase) | ✓ | ◦ | ◦ | ✓ |
-| [CancelSell](#c_auctionhousecancelsell) | ✓ | ◦ | ◦ | ✓ |
-| [CloseAuctionHouse](#c_auctionhousecloseauctionhouse) | ✓ | ◦ | ◦ | ✓ |
-| [ConfirmCommoditiesPurchase](#c_auctionhouseconfirmcommoditiespurchase) | ✓ | ◦ | ◦ | ✓ |
-| [ConfirmPostCommodity](#c_auctionhouseconfirmpostcommodity) | ✓ | ◦ | ◦ | ✓ |
-| [ConfirmPostItem](#c_auctionhouseconfirmpostitem) | ✓ | ◦ | ◦ | ✓ |
-| [FavoritesAreAvailable](#c_auctionhousefavoritesareavailable) | ✓ | ◦ | ◦ | ✓ |
-| [GetAuctionInfoByID](#c_auctionhousegetauctioninfobyid) | ✓ | ◦ | ◦ | ✓ |
-| [GetAuctionItemSubClasses](#c_auctionhousegetauctionitemsubclasses) | ✓ | ◦ | ◦ | ✓ |
-| [GetAvailablePostCount](#c_auctionhousegetavailablepostcount) | ✓ | ◦ | ◦ | ✓ |
-| [GetBidInfo](#c_auctionhousegetbidinfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetBidType](#c_auctionhousegetbidtype) | ✓ | ◦ | ◦ | ✓ |
-| [GetBids](#c_auctionhousegetbids) | ✓ | ◦ | ◦ | ✓ |
-| [GetBrowseResults](#c_auctionhousegetbrowseresults) | ✓ | ◦ | ◦ | ✓ |
-| [GetCancelCost](#c_auctionhousegetcancelcost) | ✓ | ◦ | ◦ | ✓ |
-| [GetCommoditySearchResultInfo](#c_auctionhousegetcommoditysearchresultinfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetCommoditySearchResultsQuantity](#c_auctionhousegetcommoditysearchresultsquantity) | ✓ | ◦ | ◦ | ✓ |
-| [GetExtraBrowseInfo](#c_auctionhousegetextrabrowseinfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetFilterGroups](#c_auctionhousegetfiltergroups) | ✓ | ◦ | ◦ | ✓ |
-| [GetItemCommodityStatus](#c_auctionhousegetitemcommoditystatus) | ✓ | ◦ | ◦ | ✓ |
-| [GetItemKeyFromItem](#c_auctionhousegetitemkeyfromitem) | ✓ | ◦ | ◦ | ✓ |
-| [GetItemKeyInfo](#c_auctionhousegetitemkeyinfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetItemKeyRequiredLevel](#c_auctionhousegetitemkeyrequiredlevel) | ✓ | ◦ | ◦ | ✓ |
-| [GetItemSearchResultInfo](#c_auctionhousegetitemsearchresultinfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetItemSearchResultsQuantity](#c_auctionhousegetitemsearchresultsquantity) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxBidItemBid](#c_auctionhousegetmaxbiditembid) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxBidItemBuyout](#c_auctionhousegetmaxbiditembuyout) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxCommoditySearchResultPrice](#c_auctionhousegetmaxcommoditysearchresultprice) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxItemSearchResultBid](#c_auctionhousegetmaxitemsearchresultbid) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxItemSearchResultBuyout](#c_auctionhousegetmaxitemsearchresultbuyout) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxOwnedAuctionBid](#c_auctionhousegetmaxownedauctionbid) | ✓ | ◦ | ◦ | ✓ |
-| [GetMaxOwnedAuctionBuyout](#c_auctionhousegetmaxownedauctionbuyout) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumBidTypes](#c_auctionhousegetnumbidtypes) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumBids](#c_auctionhousegetnumbids) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumCommoditySearchResults](#c_auctionhousegetnumcommoditysearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumItemSearchResults](#c_auctionhousegetnumitemsearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumOwnedAuctionTypes](#c_auctionhousegetnumownedauctiontypes) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumOwnedAuctions](#c_auctionhousegetnumownedauctions) | ✓ | ◦ | ◦ | ✓ |
-| [GetNumReplicateItems](#c_auctionhousegetnumreplicateitems) | ✓ | ◦ | ◦ | ✓ |
-| [GetOwnedAuctionInfo](#c_auctionhousegetownedauctioninfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetOwnedAuctionType](#c_auctionhousegetownedauctiontype) | ✓ | ◦ | ◦ | ✓ |
-| [GetOwnedAuctions](#c_auctionhousegetownedauctions) | ✓ | ◦ | ◦ | ✓ |
-| [GetQuoteDurationRemaining](#c_auctionhousegetquotedurationremaining) | ✓ | ◦ | ◦ | ✓ |
-| [GetReplicateItemBattlePetInfo](#c_auctionhousegetreplicateitembattlepetinfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetReplicateItemInfo](#c_auctionhousegetreplicateiteminfo) | ✓ | ◦ | ◦ | ✓ |
-| [GetReplicateItemLink](#c_auctionhousegetreplicateitemlink) | ✓ | ◦ | ◦ | ✓ |
-| [GetReplicateItemTimeLeft](#c_auctionhousegetreplicateitemtimeleft) | ✓ | ◦ | ◦ | ✓ |
-| [GetTimeLeftBandInfo](#c_auctionhousegettimeleftbandinfo) | ✓ | ◦ | ◦ | ✓ |
-| [HasFavorites](#c_auctionhousehasfavorites) | ✓ | ◦ | ◦ | ✓ |
-| [HasFullBidResults](#c_auctionhousehasfullbidresults) | ✓ | ◦ | ◦ | ✓ |
-| [HasFullBrowseResults](#c_auctionhousehasfullbrowseresults) | ✓ | ◦ | ◦ | ✓ |
-| [HasFullCommoditySearchResults](#c_auctionhousehasfullcommoditysearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [HasFullItemSearchResults](#c_auctionhousehasfullitemsearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [HasFullOwnedAuctionResults](#c_auctionhousehasfullownedauctionresults) | ✓ | ◦ | ◦ | ✓ |
-| [HasMaxFavorites](#c_auctionhousehasmaxfavorites) | ✓ | ◦ | ◦ | ✓ |
-| [HasSearchResults](#c_auctionhousehassearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [IsFavoriteItem](#c_auctionhouseisfavoriteitem) | ✓ | ◦ | ◦ | ✓ |
-| [IsSellItemValid](#c_auctionhouseissellitemvalid) | ✓ | ◦ | ◦ | ✓ |
-| [IsThrottledMessageSystemReady](#c_auctionhouseisthrottledmessagesystemready) | ✓ | ◦ | ◦ | ✓ |
-| [MakeItemKey](#c_auctionhousemakeitemkey) | ✓ | ◦ | ◦ | ✓ |
-| [PlaceBid](#c_auctionhouseplacebid) | ✓ | ◦ | ◦ | ✓ |
-| [PostCommodity](#c_auctionhousepostcommodity) | ✓ | ◦ | ◦ | ✓ |
-| [PostItem](#c_auctionhousepostitem) | ✓ | ◦ | ◦ | ✓ |
-| [QueryBids](#c_auctionhousequerybids) | ✓ | ◦ | ◦ | ✓ |
-| [QueryOwnedAuctions](#c_auctionhousequeryownedauctions) | ✓ | ◦ | ◦ | ✓ |
-| [RefreshCommoditySearchResults](#c_auctionhouserefreshcommoditysearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [RefreshItemSearchResults](#c_auctionhouserefreshitemsearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [ReplicateItems](#c_auctionhousereplicateitems) | ✓ | ◦ | ◦ | ✓ |
-| [RequestMoreBrowseResults](#c_auctionhouserequestmorebrowseresults) | ✓ | ◦ | ◦ | ✓ |
-| [RequestMoreCommoditySearchResults](#c_auctionhouserequestmorecommoditysearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [RequestMoreItemSearchResults](#c_auctionhouserequestmoreitemsearchresults) | ✓ | ◦ | ◦ | ✓ |
-| [RequestOwnedAuctionBidderInfo](#c_auctionhouserequestownedauctionbidderinfo) | ✓ | ◦ | ◦ | ✓ |
-| [SearchForFavorites](#c_auctionhousesearchforfavorites) | ✓ | ◦ | ◦ | ✓ |
-| [SearchForItemKeys](#c_auctionhousesearchforitemkeys) | ✓ | ◦ | ◦ | ✓ |
-| [SendBrowseQuery](#c_auctionhousesendbrowsequery) | ✓ | ◦ | ◦ | ✓ |
-| [SendSearchQuery](#c_auctionhousesendsearchquery) | ✓ | ◦ | ◦ | ✓ |
-| [SendSellSearchQuery](#c_auctionhousesendsellsearchquery) | ✓ | ◦ | ◦ | ✓ |
-| [SetFavoriteItem](#c_auctionhousesetfavoriteitem) | ✓ | ◦ | ◦ | ✓ |
-| [ShouldAutoPopulatePrice](#c_auctionhouseshouldautopopulateprice) | ✓ | ◦ | ◦ | ✓ |
-| [StartCommoditiesPurchase](#c_auctionhousestartcommoditiespurchase) | ✓ | ◦ | ◦ | ✓ |
-| [SupportsCopperValues](#c_auctionhousesupportscoppervalues) | ✓ | ◦ | ◦ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CalculateCommodityDeposit](#c_auctionhousecalculatecommoditydeposit) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [CalculateItemDeposit](#c_auctionhousecalculateitemdeposit) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [CanCancelAuction](#c_auctionhousecancancelauction) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [CancelAuction](#c_auctionhousecancelauction) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [CancelCommoditiesPurchase](#c_auctionhousecancelcommoditiespurchase) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [CancelSell](#c_auctionhousecancelsell) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [CloseAuctionHouse](#c_auctionhousecloseauctionhouse) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [ConfirmCommoditiesPurchase](#c_auctionhouseconfirmcommoditiespurchase) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [ConfirmPostCommodity](#c_auctionhouseconfirmpostcommodity) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [ConfirmPostItem](#c_auctionhouseconfirmpostitem) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [FavoritesAreAvailable](#c_auctionhousefavoritesareavailable) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetAuctionInfoByID](#c_auctionhousegetauctioninfobyid) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetAuctionItemSubClasses](#c_auctionhousegetauctionitemsubclasses) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetAvailablePostCount](#c_auctionhousegetavailablepostcount) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetBidInfo](#c_auctionhousegetbidinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetBidType](#c_auctionhousegetbidtype) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetBids](#c_auctionhousegetbids) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetBrowseResults](#c_auctionhousegetbrowseresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetCancelCost](#c_auctionhousegetcancelcost) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetCommoditySearchResultInfo](#c_auctionhousegetcommoditysearchresultinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetCommoditySearchResultsQuantity](#c_auctionhousegetcommoditysearchresultsquantity) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetExtraBrowseInfo](#c_auctionhousegetextrabrowseinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetFilterGroups](#c_auctionhousegetfiltergroups) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetItemCommodityStatus](#c_auctionhousegetitemcommoditystatus) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetItemKeyFromItem](#c_auctionhousegetitemkeyfromitem) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetItemKeyInfo](#c_auctionhousegetitemkeyinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetItemKeyRequiredLevel](#c_auctionhousegetitemkeyrequiredlevel) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetItemKeySampleLink](#c_auctionhousegetitemkeysamplelink) | ✓ | · | · | · | · |
+| [GetItemSearchResultInfo](#c_auctionhousegetitemsearchresultinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetItemSearchResultsQuantity](#c_auctionhousegetitemsearchresultsquantity) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxBidItemBid](#c_auctionhousegetmaxbiditembid) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxBidItemBuyout](#c_auctionhousegetmaxbiditembuyout) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxCommoditySearchResultPrice](#c_auctionhousegetmaxcommoditysearchresultprice) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxItemSearchResultBid](#c_auctionhousegetmaxitemsearchresultbid) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxItemSearchResultBuyout](#c_auctionhousegetmaxitemsearchresultbuyout) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxOwnedAuctionBid](#c_auctionhousegetmaxownedauctionbid) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetMaxOwnedAuctionBuyout](#c_auctionhousegetmaxownedauctionbuyout) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumBidTypes](#c_auctionhousegetnumbidtypes) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumBids](#c_auctionhousegetnumbids) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumCommoditySearchResults](#c_auctionhousegetnumcommoditysearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumItemSearchResults](#c_auctionhousegetnumitemsearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumOwnedAuctionTypes](#c_auctionhousegetnumownedauctiontypes) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumOwnedAuctions](#c_auctionhousegetnumownedauctions) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetNumReplicateItems](#c_auctionhousegetnumreplicateitems) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetOwnedAuctionInfo](#c_auctionhousegetownedauctioninfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetOwnedAuctionType](#c_auctionhousegetownedauctiontype) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetOwnedAuctions](#c_auctionhousegetownedauctions) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetQuoteDurationRemaining](#c_auctionhousegetquotedurationremaining) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetReplicateItemBattlePetInfo](#c_auctionhousegetreplicateitembattlepetinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetReplicateItemInfo](#c_auctionhousegetreplicateiteminfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetReplicateItemLink](#c_auctionhousegetreplicateitemlink) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetReplicateItemTimeLeft](#c_auctionhousegetreplicateitemtimeleft) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [GetTimeLeftBandInfo](#c_auctionhousegettimeleftbandinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasFavorites](#c_auctionhousehasfavorites) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasFullBidResults](#c_auctionhousehasfullbidresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasFullBrowseResults](#c_auctionhousehasfullbrowseresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasFullCommoditySearchResults](#c_auctionhousehasfullcommoditysearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasFullItemSearchResults](#c_auctionhousehasfullitemsearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasFullOwnedAuctionResults](#c_auctionhousehasfullownedauctionresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasMaxFavorites](#c_auctionhousehasmaxfavorites) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [HasSearchResults](#c_auctionhousehassearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [IsFavoriteItem](#c_auctionhouseisfavoriteitem) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [IsSellItemValid](#c_auctionhouseissellitemvalid) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [IsThrottledMessageSystemReady](#c_auctionhouseisthrottledmessagesystemready) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [MakeItemKey](#c_auctionhousemakeitemkey) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [PlaceBid](#c_auctionhouseplacebid) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [PostCommodity](#c_auctionhousepostcommodity) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [PostItem](#c_auctionhousepostitem) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [QueryBids](#c_auctionhousequerybids) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [QueryOwnedAuctions](#c_auctionhousequeryownedauctions) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [RefreshCommoditySearchResults](#c_auctionhouserefreshcommoditysearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [RefreshItemSearchResults](#c_auctionhouserefreshitemsearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [ReplicateItems](#c_auctionhousereplicateitems) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [RequestMoreBrowseResults](#c_auctionhouserequestmorebrowseresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [RequestMoreCommoditySearchResults](#c_auctionhouserequestmorecommoditysearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [RequestMoreItemSearchResults](#c_auctionhouserequestmoreitemsearchresults) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [RequestOwnedAuctionBidderInfo](#c_auctionhouserequestownedauctionbidderinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SearchForFavorites](#c_auctionhousesearchforfavorites) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SearchForItemKeys](#c_auctionhousesearchforitemkeys) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SendBrowseQuery](#c_auctionhousesendbrowsequery) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SendSearchQuery](#c_auctionhousesendsearchquery) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SendSellSearchQuery](#c_auctionhousesendsellsearchquery) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SetFavoriteItem](#c_auctionhousesetfavoriteitem) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [ShouldAutoPopulatePrice](#c_auctionhouseshouldautopopulateprice) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [StartCommoditiesPurchase](#c_auctionhousestartcommoditiespurchase) | ✓ | ✓ | ◦ | ◦ | ✓ |
+| [SupportsCopperValues](#c_auctionhousesupportscoppervalues) | ✓ | ✓ | ◦ | ◦ | ✓ |
 
 ### C_AuctionHouse.CalculateCommodityDeposit
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 depositCost = C_AuctionHouse.CalculateCommodityDeposit(itemID, duration, quantity)
@@ -119,7 +120,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.CalculateItemDeposit
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 depositCost = C_AuctionHouse.CalculateItemDeposit(item, duration, quantity)
@@ -139,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.CanCancelAuction
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 canCancelAuction = C_AuctionHouse.CanCancelAuction(ownedAuctionID)
@@ -157,7 +158,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.CancelAuction
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.CancelAuction(ownedAuctionID)
@@ -171,7 +172,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.CancelCommoditiesPurchase
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.CancelCommoditiesPurchase()
@@ -179,7 +180,7 @@ C_AuctionHouse.CancelCommoditiesPurchase()
 
 ### C_AuctionHouse.CancelSell
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.CancelSell()
@@ -187,7 +188,7 @@ C_AuctionHouse.CancelSell()
 
 ### C_AuctionHouse.CloseAuctionHouse
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.CloseAuctionHouse()
@@ -195,7 +196,7 @@ C_AuctionHouse.CloseAuctionHouse()
 
 ### C_AuctionHouse.ConfirmCommoditiesPurchase
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.ConfirmCommoditiesPurchase(itemID, quantity)
@@ -210,7 +211,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.ConfirmPostCommodity
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.ConfirmPostCommodity(item, duration, quantity, unitPrice)
@@ -227,7 +228,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.ConfirmPostItem
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.ConfirmPostItem(item, duration, quantity, bid?, buyout?)
@@ -245,7 +246,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.FavoritesAreAvailable
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 favoritesAreAvailable = C_AuctionHouse.FavoritesAreAvailable()
@@ -257,7 +258,7 @@ favoritesAreAvailable = C_AuctionHouse.FavoritesAreAvailable()
 
 ### C_AuctionHouse.GetAuctionInfoByID
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 priceInfo = C_AuctionHouse.GetAuctionInfoByID(auctionID)
@@ -275,7 +276,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetAuctionItemSubClasses
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 subClasses = C_AuctionHouse.GetAuctionItemSubClasses(classID)
@@ -293,7 +294,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetAvailablePostCount
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 listCount = C_AuctionHouse.GetAvailablePostCount(item)
@@ -311,7 +312,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetBidInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 bid = C_AuctionHouse.GetBidInfo(bidIndex)
@@ -329,7 +330,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetBidType
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 typeItemKey = C_AuctionHouse.GetBidType(bidTypeIndex)
@@ -347,7 +348,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetBids
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 bids = C_AuctionHouse.GetBids()
@@ -359,7 +360,7 @@ bids = C_AuctionHouse.GetBids()
 
 ### C_AuctionHouse.GetBrowseResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 browseResults = C_AuctionHouse.GetBrowseResults()
@@ -371,7 +372,7 @@ browseResults = C_AuctionHouse.GetBrowseResults()
 
 ### C_AuctionHouse.GetCancelCost
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 cancelCost = C_AuctionHouse.GetCancelCost(ownedAuctionID)
@@ -389,7 +390,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetCommoditySearchResultInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 result = C_AuctionHouse.GetCommoditySearchResultInfo(itemID, commoditySearchResultIndex)
@@ -408,7 +409,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetCommoditySearchResultsQuantity
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 totalQuantity = C_AuctionHouse.GetCommoditySearchResultsQuantity(itemID)
@@ -426,7 +427,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetExtraBrowseInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 extraInfo = C_AuctionHouse.GetExtraBrowseInfo(itemKey)
@@ -444,7 +445,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetFilterGroups
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 filterGroups = C_AuctionHouse.GetFilterGroups()
@@ -456,7 +457,7 @@ filterGroups = C_AuctionHouse.GetFilterGroups()
 
 ### C_AuctionHouse.GetItemCommodityStatus
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 isCommodity = C_AuctionHouse.GetItemCommodityStatus(item)
@@ -474,7 +475,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetItemKeyFromItem
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 itemKey = C_AuctionHouse.GetItemKeyFromItem(item)
@@ -492,7 +493,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetItemKeyInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 itemKeyInfo = C_AuctionHouse.GetItemKeyInfo(itemKey, restrictQualityToFilter)
@@ -511,7 +512,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetItemKeyRequiredLevel
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 requiredLevel = C_AuctionHouse.GetItemKeyRequiredLevel(itemKey)
@@ -527,9 +528,29 @@ requiredLevel = C_AuctionHouse.GetItemKeyRequiredLevel(itemKey)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
+### C_AuctionHouse.GetItemKeySampleLink
+
+**Versions:** Forever `[F----]`
+
+```lua
+sampleItemLink = C_AuctionHouse.GetItemKeySampleLink(itemKey)
+```
+
+> Returns a link for an item in this key's results with player-applied enchants, gems and reforges stripped
+
+| Argument | Type | Notes |
+|---|---|---|
+| `itemKey` | [`ItemKey`](#itemkey) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `sampleItemLink` | `string?` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_AuctionHouse.GetItemSearchResultInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 result = C_AuctionHouse.GetItemSearchResultInfo(itemKey, itemSearchResultIndex)
@@ -548,7 +569,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetItemSearchResultsQuantity
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 totalQuantity = C_AuctionHouse.GetItemSearchResultsQuantity(itemKey)
@@ -566,7 +587,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetMaxBidItemBid
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxBid = C_AuctionHouse.GetMaxBidItemBid()
@@ -578,7 +599,7 @@ maxBid = C_AuctionHouse.GetMaxBidItemBid()
 
 ### C_AuctionHouse.GetMaxBidItemBuyout
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxBuyout = C_AuctionHouse.GetMaxBidItemBuyout()
@@ -590,7 +611,7 @@ maxBuyout = C_AuctionHouse.GetMaxBidItemBuyout()
 
 ### C_AuctionHouse.GetMaxCommoditySearchResultPrice
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxUnitPrice = C_AuctionHouse.GetMaxCommoditySearchResultPrice(itemID)
@@ -608,7 +629,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetMaxItemSearchResultBid
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxBid = C_AuctionHouse.GetMaxItemSearchResultBid(itemKey)
@@ -626,7 +647,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetMaxItemSearchResultBuyout
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxBuyout = C_AuctionHouse.GetMaxItemSearchResultBuyout(itemKey)
@@ -644,7 +665,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetMaxOwnedAuctionBid
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxBid = C_AuctionHouse.GetMaxOwnedAuctionBid()
@@ -656,7 +677,7 @@ maxBid = C_AuctionHouse.GetMaxOwnedAuctionBid()
 
 ### C_AuctionHouse.GetMaxOwnedAuctionBuyout
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 maxBuyout = C_AuctionHouse.GetMaxOwnedAuctionBuyout()
@@ -668,7 +689,7 @@ maxBuyout = C_AuctionHouse.GetMaxOwnedAuctionBuyout()
 
 ### C_AuctionHouse.GetNumBidTypes
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numBidTypes = C_AuctionHouse.GetNumBidTypes()
@@ -680,7 +701,7 @@ numBidTypes = C_AuctionHouse.GetNumBidTypes()
 
 ### C_AuctionHouse.GetNumBids
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numBids = C_AuctionHouse.GetNumBids()
@@ -692,7 +713,7 @@ numBids = C_AuctionHouse.GetNumBids()
 
 ### C_AuctionHouse.GetNumCommoditySearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numSearchResults = C_AuctionHouse.GetNumCommoditySearchResults(itemID)
@@ -710,7 +731,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetNumItemSearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numItemSearchResults = C_AuctionHouse.GetNumItemSearchResults(itemKey)
@@ -728,7 +749,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetNumOwnedAuctionTypes
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numOwnedAuctionTypes = C_AuctionHouse.GetNumOwnedAuctionTypes()
@@ -740,7 +761,7 @@ numOwnedAuctionTypes = C_AuctionHouse.GetNumOwnedAuctionTypes()
 
 ### C_AuctionHouse.GetNumOwnedAuctions
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numOwnedAuctions = C_AuctionHouse.GetNumOwnedAuctions()
@@ -752,7 +773,7 @@ numOwnedAuctions = C_AuctionHouse.GetNumOwnedAuctions()
 
 ### C_AuctionHouse.GetNumReplicateItems
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 numReplicateItems = C_AuctionHouse.GetNumReplicateItems()
@@ -764,7 +785,7 @@ numReplicateItems = C_AuctionHouse.GetNumReplicateItems()
 
 ### C_AuctionHouse.GetOwnedAuctionInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 ownedAuction = C_AuctionHouse.GetOwnedAuctionInfo(ownedAuctionIndex)
@@ -782,7 +803,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetOwnedAuctionType
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 typeItemKey = C_AuctionHouse.GetOwnedAuctionType(ownedAuctionTypeIndex)
@@ -800,7 +821,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetOwnedAuctions
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 ownedAuctions = C_AuctionHouse.GetOwnedAuctions()
@@ -812,7 +833,7 @@ ownedAuctions = C_AuctionHouse.GetOwnedAuctions()
 
 ### C_AuctionHouse.GetQuoteDurationRemaining
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 quoteDurationSeconds = C_AuctionHouse.GetQuoteDurationRemaining()
@@ -824,7 +845,7 @@ quoteDurationSeconds = C_AuctionHouse.GetQuoteDurationRemaining()
 
 ### C_AuctionHouse.GetReplicateItemBattlePetInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 creatureID, displayID = C_AuctionHouse.GetReplicateItemBattlePetInfo(index)
@@ -843,7 +864,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetReplicateItemInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 name, texture, count, qualityID, usable, level, levelType, minBid, minIncrement, buyoutPrice, bidAmount, highBidder, bidderFullName, owner, ownerFullName, saleStatus, itemID, hasAllInfo = C_AuctionHouse.GetReplicateItemInfo(index)
@@ -878,7 +899,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetReplicateItemLink
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 itemLink = C_AuctionHouse.GetReplicateItemLink(index)
@@ -896,7 +917,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetReplicateItemTimeLeft
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 timeLeft = C_AuctionHouse.GetReplicateItemTimeLeft(index)
@@ -914,7 +935,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetTimeLeftBandInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 timeLeftMinSeconds, timeLeftMaxSeconds = C_AuctionHouse.GetTimeLeftBandInfo(timeLeftBand)
@@ -933,7 +954,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.HasFavorites
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFavorites = C_AuctionHouse.HasFavorites()
@@ -945,7 +966,7 @@ hasFavorites = C_AuctionHouse.HasFavorites()
 
 ### C_AuctionHouse.HasFullBidResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullBidResults = C_AuctionHouse.HasFullBidResults()
@@ -957,7 +978,7 @@ hasFullBidResults = C_AuctionHouse.HasFullBidResults()
 
 ### C_AuctionHouse.HasFullBrowseResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullBrowseResults = C_AuctionHouse.HasFullBrowseResults()
@@ -969,7 +990,7 @@ hasFullBrowseResults = C_AuctionHouse.HasFullBrowseResults()
 
 ### C_AuctionHouse.HasFullCommoditySearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullResults = C_AuctionHouse.HasFullCommoditySearchResults(itemID)
@@ -987,7 +1008,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.HasFullItemSearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullResults = C_AuctionHouse.HasFullItemSearchResults(itemKey)
@@ -1005,7 +1026,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.HasFullOwnedAuctionResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullOwnedAuctionResults = C_AuctionHouse.HasFullOwnedAuctionResults()
@@ -1017,7 +1038,7 @@ hasFullOwnedAuctionResults = C_AuctionHouse.HasFullOwnedAuctionResults()
 
 ### C_AuctionHouse.HasMaxFavorites
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasMaxFavorites = C_AuctionHouse.HasMaxFavorites()
@@ -1029,7 +1050,7 @@ hasMaxFavorites = C_AuctionHouse.HasMaxFavorites()
 
 ### C_AuctionHouse.HasSearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasSearchResults = C_AuctionHouse.HasSearchResults(itemKey)
@@ -1047,7 +1068,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.IsFavoriteItem
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 isFavorite = C_AuctionHouse.IsFavoriteItem(itemKey)
@@ -1065,7 +1086,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.IsSellItemValid
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 valid = C_AuctionHouse.IsSellItemValid(item, displayError)
@@ -1084,7 +1105,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.IsThrottledMessageSystemReady
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 canSendThrottledMessage = C_AuctionHouse.IsThrottledMessageSystemReady()
@@ -1096,7 +1117,7 @@ canSendThrottledMessage = C_AuctionHouse.IsThrottledMessageSystemReady()
 
 ### C_AuctionHouse.MakeItemKey
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 itemKey = C_AuctionHouse.MakeItemKey(itemID, itemLevel, itemSuffix, battlePetSpeciesID)
@@ -1117,7 +1138,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.PlaceBid
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.PlaceBid(auctionID, bidAmount)
@@ -1132,7 +1153,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.PostCommodity
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 needsConfirmation = C_AuctionHouse.PostCommodity(item, duration, quantity, unitPrice)
@@ -1153,7 +1174,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.PostItem
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 needsConfirmation = C_AuctionHouse.PostItem(item, duration, quantity, bid?, buyout?)
@@ -1175,7 +1196,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.QueryBids
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.QueryBids(sorts, auctionIDs)
@@ -1190,7 +1211,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.QueryOwnedAuctions
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.QueryOwnedAuctions(sorts)
@@ -1204,7 +1225,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.RefreshCommoditySearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.RefreshCommoditySearchResults(itemID)
@@ -1218,7 +1239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.RefreshItemSearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.RefreshItemSearchResults(itemKey, minLevelFilter?, maxLevelFilter?)
@@ -1234,7 +1255,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.ReplicateItems
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.ReplicateItems()
@@ -1244,7 +1265,7 @@ C_AuctionHouse.ReplicateItems()
 
 ### C_AuctionHouse.RequestMoreBrowseResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.RequestMoreBrowseResults()
@@ -1252,7 +1273,7 @@ C_AuctionHouse.RequestMoreBrowseResults()
 
 ### C_AuctionHouse.RequestMoreCommoditySearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullResults = C_AuctionHouse.RequestMoreCommoditySearchResults(itemID)
@@ -1270,7 +1291,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.RequestMoreItemSearchResults
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 hasFullResults = C_AuctionHouse.RequestMoreItemSearchResults(itemKey)
@@ -1288,7 +1309,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.RequestOwnedAuctionBidderInfo
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 bidderName = C_AuctionHouse.RequestOwnedAuctionBidderInfo(auctionID)
@@ -1306,7 +1327,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SearchForFavorites
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.SearchForFavorites(sorts)
@@ -1320,7 +1341,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SearchForItemKeys
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.SearchForItemKeys(itemKeys, sorts)
@@ -1335,7 +1356,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SendBrowseQuery
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.SendBrowseQuery(query)
@@ -1349,7 +1370,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SendSearchQuery
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.SendSearchQuery(itemKey, sorts, separateOwnerItems, minLevelFilter, maxLevelFilter)
@@ -1369,7 +1390,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SendSellSearchQuery
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.SendSellSearchQuery(itemKey, sorts, separateOwnerItems)
@@ -1387,7 +1408,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SetFavoriteItem
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.SetFavoriteItem(itemKey, setFavorite)
@@ -1402,7 +1423,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.ShouldAutoPopulatePrice
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 shouldAutoPopulatePrice = C_AuctionHouse.ShouldAutoPopulatePrice()
@@ -1414,7 +1435,7 @@ shouldAutoPopulatePrice = C_AuctionHouse.ShouldAutoPopulatePrice()
 
 ### C_AuctionHouse.StartCommoditiesPurchase
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 C_AuctionHouse.StartCommoditiesPurchase(itemID, quantity)
@@ -1429,7 +1450,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.SupportsCopperValues
 
-**Versions:** Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[RetM]`
+**Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
 
 ```lua
 supportsCopperValues = C_AuctionHouse.SupportsCopperValues()
@@ -1441,63 +1462,63 @@ supportsCopperValues = C_AuctionHouse.SupportsCopperValues()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AUCTION_BIDDER_LIST_UPDATE](#auction_bidder_list_update) | · | ✓ | ✓ | ✓ |
-| [AUCTION_CANCELED](#auction_canceled) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_AUCTIONS_EXPIRED](#auction_house_auctions_expired) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_AUCTION_CREATED](#auction_house_auction_created) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_BROWSE_FAILURE](#auction_house_browse_failure) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_BROWSE_RESULTS_ADDED](#auction_house_browse_results_added) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_BROWSE_RESULTS_UPDATED](#auction_house_browse_results_updated) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_CLOSED](#auction_house_closed) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_DISABLED](#auction_house_disabled) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_FAVORITES_UPDATED](#auction_house_favorites_updated) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE](#auction_house_item_delivery_delay_update) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_NEW_BID_RECEIVED](#auction_house_new_bid_received) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_NEW_RESULTS_RECEIVED](#auction_house_new_results_received) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_POST_ERROR](#auction_house_post_error) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_POST_WARNING](#auction_house_post_warning) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_PURCHASE_COMPLETED](#auction_house_purchase_completed) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_SCRIPT_DEPRECATED](#auction_house_script_deprecated) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_SHOW](#auction_house_show) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION](#auction_house_show_commodity_won_notification) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_SHOW_ERROR](#auction_house_show_error) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION](#auction_house_show_formatted_notification) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_SHOW_NOTIFICATION](#auction_house_show_notification) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED](#auction_house_throttled_message_dropped) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED](#auction_house_throttled_message_queued) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED](#auction_house_throttled_message_response_received) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_THROTTLED_MESSAGE_SENT](#auction_house_throttled_message_sent) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_HOUSE_THROTTLED_SYSTEM_READY](#auction_house_throttled_system_ready) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_ITEM_LIST_UPDATE](#auction_item_list_update) | · | ✓ | ✓ | ✓ |
-| [AUCTION_MULTISELL_FAILURE](#auction_multisell_failure) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_MULTISELL_START](#auction_multisell_start) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_MULTISELL_UPDATE](#auction_multisell_update) | ✓ | ✓ | ✓ | ✓ |
-| [AUCTION_OWNED_LIST_UPDATE](#auction_owned_list_update) | · | ✓ | ✓ | ✓ |
-| [BIDS_UPDATED](#bids_updated) | ✓ | ✓ | ✓ | ✓ |
-| [BID_ADDED](#bid_added) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_PRICE_UNAVAILABLE](#commodity_price_unavailable) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_PRICE_UPDATED](#commodity_price_updated) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_PURCHASED](#commodity_purchased) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_PURCHASE_FAILED](#commodity_purchase_failed) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_PURCHASE_SUCCEEDED](#commodity_purchase_succeeded) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_SEARCH_RESULTS_ADDED](#commodity_search_results_added) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_SEARCH_RESULTS_RECEIVED](#commodity_search_results_received) | ✓ | ✓ | ✓ | ✓ |
-| [COMMODITY_SEARCH_RESULTS_UPDATED](#commodity_search_results_updated) | ✓ | ✓ | ✓ | ✓ |
-| [EXTRA_BROWSE_INFO_RECEIVED](#extra_browse_info_received) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_KEY_ITEM_INFO_RECEIVED](#item_key_item_info_received) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_PURCHASED](#item_purchased) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_SEARCH_RESULTS_ADDED](#item_search_results_added) | ✓ | ✓ | ✓ | ✓ |
-| [ITEM_SEARCH_RESULTS_UPDATED](#item_search_results_updated) | ✓ | ✓ | ✓ | ✓ |
-| [NEW_AUCTION_UPDATE](#new_auction_update) | · | ✓ | ✓ | ✓ |
-| [OWNED_AUCTIONS_UPDATED](#owned_auctions_updated) | ✓ | ✓ | ✓ | ✓ |
-| [OWNED_AUCTION_BIDDER_INFO_RECEIVED](#owned_auction_bidder_info_received) | ✓ | ✓ | ✓ | ✓ |
-| [REPLICATE_ITEM_LIST_UPDATE](#replicate_item_list_update) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AUCTION_BIDDER_LIST_UPDATE](#auction_bidder_list_update) | · | · | ✓ | ✓ | ✓ |
+| [AUCTION_CANCELED](#auction_canceled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_AUCTIONS_EXPIRED](#auction_house_auctions_expired) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_AUCTION_CREATED](#auction_house_auction_created) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_BROWSE_FAILURE](#auction_house_browse_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_BROWSE_RESULTS_ADDED](#auction_house_browse_results_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_BROWSE_RESULTS_UPDATED](#auction_house_browse_results_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_CLOSED](#auction_house_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_DISABLED](#auction_house_disabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_FAVORITES_UPDATED](#auction_house_favorites_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE](#auction_house_item_delivery_delay_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_NEW_BID_RECEIVED](#auction_house_new_bid_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_NEW_RESULTS_RECEIVED](#auction_house_new_results_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_POST_ERROR](#auction_house_post_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_POST_WARNING](#auction_house_post_warning) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_PURCHASE_COMPLETED](#auction_house_purchase_completed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_SCRIPT_DEPRECATED](#auction_house_script_deprecated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_SHOW](#auction_house_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION](#auction_house_show_commodity_won_notification) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_SHOW_ERROR](#auction_house_show_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION](#auction_house_show_formatted_notification) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_SHOW_NOTIFICATION](#auction_house_show_notification) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED](#auction_house_throttled_message_dropped) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED](#auction_house_throttled_message_queued) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED](#auction_house_throttled_message_response_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_THROTTLED_MESSAGE_SENT](#auction_house_throttled_message_sent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_HOUSE_THROTTLED_SYSTEM_READY](#auction_house_throttled_system_ready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_ITEM_LIST_UPDATE](#auction_item_list_update) | · | · | ✓ | ✓ | ✓ |
+| [AUCTION_MULTISELL_FAILURE](#auction_multisell_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_MULTISELL_START](#auction_multisell_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_MULTISELL_UPDATE](#auction_multisell_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AUCTION_OWNED_LIST_UPDATE](#auction_owned_list_update) | · | · | ✓ | ✓ | ✓ |
+| [BIDS_UPDATED](#bids_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BID_ADDED](#bid_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_PRICE_UNAVAILABLE](#commodity_price_unavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_PRICE_UPDATED](#commodity_price_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_PURCHASED](#commodity_purchased) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_PURCHASE_FAILED](#commodity_purchase_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_PURCHASE_SUCCEEDED](#commodity_purchase_succeeded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_SEARCH_RESULTS_ADDED](#commodity_search_results_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_SEARCH_RESULTS_RECEIVED](#commodity_search_results_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_SEARCH_RESULTS_UPDATED](#commodity_search_results_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EXTRA_BROWSE_INFO_RECEIVED](#extra_browse_info_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_KEY_ITEM_INFO_RECEIVED](#item_key_item_info_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_PURCHASED](#item_purchased) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_SEARCH_RESULTS_ADDED](#item_search_results_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ITEM_SEARCH_RESULTS_UPDATED](#item_search_results_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NEW_AUCTION_UPDATE](#new_auction_update) | · | · | ✓ | ✓ | ✓ |
+| [OWNED_AUCTIONS_UPDATED](#owned_auctions_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OWNED_AUCTION_BIDDER_INFO_RECEIVED](#owned_auction_bidder_info_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [REPLICATE_ITEM_LIST_UPDATE](#replicate_item_list_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AUCTION_BIDDER_LIST_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -1505,7 +1526,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_CANCELED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1515,7 +1536,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_AUCTIONS_EXPIRED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1525,7 +1546,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_AUCTION_CREATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1536,7 +1557,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_BROWSE_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1544,7 +1565,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_BROWSE_RESULTS_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1554,7 +1575,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_BROWSE_RESULTS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1562,7 +1583,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1570,7 +1591,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_DISABLED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1578,7 +1599,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_FAVORITES_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1586,7 +1607,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_ITEM_DELIVERY_DELAY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1597,7 +1618,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_NEW_BID_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1607,7 +1628,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_NEW_RESULTS_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1618,7 +1639,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_POST_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1626,7 +1647,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_POST_WARNING
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1634,7 +1655,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_PURCHASE_COMPLETED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1644,7 +1665,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_SCRIPT_DEPRECATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1652,7 +1673,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1660,7 +1681,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_SHOW_COMMODITY_WON_NOTIFICATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1671,7 +1692,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_SHOW_ERROR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1681,7 +1702,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_SHOW_FORMATTED_NOTIFICATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1693,7 +1714,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_SHOW_NOTIFICATION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1703,7 +1724,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_THROTTLED_MESSAGE_DROPPED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1711,7 +1732,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_THROTTLED_MESSAGE_QUEUED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1719,7 +1740,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_THROTTLED_MESSAGE_RESPONSE_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1727,7 +1748,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_THROTTLED_MESSAGE_SENT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1735,7 +1756,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_HOUSE_THROTTLED_SYSTEM_READY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1743,7 +1764,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_ITEM_LIST_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -1751,7 +1772,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_MULTISELL_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1759,7 +1780,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_MULTISELL_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1769,7 +1790,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_MULTISELL_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1780,7 +1801,7 @@ Flags: `SynchronousEvent`
 
 ### AUCTION_OWNED_LIST_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -1788,7 +1809,7 @@ Flags: `SynchronousEvent`
 
 ### BIDS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1796,7 +1817,7 @@ Flags: `SynchronousEvent`
 
 ### BID_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1806,7 +1827,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_PRICE_UNAVAILABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1814,7 +1835,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_PRICE_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1825,7 +1846,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_PURCHASED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1836,7 +1857,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_PURCHASE_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1844,7 +1865,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_PURCHASE_SUCCEEDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1852,7 +1873,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_SEARCH_RESULTS_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1862,7 +1883,7 @@ Flags: `SynchronousEvent`
 
 ### COMMODITY_SEARCH_RESULTS_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1870,7 +1891,7 @@ Flags: `UniqueEvent`
 
 ### COMMODITY_SEARCH_RESULTS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1880,7 +1901,7 @@ Flags: `UniqueEvent`
 
 ### EXTRA_BROWSE_INFO_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1890,7 +1911,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_KEY_ITEM_INFO_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1900,7 +1921,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_PURCHASED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1910,7 +1931,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_SEARCH_RESULTS_ADDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1920,7 +1941,7 @@ Flags: `SynchronousEvent`
 
 ### ITEM_SEARCH_RESULTS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1931,7 +1952,7 @@ Flags: `UniqueEvent`
 
 ### NEW_AUCTION_UPDATE
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -1939,7 +1960,7 @@ Flags: `SynchronousEvent`
 
 ### OWNED_AUCTIONS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1947,7 +1968,7 @@ Flags: `SynchronousEvent`
 
 ### OWNED_AUCTION_BIDDER_INFO_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1958,7 +1979,7 @@ Flags: `SynchronousEvent`
 
 ### REPLICATE_ITEM_LIST_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1968,7 +1989,7 @@ Flags: `SynchronousEvent`
 
 ### AuctionHouseBrowseQuery
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1983,7 +2004,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.AuctionHouseFilterCategory`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -1993,7 +2014,7 @@ Lua: `Enum.AuctionHouseFilterCategory`
 
 ### AuctionHouseFilterGroup
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2002,7 +2023,7 @@ Lua: `Enum.AuctionHouseFilterCategory`
 
 ### AuctionHouseItemClassFilter
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2012,7 +2033,7 @@ Lua: `Enum.AuctionHouseFilterCategory`
 
 ### AuctionHouseSortType
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2021,7 +2042,7 @@ Lua: `Enum.AuctionHouseFilterCategory`
 
 ### AuctionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2036,7 +2057,7 @@ Lua: `Enum.AuctionHouseFilterCategory`
 
 Lua: `Enum.AuctionStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2045,7 +2066,7 @@ Lua: `Enum.AuctionStatus`
 
 ### BidInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2060,7 +2081,7 @@ Lua: `Enum.AuctionStatus`
 
 ### BrowseResultInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2072,7 +2093,7 @@ Lua: `Enum.AuctionStatus`
 
 ### CommoditySearchResultInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2091,7 +2112,7 @@ Lua: `Enum.AuctionStatus`
 
 Lua: `Enum.ItemCommodityStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -2101,7 +2122,7 @@ Lua: `Enum.ItemCommodityStatus`
 
 ### ItemKey
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2112,7 +2133,7 @@ Lua: `Enum.ItemCommodityStatus`
 
 ### ItemKeyInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2129,7 +2150,7 @@ Lua: `Enum.ItemCommodityStatus`
 
 ### ItemSearchResultInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2151,7 +2172,7 @@ Lua: `Enum.ItemCommodityStatus`
 
 ### OwnedAuctionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -2168,7 +2189,7 @@ Lua: `Enum.ItemCommodityStatus`
 
 ### ReplicateItemInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -5,39 +5,42 @@
 - **Blizzard system name(s):** Bank
 - **Source file(s):** `BankDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreAnyBankTypesViewable](#c_bankareanybanktypesviewable) | ✓ | · | · | · |
-| [AutoDepositItemsIntoBank](#c_bankautodeposititemsintobank) | ✓ | · | · | · |
-| [CanDepositMoney](#c_bankcandepositmoney) | ✓ | · | · | · |
-| [CanPurchaseBankTab](#c_bankcanpurchasebanktab) | ✓ | · | · | · |
-| [CanUseBank](#c_bankcanusebank) | ✓ | · | · | · |
-| [CanViewBank](#c_bankcanviewbank) | ✓ | · | · | · |
-| [CanWithdrawMoney](#c_bankcanwithdrawmoney) | ✓ | · | · | · |
-| [CloseBankFrame](#c_bankclosebankframe) | ✓ | · | · | · |
-| [DepositMoney](#c_bankdepositmoney) | ✓ | · | · | · |
-| [DoesBankTypeSupportAutoDeposit](#c_bankdoesbanktypesupportautodeposit) | ✓ | · | · | · |
-| [DoesBankTypeSupportMoneyTransfer](#c_bankdoesbanktypesupportmoneytransfer) | ✓ | · | · | · |
-| [FetchBankLockedReason](#c_bankfetchbanklockedreason) | ✓ | · | · | · |
-| [FetchDepositedMoney](#c_bankfetchdepositedmoney) | ✓ | · | · | · |
-| [FetchNextPurchasableBankTabData](#c_bankfetchnextpurchasablebanktabdata) | ✓ | · | · | · |
-| [FetchNumPurchasedBankTabs](#c_bankfetchnumpurchasedbanktabs) | ✓ | · | · | · |
-| [FetchPurchasedBankTabData](#c_bankfetchpurchasedbanktabdata) | ✓ | · | · | · |
-| [FetchPurchasedBankTabIDs](#c_bankfetchpurchasedbanktabids) | ✓ | · | · | · |
-| [FetchViewableBankTypes](#c_bankfetchviewablebanktypes) | ✓ | · | · | · |
-| [HasMaxBankTabs](#c_bankhasmaxbanktabs) | ✓ | · | · | · |
-| [IsItemAllowedInBankType](#c_bankisitemallowedinbanktype) | ✓ | · | · | · |
-| [PurchaseBankTab](#c_bankpurchasebanktab) | ✓ | · | · | · |
-| [UpdateBankTabSettings](#c_bankupdatebanktabsettings) | ✓ | · | · | · |
-| [WithdrawMoney](#c_bankwithdrawmoney) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreAnyBankTypesViewable](#c_bankareanybanktypesviewable) | ✓ | ✓ | · | · | · |
+| [AutoDepositItemsIntoBank](#c_bankautodeposititemsintobank) | ✓ | ✓ | · | · | · |
+| [BankBagTypeAndIDToInvSlot](#c_bankbankbagtypeandidtoinvslot) | ✓ | · | · | · | · |
+| [CanDepositMoney](#c_bankcandepositmoney) | ✓ | ✓ | · | · | · |
+| [CanPurchaseBankTab](#c_bankcanpurchasebanktab) | ✓ | ✓ | · | · | · |
+| [CanUseBank](#c_bankcanusebank) | ✓ | ✓ | · | · | · |
+| [CanViewBank](#c_bankcanviewbank) | ✓ | ✓ | · | · | · |
+| [CanWithdrawMoney](#c_bankcanwithdrawmoney) | ✓ | ✓ | · | · | · |
+| [CloseBankFrame](#c_bankclosebankframe) | ✓ | ✓ | · | · | · |
+| [DepositMoney](#c_bankdepositmoney) | ✓ | ✓ | · | · | · |
+| [DoesBankTypeSupportAutoDeposit](#c_bankdoesbanktypesupportautodeposit) | ✓ | ✓ | · | · | · |
+| [DoesBankTypeSupportMoneyTransfer](#c_bankdoesbanktypesupportmoneytransfer) | ✓ | ✓ | · | · | · |
+| [FetchBankLockedReason](#c_bankfetchbanklockedreason) | ✓ | ✓ | · | · | · |
+| [FetchDepositedMoney](#c_bankfetchdepositedmoney) | ✓ | ✓ | · | · | · |
+| [FetchMaxNumBankTabs](#c_bankfetchmaxnumbanktabs) | ✓ | · | · | · | · |
+| [FetchNextPurchasableBankTabData](#c_bankfetchnextpurchasablebanktabdata) | ✓ | ✓ | · | · | · |
+| [FetchNumPurchasedBankTabs](#c_bankfetchnumpurchasedbanktabs) | ✓ | ✓ | · | · | · |
+| [FetchPurchasedBankTabData](#c_bankfetchpurchasedbanktabdata) | ✓ | ✓ | · | · | · |
+| [FetchPurchasedBankTabIDs](#c_bankfetchpurchasedbanktabids) | ✓ | ✓ | · | · | · |
+| [FetchViewableBankTypes](#c_bankfetchviewablebanktypes) | ✓ | ✓ | · | · | · |
+| [HasMaxBankTabs](#c_bankhasmaxbanktabs) | ✓ | ✓ | · | · | · |
+| [IsItemAllowedInBankType](#c_bankisitemallowedinbanktype) | ✓ | ✓ | · | · | · |
+| [PurchaseBankTab](#c_bankpurchasebanktab) | ✓ | ✓ | · | · | · |
+| [ShouldUsePlayerBagsInBank](#c_bankshoulduseplayerbagsinbank) | ✓ | · | · | · | · |
+| [UpdateBankTabSettings](#c_bankupdatebanktabsettings) | ✓ | ✓ | · | · | · |
+| [WithdrawMoney](#c_bankwithdrawmoney) | ✓ | ✓ | · | · | · |
 
 ### C_Bank.AreAnyBankTypesViewable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areAnyBankTypesViewable = C_Bank.AreAnyBankTypesViewable()
@@ -49,7 +52,7 @@ areAnyBankTypesViewable = C_Bank.AreAnyBankTypesViewable()
 
 ### C_Bank.AutoDepositItemsIntoBank
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Bank.AutoDepositItemsIntoBank(bankType)
@@ -61,9 +64,28 @@ C_Bank.AutoDepositItemsIntoBank(bankType)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_Bank.BankBagTypeAndIDToInvSlot
+
+**Versions:** Forever `[F----]`
+
+```lua
+slot = C_Bank.BankBagTypeAndIDToInvSlot(bankType, slotIndex)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `bankType` | [`BankType`](ItemConstants.md#banktype) |  |
+| `slotIndex` | `luaIndex` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `slot` | `number?` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_Bank.CanDepositMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canDepositMoney = C_Bank.CanDepositMoney(bankType)
@@ -81,7 +103,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.CanPurchaseBankTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canPurchaseBankTab = C_Bank.CanPurchaseBankTab(bankType)
@@ -99,7 +121,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.CanUseBank
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUseBank = C_Bank.CanUseBank(bankType)
@@ -117,7 +139,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.CanViewBank
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canViewBank = C_Bank.CanViewBank(bankType)
@@ -135,7 +157,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.CanWithdrawMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canWithdrawMoney = C_Bank.CanWithdrawMoney(bankType)
@@ -153,7 +175,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.CloseBankFrame
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Bank.CloseBankFrame()
@@ -161,7 +183,7 @@ C_Bank.CloseBankFrame()
 
 ### C_Bank.DepositMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Bank.DepositMoney(bankType, amount)
@@ -176,7 +198,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.DoesBankTypeSupportAutoDeposit
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 doesBankTypeSupportAutoDeposit = C_Bank.DoesBankTypeSupportAutoDeposit(bankType)
@@ -194,7 +216,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.DoesBankTypeSupportMoneyTransfer
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 doesBankTypeSupportMoneyTransfer = C_Bank.DoesBankTypeSupportMoneyTransfer(bankType)
@@ -212,7 +234,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchBankLockedReason
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 reason = C_Bank.FetchBankLockedReason(bankType)
@@ -230,7 +252,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchDepositedMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 amount = C_Bank.FetchDepositedMoney(bankType)
@@ -246,9 +268,27 @@ amount = C_Bank.FetchDepositedMoney(bankType)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_Bank.FetchMaxNumBankTabs
+
+**Versions:** Forever `[F----]`
+
+```lua
+numPurchasedBankTabs = C_Bank.FetchMaxNumBankTabs(bankType)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `bankType` | [`BankType`](ItemConstants.md#banktype) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `numPurchasedBankTabs` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_Bank.FetchNextPurchasableBankTabData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nextPurchasableTabData = C_Bank.FetchNextPurchasableBankTabData(bankType)
@@ -266,7 +306,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchNumPurchasedBankTabs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numPurchasedBankTabs = C_Bank.FetchNumPurchasedBankTabs(bankType)
@@ -284,7 +324,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchPurchasedBankTabData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 purchasedBankTabData = C_Bank.FetchPurchasedBankTabData(bankType)
@@ -302,7 +342,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchPurchasedBankTabIDs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 purchasedBankTabIDs = C_Bank.FetchPurchasedBankTabIDs(bankType)
@@ -320,7 +360,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchViewableBankTypes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 viewableBankTypes = C_Bank.FetchViewableBankTypes()
@@ -332,7 +372,7 @@ viewableBankTypes = C_Bank.FetchViewableBankTypes()
 
 ### C_Bank.HasMaxBankTabs
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasMaxBankTabs = C_Bank.HasMaxBankTabs(bankType)
@@ -350,7 +390,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.IsItemAllowedInBankType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isItemAllowedInBankType = C_Bank.IsItemAllowedInBankType(bankType, itemLocation)
@@ -369,7 +409,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.PurchaseBankTab
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Bank.PurchaseBankTab(bankType)
@@ -381,9 +421,21 @@ C_Bank.PurchaseBankTab(bankType)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+### C_Bank.ShouldUsePlayerBagsInBank
+
+**Versions:** Forever `[F----]`
+
+```lua
+shouldUsePlayerBagsInBank = C_Bank.ShouldUsePlayerBagsInBank()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `shouldUsePlayerBagsInBank` | `bool` |  |
+
 ### C_Bank.UpdateBankTabSettings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Bank.UpdateBankTabSettings(bankType, tabID, tabName, tabIcon, depositFlags)
@@ -401,7 +453,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.WithdrawMoney
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Bank.WithdrawMoney(bankType, amount)
@@ -416,20 +468,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BANKFRAME_CLOSED](#bankframe_closed) | ✓ | ✓ | ✓ | ✓ |
-| [BANKFRAME_OPENED](#bankframe_opened) | ✓ | ✓ | ✓ | ✓ |
-| [BANK_BAG_SLOT_FLAGS_UPDATED](#bank_bag_slot_flags_updated) | ✓ | ✓ | ✓ | ✓ |
-| [BANK_TABS_CHANGED](#bank_tabs_changed) | ✓ | · | · | · |
-| [BANK_TAB_SETTINGS_UPDATED](#bank_tab_settings_updated) | ✓ | · | · | · |
-| [PLAYERBANKBAGSLOTS_CHANGED](#playerbankbagslots_changed) | · | ✓ | ✓ | ✓ |
-| [PLAYERBANKSLOTS_CHANGED](#playerbankslots_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED](#player_account_bank_tab_slots_changed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BANKFRAME_CLOSED](#bankframe_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BANKFRAME_OPENED](#bankframe_opened) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BANK_BAG_SLOT_FLAGS_UPDATED](#bank_bag_slot_flags_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BANK_TABS_CHANGED](#bank_tabs_changed) | ✓ | ✓ | · | · | · |
+| [BANK_TAB_SETTINGS_UPDATED](#bank_tab_settings_updated) | ✓ | ✓ | · | · | · |
+| [PLAYERBANKBAGSLOTS_CHANGED](#playerbankbagslots_changed) | · | · | ✓ | ✓ | ✓ |
+| [PLAYERBANKSLOTS_CHANGED](#playerbankslots_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED](#player_account_bank_tab_slots_changed) | ✓ | ✓ | · | · | · |
 
 ### BANKFRAME_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -437,7 +489,7 @@ Flags: `SynchronousEvent`
 
 ### BANKFRAME_OPENED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -445,7 +497,7 @@ Flags: `SynchronousEvent`
 
 ### BANK_BAG_SLOT_FLAGS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -455,7 +507,7 @@ Flags: `SynchronousEvent`
 
 ### BANK_TABS_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -465,7 +517,7 @@ Flags: `SynchronousEvent`
 
 ### BANK_TAB_SETTINGS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -475,7 +527,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYERBANKBAGSLOTS_CHANGED
 
-**Versions:** Era, TBC, MoP `[-ETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -483,7 +535,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYERBANKSLOTS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -493,7 +545,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_ACCOUNT_BANK_TAB_SLOTS_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -507,7 +559,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.BankLockedReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -518,7 +570,7 @@ Lua: `Enum.BankLockedReason`
 
 ### BankTabData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -532,7 +584,7 @@ Lua: `Enum.BankLockedReason`
 
 ### PurchasableBankTabData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

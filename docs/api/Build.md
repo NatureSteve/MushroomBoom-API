@@ -5,28 +5,28 @@
 - **Blizzard system name(s):** Build
 - **Source file(s):** `BuildDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetBuildInfo](#getbuildinfo) | ✓ | · | · | · |
-| [GetBuildOption](#getbuildoption) | ✓ | ✓ | ✓ | ✓ |
-| [Is64BitClient](#is64bitclient) | ✓ | · | · | · |
-| [IsBetaBuild](#isbetabuild) | ✓ | ✓ | ✓ | ✓ |
-| [IsDebugBuild](#isdebugbuild) | ✓ | ✓ | ✓ | ✓ |
-| [IsLinuxClient](#islinuxclient) | ✓ | · | · | · |
-| [IsMacClient](#ismacclient) | ✓ | · | · | · |
-| [IsPublicBuild](#ispublicbuild) | ✓ | · | · | · |
-| [IsPublicTestClient](#ispublictestclient) | ✓ | ✓ | ✓ | ✓ |
-| [IsTestBuild](#istestbuild) | ✓ | · | · | · |
-| [IsWindowsClient](#iswindowsclient) | ✓ | · | · | · |
-| [SupportsClipCursor](#supportsclipcursor) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetBuildInfo](#getbuildinfo) | ✓ | ✓ | · | · | · |
+| [GetBuildOption](#getbuildoption) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Is64BitClient](#is64bitclient) | ✓ | ✓ | · | · | · |
+| [IsBetaBuild](#isbetabuild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDebugBuild](#isdebugbuild) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLinuxClient](#islinuxclient) | ✓ | ✓ | · | · | · |
+| [IsMacClient](#ismacclient) | ✓ | ✓ | · | · | · |
+| [IsPublicBuild](#ispublicbuild) | ✓ | ✓ | · | · | · |
+| [IsPublicTestClient](#ispublictestclient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsTestBuild](#istestbuild) | ✓ | ✓ | · | · | · |
+| [IsWindowsClient](#iswindowsclient) | ✓ | ✓ | · | · | · |
+| [SupportsClipCursor](#supportsclipcursor) | ✓ | ✓ | · | · | · |
 
 ### GetBuildInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 buildVersion, buildNumber, buildDate, interfaceVersion, localizedVersion, buildInfo = GetBuildInfo()
@@ -43,7 +43,7 @@ buildVersion, buildNumber, buildDate, interfaceVersion, localizedVersion, buildI
 
 ### GetBuildOption
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSet = GetBuildOption(name)
@@ -61,7 +61,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Is64BitClient
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 is64Bit = Is64BitClient()
@@ -73,7 +73,7 @@ is64Bit = Is64BitClient()
 
 ### IsBetaBuild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isBetaBuild = IsBetaBuild()
@@ -85,7 +85,7 @@ isBetaBuild = IsBetaBuild()
 
 ### IsDebugBuild
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDebugBuild = IsDebugBuild()
@@ -97,7 +97,7 @@ isDebugBuild = IsDebugBuild()
 
 ### IsLinuxClient
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isLinux = IsLinuxClient()
@@ -109,7 +109,7 @@ isLinux = IsLinuxClient()
 
 ### IsMacClient
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMac = IsMacClient()
@@ -121,7 +121,7 @@ isMac = IsMacClient()
 
 ### IsPublicBuild
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPublicBuild = IsPublicBuild()
@@ -133,7 +133,7 @@ isPublicBuild = IsPublicBuild()
 
 ### IsPublicTestClient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPublicTestClient = IsPublicTestClient()
@@ -147,7 +147,7 @@ isPublicTestClient = IsPublicTestClient()
 
 ### IsTestBuild
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isTestBuild = IsTestBuild()
@@ -159,7 +159,7 @@ isTestBuild = IsTestBuild()
 
 ### IsWindowsClient
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isWindows = IsWindowsClient()
@@ -171,7 +171,7 @@ isWindows = IsWindowsClient()
 
 ### SupportsClipCursor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 supportsClipCursor = SupportsClipCursor()

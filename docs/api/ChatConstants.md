@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** ChatConstants
 - **Source file(s):** `ChatConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.ChannelPlayerFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +25,7 @@ Lua: `Enum.ChannelPlayerFlags`
 
 ### ChatChannelInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -40,7 +40,7 @@ Lua: `Enum.ChannelPlayerFlags`
 
 Lua: `Enum.ChatChannelRuleset`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -58,7 +58,22 @@ Lua: `Enum.ChatChannelRuleset`
 
 Lua: `Enum.ChatChannelType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Custom` | 1 |
+| `PrivateParty` | 2 |
+| `PublicParty` | 3 |
+| `Communities` | 4 |
+| `DiscordParty` | 5 |
+| `DiscordGuild` | 6 |
+| `DiscordSolo` | 7 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -70,7 +85,7 @@ Lua: `Enum.ChatChannelType`
 
 ### ChatFrameConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -82,7 +97,7 @@ Lua: `Enum.ChatChannelType`
 
 Lua: `Enum.ChatToxityFilterOptOut`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -95,7 +110,7 @@ Lua: `Enum.ChatToxityFilterOptOut`
 
 Lua: `Enum.ChatWhisperTargetStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -108,7 +123,7 @@ Lua: `Enum.ChatWhisperTargetStatus`
 
 Lua: `Enum.ExcludedCensorSources`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -127,7 +142,7 @@ Lua: `Enum.ExcludedCensorSources`
 
 Lua: `Enum.LanguageFlag`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -139,7 +154,7 @@ Lua: `Enum.LanguageFlag`
 
 Lua: `Enum.PermanentChatChannelType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -152,7 +167,7 @@ Lua: `Enum.PermanentChatChannelType`
 
 Lua: `Enum.RegisterAddonMessagePrefixResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -165,7 +180,7 @@ Lua: `Enum.RegisterAddonMessagePrefixResult`
 
 Lua: `Enum.SendAddonMessageResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -185,7 +200,7 @@ Lua: `Enum.SendAddonMessageResult`
 
 ### TTSConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -200,7 +215,7 @@ Lua: `Enum.SendAddonMessageResult`
 
 Lua: `Enum.TtsBoolSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -214,7 +229,7 @@ Lua: `Enum.TtsBoolSetting`
 
 Lua: `Enum.TtsVoiceType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -225,6 +240,6 @@ Lua: `Enum.TtsVoiceType`
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `RestrictedForMacroChatMessages` | Precondition |  | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `RestrictedForMacroChatMessages` | Precondition |  | ✓ | ✓ | ✓ | ✓ | ✓ |

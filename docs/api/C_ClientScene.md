@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** ClientScene
 - **Source file(s):** `ClientSceneDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsSceneTypeActive](#c_clientsceneisscenetypeactive) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsSceneTypeActive](#c_clientsceneisscenetypeactive) | ✓ | ✓ | · | · | · |
 
 ### C_ClientScene.IsSceneTypeActive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPlaying = C_ClientScene.IsSceneTypeActive(desiredSceneType?)
@@ -33,14 +33,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CLIENT_SCENE_CLOSED](#client_scene_closed) | ✓ | ✓ | ✓ | ✓ |
-| [CLIENT_SCENE_OPENED](#client_scene_opened) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CLIENT_SCENE_CLOSED](#client_scene_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CLIENT_SCENE_OPENED](#client_scene_opened) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CLIENT_SCENE_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -48,7 +48,7 @@ Flags: `SynchronousEvent`
 
 ### CLIENT_SCENE_OPENED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -62,7 +62,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ClientSceneType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

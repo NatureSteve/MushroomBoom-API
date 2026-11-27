@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** SimpleAnimatableObjectAPI
 - **Source file(s):** `SimpleAnimatableObjectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateAnimationGroup](#objcreateanimationgroup) | ✓ | ✓ | ✓ | ✓ |
-| [GetAnimationGroups](#objgetanimationgroups) | ✓ | ✓ | ✓ | ✓ |
-| [StopAnimating](#objstopanimating) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateAnimationGroup](#objcreateanimationgroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAnimationGroups](#objgetanimationgroups) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopAnimating](#objstopanimating) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CreateAnimationGroup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 group = obj:CreateAnimationGroup(name?, templateName?)
@@ -36,7 +36,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### GetAnimationGroups
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 groups = obj:GetAnimationGroups()
@@ -48,7 +48,7 @@ groups = obj:GetAnimationGroups()
 
 ### StopAnimating
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopAnimating()

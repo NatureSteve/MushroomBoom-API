@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** TaxiMap
 - **Source file(s):** `TaxiMapDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllTaxiNodes](#c_taximapgetalltaxinodes) | ✓ | ✓ | ✓ | ✓ |
-| [GetTaxiNodesForMap](#c_taximapgettaxinodesformap) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldMapShowTaxiNodes](#c_taximapshouldmapshowtaxinodes) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllTaxiNodes](#c_taximapgetalltaxinodes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTaxiNodesForMap](#c_taximapgettaxinodesformap) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldMapShowTaxiNodes](#c_taximapshouldmapshowtaxinodes) | ✓ | ✓ | · | · | · |
 
 ### C_TaxiMap.GetAllTaxiNodes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 taxiNodes = C_TaxiMap.GetAllTaxiNodes(uiMapID)
@@ -37,7 +37,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaxiMap.GetTaxiNodesForMap
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapTaxiNodes = C_TaxiMap.GetTaxiNodesForMap(uiMapID)
@@ -57,7 +57,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TaxiMap.ShouldMapShowTaxiNodes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 shouldShowNodes = C_TaxiMap.ShouldMapShowTaxiNodes(uiMapID)
@@ -75,15 +75,15 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [TAXIMAP_CLOSED](#taximap_closed) | ✓ | ✓ | ✓ | ✓ |
-| [TAXIMAP_OPENED](#taximap_opened) | ✓ | ✓ | ✓ | ✓ |
-| [TAXI_NODE_STATUS_CHANGED](#taxi_node_status_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [TAXIMAP_CLOSED](#taximap_closed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TAXIMAP_OPENED](#taximap_opened) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TAXI_NODE_STATUS_CHANGED](#taxi_node_status_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### TAXIMAP_CLOSED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -91,7 +91,7 @@ Flags: `SynchronousEvent`
 
 ### TAXIMAP_OPENED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -101,7 +101,7 @@ Flags: `SynchronousEvent`
 
 ### TAXI_NODE_STATUS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -113,7 +113,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.FlightPathFaction`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -125,7 +125,7 @@ Lua: `Enum.FlightPathFaction`
 
 Lua: `Enum.FlightPathState`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -135,9 +135,9 @@ Lua: `Enum.FlightPathState`
 
 ### MapTaxiNodeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -163,9 +163,9 @@ Lua: `Enum.FlightPathState`
 
 ### TaxiNodeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

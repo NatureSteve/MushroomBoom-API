@@ -1,11 +1,11 @@
 # UnitAuraConstants
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** UnitAuraConstants
 - **Source file(s):** `UnitAuraConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.UnitAuraSoundTrigger`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -23,7 +23,16 @@ Lua: `Enum.UnitAuraSoundTrigger`
 
 ### UnitAuraUIConstants
 
-*Constants* · **Versions:** Retail `[R---]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Name | Type | Value |
+|---|---|---|
+| `HIDDEN_GROUP_BUFF_LIST_SIZE` | `number` | `128` |
+| `GROUP_BUFF_VISUAL_ALERT_LIST_SIZE` | `number` | `128` |
+
+**In Retail:**
 
 | Name | Type | Value |
 |---|---|---|

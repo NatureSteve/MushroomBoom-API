@@ -5,27 +5,27 @@
 - **Blizzard system name(s):** Localization
 - **Source file(s):** `LocalizationDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AbbreviateLargeNumbers](#abbreviatelargenumbers) | ✓ | ✓ | ✓ | ✓ |
-| [AbbreviateNumbers](#abbreviatenumbers) | ✓ | ✓ | ✓ | ✓ |
-| [BreakUpLargeNumbers](#breakuplargenumbers) | ✓ | · | · | · |
-| [CaseAccentInsensitiveParse](#caseaccentinsensitiveparse) | ✓ | · | · | · |
-| [CreateAbbreviateConfig](#createabbreviateconfig) | ✓ | ✓ | ✓ | ✓ |
-| [DeclineName](#declinename) | ✓ | ✓ | ✓ | ✓ |
-| [GetDefaultAbbreviationBreakpoints](#getdefaultabbreviationbreakpoints) | ◦ | ◦ | ◦ | ◦ |
-| [GetNumDeclensionSets](#getnumdeclensionsets) | ✓ | ✓ | ✓ | ✓ |
-| [IsEuropeanNumbers](#iseuropeannumbers) | ✓ | ✓ | ✓ | ✓ |
-| [LocalizedClassList](#localizedclasslist) | ✓ | · | · | · |
-| [SetEuropeanNumbers](#seteuropeannumbers) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AbbreviateLargeNumbers](#abbreviatelargenumbers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AbbreviateNumbers](#abbreviatenumbers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BreakUpLargeNumbers](#breakuplargenumbers) | ✓ | ✓ | · | · | · |
+| [CaseAccentInsensitiveParse](#caseaccentinsensitiveparse) | ✓ | ✓ | · | · | · |
+| [CreateAbbreviateConfig](#createabbreviateconfig) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeclineName](#declinename) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDefaultAbbreviationBreakpoints](#getdefaultabbreviationbreakpoints) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [GetNumDeclensionSets](#getnumdeclensionsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEuropeanNumbers](#iseuropeannumbers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LocalizedClassList](#localizedclasslist) | ✓ | ✓ | · | · | · |
+| [SetEuropeanNumbers](#seteuropeannumbers) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AbbreviateLargeNumbers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = AbbreviateLargeNumbers(number, options?)
@@ -44,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### AbbreviateNumbers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = AbbreviateNumbers(number, options?)
@@ -63,7 +63,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### BreakUpLargeNumbers
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = BreakUpLargeNumbers(largeNumber, natural)
@@ -82,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### CaseAccentInsensitiveParse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = CaseAccentInsensitiveParse(name)
@@ -100,7 +100,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CreateAbbreviateConfig
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 config = CreateAbbreviateConfig(data)
@@ -118,7 +118,28 @@ Flags: `RequiresRestrictedAbbreviationBreakpoints`, `SecretArguments=NotAllowed`
 
 ### DeclineName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+declinedNames = DeclineName(name, gender?, declensionSet, namePartType?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `gender` | [`UnitSex?`](UnitSexConstants.md#unitsex) |  |
+| `declensionSet` | `luaIndex` |  |
+| `namePartType` | [`NamePartType?`](LocalizationShared.md#nameparttype) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `declinedNames` | `string` | stride 1 |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 declinedNames = DeclineName(name, gender?, declensionSet)
@@ -138,7 +159,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetDefaultAbbreviationBreakpoints
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[retm]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
 breakpoints = GetDefaultAbbreviationBreakpoints(locale?)
@@ -156,7 +177,27 @@ Flags: `Namespace=C_StringUtil`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetNumDeclensionSets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+numDeclensionSets = GetNumDeclensionSets(name, gender?, namePartType?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `gender` | [`UnitSex?`](UnitSexConstants.md#unitsex) |  |
+| `namePartType` | [`NamePartType?`](LocalizationShared.md#nameparttype) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `numDeclensionSets` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 numDeclensionSets = GetNumDeclensionSets(name, gender?)
@@ -175,7 +216,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsEuropeanNumbers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = IsEuropeanNumbers()
@@ -187,7 +228,7 @@ enabled = IsEuropeanNumbers()
 
 ### LocalizedClassList
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = LocalizedClassList(isFemale)
@@ -205,7 +246,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetEuropeanNumbers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetEuropeanNumbers(enabled)
@@ -221,7 +262,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### NumberAbbrevOptions
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -1,39 +1,39 @@
 # C_HousingBlueprint
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_HousingBlueprint` (functions are called as `C_HousingBlueprint.Name(...)`)
 - **Blizzard system name(s):** HousingBlueprintUI
 - **Source file(s):** `HousingBlueprintUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanExportRoom](#c_housingblueprintcanexportroom) | ✓ | · | · | · |
-| [CanExportTypeFromCurrentLocation](#c_housingblueprintcanexporttypefromcurrentlocation) | ✓ | · | · | · |
-| [CanImportTypeFromCurrentLocation](#c_housingblueprintcanimporttypefromcurrentlocation) | ✓ | · | · | · |
-| [DeleteBlueprint](#c_housingblueprintdeleteblueprint) | ✓ | · | · | · |
-| [ExportBlueprint](#c_housingblueprintexportblueprint) | ✓ | · | · | · |
-| [ExportRoomBlueprint](#c_housingblueprintexportroomblueprint) | ✓ | · | · | · |
-| [GetBlueprintHyperlink](#c_housingblueprintgetblueprinthyperlink) | ✓ | · | · | · |
-| [GetBlueprintTypeForCode](#c_housingblueprintgetblueprinttypeforcode) | ✓ | · | · | · |
-| [GetExportAvailability](#c_housingblueprintgetexportavailability) | ✓ | · | · | · |
-| [GetFeatureAvailability](#c_housingblueprintgetfeatureavailability) | ✓ | · | · | · |
-| [GetImportAvailability](#c_housingblueprintgetimportavailability) | ✓ | · | · | · |
-| [ImportBlueprint](#c_housingblueprintimportblueprint) | ✓ | · | · | · |
-| [IsShareCodeValid](#c_housingblueprintissharecodevalid) | ✓ | · | · | · |
-| [RenameBlueprint](#c_housingblueprintrenameblueprint) | ✓ | · | · | · |
-| [RequestBlueprintCollection](#c_housingblueprintrequestblueprintcollection) | ✓ | · | · | · |
-| [RequestBlueprintContents](#c_housingblueprintrequestblueprintcontents) | ✓ | · | · | · |
-| [RequestBlueprintContentsForContext](#c_housingblueprintrequestblueprintcontentsforcontext) | ✓ | · | · | · |
-| [StartImportRoomBlueprint](#c_housingblueprintstartimportroomblueprint) | ✓ | · | · | · |
-| [UpdateBlueprintStringFromInput](#c_housingblueprintupdateblueprintstringfrominput) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanExportRoom](#c_housingblueprintcanexportroom) | ✓ | ✓ | · | · | · |
+| [CanExportTypeFromCurrentLocation](#c_housingblueprintcanexporttypefromcurrentlocation) | ✓ | ✓ | · | · | · |
+| [CanImportTypeFromCurrentLocation](#c_housingblueprintcanimporttypefromcurrentlocation) | ✓ | ✓ | · | · | · |
+| [DeleteBlueprint](#c_housingblueprintdeleteblueprint) | ✓ | ✓ | · | · | · |
+| [ExportBlueprint](#c_housingblueprintexportblueprint) | ✓ | ✓ | · | · | · |
+| [ExportRoomBlueprint](#c_housingblueprintexportroomblueprint) | ✓ | ✓ | · | · | · |
+| [GetBlueprintHyperlink](#c_housingblueprintgetblueprinthyperlink) | ✓ | ✓ | · | · | · |
+| [GetBlueprintTypeForCode](#c_housingblueprintgetblueprinttypeforcode) | ✓ | ✓ | · | · | · |
+| [GetExportAvailability](#c_housingblueprintgetexportavailability) | ✓ | ✓ | · | · | · |
+| [GetFeatureAvailability](#c_housingblueprintgetfeatureavailability) | ✓ | ✓ | · | · | · |
+| [GetImportAvailability](#c_housingblueprintgetimportavailability) | ✓ | ✓ | · | · | · |
+| [ImportBlueprint](#c_housingblueprintimportblueprint) | ✓ | ✓ | · | · | · |
+| [IsShareCodeValid](#c_housingblueprintissharecodevalid) | ✓ | ✓ | · | · | · |
+| [RenameBlueprint](#c_housingblueprintrenameblueprint) | ✓ | ✓ | · | · | · |
+| [RequestBlueprintCollection](#c_housingblueprintrequestblueprintcollection) | ✓ | ✓ | · | · | · |
+| [RequestBlueprintContents](#c_housingblueprintrequestblueprintcontents) | ✓ | ✓ | · | · | · |
+| [RequestBlueprintContentsForContext](#c_housingblueprintrequestblueprintcontentsforcontext) | ✓ | ✓ | · | · | · |
+| [StartImportRoomBlueprint](#c_housingblueprintstartimportroomblueprint) | ✓ | ✓ | · | · | · |
+| [UpdateBlueprintStringFromInput](#c_housingblueprintupdateblueprintstringfrominput) | ✓ | ✓ | · | · | · |
 
 ### C_HousingBlueprint.CanExportRoom
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canExport = C_HousingBlueprint.CanExportRoom(roomGUID)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.CanExportTypeFromCurrentLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 locationValid = C_HousingBlueprint.CanExportTypeFromCurrentLocation(type)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.CanImportTypeFromCurrentLocation
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 locationValid = C_HousingBlueprint.CanImportTypeFromCurrentLocation(type)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.DeleteBlueprint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.DeleteBlueprint(blueprintID)
@@ -109,7 +109,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.ExportBlueprint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.ExportBlueprint(type, name)
@@ -126,7 +126,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.ExportRoomBlueprint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.ExportRoomBlueprint(name, roomGUID)
@@ -143,7 +143,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.GetBlueprintHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hyperLink = C_HousingBlueprint.GetBlueprintHyperlink(blueprintShareCode)
@@ -161,7 +161,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.GetBlueprintTypeForCode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 type = C_HousingBlueprint.GetBlueprintTypeForCode(shareCode)
@@ -181,7 +181,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.GetExportAvailability
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 availability = C_HousingBlueprint.GetExportAvailability()
@@ -195,7 +195,7 @@ availability = C_HousingBlueprint.GetExportAvailability()
 
 ### C_HousingBlueprint.GetFeatureAvailability
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 blueprintsAvailability = C_HousingBlueprint.GetFeatureAvailability()
@@ -209,7 +209,7 @@ blueprintsAvailability = C_HousingBlueprint.GetFeatureAvailability()
 
 ### C_HousingBlueprint.GetImportAvailability
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 availability = C_HousingBlueprint.GetImportAvailability()
@@ -223,7 +223,7 @@ availability = C_HousingBlueprint.GetImportAvailability()
 
 ### C_HousingBlueprint.ImportBlueprint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.ImportBlueprint(shareCode)
@@ -239,7 +239,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.IsShareCodeValid
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isValid = C_HousingBlueprint.IsShareCodeValid(shareCode)
@@ -259,7 +259,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.RenameBlueprint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.RenameBlueprint(blueprintID, newName)
@@ -276,7 +276,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.RequestBlueprintCollection
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.RequestBlueprintCollection()
@@ -286,7 +286,7 @@ C_HousingBlueprint.RequestBlueprintCollection()
 
 ### C_HousingBlueprint.RequestBlueprintContents
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.RequestBlueprintContents(shareCode)
@@ -302,7 +302,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.RequestBlueprintContentsForContext
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.RequestBlueprintContentsForContext(shareCode, optionalHouseGUID?)
@@ -319,7 +319,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.StartImportRoomBlueprint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_HousingBlueprint.StartImportRoomBlueprint(shareCode)
@@ -335,7 +335,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HousingBlueprint.UpdateBlueprintStringFromInput
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 updatedShareCode = C_HousingBlueprint.UpdateBlueprintStringFromInput(inputShareCode)
@@ -353,26 +353,26 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED](#housing_blueprints_availability_changed) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_COLLECTION_FAILURE](#housing_blueprint_collection_failure) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_COLLECTION_RECEIVED](#housing_blueprint_collection_received) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_CONTENTS_FAILURE](#housing_blueprint_contents_failure) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_CONTENTS_RECEIVED](#housing_blueprint_contents_received) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_DELETE_FAILURE](#housing_blueprint_delete_failure) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_DELETE_SUCCESS](#housing_blueprint_delete_success) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_EXPORT_FAILURE](#housing_blueprint_export_failure) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_EXPORT_SUCCESS](#housing_blueprint_export_success) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_IMPORT_FAILURE](#housing_blueprint_import_failure) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_IMPORT_STARTED](#housing_blueprint_import_started) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_IMPORT_SUCCESS](#housing_blueprint_import_success) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_RENAME_FAILURE](#housing_blueprint_rename_failure) | ✓ | · | · | · |
-| [HOUSING_BLUEPRINT_RENAME_SUCCESS](#housing_blueprint_rename_success) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED](#housing_blueprints_availability_changed) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_COLLECTION_FAILURE](#housing_blueprint_collection_failure) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_COLLECTION_RECEIVED](#housing_blueprint_collection_received) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_CONTENTS_FAILURE](#housing_blueprint_contents_failure) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_CONTENTS_RECEIVED](#housing_blueprint_contents_received) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_DELETE_FAILURE](#housing_blueprint_delete_failure) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_DELETE_SUCCESS](#housing_blueprint_delete_success) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_EXPORT_FAILURE](#housing_blueprint_export_failure) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_EXPORT_SUCCESS](#housing_blueprint_export_success) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_IMPORT_FAILURE](#housing_blueprint_import_failure) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_IMPORT_STARTED](#housing_blueprint_import_started) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_IMPORT_SUCCESS](#housing_blueprint_import_success) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_RENAME_FAILURE](#housing_blueprint_rename_failure) | ✓ | ✓ | · | · | · |
+| [HOUSING_BLUEPRINT_RENAME_SUCCESS](#housing_blueprint_rename_success) | ✓ | ✓ | · | · | · |
 
 ### HOUSING_BLUEPRINTS_AVAILABILITY_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -380,7 +380,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_COLLECTION_FAILURE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -390,7 +390,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_COLLECTION_RECEIVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -400,7 +400,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_CONTENTS_FAILURE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -411,7 +411,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_CONTENTS_RECEIVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -421,7 +421,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_DELETE_FAILURE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -432,7 +432,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_DELETE_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -442,7 +442,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_EXPORT_FAILURE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -452,7 +452,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_EXPORT_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -462,7 +462,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_IMPORT_FAILURE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -472,7 +472,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_IMPORT_STARTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -480,7 +480,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_IMPORT_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -488,7 +488,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_RENAME_FAILURE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -499,7 +499,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSING_BLUEPRINT_RENAME_SUCCESS
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

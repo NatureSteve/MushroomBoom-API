@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** Cinematic
 - **Source file(s):** `CinematicDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CinematicFinished](#cinematicfinished) | ✓ | ✓ | ✓ | ✓ |
-| [CinematicStarted](#cinematicstarted) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentCinematicSummary](#getcurrentcinematicsummary) | ✓ | ✓ | ✓ | ✓ |
-| [InCinematic](#incinematic) | ✓ | ✓ | ✓ | ✓ |
-| [MouseOverrideCinematicDisable](#mouseoverridecinematicdisable) | ✓ | ✓ | ✓ | ✓ |
-| [OpeningCinematic](#openingcinematic) | ✓ | ✓ | ✓ | ✓ |
-| [StopCinematic](#stopcinematic) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CinematicFinished](#cinematicfinished) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CinematicStarted](#cinematicstarted) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurrentCinematicSummary](#getcurrentcinematicsummary) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InCinematic](#incinematic) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MouseOverrideCinematicDisable](#mouseoverridecinematicdisable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpeningCinematic](#openingcinematic) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopCinematic](#stopcinematic) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CinematicFinished
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 CinematicFinished(movieType, userCanceled, didError)
@@ -37,7 +37,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CinematicStarted
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 CinematicStarted(movieType, movieID, canCancel)
@@ -53,7 +53,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetCurrentCinematicSummary
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 summary = GetCurrentCinematicSummary()
@@ -65,7 +65,7 @@ summary = GetCurrentCinematicSummary()
 
 ### InCinematic
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 inCinematic = InCinematic()
@@ -77,7 +77,7 @@ inCinematic = InCinematic()
 
 ### MouseOverrideCinematicDisable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 MouseOverrideCinematicDisable(doOverride)
@@ -91,7 +91,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### OpeningCinematic
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 OpeningCinematic()
@@ -99,7 +99,7 @@ OpeningCinematic()
 
 ### StopCinematic
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 StopCinematic()
@@ -107,18 +107,18 @@ StopCinematic()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CINEMATIC_START](#cinematic_start) | ✓ | ✓ | ✓ | ✓ |
-| [CINEMATIC_STOP](#cinematic_stop) | ✓ | ✓ | ✓ | ✓ |
-| [HIDE_SUBTITLE](#hide_subtitle) | ✓ | ✓ | ✓ | ✓ |
-| [PLAY_MOVIE](#play_movie) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_SUBTITLE](#show_subtitle) | ✓ | ✓ | ✓ | ✓ |
-| [STOP_MOVIE](#stop_movie) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CINEMATIC_START](#cinematic_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CINEMATIC_STOP](#cinematic_stop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HIDE_SUBTITLE](#hide_subtitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAY_MOVIE](#play_movie) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_SUBTITLE](#show_subtitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [STOP_MOVIE](#stop_movie) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CINEMATIC_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -129,7 +129,7 @@ Flags: `SynchronousEvent`
 
 ### CINEMATIC_STOP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -137,7 +137,7 @@ Flags: `SynchronousEvent`
 
 ### HIDE_SUBTITLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -145,7 +145,7 @@ Flags: `SynchronousEvent`
 
 ### PLAY_MOVIE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -155,7 +155,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_SUBTITLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -166,7 +166,7 @@ Flags: `SynchronousEvent`
 
 ### STOP_MOVIE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

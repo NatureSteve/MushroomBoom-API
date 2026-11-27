@@ -1,22 +1,22 @@
 # C_QuestHub
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_QuestHub` (functions are called as `C_QuestHub.Name(...)`)
 - **Blizzard system name(s):** QuestHubUI
 - **Source file(s):** `QuestHubInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsAreaPOICurrentlyRelatedToHub](#c_questhubisareapoicurrentlyrelatedtohub) | ✓ | · | · | · |
-| [IsQuestCurrentlyRelatedToHub](#c_questhubisquestcurrentlyrelatedtohub) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsAreaPOICurrentlyRelatedToHub](#c_questhubisareapoicurrentlyrelatedtohub) | ✓ | ✓ | · | · | · |
+| [IsQuestCurrentlyRelatedToHub](#c_questhubisquestcurrentlyrelatedtohub) | ✓ | ✓ | · | · | · |
 
 ### C_QuestHub.IsAreaPOICurrentlyRelatedToHub
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRelated = C_QuestHub.IsAreaPOICurrentlyRelatedToHub(areaPoiID, hubAreaPoiID)
@@ -35,7 +35,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestHub.IsQuestCurrentlyRelatedToHub
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRelated = C_QuestHub.IsQuestCurrentlyRelatedToHub(questID, hubAreaPoiID)

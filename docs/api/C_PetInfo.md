@@ -5,23 +5,90 @@
 - **Blizzard system name(s):** PetInfo
 - **Source file(s):** `PetInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetPetTalentTree](#c_petinfogetpettalenttree) | ✓ | ✓ | ✓ | ✓ |
-| [GetPetTamersForMap](#c_petinfogetpettamersformap) | ✓ | · | · | · |
-| [GetSpellForPetAction](#c_petinfogetspellforpetaction) | ✓ | · | · | · |
-| [IsPetActionPassive](#c_petinfoispetactionpassive) | ✓ | · | · | · |
-| [PetAbandon](#c_petinfopetabandon) | ✓ | · | · | · |
-| [PetAssistMode](#c_petinfopetassistmode) | ✓ | ✓ | ✓ | ✓ |
-| [PetRename](#c_petinfopetrename) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanPetEatItem](#c_petinfocanpeteatitem) | ✓ | · | · | · | · |
+| [GetPetFoodTypes](#c_petinfogetpetfoodtypes) | ✓ | · | · | · | · |
+| [GetPetHappiness](#c_petinfogetpethappiness) | ✓ | · | · | · | · |
+| [GetPetLoyalty](#c_petinfogetpetloyalty) | ✓ | · | · | · | · |
+| [GetPetTalentTree](#c_petinfogetpettalenttree) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPetTamersForMap](#c_petinfogetpettamersformap) | ✓ | ✓ | · | · | · |
+| [GetPetTrainingPoints](#c_petinfogetpettrainingpoints) | ✓ | · | · | · | · |
+| [GetPetUIModelSceneID](#c_petinfogetpetuimodelsceneid) | ✓ | · | · | · | · |
+| [GetSpellForPetAction](#c_petinfogetspellforpetaction) | ✓ | ✓ | · | · | · |
+| [IsPetActionPassive](#c_petinfoispetactionpassive) | ✓ | ✓ | · | · | · |
+| [IsPetOrderMoveToPending](#c_petinfoispetordermovetopending) | ✓ | · | · | · | · |
+| [PetAbandon](#c_petinfopetabandon) | ✓ | ✓ | · | · | · |
+| [PetAssistMode](#c_petinfopetassistmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PetRename](#c_petinfopetrename) | ✓ | ✓ | · | · | · |
+
+### C_PetInfo.CanPetEatItem
+
+**Versions:** Forever `[F----]`
+
+```lua
+canEat = C_PetInfo.CanPetEatItem(itemID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `itemID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `canEat` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_PetInfo.GetPetFoodTypes
+
+**Versions:** Forever `[F----]`
+
+```lua
+foodTypes = C_PetInfo.GetPetFoodTypes()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `foodTypes` | `string[]` |  |
+
+### C_PetInfo.GetPetHappiness
+
+**Versions:** Forever `[F----]`
+
+```lua
+happiness, damagePercentage, loyaltyRate = C_PetInfo.GetPetHappiness()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `happiness` | `number` |  |
+| `damagePercentage` | `number` |  |
+| `loyaltyRate` | `number` |  |
+
+Flags: `MayReturnNothing`
+
+### C_PetInfo.GetPetLoyalty
+
+**Versions:** Forever `[F----]`
+
+```lua
+loyaltyName = C_PetInfo.GetPetLoyalty()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `loyaltyName` | `string` |  |
+
+Flags: `MayReturnNothing`
 
 ### C_PetInfo.GetPetTalentTree
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 talentTreeName = C_PetInfo.GetPetTalentTree()
@@ -35,7 +102,7 @@ Flags: `MayReturnNothing`
 
 ### C_PetInfo.GetPetTamersForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 petTamers = C_PetInfo.GetPetTamersForMap(uiMapID)
@@ -51,9 +118,34 @@ petTamers = C_PetInfo.GetPetTamersForMap(uiMapID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_PetInfo.GetPetTrainingPoints
+
+**Versions:** Forever `[F----]`
+
+```lua
+totalPoints, usedPoints = C_PetInfo.GetPetTrainingPoints()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `totalPoints` | `number` |  |
+| `usedPoints` | `number` |  |
+
+### C_PetInfo.GetPetUIModelSceneID
+
+**Versions:** Forever `[F----]`
+
+```lua
+modelSceneID = C_PetInfo.GetPetUIModelSceneID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `modelSceneID` | `number` |  |
+
 ### C_PetInfo.GetSpellForPetAction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_PetInfo.GetSpellForPetAction(actionID)
@@ -71,7 +163,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetInfo.IsPetActionPassive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPassive = C_PetInfo.IsPetActionPassive(actionID)
@@ -87,9 +179,21 @@ isPassive = C_PetInfo.IsPetActionPassive(actionID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_PetInfo.IsPetOrderMoveToPending
+
+**Versions:** Forever `[F----]`
+
+```lua
+isPetOrderMoveToPending = C_PetInfo.IsPetOrderMoveToPending()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isPetOrderMoveToPending` | `bool` |  |
+
 ### C_PetInfo.PetAbandon
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PetInfo.PetAbandon(petNumber?)
@@ -103,7 +207,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetInfo.PetAssistMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_PetInfo.PetAssistMode()
@@ -111,7 +215,7 @@ C_PetInfo.PetAssistMode()
 
 ### C_PetInfo.PetRename
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PetInfo.PetRename(name, petNumber?, declensions?)
@@ -127,23 +231,24 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PET_ATTACK_START](#pet_attack_start) | ✓ | ✓ | ✓ | ✓ |
-| [PET_ATTACK_STOP](#pet_attack_stop) | ✓ | ✓ | ✓ | ✓ |
-| [PET_BAR_HIDEGRID](#pet_bar_hidegrid) | ✓ | ✓ | ✓ | ✓ |
-| [PET_BAR_SHOWGRID](#pet_bar_showgrid) | ✓ | ✓ | ✓ | ✓ |
-| [PET_BAR_UPDATE_COOLDOWN](#pet_bar_update_cooldown) | ✓ | ✓ | ✓ | ✓ |
-| [PET_DISMISS_START](#pet_dismiss_start) | ✓ | ✓ | ✓ | ✓ |
-| [PET_FORCE_NAME_DECLENSION](#pet_force_name_declension) | ✓ | ✓ | ✓ | ✓ |
-| [PET_UI_CLOSE](#pet_ui_close) | ✓ | ✓ | ✓ | ✓ |
-| [RAISED_AS_GHOUL](#raised_as_ghoul) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_POSSESS_BAR](#update_possess_bar) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_VEHICLE_ACTIONBAR](#update_vehicle_actionbar) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PET_ATTACK_START](#pet_attack_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_ATTACK_STOP](#pet_attack_stop) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_BAR_HIDEGRID](#pet_bar_hidegrid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_BAR_SHOWGRID](#pet_bar_showgrid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_BAR_UPDATE_COOLDOWN](#pet_bar_update_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_DISMISS_START](#pet_dismiss_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_FORCE_NAME_DECLENSION](#pet_force_name_declension) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_ORDER_MOVE_TO_PENDING_CHANGED](#pet_order_move_to_pending_changed) | ✓ | · | · | · | · |
+| [PET_UI_CLOSE](#pet_ui_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RAISED_AS_GHOUL](#raised_as_ghoul) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_POSSESS_BAR](#update_possess_bar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_VEHICLE_ACTIONBAR](#update_vehicle_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### PET_ATTACK_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -151,7 +256,7 @@ Flags: `SynchronousEvent`
 
 ### PET_ATTACK_STOP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -159,7 +264,7 @@ Flags: `SynchronousEvent`
 
 ### PET_BAR_HIDEGRID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -167,7 +272,7 @@ Flags: `SynchronousEvent`
 
 ### PET_BAR_SHOWGRID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -175,7 +280,7 @@ Flags: `SynchronousEvent`
 
 ### PET_BAR_UPDATE_COOLDOWN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -183,7 +288,7 @@ Flags: `SynchronousEvent`
 
 ### PET_DISMISS_START
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -193,7 +298,7 @@ Flags: `SynchronousEvent`
 
 ### PET_FORCE_NAME_DECLENSION
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -207,9 +312,19 @@ Flags: `SynchronousEvent`
 
 Flags: `SynchronousEvent`
 
+### PET_ORDER_MOVE_TO_PENDING_CHANGED
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `isPetOrderMoveToPending` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
 ### PET_UI_CLOSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -217,7 +332,7 @@ Flags: `SynchronousEvent`
 
 ### RAISED_AS_GHOUL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -225,7 +340,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_POSSESS_BAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -233,7 +348,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_VEHICLE_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -243,7 +358,7 @@ Flags: `SynchronousEvent`
 
 ### PetTamerMapInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

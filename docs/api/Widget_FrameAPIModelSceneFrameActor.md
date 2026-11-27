@@ -5,47 +5,47 @@
 - **Blizzard system name(s):** FrameAPIModelSceneFrameActor
 - **Source file(s):** `FrameAPIModelSceneFrameActorDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AttachToMount](#objattachtomount) | ✓ | ✓ | ✓ | ✓ |
-| [CalculateMountScale](#objcalculatemountscale) | ✓ | ✓ | ✓ | ✓ |
-| [DetachFromMount](#objdetachfrommount) | ✓ | ✓ | ✓ | ✓ |
-| [Dress](#objdress) | ✓ | ✓ | ✓ | ✓ |
-| [DressPlayerSlot](#objdressplayerslot) | ✓ | ✓ | ✓ | ✓ |
-| [GetAutoDress](#objgetautodress) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemTransmogInfo](#objgetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemTransmogInfoList](#objgetitemtransmoginfolist) | ✓ | ✓ | ✓ | ✓ |
-| [GetObeyHideInTransmogFlag](#objgetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ |
-| [GetPaused](#objgetpaused) | ✓ | ✓ | ✓ | ✓ |
-| [GetSheathed](#objgetsheathed) | ✓ | ✓ | ✓ | ✓ |
-| [GetUseTransmogChoices](#objgetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ |
-| [GetUseTransmogSkin](#objgetusetransmogskin) | ✓ | ✓ | ✓ | ✓ |
-| [IsGeoReady](#objisgeoready) | ✓ | ✓ | ✓ | ✓ |
-| [IsSlotAllowed](#objisslotallowed) | ✓ | ✓ | ✓ | ✓ |
-| [IsSlotVisible](#objisslotvisible) | ✓ | ✓ | ✓ | ✓ |
-| [ReleaseFrontEndCharacterDisplays](#objreleasefrontendcharacterdisplays) | ✓ | · | · | · |
-| [ResetNextHandSlot](#objresetnexthandslot) | ✓ | ✓ | ✓ | ✓ |
-| [SetAutoDress](#objsetautodress) | ✓ | ✓ | ✓ | ✓ |
-| [SetFrontEndLobbyModelFromDefaultCharacterDisplay](#objsetfrontendlobbymodelfromdefaultcharacterdisplay) | ✓ | · | · | · |
-| [SetItemTransmogInfo](#objsetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ |
-| [SetModelByHyperlink](#objsetmodelbyhyperlink) | ✓ | · | · | · |
-| [SetObeyHideInTransmogFlag](#objsetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ |
-| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ |
-| [SetSheathed](#objsetsheathed) | ✓ | ✓ | ✓ | ✓ |
-| [SetSheathedCategory](#objsetsheathedcategory) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseTransmogChoices](#objsetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseTransmogSkin](#objsetusetransmogskin) | ✓ | ✓ | ✓ | ✓ |
-| [Undress](#objundress) | ✓ | ✓ | ✓ | ✓ |
-| [UndressSlot](#objundressslot) | ✓ | ✓ | ✓ | ✓ |
-| [UseUnitSheatheCategory](#objuseunitsheathecategory) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AttachToMount](#objattachtomount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CalculateMountScale](#objcalculatemountscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DetachFromMount](#objdetachfrommount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Dress](#objdress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DressPlayerSlot](#objdressplayerslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAutoDress](#objgetautodress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemTransmogInfo](#objgetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemTransmogInfoList](#objgetitemtransmoginfolist) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetObeyHideInTransmogFlag](#objgetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPaused](#objgetpaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSheathed](#objgetsheathed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUseTransmogChoices](#objgetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUseTransmogSkin](#objgetusetransmogskin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGeoReady](#objisgeoready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSlotAllowed](#objisslotallowed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSlotVisible](#objisslotvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReleaseFrontEndCharacterDisplays](#objreleasefrontendcharacterdisplays) | ✓ | ✓ | · | · | · |
+| [ResetNextHandSlot](#objresetnexthandslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAutoDress](#objsetautodress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFrontEndLobbyModelFromDefaultCharacterDisplay](#objsetfrontendlobbymodelfromdefaultcharacterdisplay) | ✓ | ✓ | · | · | · |
+| [SetItemTransmogInfo](#objsetitemtransmoginfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetModelByHyperlink](#objsetmodelbyhyperlink) | ✓ | ✓ | · | · | · |
+| [SetObeyHideInTransmogFlag](#objsetobeyhideintransmogflag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSheathed](#objsetsheathed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSheathedCategory](#objsetsheathedcategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseTransmogChoices](#objsetusetransmogchoices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseTransmogSkin](#objsetusetransmogskin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Undress](#objundress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UndressSlot](#objundressslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UseUnitSheatheCategory](#objuseunitsheathecategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AttachToMount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:AttachToMount(rider, animation, spellKitVisualID?)
@@ -65,7 +65,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CalculateMountScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = obj:CalculateMountScale(rider)
@@ -83,7 +83,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### DetachFromMount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:DetachFromMount(rider)
@@ -101,7 +101,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Dress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Dress()
@@ -109,7 +109,7 @@ obj:Dress()
 
 ### DressPlayerSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DressPlayerSlot(invSlot)
@@ -123,7 +123,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetAutoDress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 autoDress = obj:GetAutoDress()
@@ -135,7 +135,7 @@ autoDress = obj:GetAutoDress()
 
 ### GetItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 itemTransmogInfo = obj:GetItemTransmogInfo(inventorySlots)
@@ -153,7 +153,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetItemTransmogInfoList
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 infoList = obj:GetItemTransmogInfoList()
@@ -165,7 +165,7 @@ infoList = obj:GetItemTransmogInfoList()
 
 ### GetObeyHideInTransmogFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obey = obj:GetObeyHideInTransmogFlag()
@@ -177,7 +177,7 @@ obey = obj:GetObeyHideInTransmogFlag()
 
 ### GetPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 paused, globalPaused = obj:GetPaused()
@@ -190,7 +190,7 @@ paused, globalPaused = obj:GetPaused()
 
 ### GetSheathed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sheathed = obj:GetSheathed()
@@ -202,7 +202,7 @@ sheathed = obj:GetSheathed()
 
 ### GetUseTransmogChoices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 use = obj:GetUseTransmogChoices()
@@ -214,7 +214,7 @@ use = obj:GetUseTransmogChoices()
 
 ### GetUseTransmogSkin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 use = obj:GetUseTransmogSkin()
@@ -226,7 +226,7 @@ use = obj:GetUseTransmogSkin()
 
 ### IsGeoReady
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isReady = obj:IsGeoReady()
@@ -238,7 +238,7 @@ isReady = obj:IsGeoReady()
 
 ### IsSlotAllowed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 allowed = obj:IsSlotAllowed(inventorySlots)
@@ -256,7 +256,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsSlotVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 visible = obj:IsSlotVisible(inventorySlots)
@@ -274,7 +274,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ReleaseFrontEndCharacterDisplays
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:ReleaseFrontEndCharacterDisplays()
@@ -286,7 +286,7 @@ success = obj:ReleaseFrontEndCharacterDisplays()
 
 ### ResetNextHandSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ResetNextHandSlot()
@@ -294,7 +294,7 @@ obj:ResetNextHandSlot()
 
 ### SetAutoDress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAutoDress(autoDress)
@@ -308,7 +308,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFrontEndLobbyModelFromDefaultCharacterDisplay
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:SetFrontEndLobbyModelFromDefaultCharacterDisplay(characterIndex)
@@ -326,7 +326,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetItemTransmogInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = obj:SetItemTransmogInfo(transmogInfo, inventorySlots?, ignoreChildItems)
@@ -346,7 +346,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetModelByHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:SetModelByHyperlink(link)
@@ -364,7 +364,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetObeyHideInTransmogFlag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetObeyHideInTransmogFlag(obey)
@@ -378,7 +378,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPaused(paused, affectsGlobalPause)
@@ -393,7 +393,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSheathed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSheathed(sheathed, hidden)
@@ -408,7 +408,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSheathedCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSheathedCategory(inventorySlots, category)
@@ -423,7 +423,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseTransmogChoices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseTransmogChoices(use)
@@ -437,7 +437,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseTransmogSkin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseTransmogSkin(use)
@@ -451,7 +451,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Undress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Undress(includeWeapons)
@@ -465,7 +465,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UndressSlot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UndressSlot(inventorySlots)
@@ -479,7 +479,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UseUnitSheatheCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UseUnitSheatheCategory(useCategory)

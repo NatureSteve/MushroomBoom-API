@@ -5,27 +5,27 @@
 - **Blizzard system name(s):** KeyBindings
 - **Source file(s):** `KeyBindingsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ActivateBindingContext](#c_keybindingsactivatebindingcontext) | ✓ | ✓ | ✓ | ✓ |
-| [DeactivateBindingContext](#c_keybindingsdeactivatebindingcontext) | ✓ | ✓ | ✓ | ✓ |
-| [GetBindingByKey](#c_keybindingsgetbindingbykey) | ✓ | ✓ | ✓ | ✓ |
-| [GetBindingContextForAction](#c_keybindingsgetbindingcontextforaction) | ✓ | ✓ | ✓ | ✓ |
-| [GetBindingIndex](#c_keybindingsgetbindingindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetCustomBindingType](#c_keybindingsgetcustombindingtype) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchTagsForAction](#c_keybindingsgetsearchtagsforaction) | ✓ | ✓ | ✓ | ✓ |
-| [GetTurnStrafeStyle](#c_keybindingsgetturnstrafestyle) | ✓ | ✓ | ✓ | ✓ |
-| [IsBindingContextActive](#c_keybindingsisbindingcontextactive) | ✓ | ✓ | ✓ | ✓ |
-| [SetTurnStrafeStyle](#c_keybindingssetturnstrafestyle) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateTurnStrafeBindingsForCharacter](#c_keybindingsupdateturnstrafebindingsforcharacter) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ActivateBindingContext](#c_keybindingsactivatebindingcontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DeactivateBindingContext](#c_keybindingsdeactivatebindingcontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBindingByKey](#c_keybindingsgetbindingbykey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBindingContextForAction](#c_keybindingsgetbindingcontextforaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBindingIndex](#c_keybindingsgetbindingindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCustomBindingType](#c_keybindingsgetcustombindingtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchTagsForAction](#c_keybindingsgetsearchtagsforaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTurnStrafeStyle](#c_keybindingsgetturnstrafestyle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsBindingContextActive](#c_keybindingsisbindingcontextactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTurnStrafeStyle](#c_keybindingssetturnstrafestyle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UpdateTurnStrafeBindingsForCharacter](#c_keybindingsupdateturnstrafebindingsforcharacter) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_KeyBindings.ActivateBindingContext
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_KeyBindings.ActivateBindingContext(newContext)
@@ -39,7 +39,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.DeactivateBindingContext
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_KeyBindings.DeactivateBindingContext(context)
@@ -53,7 +53,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.GetBindingByKey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 binding = C_KeyBindings.GetBindingByKey(action, context?)
@@ -72,7 +72,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.GetBindingContextForAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 context = C_KeyBindings.GetBindingContextForAction(action)
@@ -90,7 +90,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.GetBindingIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bindingIndex = C_KeyBindings.GetBindingIndex(action)
@@ -108,7 +108,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.GetCustomBindingType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 customBindingType = C_KeyBindings.GetCustomBindingType(bindingIndex)
@@ -126,7 +126,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.GetSearchTagsForAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 searchTags = C_KeyBindings.GetSearchTagsForAction(action)
@@ -144,7 +144,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.GetTurnStrafeStyle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 style = C_KeyBindings.GetTurnStrafeStyle()
@@ -156,7 +156,7 @@ style = C_KeyBindings.GetTurnStrafeStyle()
 
 ### C_KeyBindings.IsBindingContextActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isActive = C_KeyBindings.IsBindingContextActive(context)
@@ -174,7 +174,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.SetTurnStrafeStyle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_KeyBindings.SetTurnStrafeStyle(style)
@@ -190,7 +190,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_KeyBindings.UpdateTurnStrafeBindingsForCharacter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_KeyBindings.UpdateTurnStrafeBindingsForCharacter()
@@ -198,16 +198,16 @@ C_KeyBindings.UpdateTurnStrafeBindingsForCharacter()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [BINDINGS_LOADED](#bindings_loaded) | ✓ | ✓ | ✓ | ✓ |
-| [MODIFIER_STATE_CHANGED](#modifier_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [NOTIFY_TURN_STRAFE_CHANGE](#notify_turn_strafe_change) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BINDINGS](#update_bindings) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [BINDINGS_LOADED](#bindings_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MODIFIER_STATE_CHANGED](#modifier_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [NOTIFY_TURN_STRAFE_CHANGE](#notify_turn_strafe_change) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BINDINGS](#update_bindings) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BINDINGS_LOADED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -215,7 +215,7 @@ Flags: `SynchronousEvent`
 
 ### MODIFIER_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -226,7 +226,7 @@ Flags: `SynchronousEvent`
 
 ### NOTIFY_TURN_STRAFE_CHANGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -234,7 +234,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BINDINGS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -246,7 +246,24 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.BindingContext`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `HousingEditor` | 1 |
+| `HousingEditorBasicDecorMode` | 2 |
+| `HousingEditorExpertDecorMode` | 3 |
+| `HousingEditorCustomizeMode` | 4 |
+| `HousingEditorCleanupMode` | 5 |
+| `HousingEditorLayoutMode` | 6 |
+| `HousingEditorBasicAndExpertDecorMode` | 7 |
+| `HousingEditorExteriorCustomizationMode` | 8 |
+| `GamepadModeInGameCore` | 9 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -265,7 +282,7 @@ Lua: `Enum.BindingContext`
 
 Lua: `Enum.BindingSet`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -278,7 +295,7 @@ Lua: `Enum.BindingSet`
 
 Lua: `Enum.CustomBindingType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -286,7 +303,7 @@ Lua: `Enum.CustomBindingType`
 
 ### InputCommandCallback
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function(keystate: cstring)
@@ -296,7 +313,7 @@ function(keystate: cstring)
 
 Lua: `Enum.TurnStrafeStyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

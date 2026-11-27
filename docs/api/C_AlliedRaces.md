@@ -1,22 +1,22 @@
 # C_AlliedRaces
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_AlliedRaces` (functions are called as `C_AlliedRaces.Name(...)`)
 - **Blizzard system name(s):** AlliedRaces
 - **Source file(s):** `AlliedRacesFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllRacialAbilitiesFromID](#c_alliedracesgetallracialabilitiesfromid) | ✓ | · | · | · |
-| [GetRaceInfoByID](#c_alliedracesgetraceinfobyid) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllRacialAbilitiesFromID](#c_alliedracesgetallracialabilitiesfromid) | ✓ | ✓ | · | · | · |
+| [GetRaceInfoByID](#c_alliedracesgetraceinfobyid) | ✓ | ✓ | · | · | · |
 
 ### C_AlliedRaces.GetAllRacialAbilitiesFromID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allDisplayInfo = C_AlliedRaces.GetAllRacialAbilitiesFromID(raceID)
@@ -34,7 +34,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AlliedRaces.GetRaceInfoByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_AlliedRaces.GetRaceInfoByID(raceID)
@@ -52,14 +52,14 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ALLIED_RACE_CLOSE](#allied_race_close) | ✓ | · | · | · |
-| [ALLIED_RACE_OPEN](#allied_race_open) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ALLIED_RACE_CLOSE](#allied_race_close) | ✓ | ✓ | · | · | · |
+| [ALLIED_RACE_OPEN](#allied_race_open) | ✓ | ✓ | · | · | · |
 
 ### ALLIED_RACE_CLOSE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -67,7 +67,7 @@ Flags: `SynchronousEvent`
 
 ### ALLIED_RACE_OPEN
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -79,7 +79,7 @@ Flags: `SynchronousEvent`
 
 ### AlliedRaceInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -97,7 +97,7 @@ Flags: `SynchronousEvent`
 
 ### AlliedRaceRacialAbility
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

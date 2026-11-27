@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** Vignette
 - **Source file(s):** `VignetteInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FindBestUniqueVignette](#c_vignetteinfofindbestuniquevignette) | ✓ | · | · | · |
-| [GetHealthPercent](#c_vignetteinfogethealthpercent) | ✓ | · | · | · |
-| [GetRecommendedGroupSize](#c_vignetteinfogetrecommendedgroupsize) | ✓ | · | · | · |
-| [GetVignetteInfo](#c_vignetteinfogetvignetteinfo) | ✓ | · | · | · |
-| [GetVignettePosition](#c_vignetteinfogetvignetteposition) | ✓ | · | · | · |
-| [GetVignettes](#c_vignetteinfogetvignettes) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FindBestUniqueVignette](#c_vignetteinfofindbestuniquevignette) | ✓ | ✓ | · | · | · |
+| [GetHealthPercent](#c_vignetteinfogethealthpercent) | ✓ | ✓ | · | · | · |
+| [GetRecommendedGroupSize](#c_vignetteinfogetrecommendedgroupsize) | ✓ | ✓ | · | · | · |
+| [GetVignetteInfo](#c_vignetteinfogetvignetteinfo) | ✓ | ✓ | · | · | · |
+| [GetVignettePosition](#c_vignetteinfogetvignetteposition) | ✓ | ✓ | · | · | · |
+| [GetVignettes](#c_vignetteinfogetvignettes) | ✓ | ✓ | · | · | · |
 
 ### C_VignetteInfo.FindBestUniqueVignette
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bestUniqueVignetteIndex = C_VignetteInfo.FindBestUniqueVignette(vignetteGUIDs)
@@ -38,7 +38,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VignetteInfo.GetHealthPercent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 healthPct = C_VignetteInfo.GetHealthPercent(vignetteGUID)
@@ -56,7 +56,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VignetteInfo.GetRecommendedGroupSize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 minGroupSize, maxGroupSize = C_VignetteInfo.GetRecommendedGroupSize(vignetteGUID)
@@ -75,7 +75,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VignetteInfo.GetVignetteInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vignetteInfo = C_VignetteInfo.GetVignetteInfo(vignetteGUID)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_VignetteInfo.GetVignettePosition
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vignettePosition, vignetteFacing = C_VignetteInfo.GetVignettePosition(vignetteGUID, uiMapID)
@@ -113,7 +113,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_VignetteInfo.GetVignettes
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vignetteGUIDs = C_VignetteInfo.GetVignettes()
@@ -125,14 +125,14 @@ vignetteGUIDs = C_VignetteInfo.GetVignettes()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [VIGNETTES_UPDATED](#vignettes_updated) | ✓ | · | · | · |
-| [VIGNETTE_MINIMAP_UPDATED](#vignette_minimap_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [VIGNETTES_UPDATED](#vignettes_updated) | ✓ | ✓ | · | · | · |
+| [VIGNETTE_MINIMAP_UPDATED](#vignette_minimap_updated) | ✓ | ✓ | · | · | · |
 
 ### VIGNETTES_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -140,7 +140,7 @@ Flags: `SynchronousEvent`
 
 ### VIGNETTE_MINIMAP_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -153,9 +153,9 @@ Flags: `UniqueEvent`
 
 ### VignetteInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

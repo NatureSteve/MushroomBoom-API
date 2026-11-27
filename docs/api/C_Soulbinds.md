@@ -1,59 +1,59 @@
 # C_Soulbinds
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Soulbinds` (functions are called as `C_Soulbinds.Name(...)`)
 - **Blizzard system name(s):** Soulbinds
 - **Source file(s):** `SoulbindsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ActivateSoulbind](#c_soulbindsactivatesoulbind) | ✓ | · | · | · |
-| [CanActivateSoulbind](#c_soulbindscanactivatesoulbind) | ✓ | · | · | · |
-| [CanModifySoulbind](#c_soulbindscanmodifysoulbind) | ✓ | · | · | · |
-| [CanResetConduitsInSoulbind](#c_soulbindscanresetconduitsinsoulbind) | ✓ | · | · | · |
-| [CanSwitchActiveSoulbindTreeBranch](#c_soulbindscanswitchactivesoulbindtreebranch) | ✓ | · | · | · |
-| [CloseUI](#c_soulbindscloseui) | ✓ | · | · | · |
-| [CommitPendingConduitsInSoulbind](#c_soulbindscommitpendingconduitsinsoulbind) | ✓ | · | · | · |
-| [FindNodeIDActuallyInstalled](#c_soulbindsfindnodeidactuallyinstalled) | ✓ | · | · | · |
-| [FindNodeIDAppearingInstalled](#c_soulbindsfindnodeidappearinginstalled) | ✓ | · | · | · |
-| [FindNodeIDPendingInstall](#c_soulbindsfindnodeidpendinginstall) | ✓ | · | · | · |
-| [FindNodeIDPendingUninstall](#c_soulbindsfindnodeidpendinguninstall) | ✓ | · | · | · |
-| [GetActiveSoulbindID](#c_soulbindsgetactivesoulbindid) | ✓ | · | · | · |
-| [GetConduitCollection](#c_soulbindsgetconduitcollection) | ✓ | · | · | · |
-| [GetConduitCollectionCount](#c_soulbindsgetconduitcollectioncount) | ✓ | · | · | · |
-| [GetConduitCollectionData](#c_soulbindsgetconduitcollectiondata) | ✓ | · | · | · |
-| [GetConduitCollectionDataAtCursor](#c_soulbindsgetconduitcollectiondataatcursor) | ✓ | · | · | · |
-| [GetConduitCollectionDataByVirtualID](#c_soulbindsgetconduitcollectiondatabyvirtualid) | ✓ | · | · | · |
-| [GetConduitDisplayed](#c_soulbindsgetconduitdisplayed) | ✓ | · | · | · |
-| [GetConduitHyperlink](#c_soulbindsgetconduithyperlink) | ✓ | · | · | · |
-| [GetConduitIDPendingInstall](#c_soulbindsgetconduitidpendinginstall) | ✓ | · | · | · |
-| [GetConduitQuality](#c_soulbindsgetconduitquality) | ✓ | · | · | · |
-| [GetConduitRank](#c_soulbindsgetconduitrank) | ✓ | · | · | · |
-| [GetConduitSpellID](#c_soulbindsgetconduitspellid) | ✓ | · | · | · |
-| [GetInstalledConduitID](#c_soulbindsgetinstalledconduitid) | ✓ | · | · | · |
-| [GetNode](#c_soulbindsgetnode) | ✓ | · | · | · |
-| [GetSoulbindData](#c_soulbindsgetsoulbinddata) | ✓ | · | · | · |
-| [GetSpecsAssignedToSoulbind](#c_soulbindsgetspecsassignedtosoulbind) | ✓ | · | · | · |
-| [GetTree](#c_soulbindsgettree) | ✓ | · | · | · |
-| [HasAnyInstalledConduitInSoulbind](#c_soulbindshasanyinstalledconduitinsoulbind) | ✓ | · | · | · |
-| [HasAnyPendingConduits](#c_soulbindshasanypendingconduits) | ✓ | · | · | · |
-| [HasPendingConduitsInSoulbind](#c_soulbindshaspendingconduitsinsoulbind) | ✓ | · | · | · |
-| [IsConduitInstalled](#c_soulbindsisconduitinstalled) | ✓ | · | · | · |
-| [IsConduitInstalledInSoulbind](#c_soulbindsisconduitinstalledinsoulbind) | ✓ | · | · | · |
-| [IsItemConduitByItemInfo](#c_soulbindsisitemconduitbyiteminfo) | ✓ | · | · | · |
-| [IsNodePendingModify](#c_soulbindsisnodependingmodify) | ✓ | · | · | · |
-| [IsUnselectedConduitPendingInSoulbind](#c_soulbindsisunselectedconduitpendinginsoulbind) | ✓ | · | · | · |
-| [ModifyNode](#c_soulbindsmodifynode) | ✓ | · | · | · |
-| [SelectNode](#c_soulbindsselectnode) | ✓ | · | · | · |
-| [UnmodifyNode](#c_soulbindsunmodifynode) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ActivateSoulbind](#c_soulbindsactivatesoulbind) | ✓ | ✓ | · | · | · |
+| [CanActivateSoulbind](#c_soulbindscanactivatesoulbind) | ✓ | ✓ | · | · | · |
+| [CanModifySoulbind](#c_soulbindscanmodifysoulbind) | ✓ | ✓ | · | · | · |
+| [CanResetConduitsInSoulbind](#c_soulbindscanresetconduitsinsoulbind) | ✓ | ✓ | · | · | · |
+| [CanSwitchActiveSoulbindTreeBranch](#c_soulbindscanswitchactivesoulbindtreebranch) | ✓ | ✓ | · | · | · |
+| [CloseUI](#c_soulbindscloseui) | ✓ | ✓ | · | · | · |
+| [CommitPendingConduitsInSoulbind](#c_soulbindscommitpendingconduitsinsoulbind) | ✓ | ✓ | · | · | · |
+| [FindNodeIDActuallyInstalled](#c_soulbindsfindnodeidactuallyinstalled) | ✓ | ✓ | · | · | · |
+| [FindNodeIDAppearingInstalled](#c_soulbindsfindnodeidappearinginstalled) | ✓ | ✓ | · | · | · |
+| [FindNodeIDPendingInstall](#c_soulbindsfindnodeidpendinginstall) | ✓ | ✓ | · | · | · |
+| [FindNodeIDPendingUninstall](#c_soulbindsfindnodeidpendinguninstall) | ✓ | ✓ | · | · | · |
+| [GetActiveSoulbindID](#c_soulbindsgetactivesoulbindid) | ✓ | ✓ | · | · | · |
+| [GetConduitCollection](#c_soulbindsgetconduitcollection) | ✓ | ✓ | · | · | · |
+| [GetConduitCollectionCount](#c_soulbindsgetconduitcollectioncount) | ✓ | ✓ | · | · | · |
+| [GetConduitCollectionData](#c_soulbindsgetconduitcollectiondata) | ✓ | ✓ | · | · | · |
+| [GetConduitCollectionDataAtCursor](#c_soulbindsgetconduitcollectiondataatcursor) | ✓ | ✓ | · | · | · |
+| [GetConduitCollectionDataByVirtualID](#c_soulbindsgetconduitcollectiondatabyvirtualid) | ✓ | ✓ | · | · | · |
+| [GetConduitDisplayed](#c_soulbindsgetconduitdisplayed) | ✓ | ✓ | · | · | · |
+| [GetConduitHyperlink](#c_soulbindsgetconduithyperlink) | ✓ | ✓ | · | · | · |
+| [GetConduitIDPendingInstall](#c_soulbindsgetconduitidpendinginstall) | ✓ | ✓ | · | · | · |
+| [GetConduitQuality](#c_soulbindsgetconduitquality) | ✓ | ✓ | · | · | · |
+| [GetConduitRank](#c_soulbindsgetconduitrank) | ✓ | ✓ | · | · | · |
+| [GetConduitSpellID](#c_soulbindsgetconduitspellid) | ✓ | ✓ | · | · | · |
+| [GetInstalledConduitID](#c_soulbindsgetinstalledconduitid) | ✓ | ✓ | · | · | · |
+| [GetNode](#c_soulbindsgetnode) | ✓ | ✓ | · | · | · |
+| [GetSoulbindData](#c_soulbindsgetsoulbinddata) | ✓ | ✓ | · | · | · |
+| [GetSpecsAssignedToSoulbind](#c_soulbindsgetspecsassignedtosoulbind) | ✓ | ✓ | · | · | · |
+| [GetTree](#c_soulbindsgettree) | ✓ | ✓ | · | · | · |
+| [HasAnyInstalledConduitInSoulbind](#c_soulbindshasanyinstalledconduitinsoulbind) | ✓ | ✓ | · | · | · |
+| [HasAnyPendingConduits](#c_soulbindshasanypendingconduits) | ✓ | ✓ | · | · | · |
+| [HasPendingConduitsInSoulbind](#c_soulbindshaspendingconduitsinsoulbind) | ✓ | ✓ | · | · | · |
+| [IsConduitInstalled](#c_soulbindsisconduitinstalled) | ✓ | ✓ | · | · | · |
+| [IsConduitInstalledInSoulbind](#c_soulbindsisconduitinstalledinsoulbind) | ✓ | ✓ | · | · | · |
+| [IsItemConduitByItemInfo](#c_soulbindsisitemconduitbyiteminfo) | ✓ | ✓ | · | · | · |
+| [IsNodePendingModify](#c_soulbindsisnodependingmodify) | ✓ | ✓ | · | · | · |
+| [IsUnselectedConduitPendingInSoulbind](#c_soulbindsisunselectedconduitpendinginsoulbind) | ✓ | ✓ | · | · | · |
+| [ModifyNode](#c_soulbindsmodifynode) | ✓ | ✓ | · | · | · |
+| [SelectNode](#c_soulbindsselectnode) | ✓ | ✓ | · | · | · |
+| [UnmodifyNode](#c_soulbindsunmodifynode) | ✓ | ✓ | · | · | · |
 
 ### C_Soulbinds.ActivateSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Soulbinds.ActivateSoulbind(soulbindID)
@@ -67,7 +67,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.CanActivateSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, errorDescription = C_Soulbinds.CanActivateSoulbind(soulbindID)
@@ -86,7 +86,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.CanModifySoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.CanModifySoulbind()
@@ -98,7 +98,7 @@ result = C_Soulbinds.CanModifySoulbind()
 
 ### C_Soulbinds.CanResetConduitsInSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result, errorDescription = C_Soulbinds.CanResetConduitsInSoulbind(soulbindID)
@@ -117,7 +117,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.CanSwitchActiveSoulbindTreeBranch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.CanSwitchActiveSoulbindTreeBranch()
@@ -129,7 +129,7 @@ result = C_Soulbinds.CanSwitchActiveSoulbindTreeBranch()
 
 ### C_Soulbinds.CloseUI
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Soulbinds.CloseUI()
@@ -137,7 +137,7 @@ C_Soulbinds.CloseUI()
 
 ### C_Soulbinds.CommitPendingConduitsInSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Soulbinds.CommitPendingConduitsInSoulbind(soulbindID)
@@ -151,7 +151,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.FindNodeIDActuallyInstalled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_Soulbinds.FindNodeIDActuallyInstalled(soulbindID, conduitID)
@@ -170,7 +170,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.FindNodeIDAppearingInstalled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_Soulbinds.FindNodeIDAppearingInstalled(soulbindID, conduitID)
@@ -189,7 +189,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.FindNodeIDPendingInstall
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_Soulbinds.FindNodeIDPendingInstall(soulbindID, conduitID)
@@ -208,7 +208,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.FindNodeIDPendingUninstall
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nodeID = C_Soulbinds.FindNodeIDPendingUninstall(soulbindID, conduitID)
@@ -227,7 +227,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetActiveSoulbindID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 soulbindID = C_Soulbinds.GetActiveSoulbindID()
@@ -239,7 +239,7 @@ soulbindID = C_Soulbinds.GetActiveSoulbindID()
 
 ### C_Soulbinds.GetConduitCollection
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 collectionData = C_Soulbinds.GetConduitCollection(conduitType)
@@ -257,7 +257,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitCollectionCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 count = C_Soulbinds.GetConduitCollectionCount()
@@ -269,7 +269,7 @@ count = C_Soulbinds.GetConduitCollectionCount()
 
 ### C_Soulbinds.GetConduitCollectionData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 collectionData = C_Soulbinds.GetConduitCollectionData(conduitID)
@@ -287,7 +287,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitCollectionDataAtCursor
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 collectionData = C_Soulbinds.GetConduitCollectionDataAtCursor()
@@ -299,7 +299,7 @@ collectionData = C_Soulbinds.GetConduitCollectionDataAtCursor()
 
 ### C_Soulbinds.GetConduitCollectionDataByVirtualID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 collectionData = C_Soulbinds.GetConduitCollectionDataByVirtualID(virtualID)
@@ -317,7 +317,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitDisplayed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 conduitID = C_Soulbinds.GetConduitDisplayed(nodeID)
@@ -335,7 +335,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitHyperlink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 link = C_Soulbinds.GetConduitHyperlink(conduitID, rank)
@@ -354,7 +354,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitIDPendingInstall
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 conduitID = C_Soulbinds.GetConduitIDPendingInstall(nodeID)
@@ -372,7 +372,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitQuality
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 quality = C_Soulbinds.GetConduitQuality(conduitID, rank)
@@ -391,7 +391,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitRank
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 conduitRank = C_Soulbinds.GetConduitRank(conduitID)
@@ -409,7 +409,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetConduitSpellID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_Soulbinds.GetConduitSpellID(conduitID, conduitRank)
@@ -428,7 +428,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetInstalledConduitID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 conduitID = C_Soulbinds.GetInstalledConduitID(nodeID)
@@ -446,7 +446,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetNode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 node = C_Soulbinds.GetNode(nodeID)
@@ -464,7 +464,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetSoulbindData
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 data = C_Soulbinds.GetSoulbindData(soulbindID)
@@ -482,7 +482,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetSpecsAssignedToSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 specIDs = C_Soulbinds.GetSpecsAssignedToSoulbind(soulbindID)
@@ -500,7 +500,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.GetTree
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 tree = C_Soulbinds.GetTree(treeID)
@@ -518,7 +518,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.HasAnyInstalledConduitInSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.HasAnyInstalledConduitInSoulbind(soulbindID)
@@ -536,7 +536,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.HasAnyPendingConduits
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.HasAnyPendingConduits()
@@ -548,7 +548,7 @@ result = C_Soulbinds.HasAnyPendingConduits()
 
 ### C_Soulbinds.HasPendingConduitsInSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.HasPendingConduitsInSoulbind(soulbindID)
@@ -566,7 +566,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.IsConduitInstalled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.IsConduitInstalled(nodeID)
@@ -584,7 +584,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.IsConduitInstalledInSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.IsConduitInstalledInSoulbind(soulbindID, conduitID)
@@ -603,7 +603,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.IsItemConduitByItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.IsItemConduitByItemInfo(itemInfo)
@@ -621,7 +621,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.IsNodePendingModify
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.IsNodePendingModify(nodeID)
@@ -639,7 +639,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.IsUnselectedConduitPendingInSoulbind
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_Soulbinds.IsUnselectedConduitPendingInSoulbind(soulbindID)
@@ -657,7 +657,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.ModifyNode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Soulbinds.ModifyNode(nodeID, conduitID, type)
@@ -673,7 +673,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.SelectNode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Soulbinds.SelectNode(nodeID)
@@ -687,7 +687,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Soulbinds.UnmodifyNode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Soulbinds.UnmodifyNode(nodeID)
@@ -701,25 +701,25 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SOULBIND_ACTIVATED](#soulbind_activated) | ✓ | · | · | · |
-| [SOULBIND_CONDUIT_COLLECTION_CLEARED](#soulbind_conduit_collection_cleared) | ✓ | · | · | · |
-| [SOULBIND_CONDUIT_COLLECTION_REMOVED](#soulbind_conduit_collection_removed) | ✓ | · | · | · |
-| [SOULBIND_CONDUIT_COLLECTION_UPDATED](#soulbind_conduit_collection_updated) | ✓ | · | · | · |
-| [SOULBIND_CONDUIT_INSTALLED](#soulbind_conduit_installed) | ✓ | · | · | · |
-| [SOULBIND_CONDUIT_UNINSTALLED](#soulbind_conduit_uninstalled) | ✓ | · | · | · |
-| [SOULBIND_FORGE_INTERACTION_ENDED](#soulbind_forge_interaction_ended) | ✓ | · | · | · |
-| [SOULBIND_FORGE_INTERACTION_STARTED](#soulbind_forge_interaction_started) | ✓ | · | · | · |
-| [SOULBIND_NODE_LEARNED](#soulbind_node_learned) | ✓ | · | · | · |
-| [SOULBIND_NODE_UNLEARNED](#soulbind_node_unlearned) | ✓ | · | · | · |
-| [SOULBIND_NODE_UPDATED](#soulbind_node_updated) | ✓ | · | · | · |
-| [SOULBIND_PATH_CHANGED](#soulbind_path_changed) | ✓ | · | · | · |
-| [SOULBIND_PENDING_CONDUIT_CHANGED](#soulbind_pending_conduit_changed) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SOULBIND_ACTIVATED](#soulbind_activated) | ✓ | ✓ | · | · | · |
+| [SOULBIND_CONDUIT_COLLECTION_CLEARED](#soulbind_conduit_collection_cleared) | ✓ | ✓ | · | · | · |
+| [SOULBIND_CONDUIT_COLLECTION_REMOVED](#soulbind_conduit_collection_removed) | ✓ | ✓ | · | · | · |
+| [SOULBIND_CONDUIT_COLLECTION_UPDATED](#soulbind_conduit_collection_updated) | ✓ | ✓ | · | · | · |
+| [SOULBIND_CONDUIT_INSTALLED](#soulbind_conduit_installed) | ✓ | ✓ | · | · | · |
+| [SOULBIND_CONDUIT_UNINSTALLED](#soulbind_conduit_uninstalled) | ✓ | ✓ | · | · | · |
+| [SOULBIND_FORGE_INTERACTION_ENDED](#soulbind_forge_interaction_ended) | ✓ | ✓ | · | · | · |
+| [SOULBIND_FORGE_INTERACTION_STARTED](#soulbind_forge_interaction_started) | ✓ | ✓ | · | · | · |
+| [SOULBIND_NODE_LEARNED](#soulbind_node_learned) | ✓ | ✓ | · | · | · |
+| [SOULBIND_NODE_UNLEARNED](#soulbind_node_unlearned) | ✓ | ✓ | · | · | · |
+| [SOULBIND_NODE_UPDATED](#soulbind_node_updated) | ✓ | ✓ | · | · | · |
+| [SOULBIND_PATH_CHANGED](#soulbind_path_changed) | ✓ | ✓ | · | · | · |
+| [SOULBIND_PENDING_CONDUIT_CHANGED](#soulbind_pending_conduit_changed) | ✓ | ✓ | · | · | · |
 
 ### SOULBIND_ACTIVATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -729,7 +729,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_CONDUIT_COLLECTION_CLEARED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -737,7 +737,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_CONDUIT_COLLECTION_REMOVED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -747,7 +747,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_CONDUIT_COLLECTION_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -757,7 +757,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_CONDUIT_INSTALLED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -768,7 +768,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_CONDUIT_UNINSTALLED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -779,7 +779,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_FORGE_INTERACTION_ENDED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -787,7 +787,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_FORGE_INTERACTION_STARTED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -795,7 +795,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_NODE_LEARNED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -805,7 +805,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_NODE_UNLEARNED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -815,7 +815,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_NODE_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -825,7 +825,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_PATH_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -833,7 +833,7 @@ Flags: `SynchronousEvent`
 
 ### SOULBIND_PENDING_CONDUIT_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -846,7 +846,7 @@ Flags: `SynchronousEvent`
 
 ### ConduitCollectionData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -862,7 +862,7 @@ Flags: `SynchronousEvent`
 
 ### SoulbindConduitData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -871,7 +871,7 @@ Flags: `SynchronousEvent`
 
 ### SoulbindData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -889,7 +889,7 @@ Flags: `SynchronousEvent`
 
 ### SoulbindModelSceneData
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -898,7 +898,7 @@ Flags: `SynchronousEvent`
 
 ### SoulbindNode
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -918,7 +918,7 @@ Flags: `SynchronousEvent`
 
 ### SoulbindTree
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

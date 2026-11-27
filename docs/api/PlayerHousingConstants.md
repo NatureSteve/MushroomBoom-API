@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** PlayerHousingConstants
 - **Source file(s):** `PlayerHousingConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.HouseEditingContext`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -26,7 +26,7 @@ Lua: `Enum.HouseEditingContext`
 
 Lua: `Enum.HouseEditorMode`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -42,7 +42,7 @@ Lua: `Enum.HouseEditorMode`
 
 Lua: `Enum.HouseExteriorWMODataFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -56,9 +56,9 @@ Lua: `Enum.HouseExteriorWMODataFlags`
 
 Lua: `Enum.HouseFinderSuggestionReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -89,7 +89,7 @@ Lua: `Enum.HouseFinderSuggestionReason`
 
 Lua: `Enum.HouseOwnerError`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -102,7 +102,7 @@ Lua: `Enum.HouseOwnerError`
 
 Lua: `Enum.HousingBlueprintFlag`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -113,7 +113,7 @@ Lua: `Enum.HousingBlueprintFlag`
 
 Lua: `Enum.HousingBlueprintType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -127,7 +127,7 @@ Lua: `Enum.HousingBlueprintType`
 
 Lua: `Enum.HousingBudgetType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -137,7 +137,7 @@ Lua: `Enum.HousingBudgetType`
 
 ### HousingConsts
 
-*Constants* · **Versions:** Retail `[R---]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -152,7 +152,7 @@ Lua: `Enum.HousingBudgetType`
 
 Lua: `Enum.HousingDecorTheme`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -167,7 +167,7 @@ Lua: `Enum.HousingDecorTheme`
 
 Lua: `Enum.HousingFixtureDecorAction`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -179,7 +179,7 @@ Lua: `Enum.HousingFixtureDecorAction`
 
 Lua: `Enum.HousingFixtureFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -191,7 +191,7 @@ Lua: `Enum.HousingFixtureFlags`
 
 Lua: `Enum.HousingFixtureSize`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -205,7 +205,7 @@ Lua: `Enum.HousingFixtureSize`
 
 Lua: `Enum.HousingFixtureType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -223,7 +223,7 @@ Lua: `Enum.HousingFixtureType`
 
 Lua: `Enum.HousingHouseScope`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -235,7 +235,7 @@ Lua: `Enum.HousingHouseScope`
 
 Lua: `Enum.HousingLayoutRestriction`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -254,7 +254,7 @@ Lua: `Enum.HousingLayoutRestriction`
 
 Lua: `Enum.HousingPetBehaviorType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -265,7 +265,7 @@ Lua: `Enum.HousingPetBehaviorType`
 
 Lua: `Enum.HousingPlotOwnerType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -278,9 +278,9 @@ Lua: `Enum.HousingPlotOwnerType`
 
 Lua: `Enum.HousingResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -499,7 +499,7 @@ Lua: `Enum.HousingResult`
 
 Lua: `Enum.HousingRoomComponentCeilingType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -510,7 +510,7 @@ Lua: `Enum.HousingRoomComponentCeilingType`
 
 Lua: `Enum.HousingRoomComponentDoorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -522,7 +522,7 @@ Lua: `Enum.HousingRoomComponentDoorType`
 
 Lua: `Enum.HousingRoomComponentFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -533,7 +533,7 @@ Lua: `Enum.HousingRoomComponentFlags`
 
 Lua: `Enum.HousingRoomComponentFloorType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -543,7 +543,7 @@ Lua: `Enum.HousingRoomComponentFloorType`
 
 Lua: `Enum.HousingRoomComponentOptionFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -554,7 +554,7 @@ Lua: `Enum.HousingRoomComponentOptionFlags`
 
 Lua: `Enum.HousingRoomComponentOptionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -566,7 +566,7 @@ Lua: `Enum.HousingRoomComponentOptionType`
 
 Lua: `Enum.HousingRoomComponentStairType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -580,7 +580,7 @@ Lua: `Enum.HousingRoomComponentStairType`
 
 Lua: `Enum.HousingRoomComponentTextureFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -591,7 +591,7 @@ Lua: `Enum.HousingRoomComponentTextureFlags`
 
 Lua: `Enum.HousingRoomComponentType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -608,7 +608,7 @@ Lua: `Enum.HousingRoomComponentType`
 
 Lua: `Enum.HousingRoomFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -622,7 +622,7 @@ Lua: `Enum.HousingRoomFlags`
 
 Lua: `Enum.HousingThemeFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -634,7 +634,7 @@ Lua: `Enum.HousingThemeFlags`
 
 Lua: `Enum.HousingThrottleType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -645,7 +645,7 @@ Lua: `Enum.HousingThrottleType`
 
 Lua: `Enum.NeighborhoodFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -657,7 +657,7 @@ Lua: `Enum.NeighborhoodFlags`
 
 Lua: `Enum.NeighborhoodInviteResult`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -678,7 +678,7 @@ Lua: `Enum.NeighborhoodInviteResult`
 
 Lua: `Enum.NeighborhoodMapFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -691,7 +691,7 @@ Lua: `Enum.NeighborhoodMapFlags`
 
 Lua: `Enum.RetroactiveDecorRewardFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -702,7 +702,7 @@ Lua: `Enum.RetroactiveDecorRewardFlags`
 
 Lua: `Enum.RoomConnectionType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

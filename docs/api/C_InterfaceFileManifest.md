@@ -5,17 +5,17 @@
 - **Blizzard system name(s):** InterfaceFileManifest
 - **Source file(s):** `InterfaceFileManifestDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetInterfaceArtFiles](#c_interfacefilemanifestgetinterfaceartfiles) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetInterfaceArtFiles](#c_interfacefilemanifestgetinterfaceartfiles) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_InterfaceFileManifest.GetInterfaceArtFiles
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 images = C_InterfaceFileManifest.GetInterfaceArtFiles()

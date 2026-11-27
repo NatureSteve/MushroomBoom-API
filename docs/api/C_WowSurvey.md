@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** WowSurvey
 - **Source file(s):** `WowSurveyDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [OpenSurvey](#c_wowsurveyopensurvey) | ✓ | ✓ | ✓ | ✓ |
-| [TriggerSurveyServe](#c_wowsurveytriggersurveyserve) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [OpenSurvey](#c_wowsurveyopensurvey) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TriggerSurveyServe](#c_wowsurveytriggersurveyserve) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_WowSurvey.OpenSurvey
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_WowSurvey.OpenSurvey()
@@ -26,7 +26,7 @@ Flags: `HasRestrictions`
 
 ### C_WowSurvey.TriggerSurveyServe
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_WowSurvey.TriggerSurveyServe(deliveryMoment)
@@ -40,13 +40,13 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SURVEY_DELIVERED](#survey_delivered) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SURVEY_DELIVERED](#survey_delivered) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SURVEY_DELIVERED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 

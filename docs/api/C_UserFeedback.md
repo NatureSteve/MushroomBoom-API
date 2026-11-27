@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** UserFeedback
 - **Source file(s):** `UserFeedbackDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SubmitBug](#c_userfeedbacksubmitbug) | ✓ | ✓ | ✓ | ✓ |
-| [SubmitSuggestion](#c_userfeedbacksubmitsuggestion) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SubmitBug](#c_userfeedbacksubmitbug) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SubmitSuggestion](#c_userfeedbacksubmitsuggestion) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_UserFeedback.SubmitBug
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_UserFeedback.SubmitBug(bugInfo, suppressNotification)
@@ -35,7 +35,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_UserFeedback.SubmitSuggestion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_UserFeedback.SubmitSuggestion(suggestion)

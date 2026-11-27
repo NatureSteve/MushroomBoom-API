@@ -5,19 +5,19 @@
 - **Blizzard system name(s):** ClassColor
 - **Source file(s):** `ClassColorDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetClassColor](#c_classcolorgetclasscolor) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetClassColor](#c_classcolorgetclasscolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ClassColor.GetClassColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 classColor = C_ClassColor.GetClassColor(className, tintColor?)

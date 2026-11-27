@@ -1,21 +1,21 @@
 # C_WorldSafeLocsUIInternal
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_WorldSafeLocsUIInternal` (functions are called as `C_WorldSafeLocsUIInternal.Name(...)`)
 - **Blizzard system name(s):** WorldSafeLocsUIInternal
 - **Source file(s):** `WorldSafeLocsUIInternalDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetWorldSafeLocs](#c_worldsafelocsuiinternalgetworldsafelocs) | ◦ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetWorldSafeLocs](#c_worldsafelocsuiinternalgetworldsafelocs) | ◦ | ◦ | · | · | · |
 
 ### C_WorldSafeLocsUIInternal.GetWorldSafeLocs
 
-**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[r---]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 worldSafeLocs = C_WorldSafeLocsUIInternal.GetWorldSafeLocs()
@@ -29,7 +29,7 @@ worldSafeLocs = C_WorldSafeLocsUIInternal.GetWorldSafeLocs()
 
 ### WorldSafeLocInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

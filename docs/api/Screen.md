@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** Screen
 - **Source file(s):** `ScreenDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetDefaultScale](#getdefaultscale) | ✓ | · | · | · |
-| [GetPhysicalScreenSize](#getphysicalscreensize) | ✓ | · | · | · |
-| [GetScreenDPIScale](#getscreendpiscale) | ✓ | · | · | · |
-| [GetScreenHeight](#getscreenheight) | ✓ | · | · | · |
-| [GetScreenWidth](#getscreenwidth) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetDefaultScale](#getdefaultscale) | ✓ | ✓ | · | · | · |
+| [GetPhysicalScreenSize](#getphysicalscreensize) | ✓ | ✓ | · | · | · |
+| [GetScreenDPIScale](#getscreendpiscale) | ✓ | ✓ | · | · | · |
+| [GetScreenHeight](#getscreenheight) | ✓ | ✓ | · | · | · |
+| [GetScreenWidth](#getscreenwidth) | ✓ | ✓ | · | · | · |
 
 ### GetDefaultScale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 scale = GetDefaultScale()
@@ -31,7 +31,7 @@ scale = GetDefaultScale()
 
 ### GetPhysicalScreenSize
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sizeX, sizeY = GetPhysicalScreenSize()
@@ -44,7 +44,7 @@ sizeX, sizeY = GetPhysicalScreenSize()
 
 ### GetScreenDPIScale
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 scale = GetScreenDPIScale()
@@ -56,7 +56,7 @@ scale = GetScreenDPIScale()
 
 ### GetScreenHeight
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 height = GetScreenHeight()
@@ -68,7 +68,7 @@ height = GetScreenHeight()
 
 ### GetScreenWidth
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 width = GetScreenWidth()

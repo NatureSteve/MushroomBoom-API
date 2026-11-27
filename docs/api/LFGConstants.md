@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** LFGConstants
 - **Source file(s):** `LFGConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### LFGConstsExposed
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -21,7 +21,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.LFGEntryGeneralPlaystyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -35,7 +35,7 @@ Lua: `Enum.LFGEntryGeneralPlaystyle`
 
 Lua: `Enum.LFGEntryPlaystyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -44,11 +44,24 @@ Lua: `Enum.LFGEntryPlaystyle`
 | `Casual` | 2 |
 | `Hardcore` | 3 |
 
+### LFGEntryVoiceMode
+
+Lua: `Enum.LFGEntryVoiceMode`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Legacy` | 1 |
+| `Discord` | 2 |
+| `Custom` | 3 |
+
 ### LFGListDisplayType
 
 Lua: `Enum.LFGListDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -63,7 +76,7 @@ Lua: `Enum.LFGListDisplayType`
 
 Lua: `Enum.LFGListFilter`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -80,7 +93,7 @@ Lua: `Enum.LFGListFilter`
 
 Lua: `Enum.LFGRole`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -90,7 +103,7 @@ Lua: `Enum.LFGRole`
 
 ### LFGRoles
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -102,7 +115,7 @@ Lua: `Enum.LFGRole`
 
 Lua: `Enum.LFGSlotInvalidReason`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -129,7 +142,7 @@ Lua: `Enum.LFGSlotInvalidReason`
 
 ### LFG_ROLEConstants
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -140,7 +153,7 @@ Lua: `Enum.LFGSlotInvalidReason`
 
 Lua: `Enum.PremadeGroupFinderStyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

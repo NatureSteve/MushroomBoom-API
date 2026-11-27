@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** CurveUtil
 - **Source file(s):** `CurveUtilDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateColorCurve](#c_curveutilcreatecolorcurve) | ✓ | ✓ | ✓ | ✓ |
-| [CreateCurve](#c_curveutilcreatecurve) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateColorFromBoolean](#c_curveutilevaluatecolorfromboolean) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateColorValueFromBoolean](#c_curveutilevaluatecolorvaluefromboolean) | ✓ | ✓ | ✓ | ✓ |
-| [EvaluateGameCurve](#c_curveutilevaluategamecurve) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateColorCurve](#c_curveutilcreatecolorcurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateCurve](#c_curveutilcreatecurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateColorFromBoolean](#c_curveutilevaluatecolorfromboolean) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateColorValueFromBoolean](#c_curveutilevaluatecolorvaluefromboolean) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EvaluateGameCurve](#c_curveutilevaluategamecurve) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_CurveUtil.CreateColorCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curve = C_CurveUtil.CreateColorCurve()
@@ -33,7 +33,7 @@ curve = C_CurveUtil.CreateColorCurve()
 
 ### C_CurveUtil.CreateCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curve = C_CurveUtil.CreateCurve()
@@ -47,7 +47,7 @@ curve = C_CurveUtil.CreateCurve()
 
 ### C_CurveUtil.EvaluateColorFromBoolean
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CurveUtil.EvaluateColorFromBoolean(boolean, valueIfTrue, valueIfFalse)
@@ -69,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_CurveUtil.EvaluateColorValueFromBoolean
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = C_CurveUtil.EvaluateColorValueFromBoolean(boolean, valueIfTrue, valueIfFalse)
@@ -91,7 +91,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_CurveUtil.EvaluateGameCurve
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 y = C_CurveUtil.EvaluateGameCurve(curveID, x)

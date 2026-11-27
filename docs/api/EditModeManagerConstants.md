@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** EditModeManagerConstants
 - **Source file(s):** `EditModeManagerConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.ActionBarOrientation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -24,7 +24,7 @@ Lua: `Enum.ActionBarOrientation`
 
 Lua: `Enum.ActionBarVisibleSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -37,7 +37,7 @@ Lua: `Enum.ActionBarVisibleSetting`
 
 Lua: `Enum.AuraFrameIconDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -50,7 +50,7 @@ Lua: `Enum.AuraFrameIconDirection`
 
 Lua: `Enum.AuraFrameIconWrap`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -63,7 +63,7 @@ Lua: `Enum.AuraFrameIconWrap`
 
 Lua: `Enum.AuraFrameOrientation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -74,7 +74,7 @@ Lua: `Enum.AuraFrameOrientation`
 
 Lua: `Enum.AuraFrameVisibleSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -86,7 +86,7 @@ Lua: `Enum.AuraFrameVisibleSetting`
 
 Lua: `Enum.BagsDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -99,7 +99,7 @@ Lua: `Enum.BagsDirection`
 
 Lua: `Enum.BagsOrientation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -110,7 +110,7 @@ Lua: `Enum.BagsOrientation`
 
 Lua: `Enum.CooldownViewerBarContent`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -122,7 +122,7 @@ Lua: `Enum.CooldownViewerBarContent`
 
 Lua: `Enum.CooldownViewerIconDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -133,7 +133,7 @@ Lua: `Enum.CooldownViewerIconDirection`
 
 Lua: `Enum.CooldownViewerOrientation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -144,7 +144,7 @@ Lua: `Enum.CooldownViewerOrientation`
 
 Lua: `Enum.CooldownViewerVisibleSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -156,7 +156,7 @@ Lua: `Enum.CooldownViewerVisibleSetting`
 
 Lua: `Enum.DamageMeterNumbers`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -168,7 +168,7 @@ Lua: `Enum.DamageMeterNumbers`
 
 Lua: `Enum.DamageMeterStyle`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -181,7 +181,7 @@ Lua: `Enum.DamageMeterStyle`
 
 Lua: `Enum.DamageMeterVisibility`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -194,7 +194,50 @@ Lua: `Enum.DamageMeterVisibility`
 
 Lua: `Enum.EditModeAccountSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `ShowGrid` | 0 |
+| `GridSpacing` | 1 |
+| `SettingsExpanded` | 2 |
+| `ShowTargetAndFocus` | 3 |
+| `ShowStanceBar` | 4 |
+| `ShowPetActionBar` | 5 |
+| `ShowPossessActionBar` | 6 |
+| `ShowCastBar` | 7 |
+| `ShowEncounterBar` | 8 |
+| `ShowExtraAbilities` | 9 |
+| `ShowBuffsAndDebuffs` | 10 |
+| `DeprecatedShowDebuffFrame` | 11 |
+| `ShowPartyFrames` | 12 |
+| `ShowRaidFrames` | 13 |
+| `ShowTalkingHeadFrame` | 14 |
+| `ShowVehicleLeaveButton` | 15 |
+| `ShowBossFrames` | 16 |
+| `ShowArenaFrames` | 17 |
+| `ShowLootFrame` | 18 |
+| `ShowHudTooltip` | 19 |
+| `ShowStatusTrackingBar2` | 20 |
+| `ShowDurabilityFrame` | 21 |
+| `EnableSnap` | 22 |
+| `EnableAdvancedOptions` | 23 |
+| `ShowPetFrame` | 24 |
+| `ShowTimerBars` | 25 |
+| `ShowVehicleSeatIndicator` | 26 |
+| `ShowArchaeologyBar` | 27 |
+| `ShowCooldownViewer` | 28 |
+| `ShowPersonalResourceDisplay` | 29 |
+| `ShowEncounterEvents` | 30 |
+| `ShowDamageMeter` | 31 |
+| `ShowExternalDefensives` | 32 |
+| `ShowRaidWarning` | 33 |
+| `ShowTotemActionBar` | 34 |
+| `ShowGroupFinder` | 35 |
+| `ShowLossOfControl` | 36 |
+| `ShowSwingTimer` | 37 |
 
 **In Retail:**
 
@@ -280,7 +323,7 @@ Lua: `Enum.EditModeAccountSetting`
 
 Lua: `Enum.EditModeActionBarSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -299,7 +342,7 @@ Lua: `Enum.EditModeActionBarSetting`
 
 Lua: `Enum.EditModeActionBarSystemIndices`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -319,7 +362,7 @@ Lua: `Enum.EditModeActionBarSystemIndices`
 
 Lua: `Enum.EditModeArchaeologyBarSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -329,7 +372,7 @@ Lua: `Enum.EditModeArchaeologyBarSetting`
 
 Lua: `Enum.EditModeAuraFrameSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -349,7 +392,7 @@ Lua: `Enum.EditModeAuraFrameSetting`
 
 Lua: `Enum.EditModeAuraFrameSystemIndices`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -361,7 +404,7 @@ Lua: `Enum.EditModeAuraFrameSystemIndices`
 
 Lua: `Enum.EditModeBagsSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -374,7 +417,7 @@ Lua: `Enum.EditModeBagsSetting`
 
 Lua: `Enum.EditModeCastBarSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -386,7 +429,7 @@ Lua: `Enum.EditModeCastBarSetting`
 
 Lua: `Enum.EditModeChatFrameSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -397,7 +440,7 @@ Lua: `Enum.EditModeChatFrameSetting`
 
 ### EditModeConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** all flavors `[FRETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -410,7 +453,7 @@ Lua: `Enum.EditModeChatFrameSetting`
 
 Lua: `Enum.EditModeCooldownViewerSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -431,7 +474,7 @@ Lua: `Enum.EditModeCooldownViewerSetting`
 
 Lua: `Enum.EditModeCooldownViewerSystemIndices`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -444,7 +487,7 @@ Lua: `Enum.EditModeCooldownViewerSystemIndices`
 
 Lua: `Enum.EditModeDamageMeterSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -466,7 +509,7 @@ Lua: `Enum.EditModeDamageMeterSetting`
 
 Lua: `Enum.EditModeDurabilityFrameSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -476,7 +519,7 @@ Lua: `Enum.EditModeDurabilityFrameSetting`
 
 Lua: `Enum.EditModeEncounterEventsSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -499,7 +542,7 @@ Lua: `Enum.EditModeEncounterEventsSetting`
 
 Lua: `Enum.EditModeEncounterEventsSystemIndices`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -508,11 +551,43 @@ Lua: `Enum.EditModeEncounterEventsSystemIndices`
 | `MediumWarnings` | 3 |
 | `NormalWarnings` | 4 |
 
+### EditModeGamepadMainActionBarSetting
+
+Lua: `Enum.EditModeGamepadMainActionBarSetting`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Compact` | 0 |
+| `ShowEmptyBars` | 1 |
+| `ShowButtonPrompts` | 2 |
+| `ShowHighlight` | 3 |
+| `ShouldExpand` | 4 |
+
+### EditModeGroupFinderSetting
+
+Lua: `Enum.EditModeGroupFinderSetting`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Size` | 0 |
+
+### EditModeLayoutConsts_Mainline
+
+*Constants* · **Versions:** Forever `[F----]`
+
+| Name | Type | Value |
+|---|---|---|
+| `EditModeDefaultLayout` | `EditModePresetLayouts` | `Enum.EditModePresetLayouts.Modern` |
+
 ### EditModeLayoutType
 
 Lua: `Enum.EditModeLayoutType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -525,17 +600,49 @@ Lua: `Enum.EditModeLayoutType`
 
 Lua: `Enum.EditModeLossOfControlSetting`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
 | `Size` | 0 |
 
+### EditModeMainActionBarEndCapSetting
+
+Lua: `Enum.EditModeMainActionBarEndCapSetting`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Hidden` | 0 |
+
+### EditModeMainActionBarEndCapSystemIndices
+
+Lua: `Enum.EditModeMainActionBarEndCapSystemIndices`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `EndCapLeft` | 1 |
+| `EndCapRight` | 2 |
+
 ### EditModeMicroMenuSetting
 
 Lua: `Enum.EditModeMicroMenuSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Orientation` | 0 |
+| `Order` | 1 |
+| `Size` | 2 |
+| `DeprecatedEyeSize` | 3 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -548,9 +655,9 @@ Lua: `Enum.EditModeMicroMenuSetting`
 
 Lua: `Enum.EditModeMinimapSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -571,7 +678,7 @@ Lua: `Enum.EditModeMinimapSetting`
 
 Lua: `Enum.EditModeObjectiveTrackerSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -583,7 +690,7 @@ Lua: `Enum.EditModeObjectiveTrackerSetting`
 
 Lua: `Enum.EditModePersonalResourceDisplaySetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -607,7 +714,17 @@ Lua: `Enum.EditModePersonalResourceDisplaySetting`
 
 Lua: `Enum.EditModePresetLayouts`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Modern` | 0 |
+| `Classic` | 1 |
+| `Gamepad` | 2 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -618,7 +735,7 @@ Lua: `Enum.EditModePresetLayouts`
 
 Lua: `Enum.EditModeRaidWarningSetting`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -628,7 +745,7 @@ Lua: `Enum.EditModeRaidWarningSetting`
 
 Lua: `Enum.EditModeSettingDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -640,7 +757,7 @@ Lua: `Enum.EditModeSettingDisplayType`
 
 Lua: `Enum.EditModeStatusTrackingBarSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -653,18 +770,94 @@ Lua: `Enum.EditModeStatusTrackingBarSetting`
 
 Lua: `Enum.EditModeStatusTrackingBarSystemIndices`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
 | `StatusTrackingBar1` | 1 |
 | `StatusTrackingBar2` | 2 |
 
+### EditModeSwingTimerSetting
+
+Lua: `Enum.EditModeSwingTimerSetting`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Scale` | 0 |
+| `Opacity` | 1 |
+| `Visibility` | 2 |
+| `Width` | 3 |
+| `Height` | 4 |
+| `ShowBarTitle` | 5 |
+| `ShowTime` | 6 |
+
+### EditModeSwingTimerSystemIndices
+
+Lua: `Enum.EditModeSwingTimerSystemIndices`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `MainHand` | 1 |
+| `OffHand` | 2 |
+| `Ranged` | 3 |
+
+### EditModeSwingTimerVisibility
+
+Lua: `Enum.EditModeSwingTimerVisibility`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `Always` | 0 |
+| `InCombat` | 1 |
+| `Hidden` | 2 |
+
 ### EditModeSystem
 
 Lua: `Enum.EditModeSystem`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `ActionBar` | 0 |
+| `CastBar` | 1 |
+| `Minimap` | 2 |
+| `UnitFrame` | 3 |
+| `EncounterBar` | 4 |
+| `ExtraAbilities` | 5 |
+| `AuraFrame` | 6 |
+| `TalkingHeadFrame` | 7 |
+| `ChatFrame` | 8 |
+| `VehicleLeaveButton` | 9 |
+| `LootFrame` | 10 |
+| `HudTooltip` | 11 |
+| `ObjectiveTracker` | 12 |
+| `MicroMenu` | 13 |
+| `Bags` | 14 |
+| `StatusTrackingBar` | 15 |
+| `DurabilityFrame` | 16 |
+| `TimerBars` | 17 |
+| `VehicleSeatIndicator` | 18 |
+| `ArchaeologyBar` | 19 |
+| `CooldownViewer` | 20 |
+| `PersonalResourceDisplay` | 21 |
+| `EncounterEvents` | 22 |
+| `DamageMeter` | 23 |
+| `RaidWarning` | 24 |
+| `TotemActionBar` | 25 |
+| `MainActionBarEndCap` | 26 |
+| `GroupFinder` | 27 |
+| `LossOfControl` | 28 |
+| `SwingTimer` | 29 |
+| `GamepadMainActionBar` | 30 |
 
 **In Retail:**
 
@@ -732,7 +925,7 @@ Lua: `Enum.EditModeSystem`
 
 Lua: `Enum.EditModeTimerBarsSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -742,9 +935,9 @@ Lua: `Enum.EditModeTimerBarsSetting`
 
 Lua: `Enum.EditModeUnitFrameSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -803,7 +996,7 @@ Lua: `Enum.EditModeUnitFrameSetting`
 
 Lua: `Enum.EditModeUnitFrameSystemIndices`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -820,7 +1013,7 @@ Lua: `Enum.EditModeUnitFrameSystemIndices`
 
 Lua: `Enum.EditModeVehicleSeatIndicatorSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -830,7 +1023,7 @@ Lua: `Enum.EditModeVehicleSeatIndicatorSetting`
 
 Lua: `Enum.EncounterEventsIconDirection`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -843,7 +1036,7 @@ Lua: `Enum.EncounterEventsIconDirection`
 
 Lua: `Enum.EncounterEventsOrientation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -854,7 +1047,7 @@ Lua: `Enum.EncounterEventsOrientation`
 
 Lua: `Enum.EncounterEventsTooltipAnchor`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -866,7 +1059,7 @@ Lua: `Enum.EncounterEventsTooltipAnchor`
 
 Lua: `Enum.EncounterEventsViewType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -877,7 +1070,7 @@ Lua: `Enum.EncounterEventsViewType`
 
 Lua: `Enum.EncounterEventsVisibility`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -889,7 +1082,7 @@ Lua: `Enum.EncounterEventsVisibility`
 
 Lua: `Enum.MicroMenuOrder`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -900,7 +1093,7 @@ Lua: `Enum.MicroMenuOrder`
 
 Lua: `Enum.MicroMenuOrientation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -911,7 +1104,7 @@ Lua: `Enum.MicroMenuOrientation`
 
 Lua: `Enum.PersonalResourceDisplayVisibleSetting`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -923,7 +1116,7 @@ Lua: `Enum.PersonalResourceDisplayVisibleSetting`
 
 Lua: `Enum.RaidAuraOrganizationType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -935,7 +1128,7 @@ Lua: `Enum.RaidAuraOrganizationType`
 
 Lua: `Enum.RaidDispelDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -947,7 +1140,7 @@ Lua: `Enum.RaidDispelDisplayType`
 
 Lua: `Enum.RaidDispelOverlayType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -959,7 +1152,7 @@ Lua: `Enum.RaidDispelOverlayType`
 
 Lua: `Enum.RaidGroupDisplayType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -972,7 +1165,7 @@ Lua: `Enum.RaidGroupDisplayType`
 
 Lua: `Enum.SortPlayersBy`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -984,7 +1177,7 @@ Lua: `Enum.SortPlayersBy`
 
 Lua: `Enum.ViewArenaSize`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -995,7 +1188,7 @@ Lua: `Enum.ViewArenaSize`
 
 Lua: `Enum.ViewRaidSize`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

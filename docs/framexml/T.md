@@ -2,362 +2,367 @@
 
 [All letters](INDEX.md)
 
-| Function | Retail | Era | TBC | MoP | Defined in |
-|---|---|---|---|---|---|
-| `TabardCharacterModelFrame_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:29` (Era) |
-| `TabardCharacterModelFrame_OnUpdate` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:53` (Era) |
-| `TabardCharacterModelRotateLeftButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:45` (Era) |
-| `TabardCharacterModelRotateRightButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:49` (Era) |
-| `TabardCustomization_Left` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:70` (Retail) |
-| `TabardCustomization_Right` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:76` (Retail) |
-| `TabardFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:61` (Retail) |
-| `TabardFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:3` (Retail) |
-| `TabardFrame_Open` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:20` (Retail) |
-| `TabardFrame_UpdateButtons` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:89` (Retail) |
-| `TabardFrame_UpdateTextures` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:82` (Retail) |
-| `TableHasAnyEntries` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:390` (Retail) |
-| `TableIsEmpty` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:425` (Era) |
-| `TableUtil.CompareValuesAsKeys` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:101` (Retail) |
-| `TableUtil.ContainsAllKeys` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:86` (Retail) |
-| `TableUtil.CopyUnique` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:163` (Retail) |
-| `TableUtil.CopyUniqueByPredicate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:172` (Retail) |
-| `TableUtil.CreatePriorityTable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:632` (Retail) |
-| `TableUtil.Execute` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:266` (Retail) |
-| `TableUtil.ExecuteUntil` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:272` (Retail) |
-| `TableUtil.FindMax` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:309` (Retail) |
-| `TableUtil.FindMin` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:294` (Retail) |
-| `TableUtil.GetHighestNumericalValueInTable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:528` (Retail) |
-| `TableUtil.GetTableValueListFromEnumeration` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:519` (Retail) |
-| `TableUtil.SafeCountIndexTable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:81` (Retail) |
-| `TableUtil.SafeCountTable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:69` (Retail) |
-| `TableUtil.Transform` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:283` (Retail) |
-| `TableUtil.TrySet` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:155` (Retail) |
-| `TalentButtonAnimUtil.TalentButtonAnimationReset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_TalentButtonAnimUtil.lua:9` (Retail) |
-| `TalentButtonUtil.ApplyPosition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:493` (Retail) |
-| `TalentButtonUtil.ApplyPositionAtOffset` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:498` (Retail) |
-| `TalentButtonUtil.CalculateIconTexture` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:537` (Retail) |
-| `TalentButtonUtil.CalculateIconTextureFromInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:526` (Retail) |
-| `TalentButtonUtil.CheckAddRefundInvalidInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:590` (Retail) |
-| `TalentButtonUtil.GetColorForBaseVisualState` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:510` (Retail) |
-| `TalentButtonUtil.GetDescriptionCardTemplate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:486` (Retail) |
-| `TalentButtonUtil.GetHoverAlphaForVisualStyle` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:635` (Retail) |
-| `TalentButtonUtil.GetNameCardTemplate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:489` (Retail) |
-| `TalentButtonUtil.GetRefundInvalidInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:569` (Retail) |
-| `TalentButtonUtil.GetSpecializedChoiceMixin` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:457` (Retail) |
-| `TalentButtonUtil.GetSpecializedMixin` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:436` (Retail) |
-| `TalentButtonUtil.GetSpendSpecializedMixin` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:481` (Retail) |
-| `TalentButtonUtil.GetSquareTemplateForTalentType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:471` (Retail) |
-| `TalentButtonUtil.GetStyleForSearchMatchType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:631` (Retail) |
-| `TalentButtonUtil.GetTemplateForEdgeVisualStyle` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:465` (Retail) |
-| `TalentButtonUtil.GetTemplateForTalentType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:405` (Retail) |
-| `TalentButtonUtil.IsCascadeRepurchaseHistoryEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:564` (Retail) |
-| `TalentButtonUtil.SetSpendText` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:554` (Retail) |
-| `TalentButtonUtil.TranslateNodePositionsToAnchorPositions` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:504` (Retail) |
-| `TalentFrame_Clear` | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:15` (Retail) |
-| `TalentFrame_DrawLines` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:87` (Era) |
-| `TalentFrame_GetArrowTexture` | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:328` (Era) |
-| `TalentFrame_GetArrowTextureCount` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:79` (Era) |
-| `TalentFrame_GetBranchTexture` | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:340` (Era) |
-| `TalentFrame_GetBranchTextureCount` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:83` (Era) |
-| `TalentFrame_Load` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:11` (Retail) |
-| `TalentFrame_LoadUI` | · | · | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:230` (TBC) |
-| `TalentFrame_ResetArrowTextureCount` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:71` (Era) |
-| `TalentFrame_ResetBranches` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:218` (Era) |
-| `TalentFrame_ResetBranchTextureCount` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:75` (Era) |
-| `TalentFrame_SetArrowTexture` | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:312` (Era) |
-| `TalentFrame_SetBranchTexture` | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:319` (Era) |
-| `TalentFrame_SetPrereqs` | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:353` (Era) |
-| `TalentFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:21` (Retail) |
-| `TalentFrame_UpdateRowGlow` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:148` (Retail) |
-| `TalentFrame_UpdateSpecInfoCache` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:173` (Retail) |
-| `TalentFrame_UpdateSpecInfoCacheFromSpecializationInfo` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:233` (Era) |
-| `TalentFrame_UpdateSpecInfoCacheFromTalentTabInfo` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:251` (Era) |
-| `TalentFrame_UpdateTalentPoints` | · | ✓ | ✓ | · | `Blizzard_FrameXML/Vanilla/TalentFrameBase.lua:299` (Era) |
-| `TalentFrameUtil.GenerateTreeCurrencyDisplayCallback` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:217` (Retail) |
-| `TalentFrameUtil.GetActiveSubTreeFromSubTreeSelectionNode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:125` (Retail) |
-| `TalentFrameUtil.GetCurrencyAvailable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:147` (Retail) |
-| `TalentFrameUtil.GetCurrencySpent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:152` (Retail) |
-| `TalentFrameUtil.GetFirstActiveSubTree` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:186` (Retail) |
-| `TalentFrameUtil.GetFirstAvailableSubTreeSelectionNode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:167` (Retail) |
-| `TalentFrameUtil.GetNormalizedSubTreeNodePosition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:203` (Retail) |
-| `TalentFrameUtil.GetSubTreeCurrencyAvailable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:157` (Retail) |
-| `TalentFrameUtil.GetSubTreeCurrencyID` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:142` (Retail) |
-| `TalentFrameUtil.GetSubTreeCurrencySpent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:162` (Retail) |
-| `TalentFrameUtil.GetSubTreesIDsFromSubTreeSelectionNode` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:131` (Retail) |
-| `TalentMicroButton_OnEvent` | · | ✓ | ✓ | ✓ | `Blizzard_MicroMenu/Classic/MainMenuBarMicroButtons.lua:234` (Era) |
-| `TalentUtil.CombineCostArrays` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:34` (Retail) |
-| `TalentUtil.GetReplacesSpellNameFromInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:109` (Retail) |
-| `TalentUtil.GetTalentDescription` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:94` (Retail) |
-| `TalentUtil.GetTalentDescriptionFromInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:90` (Retail) |
-| `TalentUtil.GetTalentName` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:56` (Retail) |
-| `TalentUtil.GetTalentNameFromInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:52` (Retail) |
-| `TalentUtil.GetTalentSubtext` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:75` (Retail) |
-| `TalentUtil.GetTalentSubtextFromInfo` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:71` (Retail) |
-| `TalentUtil.IsFriendlyCondition` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:30` (Retail) |
-| `tAppendAll` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:203` (Retail) |
-| `TargetFrame_OpenMenu` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Mainline/TargetFrame.lua:583` (Retail) |
-| `TargetHealthCheck` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Mainline/TargetFrame.lua:705` (Retail) |
-| `TargetofTargetHealthCheck` | · | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Classic/TargetFrame.lua:986` (Era) |
-| `TaskPOI_OnEnter` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/WorldMapFrame.lua:166` (Retail) |
-| `TaskPOI_OnLeave` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/WorldMapFrame.lua:188` (Retail) |
-| `TaxiFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:127` (Retail) |
-| `TaxiFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:37` (Retail) |
-| `TaxiFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:43` (Retail) |
-| `TaxiNodeOnButtonEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:134` (Retail) |
-| `TaxiNodeOnButtonLeave` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:210` (Retail) |
-| `tCompare` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:110` (Retail) |
-| `tContains` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:79` (Era) |
-| `tDeleteItem` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:59` (Era) |
-| `TextEditButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Communities/GuildInfo.lua:107` (Retail) |
-| `TextToSpeech_GetSelectedVoice` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:71` (Retail) |
-| `TextToSpeech_IsSelectedVoice` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:84` (Retail) |
-| `TextToSpeech_PlayNextQueuedMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:126` (Retail) |
-| `TextToSpeech_PlaySample` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:99` (Retail) |
-| `TextToSpeech_SetRate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:642` (Retail) |
-| `TextToSpeech_SetSelectedVoice` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:95` (Retail) |
-| `TextToSpeech_SetVoice` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:723` (Retail) |
-| `TextToSpeech_SetVolume` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:685` (Retail) |
-| `TextToSpeech_Speak` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:147` (Retail) |
-| `TextToSpeech_StartPlayNextQueuedMessageTimer` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:114` (Retail) |
-| `TextToSpeech_StopAll` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:186` (Retail) |
-| `TextToSpeechButtonFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeech.lua:12` (Retail) |
-| `TextToSpeechChatTypeCheckButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:633` (Retail) |
-| `TextToSpeechFrame_AddMessageObserver` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:835` (Retail) |
-| `TextToSpeechFrame_CheckLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:456` (Retail) |
-| `TextToSpeechFrame_CreateCheckboxes` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:602` (Retail) |
-| `TextToSpeechFrame_DisplaySilentSystemMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:893` (Retail) |
-| `TextToSpeechFrame_GetChatTypeEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:869` (Retail) |
-| `TextToSpeechFrame_IsEventNarrationEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:900` (Retail) |
-| `TextToSpeechFrame_LoadLegacySettings` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:296` (Retail) |
-| `TextToSpeechFrame_MessageEventHandler` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:962` (Retail) |
-| `TextToSpeechFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:480` (Retail) |
-| `TextToSpeechFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:510` (Retail) |
-| `TextToSpeechFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:385` (Retail) |
-| `TextToSpeechFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:501` (Retail) |
-| `TextToSpeechFrame_PlayCooldownAlertMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:827` (Retail) |
-| `TextToSpeechFrame_PlayMessage` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:788` (Retail) |
-| `TextToSpeechFrame_SetChannelEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:881` (Retail) |
-| `TextToSpeechFrame_SetChatTypeEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:861` (Retail) |
-| `TextToSpeechFrame_SetToDefaults` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:514` (Retail) |
-| `TextToSpeechFrame_SetupAlternateVoiceDropdown` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:452` (Retail) |
-| `TextToSpeechFrame_SetupVoiceDropdown` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:448` (Retail) |
-| `TextToSpeechFrame_Show` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:200` (Retail) |
-| `TextToSpeechFrame_ToggleChannelEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:888` (Retail) |
-| `TextToSpeechFrame_ToggleChatTypeEnabled` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:877` (Retail) |
-| `TextToSpeechFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:204` (Retail) |
-| `TextToSpeechFrame_UpdateAlternate` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:253` (Retail) |
-| `TextToSpeechFrame_UpdateCheckboxLayout` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:573` (Retail) |
-| `TextToSpeechFrame_UpdateElementsForTextScale` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:1039` (Retail) |
-| `TextToSpeechFrame_UpdateMessageCheckboxes` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:239` (Retail) |
-| `TextToSpeechFrame_UpdateSliders` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:268` (Retail) |
-| `TextToSpeechFrameAdjustRateSlider_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:679` (Retail) |
-| `TextToSpeechFrameAdjustVolumeSlider_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:697` (Retail) |
-| `TextToSpeechFrameDefaults_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:274` (Retail) |
-| `TextureUtil.AnimateTexCoords` | ✓ | · | · | · | `Blizzard_SharedXMLBase/TextureUtil.lua:27` (Retail) |
-| `TextureUtil.GetSmallIconForRole` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TextureUtil.lua:166` (Retail) |
-| `TextureUtil.GetSmallIconForRoleEnum` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TextureUtil.lua:175` (Retail) |
-| `tFilter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:181` (Retail) |
-| `TicketStatusFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:244` (Retail) |
-| `TicketStatusFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:275` (Retail) |
-| `TicketStatusFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:239` (Retail) |
-| `TicketStatusFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:270` (Retail) |
-| `TicketStatusFrameButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:295` (Retail) |
-| `TicketStatusFrameButton_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:290` (Retail) |
-| `TimeManager_LoadUI` | ✓ | ✓ | ✓ | ✓ | `Blizzard_TimeManager/Blizzard_TimeManager_Bootstrap.lua:2` (Retail) |
-| `TimerTracker_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:180` (Retail) |
-| `TimerTracker_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:44` (Retail) |
-| `TimerTracker_StartTimerOfType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:91` (Retail) |
-| `TimerunningUtil.AddLargeIcon` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:10` (Retail) |
-| `TimerunningUtil.AddSmallIcon` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:6` (Retail) |
-| `TimerunningUtil.AddTinyIcon` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:2` (Retail) |
-| `TimerunningUtil.GetActiveTimerunningSeasonID` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:18` (Retail) |
-| `TimerunningUtil.GetTimerunningBannerHeaderText` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:66` (Retail) |
-| `TimerunningUtil.GetTimerunningChoiceDesc` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:61` (Retail) |
-| `TimerunningUtil.GetTimerunningExpansion` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:56` (Retail) |
-| `TimerunningUtil.TimerunningEnabledForPlayer` | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:14` (Retail) |
-| `TimerUtil.CreateTimedSignalCallbackMap` | ✓ | · | · | · | `Blizzard_SharedXMLBase/TimerUtil.lua:6` (Retail) |
-| `TimeUtil.BetterDate` | ✓ | · | · | · | `Blizzard_SharedXML/TimeUtil.lua:45` (Retail) |
-| `TimeUtil.GetRecentTimeDate` | ✓ | · | · | · | `Blizzard_SharedXML/TimeUtil.lua:23` (Retail) |
-| `tIndexOf` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:71` (Era) |
-| `tInsertUnique` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:209` (Retail) |
-| `tInvert` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:137` (Retail) |
-| `tInvertToArray` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:145` (Retail) |
-| `TitleUtil.GetNameFromTitleMaskID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/TitleUtil.lua:2` (Retail) |
-| `ToggleAchievementFrame` | ✓ | · | · | ✓ | `Blizzard_AchievementUI/Blizzard_AchievementUI_Bootstrap.lua:12` (Retail) |
-| `ToggleAllBags` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:1922` (Retail) |
-| `ToggleBackpack` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:165` (Retail) |
-| `ToggleBackpack_Combined` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:148` (Retail) |
-| `ToggleBackpack_Individual` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:156` (Retail) |
-| `ToggleBag` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:202` (Retail) |
-| `ToggleBag_Combined` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:197` (Retail) |
-| `ToggleBag_Individual` | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:177` (Retail) |
-| `ToggleBattlefieldMap` | ✓ | ✓ | ✓ | ✓ | `Blizzard_BattlefieldMap/Classic/Blizzard_BattlefieldMap_Bootstrap.lua:10` (Retail) |
-| `ToggleCalendar` | ✓ | · | · | ✓ | `Blizzard_Calendar/Blizzard_Calendar_Bootstrap.lua:6` (Retail) |
-| `ToggleChannelFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/ChannelFrameButtonMixin.lua:2` (Retail) |
-| `ToggleCharacter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/CharacterFrame.lua:24` (Retail) |
-| `ToggleChatChannel` | · | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Classic/ChatConfigFrame_Shared.lua:1336` (Era) |
-| `ToggleChatColorNamesByClassGroup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1327` (Retail) |
-| `ToggleChatMessageGroup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1318` (Retail) |
-| `ToggleClickBindingFrame` | ✓ | · | · | · | `Blizzard_ClickBindingUI/Blizzard_ClickBindingUI_Bootstrap.lua:6` (Retail) |
-| `ToggleCollectionsJournal` | ✓ | · | · | ✓ | `Blizzard_Collections/Blizzard_Collections_Bootstrap.lua:13` (Retail) |
-| `ToggleCommunitiesFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Communities/CommunitiesFrame.lua:535` (Retail) |
-| `ToggleCommunityFinder` | ✓ | · | · | · | `Blizzard_Communities/CommunitiesFrame.lua:522` (Retail) |
-| `ToggleCovenantMissionUI` | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:76` (Retail) |
-| `ToggleCovenantRenown` | ✓ | · | · | · | `Blizzard_CovenantRenown/Blizzard_CovenantRenown_Bootstrap.lua:6` (Retail) |
-| `ToggleCustomizationDebugInfo` | ✓ | · | · | · | `Blizzard_FrameXML/CustomizationDebugFrame.lua:3` (Retail) |
-| `ToggleDropDownMenu` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/UIDropDownMenu.lua:1048` (Retail) |
-| `ToggleEncounterJournal` | ✓ | · | · | ✓ | `Blizzard_EncounterJournal/Blizzard_EncounterJournal_Bootstrap.lua:10` (Retail) |
-| `ToggleEngravingFrame` | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:934` (Era) |
-| `ToggleExpansionLandingPage` | ✓ | · | · | · | `Blizzard_ExpansionLandingPage/Blizzard_ExpansionLandingPage.lua:12` (Retail) |
-| `ToggleFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_GlueParent/Mainline/GlueParent.lua:598` (Retail) |
-| `ToggleFramerate` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Classic/WorldFrame.lua:5` (Era) |
-| `ToggleFriendsFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1463` (Retail) |
-| `ToggleFriendsPanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1644` (Retail) |
-| `ToggleFriendsSubPanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1624` (Retail) |
-| `ToggleGameMenu` | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameMenuEsc/Blizzard_GameMenuEsc.lua:108` (Retail) |
-| `ToggleGarrisonBuildingUI` | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:6` (Retail) |
-| `ToggleGarrisonMissionUI` | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:12` (Retail) |
-| `ToggleGlyphFrame` | · | · | · | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:335` (MoP) |
-| `ToggleGuildEventLog` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2828` (Era) |
-| `ToggleGuildFinder` | ✓ | · | · | · | `Blizzard_Communities/CommunitiesFrame.lua:509` (Retail) |
-| `ToggleGuildFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Game/Classic/Game.lua:1` (Retail) |
-| `ToggleGuildInfoFrame` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3300` (Era) |
-| `ToggleHelpFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:103` (Retail) |
-| `ToggleIgnorePanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1680` (Retail) |
-| `ToggleLFDParentFrame` | ✓ | · | · | · | `Blizzard_GroupFinder/Mainline/PVEFrame.lua:57` (Retail) |
-| `ToggleLFGFrame` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:94` (Era) |
-| `ToggleLootHistoryFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/LootHistory.lua:599` (Retail) |
-| `ToggleMajorFactionRenown` | ✓ | · | · | · | `Blizzard_MajorFactions/Blizzard_MajorFactionsLandingTemplates.lua:320` (Retail) |
-| `ToggleMessageDest` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1350` (Retail) |
-| `ToggleMessageSource` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1338` (Retail) |
-| `ToggleMessageType` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1425` (Retail) |
-| `ToggleMessageTypeGroup` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1374` (Retail) |
-| `ToggleMinimap` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Minimap/Mainline/Minimap.lua:176` (Retail) |
-| `ToggleMiniMapRotation` | · | ✓ | ✓ | ✓ | `Blizzard_Minimap/Classic/Minimap.lua:229` (Era) |
-| `ToggleOrderHallTalentUI` | ✓ | · | · | · | `Blizzard_OrderHallUI/Blizzard_OrderHallUI_Bootstrap.lua:6` (Retail) |
-| `TogglePlayerSpellsFrame` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/PlayerSpellsUtil.lua:156` (Retail) |
-| `ToggleProfessionsBook` | ✓ | · | · | · | `Blizzard_ProfessionsBook/Blizzard_ProfessionsBook_Bootstrap.lua:6` (Retail) |
-| `TogglePVPFrame` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/PVPFrameHelpers.lua:1` (MoP) |
-| `TogglePVPScoreboardOrResults` | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1618` (Retail) |
-| `TogglePVPUI` | ✓ | · | · | · | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI_Bootstrap.lua:6` (Retail) |
-| `ToggleQuestLog` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/QuestMapFrame.lua:2070` (Retail) |
-| `ToggleQuestMap` | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:952` (MoP) |
-| `ToggleQuickJoinPanel` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1671` (Retail) |
-| `ToggleRAFPanel` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1662` (Retail) |
-| `ToggleRaidFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1514` (Retail) |
-| `ToggleRecentAlliesPanel` | ✓ | · | · | · | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:1653` (Retail) |
-| `ToggleSocialUI` | ✓ | · | · | · | `Blizzard_SocialUIShared/SocialUIControl.lua:1` (Retail) |
-| `ToggleSpellBook` | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/SpellBookFrame.lua:57` (Era) |
-| `ToggleStoreUI` | ✓ | ✓ | ✓ | ✓ | `Blizzard_Game/Classic/Game.lua:57` (Retail) |
-| `ToggleTalentFrame` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:322` (Era) |
-| `ToggleTextToSpeechFrame` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:520` (Retail) |
-| `ToggleTimeManager` | ✓ | · | · | · | `Blizzard_TimeManager/Blizzard_TimeManager_Bootstrap.lua:6` (Retail) |
-| `ToggleToyCollection` | ✓ | · | · | ✓ | `Blizzard_Collections/Blizzard_Collections_Bootstrap.lua:34` (Retail) |
-| `ToggleUIPanel` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:852` (Retail) |
-| `ToggleWorldMap` | ✓ | ✓ | ✓ | ✓ | `Blizzard_WorldMap/Blizzard_WorldMap.lua:575` (Retail) |
-| `ToggleWorldStateScoreFrame` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/TBC/WorldStateFrame.lua:581` (Era) |
-| `TokenButton_OnClick` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:238` (Era) |
-| `TokenButton_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:5` (Era) |
-| `TokenButtonLinkButton_OnClick` | · | ✓ | ✓ | · | `Blizzard_TokenUI/Blizzard_TokenUI.lua:290` (Era) |
-| `TokenFrame_LoadUI` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:303` (Era) |
-| `TokenFrame_OnEvent` | · | ✓ | ✓ | · | `Blizzard_TokenUI/Blizzard_TokenUI.lua:48` (Era) |
-| `TokenFrame_OnLoad` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:18` (Era) |
-| `TokenFrame_OnShow` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:54` (Era) |
-| `TokenFrame_Update` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:59` (Era) |
-| `TokenFrame_UpdatePopup` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:285` (Era) |
-| `TokenFramePopup_CloseIfHidden` | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:148` (Era) |
-| `TooltipSetLFGCompletionReward` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:59` (Retail) |
-| `TooltipUtil.DebugCopyGameTooltip` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:64` (Retail) |
-| `TooltipUtil.FindLinesFromData` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:48` (Retail) |
-| `TooltipUtil.FindLinesFromGetter` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:43` (Retail) |
-| `TooltipUtil.GetDisplayedItem` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:8` (Retail) |
-| `TooltipUtil.GetDisplayedSpell` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:24` (Retail) |
-| `TooltipUtil.GetDisplayedUnit` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:33` (Retail) |
-| `TooltipUtil.ShouldDoItemComparison` | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:3` (Retail) |
-| `TopBannerManager_BannerFinished` | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:51` (Retail) |
-| `TopBannerManager_IsIdle` | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:60` (Retail) |
-| `TopBannerManager_LoadingScreenDisabled` | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:42` (Retail) |
-| `TopBannerManager_LoadingScreenEnabled` | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:36` (Retail) |
-| `TopBannerManager_Show` | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:17` (Retail) |
-| `tostringall` | ✓ | ✓ | ✓ | ✓ | `Blizzard_PrintHandler/Blizzard_PrintHandler.lua:29` (Retail) |
-| `TradeFrame_AlertItemIfChanged` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:191` (Retail) |
-| `TradeFrame_GetAvailableSlot` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:265` (Retail) |
-| `TradeFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:29` (Retail) |
-| `TradeFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:233` (Retail) |
-| `TradeFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:4` (Retail) |
-| `TradeFrame_OnMouseUp` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:238` (Retail) |
-| `TradeFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:23` (Retail) |
-| `TradeFrame_SetAcceptState` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:205` (Retail) |
-| `TradeFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:67` (Retail) |
-| `TradeFrame_UpdateMoney` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:251` (Retail) |
-| `TradeFrame_UpdatePlayerItem` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:95` (Retail) |
-| `TradeFrame_UpdateTargetItem` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:144` (Retail) |
-| `TradeFrame_UpdateWarnings` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:84` (Retail) |
-| `TradeFrameCancelButton_OnClick` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:225` (Retail) |
-| `TradeFrameTradeButton_Disable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:285` (Retail) |
-| `TradeFrameTradeButton_Enable` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:276` (Retail) |
-| `TradeFrameTradeButton_SetToEnabledState` | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:294` (Retail) |
-| `TradeSkillFrame_LoadUI` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:234` (Era) |
-| `TraitUtil.OpenTraitFrame` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/TraitUtil.lua:6` (Retail) |
-| `TraitUtil.RegisterTraitFrameCallbackByPredicate` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/TraitUtil.lua:27` (Retail) |
-| `TraitUtil.RegisterTraitFrameCallbackByTreeID` | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/TraitUtil.lua:31` (Retail) |
-| `Transmog_LoadUI` | ✓ | · | · | ✓ | `Blizzard_Transmog/Blizzard_Transmog_Bootstrap.lua:2` (Retail) |
-| `TransmogUtil.CanEnchantSource` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:95` (Retail) |
-| `TransmogUtil.CreateCustomSetSlashCommand` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:327` (Retail) |
-| `TransmogUtil.CreateTransmogLocation` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:166` (Retail) |
-| `TransmogUtil.GetBestWeaponInfoForIllusionDressup` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:135` (Retail) |
-| `TransmogUtil.GetCameraVariation` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:433` (Retail) |
-| `TransmogUtil.GetCorrespondingHandTransmogLocation` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:198` (Retail) |
-| `TransmogUtil.GetEmptyItemTransmogInfoList` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:294` (Retail) |
-| `TransmogUtil.GetInfoForEquippedSlot` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:60` (Retail) |
-| `TransmogUtil.GetItemLocationFromTransmogLocation` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:245` (Retail) |
-| `TransmogUtil.GetSetIcon` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:212` (Retail) |
-| `TransmogUtil.GetSlotID` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:148` (Retail) |
-| `TransmogUtil.GetSlotName` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:154` (Retail) |
-| `TransmogUtil.GetTransmogLocation` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:191` (Retail) |
-| `TransmogUtil.GetTransmogLocationLookupKey` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:207` (Retail) |
-| `TransmogUtil.GetUseTransmogSkin` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:413` (Retail) |
-| `TransmogUtil.GetWardrobeModelSetupData` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:405` (Retail) |
-| `TransmogUtil.GetWardrobeModelSetupGearData` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:409` (Retail) |
-| `TransmogUtil.GetWeaponInfoForEnchant` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:115` (Retail) |
-| `TransmogUtil.IsCategoryLegionArtifact` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:253` (Retail) |
-| `TransmogUtil.IsCategoryRangedWeapon` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:257` (Retail) |
-| `TransmogUtil.IsCustomSetCollected` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:515` (Retail) |
-| `TransmogUtil.IsSecondaryTransmoggedForItemLocation` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:236` (Retail) |
-| `TransmogUtil.IsValidItemTransmogInfoList` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:476` (Retail) |
-| `TransmogUtil.IsValidTransmogSlotID` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:261` (Retail) |
-| `TransmogUtil.OpenCollectionToItem` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:267` (Retail) |
-| `TransmogUtil.OpenCollectionToSet` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:273` (Retail) |
-| `TransmogUtil.OpenCollectionUI` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:279` (Retail) |
-| `TransmogUtil.ParseCustomSetSlashCommand` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:359` (Retail) |
-| `TransmogUtil.ToggleFavorite` | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:450` (Retail) |
-| `TravelPassButton_OnEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Mainline/FriendsFrame.lua:2679` (Retail) |
-| `TrialAccountCapReached_Inform` | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:792` (Era) |
-| `TruncatedButton_OnEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:670` (Retail) |
-| `TruncatedButton_OnLeave` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:679` (Retail) |
-| `TruncatedButton_OnSizeChanged` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:665` (Retail) |
-| `TruncatedTooltipScript_OnEnter` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:688` (Retail) |
-| `TruncatedTooltipScript_OnLeave` | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:698` (Retail) |
-| `TryShowAnimaDiversionFrame` | ✓ | · | · | · | `Blizzard_AnimaDiversionUI/Blizzard_AnimaDiversionUI_Bootstrap.lua:6` (Retail) |
-| `TryShowCovenantPreviewFrame` | ✓ | · | · | · | `Blizzard_CovenantPreviewUI/Blizzard_CovenantPreviewUI_Bootstrap.lua:6` (Retail) |
-| `TryUseActionButton` | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ActionButton.lua:108` (Retail) |
-| `tUnorderedRemove` | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:236` (Era) |
-| `TutorialFrame_AlertButton_OnClick` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:740` (Retail) |
-| `TutorialFrame_CheckBadge` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:759` (Retail) |
-| `TutorialFrame_CheckIntro` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TutorialFrame.lua:119` (Era) |
-| `TutorialFrame_CheckNextPrevButtons` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:336` (Retail) |
-| `TutorialFrame_ClearQueue` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:778` (Retail) |
-| `TutorialFrame_ClearTextures` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:608` (Retail) |
-| `TutorialFrame_GetAlertButton` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TutorialFrame.lua:90` (Era) |
-| `TutorialFrame_Hide` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:751` (Retail) |
-| `TutorialFrame_HideAllAlerts` | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TutorialFrame.lua:105` (Era) |
-| `TutorialFrame_NewTutorial` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:666` (Retail) |
-| `TutorialFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:225` (Retail) |
-| `TutorialFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:263` (Retail) |
-| `TutorialFrame_OnKeyDown` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:272` (Retail) |
-| `TutorialFrame_OnLoad` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:189` (Retail) |
-| `TutorialFrame_OnMouseDown` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:303` (Retail) |
-| `TutorialFrame_OnShow` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:258` (Retail) |
-| `TutorialFrame_Update` | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:358` (Retail) |
-| `TutorialFrameNextButton_OnClick` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:727` (Retail) |
-| `TutorialFramePrevButton_OnClick` | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:716` (Retail) |
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `TabardCharacterModelFrame_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:29` (Era) |
+| `TabardCharacterModelFrame_OnUpdate` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:53` (Era) |
+| `TabardCharacterModelRotateLeftButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:45` (Era) |
+| `TabardCharacterModelRotateRightButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/TabardFrame.lua:49` (Era) |
+| `TabardCustomization_Left` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:70` (Forever) |
+| `TabardCustomization_Right` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:76` (Forever) |
+| `TabardFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:61` (Forever) |
+| `TabardFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:3` (Forever) |
+| `TabardFrame_Open` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:20` (Forever) |
+| `TabardFrame_UpdateButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:89` (Forever) |
+| `TabardFrame_UpdateTextures` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TabardFrame.lua:82` (Forever) |
+| `TableHasAnyEntries` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:390` (Forever) |
+| `TableIsEmpty` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:425` (Era) |
+| `TableUtil.CompareValuesAsKeys` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:101` (Forever) |
+| `TableUtil.ContainsAllKeys` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:86` (Forever) |
+| `TableUtil.CopyUnique` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:163` (Forever) |
+| `TableUtil.CopyUniqueByPredicate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:172` (Forever) |
+| `TableUtil.CreatePriorityTable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:632` (Forever) |
+| `TableUtil.Execute` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:266` (Forever) |
+| `TableUtil.ExecuteUntil` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:272` (Forever) |
+| `TableUtil.FindMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:309` (Forever) |
+| `TableUtil.FindMin` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:294` (Forever) |
+| `TableUtil.GetHighestNumericalValueInTable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:528` (Forever) |
+| `TableUtil.GetTableValueListFromEnumeration` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:519` (Forever) |
+| `TableUtil.SafeCountIndexTable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:81` (Forever) |
+| `TableUtil.SafeCountTable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:69` (Forever) |
+| `TableUtil.Transform` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:283` (Forever) |
+| `TableUtil.TrySet` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:155` (Forever) |
+| `TalentButtonAnimUtil.TalentButtonAnimationReset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_TalentButtonAnimUtil.lua:9` (Forever) |
+| `TalentButtonUtil.ApplyPosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:500` (Forever) |
+| `TalentButtonUtil.ApplyPositionAtOffset` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:505` (Forever) |
+| `TalentButtonUtil.CalculateIconTexture` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:544` (Forever) |
+| `TalentButtonUtil.CalculateIconTextureFromInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:533` (Forever) |
+| `TalentButtonUtil.CheckAddRefundInvalidInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:597` (Forever) |
+| `TalentButtonUtil.GetColorForBaseVisualState` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:517` (Forever) |
+| `TalentButtonUtil.GetDescriptionCardTemplate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:493` (Forever) |
+| `TalentButtonUtil.GetHoverAlphaForVisualStyle` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:642` (Forever) |
+| `TalentButtonUtil.GetNameCardTemplate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:496` (Forever) |
+| `TalentButtonUtil.GetRefundInvalidInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:576` (Forever) |
+| `TalentButtonUtil.GetSpecializedChoiceMixin` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:464` (Forever) |
+| `TalentButtonUtil.GetSpecializedMixin` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:443` (Forever) |
+| `TalentButtonUtil.GetSpendSpecializedMixin` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:488` (Forever) |
+| `TalentButtonUtil.GetSquareTemplateForTalentType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:478` (Forever) |
+| `TalentButtonUtil.GetStyleForSearchMatchType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:638` (Forever) |
+| `TalentButtonUtil.GetTemplateForEdgeVisualStyle` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:472` (Forever) |
+| `TalentButtonUtil.GetTemplateForTalentType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:412` (Forever) |
+| `TalentButtonUtil.IsCascadeRepurchaseHistoryEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:571` (Forever) |
+| `TalentButtonUtil.SetSpendText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:561` (Forever) |
+| `TalentButtonUtil.TranslateNodePositionsToAnchorPositions` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:511` (Forever) |
+| `TalentFrame_Clear` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:15` (Forever) |
+| `TalentFrame_DrawLines` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:87` (Era) |
+| `TalentFrame_GetArrowTexture` | · | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:328` (Era) |
+| `TalentFrame_GetArrowTextureCount` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:79` (Era) |
+| `TalentFrame_GetBranchTexture` | · | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:340` (Era) |
+| `TalentFrame_GetBranchTextureCount` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:83` (Era) |
+| `TalentFrame_Load` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:11` (Forever) |
+| `TalentFrame_LoadUI` | · | · | · | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:230` (TBC) |
+| `TalentFrame_ResetArrowTextureCount` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:71` (Era) |
+| `TalentFrame_ResetBranches` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:218` (Era) |
+| `TalentFrame_ResetBranchTextureCount` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:75` (Era) |
+| `TalentFrame_SetArrowTexture` | · | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:312` (Era) |
+| `TalentFrame_SetBranchTexture` | · | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:319` (Era) |
+| `TalentFrame_SetPrereqs` | · | · | ✓ | ✓ | · | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:353` (Era) |
+| `TalentFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Cata/TalentFrameBase.lua:21` (Forever) |
+| `TalentFrame_UpdateRowGlow` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:148` (Forever) |
+| `TalentFrame_UpdateSpecInfoCache` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TalentFrameBase.lua:173` (Forever) |
+| `TalentFrame_UpdateSpecInfoCacheFromSpecializationInfo` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:233` (Era) |
+| `TalentFrame_UpdateSpecInfoCacheFromTalentTabInfo` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TalentFrameBase_Shared.lua:251` (Era) |
+| `TalentFrame_UpdateTalentPoints` | · | · | ✓ | ✓ | · | `Blizzard_FrameXML/Vanilla/TalentFrameBase.lua:299` (Era) |
+| `TalentFrameUtil.GenerateTreeCurrencyDisplayCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:217` (Forever) |
+| `TalentFrameUtil.GetActiveSubTreeFromSubTreeSelectionNode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:125` (Forever) |
+| `TalentFrameUtil.GetCurrencyAvailable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:147` (Forever) |
+| `TalentFrameUtil.GetCurrencySpent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:152` (Forever) |
+| `TalentFrameUtil.GetFirstActiveSubTree` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:186` (Forever) |
+| `TalentFrameUtil.GetFirstAvailableSubTreeSelectionNode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:167` (Forever) |
+| `TalentFrameUtil.GetNormalizedSubTreeNodePosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:203` (Forever) |
+| `TalentFrameUtil.GetSubTreeCurrencyAvailable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:157` (Forever) |
+| `TalentFrameUtil.GetSubTreeCurrencyID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:142` (Forever) |
+| `TalentFrameUtil.GetSubTreeCurrencySpent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:162` (Forever) |
+| `TalentFrameUtil.GetSubTreesIDsFromSubTreeSelectionNode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:131` (Forever) |
+| `TalentMicroButton_OnEvent` | · | · | ✓ | ✓ | ✓ | `Blizzard_MicroMenu/Classic/MainMenuBarMicroButtons.lua:234` (Era) |
+| `TalentUtil.CombineCostArrays` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:34` (Forever) |
+| `TalentUtil.GetReplacesSpellNameFromInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:109` (Forever) |
+| `TalentUtil.GetTalentDescription` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:94` (Forever) |
+| `TalentUtil.GetTalentDescriptionFromInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:90` (Forever) |
+| `TalentUtil.GetTalentName` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:56` (Forever) |
+| `TalentUtil.GetTalentNameFromInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:52` (Forever) |
+| `TalentUtil.GetTalentSubtext` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:75` (Forever) |
+| `TalentUtil.GetTalentSubtextFromInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:71` (Forever) |
+| `TalentUtil.IsFriendlyCondition` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedTalentUI/Blizzard_SharedTalentUtil.lua:30` (Forever) |
+| `tAppendAll` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:203` (Forever) |
+| `TargetFrame_OpenMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Mainline/TargetFrame.lua:623` (Forever) |
+| `TargetHealthCheck` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Mainline/TargetFrame.lua:749` (Forever) |
+| `TargetofTargetHealthCheck` | · | · | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Classic/TargetFrame.lua:986` (Era) |
+| `TaskPOI_OnEnter` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/WorldMapFrame.lua:166` (Forever) |
+| `TaskPOI_OnLeave` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/WorldMapFrame.lua:188` (Forever) |
+| `TaxiFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:127` (Forever) |
+| `TaxiFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:37` (Forever) |
+| `TaxiFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:43` (Forever) |
+| `TaxiNodeOnButtonEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:134` (Forever) |
+| `TaxiNodeOnButtonLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:210` (Forever) |
+| `tCompare` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:110` (Forever) |
+| `tContains` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:79` (Era) |
+| `tDeleteItem` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:59` (Era) |
+| `TextEditButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Communities/GuildInfo.lua:107` (Forever) |
+| `TextToSpeech_GetSelectedVoice` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:71` (Forever) |
+| `TextToSpeech_IsSelectedVoice` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:84` (Forever) |
+| `TextToSpeech_PlayNextQueuedMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:126` (Forever) |
+| `TextToSpeech_PlaySample` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:99` (Forever) |
+| `TextToSpeech_SetRate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:642` (Forever) |
+| `TextToSpeech_SetSelectedVoice` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:95` (Forever) |
+| `TextToSpeech_SetVoice` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:723` (Forever) |
+| `TextToSpeech_SetVolume` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:685` (Forever) |
+| `TextToSpeech_Speak` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:147` (Forever) |
+| `TextToSpeech_StartPlayNextQueuedMessageTimer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:114` (Forever) |
+| `TextToSpeech_StopAll` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:186` (Forever) |
+| `TextToSpeechButtonFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeech.lua:12` (Forever) |
+| `TextToSpeechChatTypeCheckButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:633` (Forever) |
+| `TextToSpeechFrame_AddMessageObserver` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:835` (Forever) |
+| `TextToSpeechFrame_CheckLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:456` (Forever) |
+| `TextToSpeechFrame_CreateCheckboxes` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:602` (Forever) |
+| `TextToSpeechFrame_DisplaySilentSystemMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:893` (Forever) |
+| `TextToSpeechFrame_GetChatTypeEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:869` (Forever) |
+| `TextToSpeechFrame_IsEventNarrationEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:900` (Forever) |
+| `TextToSpeechFrame_LoadLegacySettings` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:296` (Forever) |
+| `TextToSpeechFrame_MessageEventHandler` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:962` (Forever) |
+| `TextToSpeechFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:480` (Forever) |
+| `TextToSpeechFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:510` (Forever) |
+| `TextToSpeechFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:385` (Forever) |
+| `TextToSpeechFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:501` (Forever) |
+| `TextToSpeechFrame_PlayCooldownAlertMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:827` (Forever) |
+| `TextToSpeechFrame_PlayMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:788` (Forever) |
+| `TextToSpeechFrame_SetChannelEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:881` (Forever) |
+| `TextToSpeechFrame_SetChatTypeEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:861` (Forever) |
+| `TextToSpeechFrame_SetToDefaults` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:514` (Forever) |
+| `TextToSpeechFrame_SetupAlternateVoiceDropdown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:452` (Forever) |
+| `TextToSpeechFrame_SetupVoiceDropdown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:448` (Forever) |
+| `TextToSpeechFrame_Show` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:200` (Forever) |
+| `TextToSpeechFrame_ToggleChannelEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:888` (Forever) |
+| `TextToSpeechFrame_ToggleChatTypeEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:877` (Forever) |
+| `TextToSpeechFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:204` (Forever) |
+| `TextToSpeechFrame_UpdateAlternate` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:253` (Forever) |
+| `TextToSpeechFrame_UpdateCheckboxLayout` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:573` (Forever) |
+| `TextToSpeechFrame_UpdateElementsForTextScale` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:1039` (Forever) |
+| `TextToSpeechFrame_UpdateMessageCheckboxes` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:239` (Forever) |
+| `TextToSpeechFrame_UpdateSliders` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:268` (Forever) |
+| `TextToSpeechFrameAdjustRateSlider_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:679` (Forever) |
+| `TextToSpeechFrameAdjustVolumeSlider_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:697` (Forever) |
+| `TextToSpeechFrameDefaults_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:274` (Forever) |
+| `TextureUtil.AnimateTexCoords` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLBase/TextureUtil.lua:27` (Forever) |
+| `TextureUtil.GetSmallIconForRole` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TextureUtil.lua:166` (Forever) |
+| `TextureUtil.GetSmallIconForRoleEnum` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TextureUtil.lua:175` (Forever) |
+| `tFilter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:181` (Forever) |
+| `TicketStatusFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:244` (Forever) |
+| `TicketStatusFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:275` (Forever) |
+| `TicketStatusFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:239` (Forever) |
+| `TicketStatusFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:270` (Forever) |
+| `TicketStatusFrameButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:295` (Forever) |
+| `TicketStatusFrameButton_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:290` (Forever) |
+| `TimeManager_LoadUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_TimeManager/Blizzard_TimeManager_Bootstrap.lua:2` (Forever) |
+| `TimerTracker_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:180` (Forever) |
+| `TimerTracker_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:44` (Forever) |
+| `TimerTracker_StartTimerOfType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Timer.lua:91` (Forever) |
+| `TimerunningUtil.AddLargeIcon` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:10` (Forever) |
+| `TimerunningUtil.AddSmallIcon` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:6` (Forever) |
+| `TimerunningUtil.AddTinyIcon` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:2` (Forever) |
+| `TimerunningUtil.GetActiveTimerunningSeasonID` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:18` (Forever) |
+| `TimerunningUtil.GetTimerunningBannerHeaderText` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:66` (Forever) |
+| `TimerunningUtil.GetTimerunningChoiceDesc` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:61` (Forever) |
+| `TimerunningUtil.GetTimerunningExpansion` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:56` (Forever) |
+| `TimerunningUtil.TimerunningEnabledForPlayer` | ✓ | ✓ | · | · | · | `Blizzard_TimerunningUtil/Blizzard_TimerunningUtil.lua:14` (Forever) |
+| `TimerUtil.CreateTimedSignalCallbackMap` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLBase/TimerUtil.lua:6` (Forever) |
+| `TimeUtil.BetterDate` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/TimeUtil.lua:45` (Forever) |
+| `TimeUtil.GetRecentTimeDate` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/TimeUtil.lua:23` (Forever) |
+| `tIndexOf` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:71` (Era) |
+| `tInsertUnique` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:209` (Forever) |
+| `tInvert` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:137` (Forever) |
+| `tInvertToArray` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:145` (Forever) |
+| `TitleUtil.GetNameFromTitleMaskID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/TitleUtil.lua:2` (Forever) |
+| `ToggleAchievementFrame` | ✓ | ✓ | · | · | ✓ | `Blizzard_AchievementUI/Blizzard_AchievementUI_Bootstrap.lua:12` (Forever) |
+| `ToggleAllBags` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:2172` (Forever) |
+| `ToggleBackpack` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:188` (Forever) |
+| `ToggleBackpack_Combined` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:171` (Forever) |
+| `ToggleBackpack_Individual` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:179` (Forever) |
+| `ToggleBag` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:236` (Forever) |
+| `ToggleBag_Combined` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:231` (Forever) |
+| `ToggleBag_Individual` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:200` (Forever) |
+| `ToggleBattlefieldMap` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_BattlefieldMap/Classic/Blizzard_BattlefieldMap_Bootstrap.lua:10` (Forever) |
+| `ToggleCalendar` | ✓ | ✓ | · | · | ✓ | `Blizzard_Calendar/Blizzard_Calendar_Bootstrap.lua:6` (Forever) |
+| `ToggleChannelFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrameBase/Mainline/ChannelFrameButtonMixin.lua:2` (Forever) |
+| `ToggleCharacter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Camelot/CharacterFrame.lua:2` (Forever) |
+| `ToggleChatChannel` | · | · | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Classic/ChatConfigFrame_Shared.lua:1336` (Era) |
+| `ToggleChatColorNamesByClassGroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1341` (Forever) |
+| `ToggleChatMessageGroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1332` (Forever) |
+| `ToggleClickBindingFrame` | ✓ | ✓ | · | · | · | `Blizzard_ClickBindingUI/Blizzard_ClickBindingUI_Bootstrap.lua:6` (Forever) |
+| `ToggleCollectionsJournal` | ✓ | ✓ | · | · | ✓ | `Blizzard_Collections/Blizzard_Collections_Bootstrap.lua:13` (Forever) |
+| `ToggleCommunitiesFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Communities/CommunitiesFrame.lua:572` (Forever) |
+| `ToggleCommunityFinder` | ✓ | ✓ | · | · | · | `Blizzard_Communities/CommunitiesFrame.lua:559` (Forever) |
+| `ToggleCovenantMissionUI` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:76` (Retail) |
+| `ToggleCovenantRenown` | ✓ | ✓ | · | · | · | `Blizzard_CovenantRenown/Blizzard_CovenantRenown_Bootstrap.lua:6` (Forever) |
+| `ToggleCustomizationDebugInfo` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/CustomizationDebugFrame.lua:3` (Forever) |
+| `ToggleDropDownMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/UIDropDownMenu.lua:1048` (Forever) |
+| `ToggleEncounterJournal` | · | ✓ | · | · | ✓ | `Blizzard_EncounterJournal/Blizzard_EncounterJournal_Bootstrap.lua:10` (Retail) |
+| `ToggleEngravingFrame` | · | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:934` (Era) |
+| `ToggleExpansionLandingPage` | · | ✓ | · | · | · | `Blizzard_ExpansionLandingPage/Blizzard_ExpansionLandingPage.lua:12` (Retail) |
+| `ToggleFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GlueParent/Mainline/GlueParent.lua:646` (Forever) |
+| `ToggleFramerate` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Classic/WorldFrame.lua:5` (Era) |
+| `ToggleFriendsFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1263` (Forever) |
+| `ToggleFriendsPanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1385` (Forever) |
+| `ToggleFriendsSubPanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1365` (Forever) |
+| `ToggleGameMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameMenuEsc/Blizzard_GameMenuEsc.lua:108` (Forever) |
+| `ToggleGarrisonBuildingUI` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:6` (Retail) |
+| `ToggleGarrisonMissionUI` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:12` (Retail) |
+| `ToggleGlyphFrame` | · | · | · | · | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:335` (MoP) |
+| `ToggleGroupFinderFrame` | ✓ | · | · | · | · | `Blizzard_Game/Shared/Game.lua:73` (Forever) |
+| `ToggleGuildEventLog` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2828` (Era) |
+| `ToggleGuildFinder` | ✓ | ✓ | · | · | · | `Blizzard_Communities/CommunitiesFrame.lua:546` (Forever) |
+| `ToggleGuildFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Game/Classic/Game.lua:1` (Forever) |
+| `ToggleGuildInfoFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:3300` (Era) |
+| `ToggleHelpFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_HelpFrame/HelpFrame.lua:103` (Forever) |
+| `ToggleIgnorePanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1421` (Forever) |
+| `ToggleLegacyChallenges` | ✓ | · | · | · | · | `Blizzard_LegacySystem/Blizzard_LegacySystem_Bootstrap.lua:22` (Forever) |
+| `ToggleLegacySystemUI` | ✓ | · | · | · | · | `Blizzard_LegacySystem/Blizzard_LegacySystem_Bootstrap.lua:6` (Forever) |
+| `ToggleLFDParentFrame` | · | ✓ | · | · | · | `Blizzard_GroupFinder/Mainline/PVEFrame.lua:57` (Retail) |
+| `ToggleLFGFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:94` (Era) |
+| `ToggleLootHistoryFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/LootHistory.lua:665` (Forever) |
+| `ToggleLootRollFrame` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/GroupLootFrame.lua:1053` (Forever) |
+| `ToggleMajorFactionRenown` | ✓ | ✓ | · | · | · | `Blizzard_MajorFactions/Blizzard_MajorFactionsLandingTemplates.lua:320` (Forever) |
+| `ToggleMessageDest` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1364` (Forever) |
+| `ToggleMessageSource` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1352` (Forever) |
+| `ToggleMessageType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1439` (Forever) |
+| `ToggleMessageTypeGroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1388` (Forever) |
+| `ToggleMinimap` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Minimap/Mainline/Minimap.lua:153` (Forever) |
+| `ToggleMiniMapRotation` | · | · | ✓ | ✓ | ✓ | `Blizzard_Minimap/Classic/Minimap.lua:229` (Era) |
+| `ToggleOrderHallTalentUI` | ✓ | ✓ | · | · | · | `Blizzard_OrderHallUI/Blizzard_OrderHallUI_Bootstrap.lua:6` (Forever) |
+| `TogglePlayerSpellsFrame` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/PlayerSpellsUtil.lua:157` (Forever) |
+| `ToggleProfessionsBook` | ✓ | ✓ | · | · | · | `Blizzard_ProfessionsBook/Blizzard_ProfessionsBook_Bootstrap.lua:6` (Forever) |
+| `TogglePVPFrame` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/PVPFrameHelpers.lua:1` (MoP) |
+| `TogglePVPScoreboardOrResults` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_QueueStatusFrame/Mainline/QueueStatusFrame.lua:1369` (Forever) |
+| `TogglePVPUI` | · | ✓ | · | · | · | `Blizzard_PVPUI/Mainline/Blizzard_PVPUI_Bootstrap.lua:6` (Retail) |
+| `ToggleQuestLog` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Cata/QuestLogFrame.lua:44` (Forever) |
+| `ToggleQuestMap` | · | · | · | · | ✓ | `Blizzard_UIPanels_Game/Wrath/QuestMapFrame.lua:952` (MoP) |
+| `ToggleQuickJoinPanel` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1412` (Forever) |
+| `ToggleRAFPanel` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1403` (Forever) |
+| `ToggleRaidFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1310` (Forever) |
+| `ToggleRecentAlliesPanel` | ✓ | ✓ | · | · | · | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1394` (Forever) |
+| `ToggleSocialUI` | ✓ | ✓ | · | · | · | `Blizzard_SocialUIShared/SocialUIControl.lua:1` (Forever) |
+| `ToggleSpellBook` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/SpellBookFrame.lua:57` (Era) |
+| `ToggleStoreUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Game/Classic/Game.lua:57` (Forever) |
+| `ToggleTalentFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:322` (Era) |
+| `ToggleTextToSpeechFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:520` (Forever) |
+| `ToggleTimeManager` | ✓ | ✓ | · | · | · | `Blizzard_TimeManager/Blizzard_TimeManager_Bootstrap.lua:6` (Forever) |
+| `ToggleToyCollection` | ✓ | ✓ | · | · | ✓ | `Blizzard_Collections/Blizzard_Collections_Bootstrap.lua:34` (Forever) |
+| `ToggleUIPanel` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIParentPanelManager/Shared/UIParentPanelManager.lua:862` (Forever) |
+| `ToggleWorldMap` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_WorldMap/Blizzard_WorldMap.lua:1445` (Forever) |
+| `ToggleWorldStateScoreFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/TBC/WorldStateFrame.lua:581` (Era) |
+| `TokenButton_OnClick` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:238` (Era) |
+| `TokenButton_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:5` (Era) |
+| `TokenButtonLinkButton_OnClick` | · | · | ✓ | ✓ | · | `Blizzard_TokenUI/Blizzard_TokenUI.lua:290` (Era) |
+| `TokenFrame_LoadUI` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:303` (Era) |
+| `TokenFrame_OnEvent` | · | · | ✓ | ✓ | · | `Blizzard_TokenUI/Blizzard_TokenUI.lua:48` (Era) |
+| `TokenFrame_OnLoad` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:18` (Era) |
+| `TokenFrame_OnShow` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:54` (Era) |
+| `TokenFrame_Update` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:59` (Era) |
+| `TokenFrame_UpdatePopup` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:285` (Era) |
+| `TokenFramePopup_CloseIfHidden` | · | · | ✓ | ✓ | ✓ | `Blizzard_TokenUI/Blizzard_TokenUI.lua:148` (Era) |
+| `TooltipSetLFGCompletionReward` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:69` (Forever) |
+| `TooltipUtil.DebugCopyGameTooltip` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:64` (Forever) |
+| `TooltipUtil.FindLinesFromData` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:48` (Forever) |
+| `TooltipUtil.FindLinesFromGetter` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:43` (Forever) |
+| `TooltipUtil.GetDisplayedItem` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:8` (Forever) |
+| `TooltipUtil.GetDisplayedSpell` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:24` (Forever) |
+| `TooltipUtil.GetDisplayedUnit` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:33` (Forever) |
+| `TooltipUtil.ShouldDoItemComparison` | ✓ | ✓ | · | · | · | `Blizzard_SharedXMLGame/Tooltip/TooltipUtil.lua:3` (Forever) |
+| `TopBannerManager_BannerFinished` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:51` (Forever) |
+| `TopBannerManager_IsIdle` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:60` (Forever) |
+| `TopBannerManager_LoadingScreenDisabled` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:42` (Forever) |
+| `TopBannerManager_LoadingScreenEnabled` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:36` (Forever) |
+| `TopBannerManager_Show` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/TopBannerManager.lua:17` (Forever) |
+| `tostringall` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_PrintHandler/Blizzard_PrintHandler.lua:29` (Forever) |
+| `TradeFrame_AlertItemIfChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:196` (Forever) |
+| `TradeFrame_GetAvailableSlot` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:274` (Forever) |
+| `TradeFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:34` (Forever) |
+| `TradeFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:238` (Forever) |
+| `TradeFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:4` (Forever) |
+| `TradeFrame_OnMouseUp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:247` (Forever) |
+| `TradeFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:23` (Forever) |
+| `TradeFrame_SetAcceptState` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:210` (Forever) |
+| `TradeFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:72` (Forever) |
+| `TradeFrame_UpdateMoney` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:260` (Forever) |
+| `TradeFrame_UpdatePlayerItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:100` (Forever) |
+| `TradeFrame_UpdateTargetItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:149` (Forever) |
+| `TradeFrame_UpdateWarnings` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:89` (Forever) |
+| `TradeFrameCancelButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:230` (Forever) |
+| `TradeFrameTradeButton_Disable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:294` (Forever) |
+| `TradeFrameTradeButton_Enable` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:285` (Forever) |
+| `TradeFrameTradeButton_SetToEnabledState` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/TradeFrame.lua:303` (Forever) |
+| `TradeSkillFrame_LoadUI` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:234` (Era) |
+| `TraitUtil.OpenTraitFrame` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/TraitUtil.lua:6` (Forever) |
+| `TraitUtil.RegisterTraitFrameCallbackByPredicate` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/TraitUtil.lua:27` (Forever) |
+| `TraitUtil.RegisterTraitFrameCallbackByTreeID` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/TraitUtil.lua:31` (Forever) |
+| `Transmog_LoadUI` | ✓ | ✓ | · | · | ✓ | `Blizzard_Transmog/Blizzard_Transmog_Bootstrap.lua:2` (Forever) |
+| `TransmogUtil.CanEnchantSource` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:96` (Forever) |
+| `TransmogUtil.CreateCustomSetSlashCommand` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:328` (Forever) |
+| `TransmogUtil.CreateTransmogLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:167` (Forever) |
+| `TransmogUtil.GetBestWeaponInfoForIllusionDressup` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:136` (Forever) |
+| `TransmogUtil.GetCameraVariation` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:434` (Forever) |
+| `TransmogUtil.GetCorrespondingHandTransmogLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:199` (Forever) |
+| `TransmogUtil.GetEmptyItemTransmogInfoList` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:295` (Forever) |
+| `TransmogUtil.GetInfoForEquippedSlot` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:61` (Forever) |
+| `TransmogUtil.GetItemLocationFromTransmogLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:246` (Forever) |
+| `TransmogUtil.GetSetIcon` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:213` (Forever) |
+| `TransmogUtil.GetSlotID` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:149` (Forever) |
+| `TransmogUtil.GetSlotName` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:155` (Forever) |
+| `TransmogUtil.GetTransmogLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:192` (Forever) |
+| `TransmogUtil.GetTransmogLocationLookupKey` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:208` (Forever) |
+| `TransmogUtil.GetUseTransmogSkin` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:414` (Forever) |
+| `TransmogUtil.GetWardrobeModelSetupData` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:406` (Forever) |
+| `TransmogUtil.GetWardrobeModelSetupGearData` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:410` (Forever) |
+| `TransmogUtil.GetWeaponInfoForEnchant` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:116` (Forever) |
+| `TransmogUtil.IsCategoryLegionArtifact` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:254` (Forever) |
+| `TransmogUtil.IsCategoryRangedWeapon` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:258` (Forever) |
+| `TransmogUtil.IsCustomSetCollected` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:516` (Forever) |
+| `TransmogUtil.IsSecondaryTransmoggedForItemLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:237` (Forever) |
+| `TransmogUtil.IsValidItemTransmogInfoList` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:477` (Forever) |
+| `TransmogUtil.IsValidTransmogSlotID` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:262` (Forever) |
+| `TransmogUtil.OpenCollectionToItem` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:268` (Forever) |
+| `TransmogUtil.OpenCollectionToSet` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:274` (Forever) |
+| `TransmogUtil.OpenCollectionUI` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:280` (Forever) |
+| `TransmogUtil.ParseCustomSetSlashCommand` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:360` (Forever) |
+| `TransmogUtil.ToggleFavorite` | ✓ | ✓ | · | · | ✓ | `Blizzard_TransmogShared/Blizzard_TransmogShared.lua:451` (Forever) |
+| `TravelPassButton_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:2400` (Forever) |
+| `TrialAccountCapReached_Inform` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:792` (Era) |
+| `TruncatedButton_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:757` (Forever) |
+| `TruncatedButton_OnLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:766` (Forever) |
+| `TruncatedButton_OnSizeChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:752` (Forever) |
+| `TruncatedTooltipScript_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:775` (Forever) |
+| `TruncatedTooltipScript_OnLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:785` (Forever) |
+| `TryAddHonorColumn` | ✓ | · | · | · | · | `Blizzard_PVPMatch/Camelot/PVPMatchTableOverrides.lua:37` (Forever) |
+| `TryShowAnimaDiversionFrame` | ✓ | ✓ | · | · | · | `Blizzard_AnimaDiversionUI/Blizzard_AnimaDiversionUI_Bootstrap.lua:6` (Forever) |
+| `TryShowCovenantPreviewFrame` | ✓ | ✓ | · | · | · | `Blizzard_CovenantPreviewUI/Blizzard_CovenantPreviewUI_Bootstrap.lua:6` (Forever) |
+| `TryUseActionButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ActionButton.lua:108` (Forever) |
+| `tUnorderedRemove` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:236` (Era) |
+| `TutorialFrame_AlertButton_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:740` (Forever) |
+| `TutorialFrame_CheckBadge` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:759` (Forever) |
+| `TutorialFrame_CheckIntro` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TutorialFrame.lua:119` (Era) |
+| `TutorialFrame_CheckNextPrevButtons` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:336` (Forever) |
+| `TutorialFrame_ClearQueue` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:778` (Forever) |
+| `TutorialFrame_ClearTextures` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:608` (Forever) |
+| `TutorialFrame_GetAlertButton` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TutorialFrame.lua:90` (Era) |
+| `TutorialFrame_Hide` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:751` (Forever) |
+| `TutorialFrame_HideAllAlerts` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Classic/TutorialFrame.lua:105` (Era) |
+| `TutorialFrame_NewTutorial` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:666` (Forever) |
+| `TutorialFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:225` (Forever) |
+| `TutorialFrame_OnHide` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:263` (Forever) |
+| `TutorialFrame_OnKeyDown` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:272` (Forever) |
+| `TutorialFrame_OnLoad` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:189` (Forever) |
+| `TutorialFrame_OnMouseDown` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:303` (Forever) |
+| `TutorialFrame_OnShow` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:258` (Forever) |
+| `TutorialFrame_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:358` (Forever) |
+| `TutorialFrameNextButton_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:727` (Forever) |
+| `TutorialFramePrevButton_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/TutorialFrame.lua:716` (Forever) |

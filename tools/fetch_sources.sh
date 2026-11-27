@@ -3,7 +3,7 @@
 set -euo pipefail
 DEST="${1:-.sources}"
 mkdir -p "$DEST"; cd "$DEST"
-for b in live classic_era classic_anniversary classic; do
+for b in forever live classic_era classic_anniversary classic; do
   rm -rf "ui_$b" "bir_$b"
   git clone -q --depth 1 -b "$b" https://github.com/Gethe/wow-ui-source "ui_$b"   # ~40 MB each
   (cd "ui_$b" && git log -1 --format=%s > .build)

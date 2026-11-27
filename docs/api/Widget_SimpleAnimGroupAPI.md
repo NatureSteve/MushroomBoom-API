@@ -5,44 +5,44 @@
 - **Blizzard system name(s):** SimpleAnimGroupAPI
 - **Source file(s):** `SimpleAnimGroupAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateAnimation](#objcreateanimation) | ✓ | ✓ | ✓ | ✓ |
-| [Finish](#objfinish) | ✓ | ✓ | ✓ | ✓ |
-| [GetAnimationSpeedMultiplier](#objgetanimationspeedmultiplier) | ✓ | ✓ | ✓ | ✓ |
-| [GetAnimations](#objgetanimations) | ✓ | ✓ | ✓ | ✓ |
-| [GetDuration](#objgetduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetElapsed](#objgetelapsed) | ✓ | ✓ | ✓ | ✓ |
-| [GetLoopState](#objgetloopstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetLooping](#objgetlooping) | ✓ | ✓ | ✓ | ✓ |
-| [GetProgress](#objgetprogress) | ✓ | ✓ | ✓ | ✓ |
-| [GetScript](#objgetscript) | ✓ | ✓ | ✓ | ✓ |
-| [HasScript](#objhasscript) | ✓ | ✓ | ✓ | ✓ |
-| [HookScript](#objhookscript) | ✓ | ✓ | ✓ | ✓ |
-| [IsDone](#objisdone) | ✓ | ✓ | ✓ | ✓ |
-| [IsPaused](#objispaused) | ✓ | ✓ | ✓ | ✓ |
-| [IsPendingFinish](#objispendingfinish) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlaying](#objisplaying) | ✓ | ✓ | ✓ | ✓ |
-| [IsReverse](#objisreverse) | ✓ | ✓ | ✓ | ✓ |
-| [IsSetToFinalAlpha](#objissettofinalalpha) | ✓ | ✓ | ✓ | ✓ |
-| [Pause](#objpause) | ✓ | ✓ | ✓ | ✓ |
-| [Play](#objplay) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveAnimations](#objremoveanimations) | ✓ | ✓ | ✓ | ✓ |
-| [Restart](#objrestart) | ✓ | ✓ | ✓ | ✓ |
-| [SetAnimationSpeedMultiplier](#objsetanimationspeedmultiplier) | ✓ | ✓ | ✓ | ✓ |
-| [SetLooping](#objsetlooping) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlaying](#objsetplaying) | ✓ | ✓ | ✓ | ✓ |
-| [SetScript](#objsetscript) | ✓ | ✓ | ✓ | ✓ |
-| [SetToFinalAlpha](#objsettofinalalpha) | ✓ | ✓ | ✓ | ✓ |
-| [Stop](#objstop) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateAnimation](#objcreateanimation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Finish](#objfinish) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAnimationSpeedMultiplier](#objgetanimationspeedmultiplier) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAnimations](#objgetanimations) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDuration](#objgetduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetElapsed](#objgetelapsed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLoopState](#objgetloopstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLooping](#objgetlooping) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProgress](#objgetprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScript](#objgetscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasScript](#objhasscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HookScript](#objhookscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDone](#objisdone) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPaused](#objispaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPendingFinish](#objispendingfinish) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlaying](#objisplaying) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsReverse](#objisreverse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSetToFinalAlpha](#objissettofinalalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Pause](#objpause) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Play](#objplay) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveAnimations](#objremoveanimations) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Restart](#objrestart) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAnimationSpeedMultiplier](#objsetanimationspeedmultiplier) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetLooping](#objsetlooping) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlaying](#objsetplaying) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScript](#objsetscript) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToFinalAlpha](#objsettofinalalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Stop](#objstop) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CreateAnimation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anim = obj:CreateAnimation(animationType?, name?, templateName?)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=NotAllowed`, `ChecksForbiddenAspects=[{'Argument': 'self
 
 ### Finish
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Finish()
@@ -70,7 +70,7 @@ obj:Finish()
 
 ### GetAnimationSpeedMultiplier
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 animationSpeedMultiplier = obj:GetAnimationSpeedMultiplier()
@@ -82,7 +82,7 @@ animationSpeedMultiplier = obj:GetAnimationSpeedMultiplier()
 
 ### GetAnimations
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 anims = obj:GetAnimations()
@@ -94,7 +94,7 @@ anims = obj:GetAnimations()
 
 ### GetDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 durationSec = obj:GetDuration()
@@ -106,7 +106,7 @@ durationSec = obj:GetDuration()
 
 ### GetElapsed
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 elapsedSec = obj:GetElapsed()
@@ -120,7 +120,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### GetLoopState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 loopState = obj:GetLoopState()
@@ -134,7 +134,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### GetLooping
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 loopType = obj:GetLooping()
@@ -146,7 +146,7 @@ loopType = obj:GetLooping()
 
 ### GetProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 progress = obj:GetProgress()
@@ -160,9 +160,9 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### GetScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 script = obj:GetScript(scriptTypeName, bindingType)
@@ -196,7 +196,7 @@ script = obj:GetScript(scriptTypeName, bindingType?)
 
 ### HasScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasScript = obj:HasScript(scriptName)
@@ -214,9 +214,9 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectType']`, `ConstSecretAc
 
 ### HookScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 success = obj:HookScript(scriptTypeName, script, bindingType)
@@ -248,7 +248,7 @@ obj:HookScript(scriptTypeName, script, bindingType?)
 
 ### IsDone
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isDone = obj:IsDone()
@@ -262,7 +262,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPaused = obj:IsPaused()
@@ -276,7 +276,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsPendingFinish
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPendingFinish = obj:IsPendingFinish()
@@ -290,7 +290,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsPlaying
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPlaying = obj:IsPlaying()
@@ -304,7 +304,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsReverse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isReverse = obj:IsReverse()
@@ -318,7 +318,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### IsSetToFinalAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isSetToFinalAlpha = obj:IsSetToFinalAlpha()
@@ -330,7 +330,7 @@ isSetToFinalAlpha = obj:IsSetToFinalAlpha()
 
 ### Pause
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Pause()
@@ -338,7 +338,7 @@ obj:Pause()
 
 ### Play
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Play(reverse, offset)
@@ -353,7 +353,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### RemoveAnimations
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RemoveAnimations()
@@ -361,7 +361,7 @@ obj:RemoveAnimations()
 
 ### Restart
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Restart(reverse, offset)
@@ -376,7 +376,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAnimationSpeedMultiplier
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAnimationSpeedMultiplier(animationSpeedMultiplier)
@@ -390,7 +390,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetLooping
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetLooping(loopType)
@@ -404,7 +404,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetPlaying
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPlaying(play)
@@ -418,9 +418,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetScript
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetScript(scriptTypeName, script?)
@@ -446,7 +446,7 @@ obj:SetScript(scriptTypeName, script?)
 
 ### SetToFinalAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToFinalAlpha(setToFinalAlpha)
@@ -460,7 +460,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Stop
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Stop()

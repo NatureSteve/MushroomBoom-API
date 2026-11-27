@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** Threat
 - **Source file(s):** `ThreatDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetThreatStatusColor](#getthreatstatuscolor) | ✓ | ✓ | ✓ | ✓ |
-| [IsThreatWarningEnabled](#isthreatwarningenabled) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetThreatStatusColor](#getthreatstatuscolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsThreatWarningEnabled](#isthreatwarningenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetThreatStatusColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB = GetThreatStatusColor(gameErrorIndex)
@@ -36,7 +36,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsThreatWarningEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = IsThreatWarningEnabled()

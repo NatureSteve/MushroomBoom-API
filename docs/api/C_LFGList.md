@@ -5,68 +5,68 @@
 - **Blizzard system name(s):** LFGList
 - **Source file(s):** `LFGListInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CanActiveEntryUseAutoAccept](#c_lfglistcanactiveentryuseautoaccept) | ✓ | ✓ | ✓ | ✓ |
-| [CanCreateQuestGroup](#c_lfglistcancreatequestgroup) | ✓ | ✓ | ✓ | ✓ |
-| [CanCreateScenarioGroup](#c_lfglistcancreatescenariogroup) | ✓ | · | · | · |
-| [ClearApplicationTextFields](#c_lfglistclearapplicationtextfields) | ✓ | ✓ | ✓ | ✓ |
-| [ClearCreationTextFields](#c_lfglistclearcreationtextfields) | ✓ | ✓ | ✓ | ✓ |
-| [ClearSearchTextFields](#c_lfglistclearsearchtextfields) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmCensoredActiveEntry](#c_lfglistconfirmcensoredactiveentry) | ✓ | · | · | · |
-| [CopyActiveEntryInfoToCreationFields](#c_lfglistcopyactiveentryinfotocreationfields) | ✓ | ✓ | ✓ | ✓ |
-| [CreateListing](#c_lfglistcreatelisting) | ✓ | ✓ | ✓ | ✓ |
-| [CreateScenarioListing](#c_lfglistcreatescenariolisting) | ✓ | · | · | · |
-| [DoesCensoredTextMatch](#c_lfglistdoescensoredtextmatch) | ✓ | · | · | · |
-| [DoesEntryTitleMatchPrebuiltTitle](#c_lfglistdoesentrytitlematchprebuilttitle) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveEntryInfo](#c_lfglistgetactiveentryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetActivityFullName](#c_lfglistgetactivityfullname) | ✓ | ✓ | ✓ | ✓ |
-| [GetActivityGroupInfo](#c_lfglistgetactivitygroupinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetActivityInfoTable](#c_lfglistgetactivityinfotable) | ✓ | ✓ | ✓ | ✓ |
-| [GetAdvancedFilter](#c_lfglistgetadvancedfilter) | ✓ | · | · | · |
-| [GetApplicantBestDungeonScore](#c_lfglistgetapplicantbestdungeonscore) | ✓ | · | · | · |
-| [GetApplicantDungeonScoreForListing](#c_lfglistgetapplicantdungeonscoreforlisting) | ✓ | ✓ | ✓ | ✓ |
-| [GetApplicantInfo](#c_lfglistgetapplicantinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetApplicantPvpRatingInfoForListing](#c_lfglistgetapplicantpvpratinginfoforlisting) | ✓ | ✓ | ✓ | ✓ |
-| [GetAvailableActivityGroups](#c_lfglistgetavailableactivitygroups) | ✓ | ✓ | ✓ | ✓ |
-| [GetFilteredSearchResults](#c_lfglistgetfilteredsearchresults) | ✓ | ✓ | ✓ | ✓ |
-| [GetGroupLeaverCountsByRole](#c_lfglistgetgroupleavercountsbyrole) | ✓ | ✓ | ✓ | ✓ |
-| [GetKeystoneForActivity](#c_lfglistgetkeystoneforactivity) | ✓ | ✓ | ✓ | ✓ |
-| [GetLfgCategoryInfo](#c_lfglistgetlfgcategoryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetOwnedKeystoneActivityAndGroupAndLevel](#c_lfglistgetownedkeystoneactivityandgroupandlevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlaystyleString](#c_lfglistgetplaystylestring) | ✓ | ✓ | ✓ | ✓ |
-| [GetPremadeGroupFinderStyle](#c_lfglistgetpremadegroupfinderstyle) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchResultInfo](#c_lfglistgetsearchresultinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchResultLeaderInfo](#c_lfglistgetsearchresultleaderinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchResultPlayerInfo](#c_lfglistgetsearchresultplayerinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetSearchResults](#c_lfglistgetsearchresults) | ✓ | ✓ | ✓ | ✓ |
-| [HasActiveEntryInfo](#c_lfglisthasactiveentryinfo) | ✓ | ✓ | ✓ | ✓ |
-| [HasSearchResultInfo](#c_lfglisthassearchresultinfo) | ✓ | ✓ | ✓ | ✓ |
-| [IsCensoredActiveEntryUnresolved](#c_lfglistiscensoredactiveentryunresolved) | ✓ | · | · | · |
-| [IsPlayerAuthenticatedForLFG](#c_lfglistisplayerauthenticatedforlfg) | ✓ | ✓ | ✓ | ✓ |
-| [IsPlayerValidForEndgameFieldEdits](#c_lfglistisplayervalidforendgamefieldedits) | ✓ | ✓ | ✓ | ✓ |
-| [IsPremadeGroupFinderEnabled](#c_lfglistispremadegroupfinderenabled) | ✓ | ✓ | ✓ | ✓ |
-| [ListingUsesEndgameEditRestrictions](#c_lfglistlistingusesendgameeditrestrictions) | ✓ | ✓ | ✓ | ✓ |
-| [ReportGroupAsAdvertisement](#c_lfglistreportgroupasadvertisement) | ✓ | ✓ | ✓ | ✓ |
-| [RevealCensoredActiveEntry](#c_lfglistrevealcensoredactiveentry) | ✓ | · | · | · |
-| [RevealCensoredSearchResult](#c_lfglistrevealcensoredsearchresult) | ✓ | · | · | · |
-| [SaveAdvancedFilter](#c_lfglistsaveadvancedfilter) | ✓ | · | · | · |
-| [Search](#c_lfglistsearch) | ✓ | ✓ | ✓ | ✓ |
-| [SetEntryTitle](#c_lfglistsetentrytitle) | ✓ | ✓ | ✓ | ✓ |
-| [SetSearchToActivity](#c_lfglistsetsearchtoactivity) | ✓ | ✓ | ✓ | ✓ |
-| [SetSearchToQuestID](#c_lfglistsetsearchtoquestid) | ✓ | ✓ | ✓ | ✓ |
-| [SetSearchToScenarioID](#c_lfglistsetsearchtoscenarioid) | ✓ | · | · | · |
-| [UpdateListing](#c_lfglistupdatelisting) | ✓ | ✓ | ✓ | ✓ |
-| [ValidateRequiredDungeonScore](#c_lfglistvalidaterequireddungeonscore) | ✓ | ✓ | ✓ | ✓ |
-| [ValidateRequiredPvpRatingForActivity](#c_lfglistvalidaterequiredpvpratingforactivity) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CanActiveEntryUseAutoAccept](#c_lfglistcanactiveentryuseautoaccept) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanCreateQuestGroup](#c_lfglistcancreatequestgroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanCreateScenarioGroup](#c_lfglistcancreatescenariogroup) | ✓ | ✓ | · | · | · |
+| [ClearApplicationTextFields](#c_lfglistclearapplicationtextfields) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearCreationTextFields](#c_lfglistclearcreationtextfields) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearSearchTextFields](#c_lfglistclearsearchtextfields) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmCensoredActiveEntry](#c_lfglistconfirmcensoredactiveentry) | ✓ | ✓ | · | · | · |
+| [CopyActiveEntryInfoToCreationFields](#c_lfglistcopyactiveentryinfotocreationfields) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateListing](#c_lfglistcreatelisting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateScenarioListing](#c_lfglistcreatescenariolisting) | ✓ | ✓ | · | · | · |
+| [DoesCensoredTextMatch](#c_lfglistdoescensoredtextmatch) | ✓ | ✓ | · | · | · |
+| [DoesEntryTitleMatchPrebuiltTitle](#c_lfglistdoesentrytitlematchprebuilttitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveEntryInfo](#c_lfglistgetactiveentryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActivityFullName](#c_lfglistgetactivityfullname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActivityGroupInfo](#c_lfglistgetactivitygroupinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActivityInfoTable](#c_lfglistgetactivityinfotable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAdvancedFilter](#c_lfglistgetadvancedfilter) | ✓ | ✓ | · | · | · |
+| [GetApplicantBestDungeonScore](#c_lfglistgetapplicantbestdungeonscore) | ✓ | ✓ | · | · | · |
+| [GetApplicantDungeonScoreForListing](#c_lfglistgetapplicantdungeonscoreforlisting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetApplicantInfo](#c_lfglistgetapplicantinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetApplicantPvpRatingInfoForListing](#c_lfglistgetapplicantpvpratinginfoforlisting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAvailableActivityGroups](#c_lfglistgetavailableactivitygroups) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFilteredSearchResults](#c_lfglistgetfilteredsearchresults) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGroupLeaverCountsByRole](#c_lfglistgetgroupleavercountsbyrole) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetKeystoneForActivity](#c_lfglistgetkeystoneforactivity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLfgCategoryInfo](#c_lfglistgetlfgcategoryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOwnedKeystoneActivityAndGroupAndLevel](#c_lfglistgetownedkeystoneactivityandgroupandlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlaystyleString](#c_lfglistgetplaystylestring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPremadeGroupFinderStyle](#c_lfglistgetpremadegroupfinderstyle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchResultInfo](#c_lfglistgetsearchresultinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchResultLeaderInfo](#c_lfglistgetsearchresultleaderinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchResultPlayerInfo](#c_lfglistgetsearchresultplayerinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSearchResults](#c_lfglistgetsearchresults) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasActiveEntryInfo](#c_lfglisthasactiveentryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSearchResultInfo](#c_lfglisthassearchresultinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCensoredActiveEntryUnresolved](#c_lfglistiscensoredactiveentryunresolved) | ✓ | ✓ | · | · | · |
+| [IsPlayerAuthenticatedForLFG](#c_lfglistisplayerauthenticatedforlfg) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPlayerValidForEndgameFieldEdits](#c_lfglistisplayervalidforendgamefieldedits) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPremadeGroupFinderEnabled](#c_lfglistispremadegroupfinderenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ListingUsesEndgameEditRestrictions](#c_lfglistlistingusesendgameeditrestrictions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReportGroupAsAdvertisement](#c_lfglistreportgroupasadvertisement) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RevealCensoredActiveEntry](#c_lfglistrevealcensoredactiveentry) | ✓ | ✓ | · | · | · |
+| [RevealCensoredSearchResult](#c_lfglistrevealcensoredsearchresult) | ✓ | ✓ | · | · | · |
+| [SaveAdvancedFilter](#c_lfglistsaveadvancedfilter) | ✓ | ✓ | · | · | · |
+| [Search](#c_lfglistsearch) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEntryTitle](#c_lfglistsetentrytitle) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSearchToActivity](#c_lfglistsetsearchtoactivity) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSearchToQuestID](#c_lfglistsetsearchtoquestid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSearchToScenarioID](#c_lfglistsetsearchtoscenarioid) | ✓ | ✓ | · | · | · |
+| [UpdateListing](#c_lfglistupdatelisting) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ValidateRequiredDungeonScore](#c_lfglistvalidaterequireddungeonscore) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ValidateRequiredPvpRatingForActivity](#c_lfglistvalidaterequiredpvpratingforactivity) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_LFGList.CanActiveEntryUseAutoAccept
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUseAutoAccept = C_LFGList.CanActiveEntryUseAutoAccept()
@@ -78,7 +78,7 @@ canUseAutoAccept = C_LFGList.CanActiveEntryUseAutoAccept()
 
 ### C_LFGList.CanCreateQuestGroup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canCreate = C_LFGList.CanCreateQuestGroup(questID)
@@ -96,7 +96,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.CanCreateScenarioGroup
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canCreate = C_LFGList.CanCreateScenarioGroup(scenarioID)
@@ -114,7 +114,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.ClearApplicationTextFields
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.ClearApplicationTextFields()
@@ -122,7 +122,7 @@ C_LFGList.ClearApplicationTextFields()
 
 ### C_LFGList.ClearCreationTextFields
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.ClearCreationTextFields()
@@ -130,7 +130,7 @@ C_LFGList.ClearCreationTextFields()
 
 ### C_LFGList.ClearSearchTextFields
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.ClearSearchTextFields()
@@ -138,7 +138,7 @@ C_LFGList.ClearSearchTextFields()
 
 ### C_LFGList.ConfirmCensoredActiveEntry
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LFGList.ConfirmCensoredActiveEntry()
@@ -146,7 +146,7 @@ C_LFGList.ConfirmCensoredActiveEntry()
 
 ### C_LFGList.CopyActiveEntryInfoToCreationFields
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.CopyActiveEntryInfoToCreationFields()
@@ -154,7 +154,7 @@ C_LFGList.CopyActiveEntryInfoToCreationFields()
 
 ### C_LFGList.CreateListing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_LFGList.CreateListing(createData)
@@ -172,7 +172,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.CreateScenarioListing
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canCreate = C_LFGList.CreateScenarioListing(activityID, itemLevel, autoAccept, privateGroup, scenarioID)
@@ -194,7 +194,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.DoesCensoredTextMatch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMatch = C_LFGList.DoesCensoredTextMatch(name, comment)
@@ -213,7 +213,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.DoesEntryTitleMatchPrebuiltTitle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 matches = C_LFGList.DoesEntryTitleMatchPrebuiltTitle(activityID, groupID, playstyle?, generalPlaystyle?)
@@ -234,7 +234,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetActiveEntryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 entryData = C_LFGList.GetActiveEntryInfo()
@@ -248,7 +248,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`
 
 ### C_LFGList.GetActivityFullName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fullName = C_LFGList.GetActivityFullName(activityID, questID?, showWarmode?)
@@ -268,7 +268,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetActivityGroupInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, orderIndex = C_LFGList.GetActivityGroupInfo(groupID)
@@ -287,7 +287,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetActivityInfoTable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 activityInfo = C_LFGList.GetActivityInfoTable(activityID, questID?, showWarmode?)
@@ -307,7 +307,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetAdvancedFilter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 options = C_LFGList.GetAdvancedFilter()
@@ -319,7 +319,7 @@ options = C_LFGList.GetAdvancedFilter()
 
 ### C_LFGList.GetApplicantBestDungeonScore
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bestDungeonScoreForListing = C_LFGList.GetApplicantBestDungeonScore(localID, applicantIndex)
@@ -338,7 +338,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetApplicantDungeonScoreForListing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bestDungeonScoreForListing = C_LFGList.GetApplicantDungeonScoreForListing(localID, applicantIndex, activityID)
@@ -358,7 +358,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetApplicantInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 applicantData = C_LFGList.GetApplicantInfo(applicantID)
@@ -376,7 +376,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_LFGList.GetApplicantPvpRatingInfoForListing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 pvpRatingInfo = C_LFGList.GetApplicantPvpRatingInfoForListing(localID, applicantIndex, activityID)
@@ -396,7 +396,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetAvailableActivityGroups
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 activityIDs = C_LFGList.GetAvailableActivityGroups(categoryID, filter)
@@ -415,7 +415,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetFilteredSearchResults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalResultsFound, filteredResults = C_LFGList.GetFilteredSearchResults()
@@ -428,7 +428,7 @@ totalResultsFound, filteredResults = C_LFGList.GetFilteredSearchResults()
 
 ### C_LFGList.GetGroupLeaverCountsByRole
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tankLeavers, healerLeavers, damageLeavers = C_LFGList.GetGroupLeaverCountsByRole()
@@ -442,7 +442,7 @@ tankLeavers, healerLeavers, damageLeavers = C_LFGList.GetGroupLeaverCountsByRole
 
 ### C_LFGList.GetKeystoneForActivity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 level = C_LFGList.GetKeystoneForActivity(activityID)
@@ -460,7 +460,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetLfgCategoryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 categoryData = C_LFGList.GetLfgCategoryInfo(categoryID)
@@ -478,7 +478,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetOwnedKeystoneActivityAndGroupAndLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 activityID, groupID, keystoneLevel = C_LFGList.GetOwnedKeystoneActivityAndGroupAndLevel(getTimewalking)
@@ -498,7 +498,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetPlaystyleString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 playstyleString = C_LFGList.GetPlaystyleString(playstyle, generalPlaystyle, activityInfo)
@@ -518,7 +518,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.GetPremadeGroupFinderStyle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 style = C_LFGList.GetPremadeGroupFinderStyle()
@@ -530,7 +530,7 @@ style = C_LFGList.GetPremadeGroupFinderStyle()
 
 ### C_LFGList.GetSearchResultInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 searchResultData = C_LFGList.GetSearchResultInfo(searchResultID)
@@ -548,7 +548,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_LFGList.GetSearchResultLeaderInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 leaderInfo = C_LFGList.GetSearchResultLeaderInfo(searchResultID)
@@ -566,7 +566,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_LFGList.GetSearchResultPlayerInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 playerInfo = C_LFGList.GetSearchResultPlayerInfo(searchResultID, memberIndex)
@@ -585,7 +585,7 @@ Flags: `MayReturnNothing`, `SecretInChatMessagingLockdown`, `SecretArguments=All
 
 ### C_LFGList.GetSearchResults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 totalResultsFound, results = C_LFGList.GetSearchResults()
@@ -598,7 +598,7 @@ totalResultsFound, results = C_LFGList.GetSearchResults()
 
 ### C_LFGList.HasActiveEntryInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasActiveEntryInfo = C_LFGList.HasActiveEntryInfo()
@@ -610,7 +610,7 @@ hasActiveEntryInfo = C_LFGList.HasActiveEntryInfo()
 
 ### C_LFGList.HasSearchResultInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSearchResultInfo = C_LFGList.HasSearchResultInfo(searchResultID)
@@ -628,7 +628,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.IsCensoredActiveEntryUnresolved
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isUnresolved = C_LFGList.IsCensoredActiveEntryUnresolved()
@@ -640,7 +640,7 @@ isUnresolved = C_LFGList.IsCensoredActiveEntryUnresolved()
 
 ### C_LFGList.IsPlayerAuthenticatedForLFG
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAuthenticated = C_LFGList.IsPlayerAuthenticatedForLFG(activityCategoryID?)
@@ -658,7 +658,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.IsPlayerValidForEndgameFieldEdits
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isValid = C_LFGList.IsPlayerValidForEndgameFieldEdits()
@@ -670,7 +670,7 @@ isValid = C_LFGList.IsPlayerValidForEndgameFieldEdits()
 
 ### C_LFGList.IsPremadeGroupFinderEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_LFGList.IsPremadeGroupFinderEnabled()
@@ -682,7 +682,7 @@ enabled = C_LFGList.IsPremadeGroupFinderEnabled()
 
 ### C_LFGList.ListingUsesEndgameEditRestrictions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEndgameListing = C_LFGList.ListingUsesEndgameEditRestrictions(activityID)
@@ -700,7 +700,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.ReportGroupAsAdvertisement
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.ReportGroupAsAdvertisement(searchResultID)
@@ -714,7 +714,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.RevealCensoredActiveEntry
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LFGList.RevealCensoredActiveEntry()
@@ -722,7 +722,7 @@ C_LFGList.RevealCensoredActiveEntry()
 
 ### C_LFGList.RevealCensoredSearchResult
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LFGList.RevealCensoredSearchResult(searchResultID)
@@ -736,7 +736,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.SaveAdvancedFilter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LFGList.SaveAdvancedFilter(options)
@@ -750,7 +750,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.Search
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.Search(categoryID, filter, preferredFilters, languageFilter?, searchCrossFactionListings?, advancedFilter?, activityIDsFilter?)
@@ -770,7 +770,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.SetEntryTitle
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.SetEntryTitle(activityID, groupID, playstyle?, generalPlaystyle?)
@@ -787,7 +787,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.SetSearchToActivity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.SetSearchToActivity(activityID)
@@ -801,7 +801,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.SetSearchToQuestID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_LFGList.SetSearchToQuestID(questID)
@@ -815,7 +815,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.SetSearchToScenarioID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LFGList.SetSearchToScenarioID(scenarioID)
@@ -829,7 +829,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.UpdateListing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = C_LFGList.UpdateListing(createData)
@@ -847,7 +847,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.ValidateRequiredDungeonScore
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 passes = C_LFGList.ValidateRequiredDungeonScore(dungeonScore)
@@ -865,7 +865,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGList.ValidateRequiredPvpRatingForActivity
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 passes = C_LFGList.ValidateRequiredPvpRatingForActivity(activityID, rating)
@@ -884,28 +884,29 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LFG_GROUP_DELISTED_LEADERSHIP_CHANGE](#lfg_group_delisted_leadership_change) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_ACTIVE_ENTRY_UPDATE](#lfg_list_active_entry_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_APPLICANT_LIST_UPDATED](#lfg_list_applicant_list_updated) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_APPLICANT_UPDATED](#lfg_list_applicant_updated) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_APPLICATION_STATUS_UPDATED](#lfg_list_application_status_updated) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_AVAILABILITY_UPDATE](#lfg_list_availability_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE](#lfg_list_censored_active_entry_update) | ✓ | · | · | · |
-| [LFG_LIST_ENTRY_CREATION_FAILED](#lfg_list_entry_creation_failed) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_ENTRY_EXPIRED_TIMEOUT](#lfg_list_entry_expired_timeout) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS](#lfg_list_entry_expired_too_many_players) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_JOINED_GROUP](#lfg_list_joined_group) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY](#lfg_list_revealed_censored_active_entry) | ✓ | · | · | · |
-| [LFG_LIST_SEARCH_FAILED](#lfg_list_search_failed) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_SEARCH_RESULTS_RECEIVED](#lfg_list_search_results_received) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_SEARCH_RESULT_UPDATED](#lfg_list_search_result_updated) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_UPDATE_SEARCH_RESULTS](#lfg_list_update_search_results) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LFG_GROUP_DELISTED_LEADERSHIP_CHANGE](#lfg_group_delisted_leadership_change) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_ACTIVE_ENTRY_UPDATE](#lfg_list_active_entry_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_APPLICANT_LIST_UPDATED](#lfg_list_applicant_list_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_APPLICANT_UPDATED](#lfg_list_applicant_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_APPLICATION_STATUS_UPDATED](#lfg_list_application_status_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_AVAILABILITY_UPDATE](#lfg_list_availability_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE](#lfg_list_censored_active_entry_update) | ✓ | ✓ | · | · | · |
+| [LFG_LIST_ENTRY_CREATION_FAILED](#lfg_list_entry_creation_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_ENTRY_EXPIRED_TIMEOUT](#lfg_list_entry_expired_timeout) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS](#lfg_list_entry_expired_too_many_players) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_JOINED_GROUP](#lfg_list_joined_group) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY](#lfg_list_revealed_censored_active_entry) | ✓ | ✓ | · | · | · |
+| [LFG_LIST_SEARCH_FAILED](#lfg_list_search_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_SEARCH_RESULTS_RECEIVED](#lfg_list_search_results_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_SEARCH_RESULT_UPDATED](#lfg_list_search_result_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LIST_SHOW_SEARCH](#lfg_list_show_search) | ✓ | · | · | · | · |
+| [LFG_LIST_UPDATE_SEARCH_RESULTS](#lfg_list_update_search_results) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### LFG_GROUP_DELISTED_LEADERSHIP_CHANGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -916,7 +917,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_ACTIVE_ENTRY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -926,7 +927,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_APPLICANT_LIST_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -937,7 +938,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_APPLICANT_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -947,7 +948,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_APPLICATION_STATUS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -960,7 +961,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_AVAILABILITY_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -968,7 +969,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_CENSORED_ACTIVE_ENTRY_UPDATE
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -978,7 +979,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_ENTRY_CREATION_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -986,7 +987,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_ENTRY_EXPIRED_TIMEOUT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -994,7 +995,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1002,7 +1003,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_JOINED_GROUP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1013,7 +1014,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -1021,7 +1022,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_SEARCH_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1031,7 +1032,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_SEARCH_RESULTS_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1039,7 +1040,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_SEARCH_RESULT_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1047,9 +1048,20 @@ Flags: `SynchronousEvent`
 
 Flags: `SynchronousEvent`
 
+### LFG_LIST_SHOW_SEARCH
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `activityIDsFilter` | `number[]?` |  |
+| `showAllLevelRanges` | `bool` |  |
+
+Flags: `SynchronousEvent`
+
 ### LFG_LIST_UPDATE_SEARCH_RESULTS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1059,7 +1071,7 @@ Flags: `SynchronousEvent`
 
 ### AdvancedFilterOptions
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1082,7 +1094,7 @@ Flags: `SynchronousEvent`
 
 ### BestDungeonScoreMapInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1095,7 +1107,7 @@ Flags: `SynchronousEvent`
 
 ### GroupFinderActivityInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1128,9 +1140,9 @@ Flags: `SynchronousEvent`
 
 ### LfgApplicantData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1156,7 +1168,7 @@ Flags: `SynchronousEvent`
 
 ### LfgCategoryData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1170,7 +1182,30 @@ Flags: `SynchronousEvent`
 
 ### LfgEntryData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `activityIDs` | `number[]` | NeverSecret |
+| `requiredItemLevel` | `number` |  |
+| `requiredHonorLevel` | `number` |  |
+| `name` | `kstringLfgListApplicant` |  |
+| `comment` | `kstringLfgListApplicant` |  |
+| `voiceChat` | `kstringLfgListApplicant` |  |
+| `voiceMode` | [`LFGEntryVoiceMode`](LFGConstants.md#lfgentryvoicemode) |  |
+| `censored` | `bool` |  |
+| `duration` | `time_t` |  |
+| `autoAccept` | `bool` |  |
+| `privateGroup` | `bool` |  |
+| `questID` | `number?` |  |
+| `requiredDungeonScore` | `number?` |  |
+| `requiredPvpRating` | `number?` |  |
+| `playstyle` | [`LFGEntryPlaystyle?`](LFGConstants.md#lfgentryplaystyle) |  |
+| `generalPlaystyle` | [`LFGEntryGeneralPlaystyle?`](LFGConstants.md#lfgentrygeneralplaystyle) |  |
+| `isCrossFactionListing` | `bool` |  |
+| `newPlayerFriendly` | `bool` |  |
 
 **In Retail:**
 
@@ -1217,7 +1252,26 @@ Flags: `SynchronousEvent`
 
 ### LfgListingCreateData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `activityIDs` | `number[]` |  |
+| `questID` | `number?` |  |
+| `isAutoAccept` | `bool` | default `False` |
+| `isCrossFactionListing` | `bool` | default `False` |
+| `isPrivateGroup` | `bool` | default `False` |
+| `newPlayerFriendly` | `bool` | default `False` |
+| `playstyle` | [`LFGEntryPlaystyle`](LFGConstants.md#lfgentryplaystyle) | default `None` |
+| `generalPlaystyle` | [`LFGEntryGeneralPlaystyle`](LFGConstants.md#lfgentrygeneralplaystyle) | default `None` |
+| `requiredDungeonScore` | `number` | default `0` |
+| `requiredItemLevel` | `number` | default `0` |
+| `requiredPvpRating` | `number` | default `0` |
+| `voiceMode` | [`LFGEntryVoiceMode`](LFGConstants.md#lfgentryvoicemode) | default `None` |
+
+**In Retail, Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1235,7 +1289,44 @@ Flags: `SynchronousEvent`
 
 ### LfgSearchResultData
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `searchResultID` | `number` |  |
+| `activityIDs` | `number[]` |  |
+| `leaderName` | `string?` |  |
+| `name` | `kstringLfgListSearch` |  |
+| `comment` | `kstringLfgListSearch` |  |
+| `voiceChat` | `kstringLfgListSearch` |  |
+| `voiceMode` | [`LFGEntryVoiceMode`](LFGConstants.md#lfgentryvoicemode) |  |
+| `censored` | `bool` |  |
+| `requiredItemLevel` | `number` |  |
+| `requiredHonorLevel` | `number` |  |
+| `hasSelf` | `bool` |  |
+| `numMembers` | `number` |  |
+| `numBNetFriends` | `number` |  |
+| `numCharFriends` | `number` |  |
+| `numGuildMates` | `number` |  |
+| `isDelisted` | `bool` |  |
+| `autoAccept` | `bool` |  |
+| `isWarMode` | `bool` |  |
+| `age` | `time_t` |  |
+| `questID` | `number?` |  |
+| `leaderOverallDungeonScore` | `number?` |  |
+| `leaderDungeonScoreInfo` | [`BestDungeonScoreMapInfo[]`](#bestdungeonscoremapinfo) |  |
+| `leaderBestDungeonScoreInfo` | [`BestDungeonScoreMapInfo?`](#bestdungeonscoremapinfo) |  |
+| `leaderPvpRatingInfo` | [`PvpRatingInfo[]`](#pvpratinginfo) |  |
+| `requiredDungeonScore` | `number?` |  |
+| `requiredPvpRating` | `number?` |  |
+| `playstyle` | [`LFGEntryPlaystyle?`](LFGConstants.md#lfgentryplaystyle) |  |
+| `generalPlaystyle` | [`LFGEntryGeneralPlaystyle?`](LFGConstants.md#lfgentrygeneralplaystyle) |  |
+| `crossFactionListing` | `bool?` |  |
+| `leaderFactionGroup` | `number` |  |
+| `newPlayerFriendly` | `bool?` |  |
+| `partyGUID` | `WOWGUID` | NeverSecret |
 
 **In Retail:**
 
@@ -1310,7 +1401,7 @@ Flags: `SynchronousEvent`
 
 ### LfgSearchResultPlayerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1327,7 +1418,7 @@ Flags: `SynchronousEvent`
 
 ### PvpRatingInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1338,7 +1429,7 @@ Flags: `SynchronousEvent`
 
 ### WowLocale
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

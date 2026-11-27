@@ -5,26 +5,28 @@
 - **Blizzard system name(s):** Client
 - **Source file(s):** `ClientDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [FlashClientIcon](#flashclienticon) | ✓ | ✓ | ✓ | ✓ |
-| [GetBillingTimeRested](#getbillingtimerested) | ✓ | ✓ | ✓ | ✓ |
-| [GetFileIDFromPath](#getfileidfrompath) | ✓ | ✓ | ✓ | ✓ |
-| [GetFramerate](#getframerate) | ✓ | ✓ | ✓ | ✓ |
-| [IsCpuBound](#iscpubound) | ✓ | ✓ | ✓ | ✓ |
-| [ReportBug](#reportbug) | ✓ | ✓ | ✓ | ✓ |
-| [ReportSuggestion](#reportsuggestion) | ✓ | ✓ | ✓ | ✓ |
-| [RestartGx](#restartgx) | ✓ | ✓ | ✓ | ✓ |
-| [Screenshot](#screenshot) | ✓ | ✓ | ✓ | ✓ |
-| [UpdateWindow](#updatewindow) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [FlashClientIcon](#flashclienticon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBillingTimeRested](#getbillingtimerested) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFileIDFromPath](#getfileidfrompath) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFramerate](#getframerate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCpuBound](#iscpubound) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PlatformIsHandheld](#platformishandheld) | ✓ | · | · | · | · |
+| [ReportBug](#reportbug) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ReportSuggestion](#reportsuggestion) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RestartGx](#restartgx) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Screenshot](#screenshot) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UIReload](#uireload) | ✓ | · | · | · | · |
+| [UpdateWindow](#updatewindow) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### FlashClientIcon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 FlashClientIcon(briefly)
@@ -38,7 +40,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetBillingTimeRested
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 billingTimeRested = GetBillingTimeRested()
@@ -50,7 +52,7 @@ billingTimeRested = GetBillingTimeRested()
 
 ### GetFileIDFromPath
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fileID = GetFileIDFromPath(filePath)
@@ -68,7 +70,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetFramerate
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 framerate = GetFramerate()
@@ -80,7 +82,7 @@ framerate = GetFramerate()
 
 ### IsCpuBound
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCpuBound = IsCpuBound()
@@ -90,9 +92,21 @@ isCpuBound = IsCpuBound()
 |---|---|---|
 | `isCpuBound` | `bool?` |  |
 
+### PlatformIsHandheld
+
+**Versions:** Forever `[F----]`
+
+```lua
+isHandheld = PlatformIsHandheld()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isHandheld` | `bool` |  |
+
 ### ReportBug
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ReportBug(description)
@@ -106,7 +120,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ReportSuggestion
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ReportSuggestion(description)
@@ -120,7 +134,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### RestartGx
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 RestartGx()
@@ -128,15 +142,23 @@ RestartGx()
 
 ### Screenshot
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 Screenshot()
 ```
 
+### UIReload
+
+**Versions:** Forever `[F----]`
+
+```lua
+UIReload()
+```
+
 ### UpdateWindow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 UpdateWindow()

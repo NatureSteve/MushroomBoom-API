@@ -5,87 +5,89 @@
 - **Blizzard system name(s):** ActionBar
 - **Source file(s):** `ActionBarFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [EnableActionRangeCheck](#c_actionbarenableactionrangecheck) | ✓ | ✓ | ✓ | ✓ |
-| [FindAssistedCombatActionButtons](#c_actionbarfindassistedcombatactionbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [FindFlyoutActionButtons](#c_actionbarfindflyoutactionbuttons) | ✓ | · | · | · |
-| [FindPetActionButtons](#c_actionbarfindpetactionbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [FindSpellActionButtons](#c_actionbarfindspellactionbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [ForceUpdateAction](#c_actionbarforceupdateaction) | ✓ | · | · | · |
-| [GetActionAutocast](#c_actionbargetactionautocast) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionBarPage](#c_actionbargetactionbarpage) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionChargeDuration](#c_actionbargetactionchargeduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionCharges](#c_actionbargetactioncharges) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionCooldown](#c_actionbargetactioncooldown) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionCooldownDuration](#c_actionbargetactioncooldownduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionDisplayCount](#c_actionbargetactiondisplaycount) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionLossOfControlCooldownDuration](#c_actionbargetactionlossofcontrolcooldownduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionLossOfControlCooldownInfo](#c_actionbargetactionlossofcontrolcooldowninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionText](#c_actionbargetactiontext) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionTexture](#c_actionbargetactiontexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetActionUseCount](#c_actionbargetactionusecount) | ✓ | ✓ | ✓ | ✓ |
-| [GetBonusBarIndex](#c_actionbargetbonusbarindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetBonusBarIndexForSlot](#c_actionbargetbonusbarindexforslot) | ✓ | · | · | · |
-| [GetBonusBarOffset](#c_actionbargetbonusbaroffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetExtraBarIndex](#c_actionbargetextrabarindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetItemActionOnEquipSpellID](#c_actionbargetitemactiononequipspellid) | ✓ | ✓ | ✓ | ✓ |
-| [GetMultiCastBarIndex](#c_actionbargetmulticastbarindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetOverrideBarIndex](#c_actionbargetoverridebarindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetOverrideBarSkin](#c_actionbargetoverridebarskin) | ✓ | ✓ | ✓ | ✓ |
-| [GetPetActionPetBarIndices](#c_actionbargetpetactionpetbarindices) | ✓ | ✓ | ✓ | ✓ |
-| [GetProfessionQuality](#c_actionbargetprofessionquality) | ✓ | ✓ | ✓ | ✓ |
-| [GetProfessionQualityInfo](#c_actionbargetprofessionqualityinfo) | ✓ | · | · | · |
-| [GetSpell](#c_actionbargetspell) | ✓ | ✓ | ✓ | ✓ |
-| [GetTempShapeshiftBarIndex](#c_actionbargettempshapeshiftbarindex) | ✓ | ✓ | ✓ | ✓ |
-| [GetVehicleBarIndex](#c_actionbargetvehiclebarindex) | ✓ | ✓ | ✓ | ✓ |
-| [HasAction](#c_actionbarhasaction) | ✓ | ✓ | ✓ | ✓ |
-| [HasAssistedCombatActionButtons](#c_actionbarhasassistedcombatactionbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [HasBonusActionBar](#c_actionbarhasbonusactionbar) | ✓ | ✓ | ✓ | ✓ |
-| [HasExtraActionBar](#c_actionbarhasextraactionbar) | ✓ | ✓ | ✓ | ✓ |
-| [HasFlyoutActionButtons](#c_actionbarhasflyoutactionbuttons) | ✓ | · | · | · |
-| [HasOverrideActionBar](#c_actionbarhasoverrideactionbar) | ✓ | ✓ | ✓ | ✓ |
-| [HasPetActionButtons](#c_actionbarhaspetactionbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [HasPetActionPetBarIndices](#c_actionbarhaspetactionpetbarindices) | ✓ | ✓ | ✓ | ✓ |
-| [HasRangeRequirements](#c_actionbarhasrangerequirements) | ✓ | ✓ | ✓ | ✓ |
-| [HasSpellActionButtons](#c_actionbarhasspellactionbuttons) | ✓ | ✓ | ✓ | ✓ |
-| [HasTempShapeshiftActionBar](#c_actionbarhastempshapeshiftactionbar) | ✓ | ✓ | ✓ | ✓ |
-| [HasVehicleActionBar](#c_actionbarhasvehicleactionbar) | ✓ | ✓ | ✓ | ✓ |
-| [IsActionInRange](#c_actionbarisactioninrange) | ✓ | ✓ | ✓ | ✓ |
-| [IsAssistedCombatAction](#c_actionbarisassistedcombataction) | ✓ | ✓ | ✓ | ✓ |
-| [IsAttackAction](#c_actionbarisattackaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsAutoCastPetAction](#c_actionbarisautocastpetaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsAutoRepeatAction](#c_actionbarisautorepeataction) | ✓ | ✓ | ✓ | ✓ |
-| [IsConsumableAction](#c_actionbarisconsumableaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsCurrentAction](#c_actionbariscurrentaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabledAutoCastPetAction](#c_actionbarisenabledautocastpetaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsEquippedAction](#c_actionbarisequippedaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsEquippedGearOutfitAction](#c_actionbarisequippedgearoutfitaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsHarmfulAction](#c_actionbarisharmfulaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsHelpfulAction](#c_actionbarishelpfulaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsInterruptAction](#c_actionbarisinterruptaction) | ✓ | · | · | · |
-| [IsItemAction](#c_actionbarisitemaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsMacroActionWithShowTooltip](#c_actionbarismacroactionwithshowtooltip) | ✓ | · | · | · |
-| [IsOnBarOrSpecialBar](#c_actionbarisonbarorspecialbar) | ✓ | ✓ | ✓ | ✓ |
-| [IsPossessBarVisible](#c_actionbarispossessbarvisible) | ✓ | ✓ | ✓ | ✓ |
-| [IsStackableAction](#c_actionbarisstackableaction) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsableAction](#c_actionbarisusableaction) | ✓ | ✓ | ✓ | ✓ |
-| [PutActionInSlot](#c_actionbarputactioninslot) | ✓ | · | · | · |
-| [RegisterActionUIButton](#c_actionbarregisteractionuibutton) | ✓ | ✓ | ✓ | ✓ |
-| [SetActionBarPage](#c_actionbarsetactionbarpage) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldOverrideBarShowHealthBar](#c_actionbarshouldoverridebarshowhealthbar) | ✓ | ✓ | ✓ | ✓ |
-| [ShouldOverrideBarShowManaBar](#c_actionbarshouldoverridebarshowmanabar) | ✓ | ✓ | ✓ | ✓ |
-| [ToggleAutoCastPetAction](#c_actionbartoggleautocastpetaction) | ✓ | ✓ | ✓ | ✓ |
-| [UnregisterActionUIButton](#c_actionbarunregisteractionuibutton) | ✓ | ✓ | ✓ | ✓ |
-| [UsesActionText](#c_actionbarusesactiontext) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [EnableActionRangeCheck](#c_actionbarenableactionrangecheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindAssistedCombatActionButtons](#c_actionbarfindassistedcombatactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindFlyoutActionButtons](#c_actionbarfindflyoutactionbuttons) | ✓ | ✓ | · | · | · |
+| [FindPetActionButtons](#c_actionbarfindpetactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindSpellActionButtons](#c_actionbarfindspellactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ForceUpdateAction](#c_actionbarforceupdateaction) | ✓ | ✓ | · | · | · |
+| [GetActionAutocast](#c_actionbargetactionautocast) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionBarPage](#c_actionbargetactionbarpage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionChargeDuration](#c_actionbargetactionchargeduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionCharges](#c_actionbargetactioncharges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionCooldown](#c_actionbargetactioncooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionCooldownDuration](#c_actionbargetactioncooldownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionDisplayCount](#c_actionbargetactiondisplaycount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionLossOfControlCooldownDuration](#c_actionbargetactionlossofcontrolcooldownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionLossOfControlCooldownInfo](#c_actionbargetactionlossofcontrolcooldowninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionText](#c_actionbargetactiontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionTexture](#c_actionbargetactiontexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActionUseCount](#c_actionbargetactionusecount) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBonusBarIndex](#c_actionbargetbonusbarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBonusBarIndexForSlot](#c_actionbargetbonusbarindexforslot) | ✓ | ✓ | · | · | · |
+| [GetBonusBarOffset](#c_actionbargetbonusbaroffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetExtraBarIndex](#c_actionbargetextrabarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetItemActionOnEquipSpellID](#c_actionbargetitemactiononequipspellid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMultiCastBarIndex](#c_actionbargetmulticastbarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOverrideBarIndex](#c_actionbargetoverridebarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOverrideBarSkin](#c_actionbargetoverridebarskin) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPetActionPetBarIndices](#c_actionbargetpetactionpetbarindices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProfessionQuality](#c_actionbargetprofessionquality) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetProfessionQualityInfo](#c_actionbargetprofessionqualityinfo) | ✓ | ✓ | · | · | · |
+| [GetSpell](#c_actionbargetspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTempShapeshiftBarIndex](#c_actionbargettempshapeshiftbarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVehicleBarIndex](#c_actionbargetvehiclebarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAction](#c_actionbarhasaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAssistedCombatActionButtons](#c_actionbarhasassistedcombatactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasBonusActionBar](#c_actionbarhasbonusactionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasExtraActionBar](#c_actionbarhasextraactionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasFlyoutActionButtons](#c_actionbarhasflyoutactionbuttons) | ✓ | ✓ | · | · | · |
+| [HasOverrideActionBar](#c_actionbarhasoverrideactionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPetActionButtons](#c_actionbarhaspetactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPetActionPetBarIndices](#c_actionbarhaspetactionpetbarindices) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasRangeRequirements](#c_actionbarhasrangerequirements) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSpellActionButtons](#c_actionbarhasspellactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasTempShapeshiftActionBar](#c_actionbarhastempshapeshiftactionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasVehicleActionBar](#c_actionbarhasvehicleactionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsActionInRange](#c_actionbarisactioninrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAssistedCombatAction](#c_actionbarisassistedcombataction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAttackAction](#c_actionbarisattackaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAutoCastPetAction](#c_actionbarisautocastpetaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAutoRepeatAction](#c_actionbarisautorepeataction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsConsumableAction](#c_actionbarisconsumableaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsCurrentAction](#c_actionbariscurrentaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabledAutoCastPetAction](#c_actionbarisenabledautocastpetaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEquippedAction](#c_actionbarisequippedaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEquippedGearOutfitAction](#c_actionbarisequippedgearoutfitaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHarmfulAction](#c_actionbarisharmfulaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHelpfulAction](#c_actionbarishelpfulaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHighestSpellRank](#c_actionbarishighestspellrank) | ✓ | · | · | · | · |
+| [IsInterruptAction](#c_actionbarisinterruptaction) | ✓ | ✓ | · | · | · |
+| [IsItemAction](#c_actionbarisitemaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMacroActionWithShowTooltip](#c_actionbarismacroactionwithshowtooltip) | ✓ | ✓ | · | · | · |
+| [IsOnBarOrSpecialBar](#c_actionbarisonbarorspecialbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPossessBarVisible](#c_actionbarispossessbarvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsStackableAction](#c_actionbarisstackableaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsableAction](#c_actionbarisusableaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PutActionInSlot](#c_actionbarputactioninslot) | ✓ | ✓ | · | · | · |
+| [RegisterActionUIButton](#c_actionbarregisteractionuibutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetActionBarPage](#c_actionbarsetactionbarpage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldOverrideBarShowHealthBar](#c_actionbarshouldoverridebarshowhealthbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldOverrideBarShowManaBar](#c_actionbarshouldoverridebarshowmanabar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldShowKeyring](#c_actionbarshouldshowkeyring) | ✓ | · | · | · | · |
+| [ToggleAutoCastPetAction](#c_actionbartoggleautocastpetaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnregisterActionUIButton](#c_actionbarunregisteractionuibutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UsesActionText](#c_actionbarusesactiontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ActionBar.EnableActionRangeCheck
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ActionBar.EnableActionRangeCheck(actionID, enable)
@@ -102,7 +104,27 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.FindAssistedCombatActionButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+slots = C_ActionBar.FindAssistedCombatActionButtons(setToSearch)
+```
+
+> Returns the list of action bar slots that contain the Assisted Combat action spell.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `slots` | `luaIndex[]` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.FindAssistedCombatActionButtons()
@@ -118,7 +140,26 @@ Flags: `MayReturnNothing`
 
 ### C_ActionBar.FindFlyoutActionButtons
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
+
+```lua
+slots = C_ActionBar.FindFlyoutActionButtons(flyoutID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `flyoutID` | `number` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `slots` | `luaIndex[]` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
 
 ```lua
 slots = C_ActionBar.FindFlyoutActionButtons(flyoutID)
@@ -136,7 +177,26 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.FindPetActionButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+slots = C_ActionBar.FindPetActionButtons(petActionID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `petActionID` | `number` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `slots` | `luaIndex[]` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.FindPetActionButtons(petActionID)
@@ -154,7 +214,28 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.FindSpellActionButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+slots = C_ActionBar.FindSpellActionButtons(spellID, setToSearch)
+```
+
+> Returns the list of action bar slots that contain a specified spell.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `SpellIdentifier` | Expects a base spell, so if a spell is overridden the base ID should be provided. |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All`; NeverSecret |
+
+| Return | Type | Notes |
+|---|---|---|
+| `slots` | `luaIndex[]` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.FindSpellActionButtons(spellID)
@@ -174,7 +255,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_ActionBar.ForceUpdateAction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ActionBar.ForceUpdateAction(slotID, suppressEvents)
@@ -191,7 +272,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetActionAutocast
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 autocastAllowed, autocastEnabled = C_ActionBar.GetActionAutocast(actionID)
@@ -210,7 +291,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetActionBarPage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 currentPage = C_ActionBar.GetActionBarPage()
@@ -222,7 +303,7 @@ currentPage = C_ActionBar.GetActionBarPage()
 
 ### C_ActionBar.GetActionChargeDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_ActionBar.GetActionChargeDuration(actionID)
@@ -242,7 +323,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetActionCharges
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 chargeInfo = C_ActionBar.GetActionCharges(actionID)
@@ -260,7 +341,7 @@ Flags: `RequiresValidActionSlot`, `SecretWhenCooldownsRestricted`, `SecretArgume
 
 ### C_ActionBar.GetActionCooldown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cooldownInfo = C_ActionBar.GetActionCooldown(actionID)
@@ -278,7 +359,7 @@ Flags: `RequiresValidActionSlot`, `SecretWhenCooldownsRestricted`, `SecretArgume
 
 ### C_ActionBar.GetActionCooldownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_ActionBar.GetActionCooldownDuration(actionID, ignoreGCD)
@@ -299,7 +380,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetActionDisplayCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 displayCount = C_ActionBar.GetActionDisplayCount(actionID, maxDisplayCount, replacementString)
@@ -321,7 +402,7 @@ Flags: `RequiresValidActionSlot`, `SecretWhenCooldownsRestricted`, `SecretArgume
 
 ### C_ActionBar.GetActionLossOfControlCooldownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = C_ActionBar.GetActionLossOfControlCooldownDuration(actionID)
@@ -341,7 +422,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetActionLossOfControlCooldownInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lossOfControlInfo = C_ActionBar.GetActionLossOfControlCooldownInfo(actionID)
@@ -359,7 +440,7 @@ Flags: `RequiresValidActionSlot`, `SecretWhenCooldownsRestricted`, `SecretArgume
 
 ### C_ActionBar.GetActionText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = C_ActionBar.GetActionText(actionID)
@@ -377,7 +458,7 @@ Flags: `MayReturnNothing`, `RequiresValidActionSlot`, `SecretArguments=AllowedWh
 
 ### C_ActionBar.GetActionTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textureFileID = C_ActionBar.GetActionTexture(actionID)
@@ -395,7 +476,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetActionUseCount
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 count = C_ActionBar.GetActionUseCount(actionID)
@@ -413,7 +494,7 @@ Flags: `RequiresValidActionSlot`, `SecretWhenCooldownsRestricted`, `SecretArgume
 
 ### C_ActionBar.GetBonusBarIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bonusBarIndex = C_ActionBar.GetBonusBarIndex()
@@ -425,7 +506,7 @@ bonusBarIndex = C_ActionBar.GetBonusBarIndex()
 
 ### C_ActionBar.GetBonusBarIndexForSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 bonusBarIndex = C_ActionBar.GetBonusBarIndexForSlot(slotID)
@@ -443,7 +524,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetBonusBarOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 bonusBarOffset = C_ActionBar.GetBonusBarOffset()
@@ -455,7 +536,7 @@ bonusBarOffset = C_ActionBar.GetBonusBarOffset()
 
 ### C_ActionBar.GetExtraBarIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 extraBarIndex = C_ActionBar.GetExtraBarIndex()
@@ -467,7 +548,7 @@ extraBarIndex = C_ActionBar.GetExtraBarIndex()
 
 ### C_ActionBar.GetItemActionOnEquipSpellID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 onEquipSpellID = C_ActionBar.GetItemActionOnEquipSpellID(actionID)
@@ -485,7 +566,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetMultiCastBarIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 multiCastBarIndex = C_ActionBar.GetMultiCastBarIndex()
@@ -497,7 +578,7 @@ multiCastBarIndex = C_ActionBar.GetMultiCastBarIndex()
 
 ### C_ActionBar.GetOverrideBarIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 overrideBarIndex = C_ActionBar.GetOverrideBarIndex()
@@ -509,7 +590,7 @@ overrideBarIndex = C_ActionBar.GetOverrideBarIndex()
 
 ### C_ActionBar.GetOverrideBarSkin
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 textureFileID = C_ActionBar.GetOverrideBarSkin()
@@ -521,7 +602,26 @@ textureFileID = C_ActionBar.GetOverrideBarSkin()
 
 ### C_ActionBar.GetPetActionPetBarIndices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+slots = C_ActionBar.GetPetActionPetBarIndices(petActionID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `petActionID` | `number` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `slots` | `luaIndex[]` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.GetPetActionPetBarIndices(petActionID)
@@ -539,7 +639,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetProfessionQuality
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 quality = C_ActionBar.GetProfessionQuality(actionID)
@@ -557,7 +657,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetProfessionQualityInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_ActionBar.GetProfessionQualityInfo(actionID)
@@ -575,7 +675,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID = C_ActionBar.GetSpell(actionID)
@@ -593,7 +693,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.GetTempShapeshiftBarIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 tempShapeshiftBarIndex = C_ActionBar.GetTempShapeshiftBarIndex()
@@ -605,7 +705,7 @@ tempShapeshiftBarIndex = C_ActionBar.GetTempShapeshiftBarIndex()
 
 ### C_ActionBar.GetVehicleBarIndex
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 vehicleBarIndex = C_ActionBar.GetVehicleBarIndex()
@@ -617,7 +717,7 @@ vehicleBarIndex = C_ActionBar.GetVehicleBarIndex()
 
 ### C_ActionBar.HasAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAction = C_ActionBar.HasAction(actionID)
@@ -637,7 +737,25 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.HasAssistedCombatActionButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+hasButtons = C_ActionBar.HasAssistedCombatActionButtons(setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasButtons` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 hasButtons = C_ActionBar.HasAssistedCombatActionButtons()
@@ -649,7 +767,7 @@ hasButtons = C_ActionBar.HasAssistedCombatActionButtons()
 
 ### C_ActionBar.HasBonusActionBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasBonusActionBar = C_ActionBar.HasBonusActionBar()
@@ -661,7 +779,7 @@ hasBonusActionBar = C_ActionBar.HasBonusActionBar()
 
 ### C_ActionBar.HasExtraActionBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasExtraActionBar = C_ActionBar.HasExtraActionBar()
@@ -673,7 +791,26 @@ hasExtraActionBar = C_ActionBar.HasExtraActionBar()
 
 ### C_ActionBar.HasFlyoutActionButtons
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
+
+```lua
+hasFlyoutActionButtons = C_ActionBar.HasFlyoutActionButtons(flyoutID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `flyoutID` | `number` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasFlyoutActionButtons` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
 
 ```lua
 hasFlyoutActionButtons = C_ActionBar.HasFlyoutActionButtons(flyoutID)
@@ -691,7 +828,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.HasOverrideActionBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasOverrideActionBar = C_ActionBar.HasOverrideActionBar()
@@ -703,7 +840,26 @@ hasOverrideActionBar = C_ActionBar.HasOverrideActionBar()
 
 ### C_ActionBar.HasPetActionButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+hasPetActionButtons = C_ActionBar.HasPetActionButtons(petActionID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `petActionID` | `number` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasPetActionButtons` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 hasPetActionButtons = C_ActionBar.HasPetActionButtons(petActionID)
@@ -721,7 +877,26 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.HasPetActionPetBarIndices
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+hasPetActionPetBarIndices = C_ActionBar.HasPetActionPetBarIndices(petActionID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `petActionID` | `number` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasPetActionPetBarIndices` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 hasPetActionPetBarIndices = C_ActionBar.HasPetActionPetBarIndices(petActionID)
@@ -739,7 +914,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.HasRangeRequirements
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasRangeRequirements = C_ActionBar.HasRangeRequirements(actionID)
@@ -757,7 +932,26 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.HasSpellActionButtons
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+hasSpellActionButtons = C_ActionBar.HasSpellActionButtons(spellID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `SpellIdentifier` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All`; NeverSecret |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hasSpellActionButtons` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenTainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 hasSpellActionButtons = C_ActionBar.HasSpellActionButtons(spellID)
@@ -775,7 +969,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ActionBar.HasTempShapeshiftActionBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasTempShapeshiftActionBar = C_ActionBar.HasTempShapeshiftActionBar()
@@ -787,7 +981,7 @@ hasTempShapeshiftActionBar = C_ActionBar.HasTempShapeshiftActionBar()
 
 ### C_ActionBar.HasVehicleActionBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasVehicleActionBar = C_ActionBar.HasVehicleActionBar()
@@ -799,7 +993,7 @@ hasVehicleActionBar = C_ActionBar.HasVehicleActionBar()
 
 ### C_ActionBar.IsActionInRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInRange = C_ActionBar.IsActionInRange(actionID, target?)
@@ -818,7 +1012,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsAssistedCombatAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAssistedCombatAction = C_ActionBar.IsAssistedCombatAction(slotID)
@@ -838,7 +1032,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsAttackAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAttackAction = C_ActionBar.IsAttackAction(actionID)
@@ -856,7 +1050,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsAutoCastPetAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAutoCastPetAction = C_ActionBar.IsAutoCastPetAction(slotID)
@@ -874,7 +1068,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsAutoRepeatAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAutoRepeatAction = C_ActionBar.IsAutoRepeatAction(actionID)
@@ -892,7 +1086,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsConsumableAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isConsumableAction = C_ActionBar.IsConsumableAction(actionID)
@@ -910,7 +1104,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsCurrentAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCurrentAction = C_ActionBar.IsCurrentAction(actionID)
@@ -928,7 +1122,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsEnabledAutoCastPetAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabledAutoCastPetAction = C_ActionBar.IsEnabledAutoCastPetAction(slotID)
@@ -946,7 +1140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsEquippedAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEquippedAction = C_ActionBar.IsEquippedAction(actionID)
@@ -964,7 +1158,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsEquippedGearOutfitAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEquippedGearOutfitAction = C_ActionBar.IsEquippedGearOutfitAction(slotID)
@@ -982,7 +1176,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsHarmfulAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHarmful = C_ActionBar.IsHarmfulAction(actionID, useNeutral)
@@ -1001,7 +1195,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsHelpfulAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isHelpful = C_ActionBar.IsHelpfulAction(actionID, useNeutral)
@@ -1018,9 +1212,27 @@ isHelpful = C_ActionBar.IsHelpfulAction(actionID, useNeutral)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_ActionBar.IsHighestSpellRank
+
+**Versions:** Forever `[F----]`
+
+```lua
+isHighestRank = C_ActionBar.IsHighestSpellRank(spellID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `SpellIdentifier` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isHighestRank` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_ActionBar.IsInterruptAction
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isInterruptAction = C_ActionBar.IsInterruptAction(slotID)
@@ -1040,7 +1252,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsItemAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isItemAction = C_ActionBar.IsItemAction(actionID)
@@ -1058,7 +1270,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsMacroActionWithShowTooltip
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMacroActionWithShowTooltip = C_ActionBar.IsMacroActionWithShowTooltip(actionID)
@@ -1078,7 +1290,26 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsOnBarOrSpecialBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+isOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar(spellID, setToSearch)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `SpellIdentifier` |  |
+| `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All`; NeverSecret |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isOnBarOrSpecialBar` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenTainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 isOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar(spellID)
@@ -1096,7 +1327,7 @@ Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ActionBar.IsPossessBarVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPossessBarVisible = C_ActionBar.IsPossessBarVisible()
@@ -1108,7 +1339,7 @@ isPossessBarVisible = C_ActionBar.IsPossessBarVisible()
 
 ### C_ActionBar.IsStackableAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isStackableAction = C_ActionBar.IsStackableAction(actionID)
@@ -1126,7 +1357,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsUsableAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUsable, isLackingResources = C_ActionBar.IsUsableAction(actionID)
@@ -1145,7 +1376,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.PutActionInSlot
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_ActionBar.PutActionInSlot(slotID)
@@ -1159,7 +1390,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.RegisterActionUIButton
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ActionBar.RegisterActionUIButton(checkboxFrame, actionID, cooldownFrame)
@@ -1175,7 +1406,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.SetActionBarPage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ActionBar.SetActionBarPage(pageIndex)
@@ -1189,7 +1420,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.ShouldOverrideBarShowHealthBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 showHealthBar = C_ActionBar.ShouldOverrideBarShowHealthBar()
@@ -1201,7 +1432,7 @@ showHealthBar = C_ActionBar.ShouldOverrideBarShowHealthBar()
 
 ### C_ActionBar.ShouldOverrideBarShowManaBar
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 showManaBar = C_ActionBar.ShouldOverrideBarShowManaBar()
@@ -1211,9 +1442,21 @@ showManaBar = C_ActionBar.ShouldOverrideBarShowManaBar()
 |---|---|---|
 | `showManaBar` | `bool` |  |
 
+### C_ActionBar.ShouldShowKeyring
+
+**Versions:** Forever `[F----]`
+
+```lua
+isKeyringEnabled = C_ActionBar.ShouldShowKeyring()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isKeyringEnabled` | `bool` |  |
+
 ### C_ActionBar.ToggleAutoCastPetAction
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ActionBar.ToggleAutoCastPetAction(slotID)
@@ -1227,7 +1470,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.UnregisterActionUIButton
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_ActionBar.UnregisterActionUIButton(checkboxFrame)
@@ -1241,7 +1484,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.UsesActionText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 usesActionText = C_ActionBar.UsesActionText(actionID)
@@ -1259,27 +1502,27 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ACTIONBAR_HIDEGRID](#actionbar_hidegrid) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_PAGE_CHANGED](#actionbar_page_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_SHOWGRID](#actionbar_showgrid) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_SHOW_BOTTOMLEFT](#actionbar_show_bottomleft) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_SLOT_CHANGED](#actionbar_slot_changed) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_UPDATE_COOLDOWN](#actionbar_update_cooldown) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_UPDATE_STATE](#actionbar_update_state) | ✓ | ✓ | ✓ | ✓ |
-| [ACTIONBAR_UPDATE_USABLE](#actionbar_update_usable) | ✓ | ✓ | ✓ | ✓ |
-| [ACTION_RANGE_CHECK_UPDATE](#action_range_check_update) | ✓ | ✓ | ✓ | ✓ |
-| [ACTION_USABLE_CHANGED](#action_usable_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PET_BAR_UPDATE](#pet_bar_update) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_BONUS_ACTIONBAR](#update_bonus_actionbar) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_EXTRA_ACTIONBAR](#update_extra_actionbar) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_MULTI_CAST_ACTIONBAR](#update_multi_cast_actionbar) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_OVERRIDE_ACTIONBAR](#update_override_actionbar) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ACTIONBAR_HIDEGRID](#actionbar_hidegrid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_PAGE_CHANGED](#actionbar_page_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_SHOWGRID](#actionbar_showgrid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_SHOW_BOTTOMLEFT](#actionbar_show_bottomleft) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_SLOT_CHANGED](#actionbar_slot_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_UPDATE_COOLDOWN](#actionbar_update_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_UPDATE_STATE](#actionbar_update_state) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTIONBAR_UPDATE_USABLE](#actionbar_update_usable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTION_RANGE_CHECK_UPDATE](#action_range_check_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTION_USABLE_CHANGED](#action_usable_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PET_BAR_UPDATE](#pet_bar_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_BONUS_ACTIONBAR](#update_bonus_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_EXTRA_ACTIONBAR](#update_extra_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_MULTI_CAST_ACTIONBAR](#update_multi_cast_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_OVERRIDE_ACTIONBAR](#update_override_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ACTIONBAR_HIDEGRID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1287,7 +1530,7 @@ Flags: `SynchronousEvent`
 
 ### ACTIONBAR_PAGE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1295,7 +1538,7 @@ Flags: `SynchronousEvent`
 
 ### ACTIONBAR_SHOWGRID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1303,7 +1546,7 @@ Flags: `SynchronousEvent`
 
 ### ACTIONBAR_SHOW_BOTTOMLEFT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1311,7 +1554,7 @@ Flags: `SynchronousEvent`
 
 ### ACTIONBAR_SLOT_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1321,7 +1564,7 @@ Flags: `SynchronousEvent`
 
 ### ACTIONBAR_UPDATE_COOLDOWN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1329,7 +1572,7 @@ Flags: `UniqueEvent`
 
 ### ACTIONBAR_UPDATE_STATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1337,7 +1580,7 @@ Flags: `UniqueEvent`
 
 ### ACTIONBAR_UPDATE_USABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1345,7 +1588,7 @@ Flags: `UniqueEvent`
 
 ### ACTION_RANGE_CHECK_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1358,7 +1601,7 @@ Flags: `SynchronousEvent`
 
 ### ACTION_USABLE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1368,7 +1611,7 @@ Flags: `SynchronousEvent`
 
 ### PET_BAR_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1376,7 +1619,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_BONUS_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1384,7 +1627,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### UPDATE_EXTRA_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1392,7 +1635,7 @@ Flags: `UniqueEvent`
 
 ### UPDATE_MULTI_CAST_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1400,8 +1643,23 @@ Flags: `UniqueEvent`
 
 ### UPDATE_OVERRIDE_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
 Flags: `UniqueEvent`
+
+## Types (enums, structures, constants)
+
+### ActionBarSet
+
+Lua: `Enum.ActionBarSet`
+
+*Enumeration* · **Versions:** Forever `[F----]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Mkb` | 1 |
+| `Gamepad` | 2 |
+| `All` | 3 |

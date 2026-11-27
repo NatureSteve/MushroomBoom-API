@@ -5,32 +5,32 @@
 - **Blizzard system name(s):** SimpleRegionAPI
 - **Source file(s):** `SimpleRegionAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAlpha](#objgetalpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetDrawLayer](#objgetdrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [GetEffectiveScale](#objgeteffectivescale) | ✓ | ✓ | ✓ | ✓ |
-| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetVertexColor](#objgetvertexcolor) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnoringParentAlpha](#objisignoringparentalpha) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnoringParentScale](#objisignoringparentscale) | ✓ | ✓ | ✓ | ✓ |
-| [IsObjectLoaded](#objisobjectloaded) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlpha](#objsetalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlphaFromBoolean](#objsetalphafromboolean) | ✓ | ✓ | ✓ | ✓ |
-| [SetDrawLayer](#objsetdrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [SetIgnoreParentAlpha](#objsetignoreparentalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetIgnoreParentScale](#objsetignoreparentscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetVertexColor](#objsetvertexcolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetVertexColorFromBoolean](#objsetvertexcolorfromboolean) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAlpha](#objgetalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDrawLayer](#objgetdrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEffectiveScale](#objgeteffectivescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetVertexColor](#objgetvertexcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnoringParentAlpha](#objisignoringparentalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnoringParentScale](#objisignoringparentscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsObjectLoaded](#objisobjectloaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlpha](#objsetalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlphaFromBoolean](#objsetalphafromboolean) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDrawLayer](#objsetdrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIgnoreParentAlpha](#objsetignoreparentalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIgnoreParentScale](#objsetignoreparentscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVertexColor](#objsetvertexcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetVertexColorFromBoolean](#objsetvertexcolorfromboolean) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 alpha = obj:GetAlpha()
@@ -44,7 +44,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Alpha']`
 
 ### GetDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 layer, sublayer = obj:GetDrawLayer()
@@ -57,7 +57,7 @@ layer, sublayer = obj:GetDrawLayer()
 
 ### GetEffectiveScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 effectiveScale = obj:GetEffectiveScale()
@@ -71,7 +71,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Scale']`
 
 ### GetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = obj:GetScale()
@@ -85,7 +85,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Scale']`
 
 ### GetVertexColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 colorR, colorG, colorB, colorA = obj:GetVertexColor()
@@ -102,7 +102,7 @@ Flags: `MayReturnNothing`, `SecretReturnsForAspect=['Enum.SecretAspect.VertexCol
 
 ### IsIgnoringParentAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIgnoring = obj:IsIgnoringParentAlpha()
@@ -114,7 +114,7 @@ isIgnoring = obj:IsIgnoringParentAlpha()
 
 ### IsIgnoringParentScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isIgnoring = obj:IsIgnoringParentScale()
@@ -126,7 +126,7 @@ isIgnoring = obj:IsIgnoringParentScale()
 
 ### IsObjectLoaded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLoaded = obj:IsObjectLoaded()
@@ -138,7 +138,7 @@ isLoaded = obj:IsObjectLoaded()
 
 ### SetAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlpha(alpha)
@@ -152,7 +152,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Alpha']`, `SecretArguments=
 
 ### SetAlphaFromBoolean
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlphaFromBoolean(value, alphaIfTrue, alphaIfFalse)
@@ -168,7 +168,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Alpha']`, `SecretArguments=
 
 ### SetDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDrawLayer(layer, sublevel)
@@ -183,7 +183,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIgnoreParentAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIgnoreParentAlpha(ignore)
@@ -197,7 +197,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIgnoreParentScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIgnoreParentScale(ignore)
@@ -211,7 +211,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScale(scale)
@@ -225,7 +225,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Scal
 
 ### SetVertexColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetVertexColor(colorR, colorG, colorB, a?)
@@ -242,7 +242,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.VertexColor', 'Enum.SecretA
 
 ### SetVertexColorFromBoolean
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetVertexColorFromBoolean(value, colorIfTrue, colorIfFalse)

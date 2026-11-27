@@ -5,20 +5,20 @@
 - **Blizzard system name(s):** Streaming
 - **Source file(s):** `StreamingDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAvailableBandwidth](#getavailablebandwidth) | ✓ | ✓ | ✓ | ✓ |
-| [GetBackgroundLoadingStatus](#getbackgroundloadingstatus) | ✓ | ✓ | ✓ | ✓ |
-| [GetDownloadedPercentage](#getdownloadedpercentage) | ✓ | ✓ | ✓ | ✓ |
-| [GetFileStreamingStatus](#getfilestreamingstatus) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAvailableBandwidth](#getavailablebandwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBackgroundLoadingStatus](#getbackgroundloadingstatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDownloadedPercentage](#getdownloadedpercentage) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFileStreamingStatus](#getfilestreamingstatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetAvailableBandwidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetAvailableBandwidth()
@@ -30,7 +30,7 @@ result = GetAvailableBandwidth()
 
 ### GetBackgroundLoadingStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetBackgroundLoadingStatus()
@@ -42,7 +42,7 @@ result = GetBackgroundLoadingStatus()
 
 ### GetDownloadedPercentage
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetDownloadedPercentage()
@@ -54,7 +54,7 @@ result = GetDownloadedPercentage()
 
 ### GetFileStreamingStatus
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = GetFileStreamingStatus()

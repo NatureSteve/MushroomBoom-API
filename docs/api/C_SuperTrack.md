@@ -1,40 +1,40 @@
 # C_SuperTrack
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_SuperTrack` (functions are called as `C_SuperTrack.Name(...)`)
 - **Blizzard system name(s):** SuperTrackManager
 - **Source file(s):** `SuperTrackManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearAllSuperTracked](#c_supertrackclearallsupertracked) | ✓ | · | · | · |
-| [ClearSuperTrackedContent](#c_supertrackclearsupertrackedcontent) | ✓ | · | · | · |
-| [ClearSuperTrackedMapPin](#c_supertrackclearsupertrackedmappin) | ✓ | · | · | · |
-| [GetHighestPrioritySuperTrackingType](#c_supertrackgethighestprioritysupertrackingtype) | ✓ | · | · | · |
-| [GetSuperTrackedContent](#c_supertrackgetsupertrackedcontent) | ✓ | · | · | · |
-| [GetSuperTrackedItemName](#c_supertrackgetsupertrackeditemname) | ✓ | · | · | · |
-| [GetSuperTrackedMapPin](#c_supertrackgetsupertrackedmappin) | ✓ | · | · | · |
-| [GetSuperTrackedQuestID](#c_supertrackgetsupertrackedquestid) | ✓ | · | · | · |
-| [GetSuperTrackedVignette](#c_supertrackgetsupertrackedvignette) | ✓ | · | · | · |
-| [IsSuperTrackingAnything](#c_supertrackissupertrackinganything) | ✓ | · | · | · |
-| [IsSuperTrackingContent](#c_supertrackissupertrackingcontent) | ✓ | · | · | · |
-| [IsSuperTrackingCorpse](#c_supertrackissupertrackingcorpse) | ✓ | · | · | · |
-| [IsSuperTrackingMapPin](#c_supertrackissupertrackingmappin) | ✓ | · | · | · |
-| [IsSuperTrackingQuest](#c_supertrackissupertrackingquest) | ✓ | · | · | · |
-| [IsSuperTrackingUserWaypoint](#c_supertrackissupertrackinguserwaypoint) | ✓ | · | · | · |
-| [SetSuperTrackedContent](#c_supertracksetsupertrackedcontent) | ✓ | · | · | · |
-| [SetSuperTrackedMapPin](#c_supertracksetsupertrackedmappin) | ✓ | · | · | · |
-| [SetSuperTrackedQuestID](#c_supertracksetsupertrackedquestid) | ✓ | · | · | · |
-| [SetSuperTrackedUserWaypoint](#c_supertracksetsupertrackeduserwaypoint) | ✓ | · | · | · |
-| [SetSuperTrackedVignette](#c_supertracksetsupertrackedvignette) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearAllSuperTracked](#c_supertrackclearallsupertracked) | ✓ | ✓ | · | · | · |
+| [ClearSuperTrackedContent](#c_supertrackclearsupertrackedcontent) | ✓ | ✓ | · | · | · |
+| [ClearSuperTrackedMapPin](#c_supertrackclearsupertrackedmappin) | ✓ | ✓ | · | · | · |
+| [GetHighestPrioritySuperTrackingType](#c_supertrackgethighestprioritysupertrackingtype) | ✓ | ✓ | · | · | · |
+| [GetSuperTrackedContent](#c_supertrackgetsupertrackedcontent) | ✓ | ✓ | · | · | · |
+| [GetSuperTrackedItemName](#c_supertrackgetsupertrackeditemname) | ✓ | ✓ | · | · | · |
+| [GetSuperTrackedMapPin](#c_supertrackgetsupertrackedmappin) | ✓ | ✓ | · | · | · |
+| [GetSuperTrackedQuestID](#c_supertrackgetsupertrackedquestid) | ✓ | ✓ | · | · | · |
+| [GetSuperTrackedVignette](#c_supertrackgetsupertrackedvignette) | ✓ | ✓ | · | · | · |
+| [IsSuperTrackingAnything](#c_supertrackissupertrackinganything) | ✓ | ✓ | · | · | · |
+| [IsSuperTrackingContent](#c_supertrackissupertrackingcontent) | ✓ | ✓ | · | · | · |
+| [IsSuperTrackingCorpse](#c_supertrackissupertrackingcorpse) | ✓ | ✓ | · | · | · |
+| [IsSuperTrackingMapPin](#c_supertrackissupertrackingmappin) | ✓ | ✓ | · | · | · |
+| [IsSuperTrackingQuest](#c_supertrackissupertrackingquest) | ✓ | ✓ | · | · | · |
+| [IsSuperTrackingUserWaypoint](#c_supertrackissupertrackinguserwaypoint) | ✓ | ✓ | · | · | · |
+| [SetSuperTrackedContent](#c_supertracksetsupertrackedcontent) | ✓ | ✓ | · | · | · |
+| [SetSuperTrackedMapPin](#c_supertracksetsupertrackedmappin) | ✓ | ✓ | · | · | · |
+| [SetSuperTrackedQuestID](#c_supertracksetsupertrackedquestid) | ✓ | ✓ | · | · | · |
+| [SetSuperTrackedUserWaypoint](#c_supertracksetsupertrackeduserwaypoint) | ✓ | ✓ | · | · | · |
+| [SetSuperTrackedVignette](#c_supertracksetsupertrackedvignette) | ✓ | ✓ | · | · | · |
 
 ### C_SuperTrack.ClearAllSuperTracked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.ClearAllSuperTracked()
@@ -42,7 +42,7 @@ C_SuperTrack.ClearAllSuperTracked()
 
 ### C_SuperTrack.ClearSuperTrackedContent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.ClearSuperTrackedContent()
@@ -50,7 +50,7 @@ C_SuperTrack.ClearSuperTrackedContent()
 
 ### C_SuperTrack.ClearSuperTrackedMapPin
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.ClearSuperTrackedMapPin()
@@ -58,7 +58,7 @@ C_SuperTrack.ClearSuperTrackedMapPin()
 
 ### C_SuperTrack.GetHighestPrioritySuperTrackingType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 type = C_SuperTrack.GetHighestPrioritySuperTrackingType()
@@ -70,7 +70,7 @@ type = C_SuperTrack.GetHighestPrioritySuperTrackingType()
 
 ### C_SuperTrack.GetSuperTrackedContent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trackableType, trackableID = C_SuperTrack.GetSuperTrackedContent()
@@ -85,7 +85,7 @@ Flags: `MayReturnNothing`
 
 ### C_SuperTrack.GetSuperTrackedItemName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, description = C_SuperTrack.GetSuperTrackedItemName()
@@ -100,7 +100,7 @@ Flags: `MayReturnNothing`
 
 ### C_SuperTrack.GetSuperTrackedMapPin
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 type, typeID = C_SuperTrack.GetSuperTrackedMapPin()
@@ -115,7 +115,7 @@ Flags: `MayReturnNothing`
 
 ### C_SuperTrack.GetSuperTrackedQuestID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questID = C_SuperTrack.GetSuperTrackedQuestID()
@@ -127,7 +127,7 @@ questID = C_SuperTrack.GetSuperTrackedQuestID()
 
 ### C_SuperTrack.GetSuperTrackedVignette
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vignetteGUID = C_SuperTrack.GetSuperTrackedVignette()
@@ -139,7 +139,7 @@ vignetteGUID = C_SuperTrack.GetSuperTrackedVignette()
 
 ### C_SuperTrack.IsSuperTrackingAnything
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSuperTracking = C_SuperTrack.IsSuperTrackingAnything()
@@ -151,7 +151,7 @@ isSuperTracking = C_SuperTrack.IsSuperTrackingAnything()
 
 ### C_SuperTrack.IsSuperTrackingContent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSuperTracking = C_SuperTrack.IsSuperTrackingContent()
@@ -163,7 +163,7 @@ isSuperTracking = C_SuperTrack.IsSuperTrackingContent()
 
 ### C_SuperTrack.IsSuperTrackingCorpse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSuperTracking = C_SuperTrack.IsSuperTrackingCorpse()
@@ -175,7 +175,7 @@ isSuperTracking = C_SuperTrack.IsSuperTrackingCorpse()
 
 ### C_SuperTrack.IsSuperTrackingMapPin
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSuperTracking = C_SuperTrack.IsSuperTrackingMapPin()
@@ -187,7 +187,7 @@ isSuperTracking = C_SuperTrack.IsSuperTrackingMapPin()
 
 ### C_SuperTrack.IsSuperTrackingQuest
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSuperTracking = C_SuperTrack.IsSuperTrackingQuest()
@@ -199,7 +199,7 @@ isSuperTracking = C_SuperTrack.IsSuperTrackingQuest()
 
 ### C_SuperTrack.IsSuperTrackingUserWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSuperTracking = C_SuperTrack.IsSuperTrackingUserWaypoint()
@@ -211,7 +211,7 @@ isSuperTracking = C_SuperTrack.IsSuperTrackingUserWaypoint()
 
 ### C_SuperTrack.SetSuperTrackedContent
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.SetSuperTrackedContent(trackableType, trackableID)
@@ -226,7 +226,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SuperTrack.SetSuperTrackedMapPin
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.SetSuperTrackedMapPin(type, typeID)
@@ -241,7 +241,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SuperTrack.SetSuperTrackedQuestID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.SetSuperTrackedQuestID(questID)
@@ -255,7 +255,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SuperTrack.SetSuperTrackedUserWaypoint
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.SetSuperTrackedUserWaypoint(superTracked)
@@ -269,7 +269,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SuperTrack.SetSuperTrackedVignette
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SuperTrack.SetSuperTrackedVignette(vignetteGUID)
@@ -283,14 +283,14 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [SUPER_TRACKING_CHANGED](#super_tracking_changed) | ✓ | · | · | · |
-| [SUPER_TRACKING_PATH_UPDATED](#super_tracking_path_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [SUPER_TRACKING_CHANGED](#super_tracking_changed) | ✓ | ✓ | · | · | · |
+| [SUPER_TRACKING_PATH_UPDATED](#super_tracking_path_updated) | ✓ | ✓ | · | · | · |
 
 ### SUPER_TRACKING_CHANGED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -298,7 +298,7 @@ Flags: `UniqueEvent`
 
 ### SUPER_TRACKING_PATH_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

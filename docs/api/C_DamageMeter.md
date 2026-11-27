@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** DamageMeter
 - **Source file(s):** `DamageMeterDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAvailableCombatSessions](#c_damagemetergetavailablecombatsessions) | ✓ | ✓ | ✓ | ✓ |
-| [GetCombatSessionFromID](#c_damagemetergetcombatsessionfromid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCombatSessionFromType](#c_damagemetergetcombatsessionfromtype) | ✓ | ✓ | ✓ | ✓ |
-| [GetCombatSessionSourceFromID](#c_damagemetergetcombatsessionsourcefromid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCombatSessionSourceFromType](#c_damagemetergetcombatsessionsourcefromtype) | ✓ | ✓ | ✓ | ✓ |
-| [GetSessionDurationSeconds](#c_damagemetergetsessiondurationseconds) | ✓ | ✓ | ✓ | ✓ |
-| [IsDamageMeterAvailable](#c_damagemeterisdamagemeteravailable) | ✓ | ✓ | ✓ | ✓ |
-| [ResetAllCombatSessions](#c_damagemeterresetallcombatsessions) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAvailableCombatSessions](#c_damagemetergetavailablecombatsessions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCombatSessionFromID](#c_damagemetergetcombatsessionfromid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCombatSessionFromType](#c_damagemetergetcombatsessionfromtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCombatSessionSourceFromID](#c_damagemetergetcombatsessionsourcefromid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCombatSessionSourceFromType](#c_damagemetergetcombatsessionsourcefromtype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSessionDurationSeconds](#c_damagemetergetsessiondurationseconds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDamageMeterAvailable](#c_damagemeterisdamagemeteravailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ResetAllCombatSessions](#c_damagemeterresetallcombatsessions) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_DamageMeter.GetAvailableCombatSessions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 availableSessions = C_DamageMeter.GetAvailableCombatSessions()
@@ -36,7 +36,7 @@ availableSessions = C_DamageMeter.GetAvailableCombatSessions()
 
 ### C_DamageMeter.GetCombatSessionFromID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 session = C_DamageMeter.GetCombatSessionFromID(sessionID, type)
@@ -57,7 +57,7 @@ Flags: `SecretWhenInCombat`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_DamageMeter.GetCombatSessionFromType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 session = C_DamageMeter.GetCombatSessionFromType(sessionType, type)
@@ -78,7 +78,7 @@ Flags: `SecretWhenInCombat`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_DamageMeter.GetCombatSessionSourceFromID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sessionSource = C_DamageMeter.GetCombatSessionSourceFromID(sessionID, type, sourceGUID?, sourceCreatureID?)
@@ -101,7 +101,7 @@ Flags: `SecretWhenInCombat`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_DamageMeter.GetCombatSessionSourceFromType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 sessionSource = C_DamageMeter.GetCombatSessionSourceFromType(sessionType, type, sourceGUID?, sourceCreatureID?)
@@ -124,7 +124,7 @@ Flags: `SecretWhenInCombat`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_DamageMeter.GetSessionDurationSeconds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 durationSeconds = C_DamageMeter.GetSessionDurationSeconds(sessionType)
@@ -144,7 +144,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_DamageMeter.IsDamageMeterAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAvailable, failureReason = C_DamageMeter.IsDamageMeterAvailable()
@@ -159,7 +159,7 @@ isAvailable, failureReason = C_DamageMeter.IsDamageMeterAvailable()
 
 ### C_DamageMeter.ResetAllCombatSessions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_DamageMeter.ResetAllCombatSessions()
@@ -169,15 +169,15 @@ C_DamageMeter.ResetAllCombatSessions()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DAMAGE_METER_COMBAT_SESSION_UPDATED](#damage_meter_combat_session_updated) | ✓ | ✓ | ✓ | ✓ |
-| [DAMAGE_METER_CURRENT_SESSION_UPDATED](#damage_meter_current_session_updated) | ✓ | ✓ | ✓ | ✓ |
-| [DAMAGE_METER_RESET](#damage_meter_reset) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DAMAGE_METER_COMBAT_SESSION_UPDATED](#damage_meter_combat_session_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DAMAGE_METER_CURRENT_SESSION_UPDATED](#damage_meter_current_session_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DAMAGE_METER_RESET](#damage_meter_reset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### DAMAGE_METER_COMBAT_SESSION_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -188,7 +188,7 @@ Flags: `UniqueEvent`
 
 ### DAMAGE_METER_CURRENT_SESSION_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -196,7 +196,7 @@ Flags: `UniqueEvent`
 
 ### DAMAGE_METER_RESET
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -206,7 +206,7 @@ Flags: `UniqueEvent`
 
 ### DamageMeterAvailableCombatSession
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -217,7 +217,7 @@ Flags: `UniqueEvent`
 > Data for a combat session currently being tracked.
 ### DamageMeterCombatSession
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -229,7 +229,7 @@ Flags: `UniqueEvent`
 > Aggregated data for all sources (units) in a damage meter combat session.
 ### DamageMeterCombatSessionSource
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -240,8 +240,27 @@ Flags: `UniqueEvent`
 > Data for a single source (unit) in a combat session.
 ### DamageMeterCombatSource
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `sourceGUID` | `WOWGUID?` | ConditionalSecret |
+| `sourceCreatureID` | `number?` |  |
+| `name` | `cstring` | ConditionalSecret |
+| `classFilename` | `cstring` | NeverSecret |
+| `specIconID` | `fileID` | SecretValue |
+| `totalAmount` | `number` |  |
+| `amountPerSecond` | `number` |  |
+| `isLocalPlayer` | `bool` | NeverSecret |
+| `deathRecapID` | `number` | NeverSecret |
+| `deathTimeSeconds` | `number` |  |
+| `classification` | `cstring` | NeverSecret |
+| `sourceDisplayType` | [`DamageMeterSourceDisplayType`](DamageMeterConstants.md#damagemetersourcedisplaytype) |  |
+| `factionGroup` | `cstring?` |  |
+
+> Aggregated data for a single source (unit) in a damage meter combat session.
 **In Retail:**
 
 | Field | Type | Notes |
@@ -282,7 +301,7 @@ Flags: `UniqueEvent`
 > Aggregated data for a single source (unit) in a damage meter combat session.
 ### DamageMeterCombatSpell
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -298,8 +317,21 @@ Flags: `UniqueEvent`
 > Aggregated data for all spells of the same ID cast by a single source (unit) in a combat session.
 ### DamageMeterCombatSpellUnitDetails
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `unitName` | `cstring` |  |
+| `unitClassFilename` | `cstring` | NeverSecret |
+| `classification` | `cstring` | NeverSecret |
+| `isPet` | `bool` |  |
+| `isMob` | `bool` |  |
+| `amount` | `number` |  |
+| `specIconID` | `fileID` | SecretValue |
+
+> Amount for a single target for all casts of the same spellID by a single source (unit) in a combat session.
 **In Retail:**
 
 | Field | Type | Notes |

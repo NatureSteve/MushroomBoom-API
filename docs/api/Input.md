@@ -5,45 +5,60 @@
 - **Blizzard system name(s):** Input
 - **Source file(s):** `InputDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCursorDelta](#getcursordelta) | ✓ | ✓ | ✓ | ✓ |
-| [GetCursorPosition](#getcursorposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetMouseButtonClicked](#getmousebuttonclicked) | ✓ | · | · | · |
-| [GetMouseButtonName](#getmousebuttonname) | ✓ | · | · | · |
-| [GetMouseFoci](#getmousefoci) | ✓ | ✓ | ✓ | ✓ |
-| [GetStringFromModifiers](#getstringfrommodifiers) | ✓ | ✓ | ✓ | ✓ |
-| [IsAltKeyDown](#isaltkeydown) | ✓ | · | · | · |
-| [IsControlKeyDown](#iscontrolkeydown) | ✓ | · | · | · |
-| [IsKeyDown](#iskeydown) | ✓ | · | · | · |
-| [IsLeftAltKeyDown](#isleftaltkeydown) | ✓ | · | · | · |
-| [IsLeftControlKeyDown](#isleftcontrolkeydown) | ✓ | · | · | · |
-| [IsLeftMetaKeyDown](#isleftmetakeydown) | ✓ | · | · | · |
-| [IsLeftShiftKeyDown](#isleftshiftkeydown) | ✓ | · | · | · |
-| [IsMetaKeyDown](#ismetakeydown) | ✓ | · | · | · |
-| [IsModifierKeyDown](#ismodifierkeydown) | ✓ | · | · | · |
-| [IsMouseButtonDown](#ismousebuttondown) | ✓ | · | · | · |
-| [IsRightAltKeyDown](#isrightaltkeydown) | ✓ | · | · | · |
-| [IsRightControlKeyDown](#isrightcontrolkeydown) | ✓ | · | · | · |
-| [IsRightMetaKeyDown](#isrightmetakeydown) | ✓ | · | · | · |
-| [IsRightShiftKeyDown](#isrightshiftkeydown) | ✓ | · | · | · |
-| [IsShiftKeyDown](#isshiftkeydown) | ✓ | · | · | · |
-| [IsUsingGamepad](#isusinggamepad) | ✓ | · | · | · |
-| [IsUsingMouse](#isusingmouse) | ✓ | · | · | · |
-| [MakeModifiers](#makemodifiers) | ✓ | ✓ | ✓ | ✓ |
-| [SetCursorPosition](#setcursorposition) | ✓ | ✓ | ✓ | ✓ |
-| [SimulateMouseClick](#simulatemouseclick) | ✓ | ✓ | ✓ | ✓ |
-| [SimulateMouseDown](#simulatemousedown) | ✓ | ✓ | ✓ | ✓ |
-| [SimulateMouseUp](#simulatemouseup) | ✓ | ✓ | ✓ | ✓ |
-| [SimulateMouseWheel](#simulatemousewheel) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCursorCenterPosition](#getcursorcenterposition) | ✓ | · | · | · | · |
+| [GetCursorDelta](#getcursordelta) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCursorPosition](#getcursorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMouseButtonClicked](#getmousebuttonclicked) | ✓ | ✓ | · | · | · |
+| [GetMouseButtonName](#getmousebuttonname) | ✓ | ✓ | · | · | · |
+| [GetMouseFoci](#getmousefoci) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetStringFromModifiers](#getstringfrommodifiers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAltKeyDown](#isaltkeydown) | ✓ | ✓ | · | · | · |
+| [IsControlKeyDown](#iscontrolkeydown) | ✓ | ✓ | · | · | · |
+| [IsCursorVisible](#iscursorvisible) | ✓ | · | · | · | · |
+| [IsKeyDown](#iskeydown) | ✓ | ✓ | · | · | · |
+| [IsLeftAltKeyDown](#isleftaltkeydown) | ✓ | ✓ | · | · | · |
+| [IsLeftControlKeyDown](#isleftcontrolkeydown) | ✓ | ✓ | · | · | · |
+| [IsLeftMetaKeyDown](#isleftmetakeydown) | ✓ | ✓ | · | · | · |
+| [IsLeftShiftKeyDown](#isleftshiftkeydown) | ✓ | ✓ | · | · | · |
+| [IsMetaKeyDown](#ismetakeydown) | ✓ | ✓ | · | · | · |
+| [IsModifierKeyDown](#ismodifierkeydown) | ✓ | ✓ | · | · | · |
+| [IsMouseButtonDown](#ismousebuttondown) | ✓ | ✓ | · | · | · |
+| [IsRightAltKeyDown](#isrightaltkeydown) | ✓ | ✓ | · | · | · |
+| [IsRightControlKeyDown](#isrightcontrolkeydown) | ✓ | ✓ | · | · | · |
+| [IsRightMetaKeyDown](#isrightmetakeydown) | ✓ | ✓ | · | · | · |
+| [IsRightShiftKeyDown](#isrightshiftkeydown) | ✓ | ✓ | · | · | · |
+| [IsShiftKeyDown](#isshiftkeydown) | ✓ | ✓ | · | · | · |
+| [IsUsingGamepad](#isusinggamepad) | ✓ | ✓ | · | · | · |
+| [IsUsingMouse](#isusingmouse) | ✓ | ✓ | · | · | · |
+| [MakeModifiers](#makemodifiers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCursorPosition](#setcursorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SimulateMouseClick](#simulatemouseclick) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SimulateMouseDown](#simulatemousedown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SimulateMouseUp](#simulatemouseup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SimulateMouseWheel](#simulatemousewheel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### GetCursorCenterPosition
+
+**Versions:** Forever `[F----]`
+
+```lua
+posX, posY = GetCursorCenterPosition()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `posX` | `number` |  |
+| `posY` | `number` |  |
 
 ### GetCursorDelta
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 deltaX, deltaY = GetCursorDelta()
@@ -56,7 +71,7 @@ deltaX, deltaY = GetCursorDelta()
 
 ### GetCursorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 posX, posY = GetCursorPosition()
@@ -69,7 +84,7 @@ posX, posY = GetCursorPosition()
 
 ### GetMouseButtonClicked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 buttonName = GetMouseButtonClicked()
@@ -81,7 +96,7 @@ buttonName = GetMouseButtonClicked()
 
 ### GetMouseButtonName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 buttonName = GetMouseButtonName(button)
@@ -99,7 +114,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetMouseFoci
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 region = GetMouseFoci()
@@ -111,7 +126,7 @@ region = GetMouseFoci()
 
 ### GetStringFromModifiers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modifierString = GetStringFromModifiers(modifiers)
@@ -129,7 +144,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsAltKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsAltKeyDown()
@@ -141,7 +156,7 @@ down = IsAltKeyDown()
 
 ### IsControlKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsControlKeyDown()
@@ -151,9 +166,21 @@ down = IsControlKeyDown()
 |---|---|---|
 | `down` | `bool` |  |
 
+### IsCursorVisible
+
+**Versions:** Forever `[F----]`
+
+```lua
+visible = IsCursorVisible()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `visible` | `bool` |  |
+
 ### IsKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsKeyDown(keyOrMouseName, excludeBindingState)
@@ -172,7 +199,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsLeftAltKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsLeftAltKeyDown()
@@ -184,7 +211,7 @@ down = IsLeftAltKeyDown()
 
 ### IsLeftControlKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsLeftControlKeyDown()
@@ -196,7 +223,7 @@ down = IsLeftControlKeyDown()
 
 ### IsLeftMetaKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsLeftMetaKeyDown()
@@ -208,7 +235,7 @@ down = IsLeftMetaKeyDown()
 
 ### IsLeftShiftKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsLeftShiftKeyDown()
@@ -220,7 +247,7 @@ down = IsLeftShiftKeyDown()
 
 ### IsMetaKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsMetaKeyDown()
@@ -232,7 +259,7 @@ down = IsMetaKeyDown()
 
 ### IsModifierKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsModifierKeyDown()
@@ -244,7 +271,7 @@ down = IsModifierKeyDown()
 
 ### IsMouseButtonDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsMouseButtonDown(button?)
@@ -262,7 +289,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsRightAltKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsRightAltKeyDown()
@@ -274,7 +301,7 @@ down = IsRightAltKeyDown()
 
 ### IsRightControlKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsRightControlKeyDown()
@@ -286,7 +313,7 @@ down = IsRightControlKeyDown()
 
 ### IsRightMetaKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsRightMetaKeyDown()
@@ -298,7 +325,7 @@ down = IsRightMetaKeyDown()
 
 ### IsRightShiftKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsRightShiftKeyDown()
@@ -310,7 +337,7 @@ down = IsRightShiftKeyDown()
 
 ### IsShiftKeyDown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsShiftKeyDown()
@@ -322,7 +349,7 @@ down = IsShiftKeyDown()
 
 ### IsUsingGamepad
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsUsingGamepad()
@@ -334,7 +361,7 @@ down = IsUsingGamepad()
 
 ### IsUsingMouse
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 down = IsUsingMouse()
@@ -346,7 +373,7 @@ down = IsUsingMouse()
 
 ### MakeModifiers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 modifiers = MakeModifiers()
@@ -358,7 +385,7 @@ modifiers = MakeModifiers()
 
 ### SetCursorPosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SetCursorPosition(xPosition, yPosition)
@@ -375,7 +402,7 @@ Flags: `RequiresLimitedInput`, `SecretArguments=AllowedWhenUntainted`
 
 ### SimulateMouseClick
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SimulateMouseClick(button)
@@ -391,7 +418,7 @@ Flags: `RequiresLimitedInput`, `MouseFocusValidForLimitedInput`, `SecretArgument
 
 ### SimulateMouseDown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SimulateMouseDown(button)
@@ -407,7 +434,7 @@ Flags: `RequiresLimitedInput`, `MouseFocusValidForLimitedInput`, `SecretArgument
 
 ### SimulateMouseUp
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SimulateMouseUp(button)
@@ -423,7 +450,7 @@ Flags: `RequiresLimitedInput`, `MouseFocusValidForLimitedInput`, `SecretArgument
 
 ### SimulateMouseWheel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 SimulateMouseWheel(delta)
@@ -437,11 +464,28 @@ SimulateMouseWheel(delta)
 
 Flags: `RequiresLimitedInput`, `MouseFocusValidForLimitedInput`, `SecretArguments=AllowedWhenUntainted`
 
+## Events
+
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [INPUT_DEVICE_INTERFACE_TRANSITION](#input_device_interface_transition) | ✓ | · | · | · | · |
+
+### INPUT_DEVICE_INTERFACE_TRANSITION
+
+**Versions:** Forever `[F----]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `newMode` | [`InputDeviceInterfaceType`](InputConstants.md#inputdeviceinterfacetype) |  |
+| `oldMode` | [`InputDeviceInterfaceType`](InputConstants.md#inputdeviceinterfacetype) |  |
+
+Flags: `SynchronousEvent`
+
 ## Predicates
 
 Conditions the client checks before running functions flagged with them (the flag appears in each function's *Flags* line).
 
-| Predicate | Kind | Failure mode | Retail | Era | TBC | MoP |
-|---|---|---|---|---|---|---|
-| `MouseFocusValidForLimitedInput` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ |
-| `RequiresLimitedInput` | Precondition | Error | ✓ | ✓ | ✓ | ✓ |
+| Predicate | Kind | Failure mode | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|---|---|
+| `MouseFocusValidForLimitedInput` | Precondition | ReturnNothing | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `RequiresLimitedInput` | Precondition | Error | ✓ | ✓ | ✓ | ✓ | ✓ |

@@ -5,142 +5,142 @@
 - **Blizzard system name(s):** SimpleFrameAPI
 - **Source file(s):** `SimpleFrameAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AbortDrag](#objabortdrag) | ✓ | ✓ | ✓ | ✓ |
-| [AddRoleset](#objaddroleset) | ✓ | · | · | · |
-| [CanChangeAttribute](#objcanchangeattribute) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAlphaGradient](#objclearalphagradient) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAttribute](#objclearattribute) | ✓ | ✓ | ✓ | ✓ |
-| [ClearAttributes](#objclearattributes) | ✓ | ✓ | ✓ | ✓ |
-| [CreateFontString](#objcreatefontstring) | ✓ | ✓ | ✓ | ✓ |
-| [CreateLine](#objcreateline) | ✓ | ✓ | ✓ | ✓ |
-| [CreateMaskTexture](#objcreatemasktexture) | ✓ | ✓ | ✓ | ✓ |
-| [CreateTexture](#objcreatetexture) | ✓ | ✓ | ✓ | ✓ |
-| [CreateVectorGraphics](#objcreatevectorgraphics) | ✓ | · | · | · |
-| [DesaturateHierarchy](#objdesaturatehierarchy) | ✓ | ✓ | ✓ | ✓ |
-| [DisableDrawLayer](#objdisabledrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [DoesClipChildren](#objdoesclipchildren) | ✓ | ✓ | ✓ | ✓ |
-| [DoesHyperlinkPropagateToParent](#objdoeshyperlinkpropagatetoparent) | ✓ | ✓ | ✓ | ✓ |
-| [EnableDrawLayer](#objenabledrawlayer) | ✓ | ✓ | ✓ | ✓ |
-| [EnableGamePadButton](#objenablegamepadbutton) | ✓ | ✓ | ✓ | ✓ |
-| [EnableGamePadStick](#objenablegamepadstick) | ✓ | ✓ | ✓ | ✓ |
-| [EnableKeyboard](#objenablekeyboard) | ✓ | ✓ | ✓ | ✓ |
-| [ExecuteAttribute](#objexecuteattribute) | ✓ | ✓ | ✓ | ✓ |
-| [GetAlpha](#objgetalpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetAttribute](#objgetattribute) | ✓ | ✓ | ✓ | ✓ |
-| [GetBoundsRect](#objgetboundsrect) | ✓ | ✓ | ✓ | ✓ |
-| [GetChildren](#objgetchildren) | ✓ | ✓ | ✓ | ✓ |
-| [GetClampRectInsets](#objgetclamprectinsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetDontSavePosition](#objgetdontsaveposition) | ✓ | ✓ | ✓ | ✓ |
-| [GetEffectiveAlpha](#objgeteffectivealpha) | ✓ | ✓ | ✓ | ✓ |
-| [GetEffectiveScale](#objgeteffectivescale) | ✓ | ✓ | ✓ | ✓ |
-| [GetEffectivelyFlattensRenderLayers](#objgeteffectivelyflattensrenderlayers) | ✓ | ✓ | ✓ | ✓ |
-| [GetFlattensRenderLayers](#objgetflattensrenderlayers) | ✓ | ✓ | ✓ | ✓ |
-| [GetFrameLevel](#objgetframelevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetFrameStrata](#objgetframestrata) | ✓ | ✓ | ✓ | ✓ |
-| [GetHighestFrameLevel](#objgethighestframelevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetHitRectInsets](#objgethitrectinsets) | ✓ | ✓ | ✓ | ✓ |
-| [GetHyperlinksEnabled](#objgethyperlinksenabled) | ✓ | ✓ | ✓ | ✓ |
-| [GetID](#objgetid) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumChildren](#objgetnumchildren) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumRegions](#objgetnumregions) | ✓ | ✓ | ✓ | ✓ |
-| [GetOnUpdateMode](#objgetonupdatemode) | ✓ | · | · | · |
-| [GetPropagateKeyboardInput](#objgetpropagatekeyboardinput) | ✓ | ✓ | ✓ | ✓ |
-| [GetRaisedFrameLevel](#objgetraisedframelevel) | ✓ | ✓ | ✓ | ✓ |
-| [GetRegions](#objgetregions) | ✓ | ✓ | ✓ | ✓ |
-| [GetResizeBounds](#objgetresizebounds) | ✓ | ✓ | ✓ | ✓ |
-| [GetRolesetNames](#objgetrolesetnames) | ✓ | · | · | · |
-| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetWindow](#objgetwindow) | ✓ | ✓ | ✓ | ✓ |
-| [HasAlphaGradient](#objhasalphagradient) | ✓ | ✓ | ✓ | ✓ |
-| [HasFixedFrameLevel](#objhasfixedframelevel) | ✓ | ✓ | ✓ | ✓ |
-| [HasFixedFrameStrata](#objhasfixedframestrata) | ✓ | ✓ | ✓ | ✓ |
-| [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ |
-| [InterceptStartDrag](#objinterceptstartdrag) | ✓ | ✓ | ✓ | ✓ |
-| [IsClampedToScreen](#objisclampedtoscreen) | ✓ | ✓ | ✓ | ✓ |
-| [IsDrawLayerEnabled](#objisdrawlayerenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsEventRegistered](#objiseventregistered) | ✓ | ✓ | ✓ | ✓ |
-| [IsFrameBuffer](#objisframebuffer) | ✓ | ✓ | ✓ | ✓ |
-| [IsGamePadButtonEnabled](#objisgamepadbuttonenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsGamePadStickEnabled](#objisgamepadstickenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsHighlightLocked](#objishighlightlocked) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnoringChildrenForBounds](#objisignoringchildrenforbounds) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnoringParentAlpha](#objisignoringparentalpha) | ✓ | ✓ | ✓ | ✓ |
-| [IsIgnoringParentScale](#objisignoringparentscale) | ✓ | ✓ | ✓ | ✓ |
-| [IsKeyboardEnabled](#objiskeyboardenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsMovable](#objismovable) | ✓ | ✓ | ✓ | ✓ |
-| [IsObjectLoaded](#objisobjectloaded) | ✓ | ✓ | ✓ | ✓ |
-| [IsResizable](#objisresizable) | ✓ | ✓ | ✓ | ✓ |
-| [IsRolesetFiltered](#objisrolesetfiltered) | ✓ | · | · | · |
-| [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ |
-| [IsToplevel](#objistoplevel) | ✓ | ✓ | ✓ | ✓ |
-| [IsUserPlaced](#objisuserplaced) | ✓ | ✓ | ✓ | ✓ |
-| [IsUsingParentLevel](#objisusingparentlevel) | ✓ | ✓ | ✓ | ✓ |
-| [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ |
-| [LockHighlight](#objlockhighlight) | ✓ | ✓ | ✓ | ✓ |
-| [Lower](#objlower) | ✓ | ✓ | ✓ | ✓ |
-| [Raise](#objraise) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterAllEvents](#objregisterallevents) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterEvent](#objregisterevent) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterEventCallback](#objregistereventcallback) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterForDrag](#objregisterfordrag) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterUnitEvent](#objregisterunitevent) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterUnitEventCallback](#objregisteruniteventcallback) | ✓ | ✓ | ✓ | ✓ |
-| [RemoveRoleset](#objremoveroleset) | ✓ | · | · | · |
-| [ResizeToBoundsRect](#objresizetoboundsrect) | ✓ | · | · | · |
-| [RotateTextures](#objrotatetextures) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlpha](#objsetalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlphaFromBoolean](#objsetalphafromboolean) | ✓ | ✓ | ✓ | ✓ |
-| [SetAlphaGradient](#objsetalphagradient) | ✓ | ✓ | ✓ | ✓ |
-| [SetAttribute](#objsetattribute) | ✓ | ✓ | ✓ | ✓ |
-| [SetAttributeNoHandler](#objsetattributenohandler) | ✓ | ✓ | ✓ | ✓ |
-| [SetClampRectInsets](#objsetclamprectinsets) | ✓ | ✓ | ✓ | ✓ |
-| [SetClampedToScreen](#objsetclampedtoscreen) | ✓ | ✓ | ✓ | ✓ |
-| [SetClipsChildren](#objsetclipschildren) | ✓ | ✓ | ✓ | ✓ |
-| [SetDontSavePosition](#objsetdontsaveposition) | ✓ | ✓ | ✓ | ✓ |
-| [SetDrawLayerEnabled](#objsetdrawlayerenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetFixedFrameLevel](#objsetfixedframelevel) | ✓ | ✓ | ✓ | ✓ |
-| [SetFixedFrameStrata](#objsetfixedframestrata) | ✓ | ✓ | ✓ | ✓ |
-| [SetFlattensRenderLayers](#objsetflattensrenderlayers) | ✓ | ✓ | ✓ | ✓ |
-| [SetFrameLevel](#objsetframelevel) | ✓ | ✓ | ✓ | ✓ |
-| [SetFrameStrata](#objsetframestrata) | ✓ | ✓ | ✓ | ✓ |
-| [SetHighlightLocked](#objsethighlightlocked) | ✓ | ✓ | ✓ | ✓ |
-| [SetHitRectInsets](#objsethitrectinsets) | ✓ | ✓ | ✓ | ✓ |
-| [SetHyperlinkPropagateToParent](#objsethyperlinkpropagatetoparent) | ✓ | ✓ | ✓ | ✓ |
-| [SetHyperlinksEnabled](#objsethyperlinksenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetID](#objsetid) | ✓ | ✓ | ✓ | ✓ |
-| [SetIgnoreParentAlpha](#objsetignoreparentalpha) | ✓ | ✓ | ✓ | ✓ |
-| [SetIgnoreParentScale](#objsetignoreparentscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetIgnoringChildrenForBounds](#objsetignoringchildrenforbounds) | ✓ | ✓ | ✓ | ✓ |
-| [SetIsFrameBuffer](#objsetisframebuffer) | ✓ | ✓ | ✓ | ✓ |
-| [SetMovable](#objsetmovable) | ✓ | ✓ | ✓ | ✓ |
-| [SetOnUpdateMode](#objsetonupdatemode) | ✓ | · | · | · |
-| [SetPropagateKeyboardInput](#objsetpropagatekeyboardinput) | ✓ | ✓ | ✓ | ✓ |
-| [SetResizable](#objsetresizable) | ✓ | ✓ | ✓ | ✓ |
-| [SetResizeBounds](#objsetresizebounds) | ✓ | ✓ | ✓ | ✓ |
-| [SetRolesets](#objsetrolesets) | ✓ | · | · | · |
-| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ |
-| [SetToplevel](#objsettoplevel) | ✓ | ✓ | ✓ | ✓ |
-| [SetUserPlaced](#objsetuserplaced) | ✓ | ✓ | ✓ | ✓ |
-| [SetUsingParentLevel](#objsetusingparentlevel) | ✓ | ✓ | ✓ | ✓ |
-| [SetWindow](#objsetwindow) | ✓ | ✓ | ✓ | ✓ |
-| [Show](#objshow) | ✓ | ✓ | ✓ | ✓ |
-| [StartMoving](#objstartmoving) | ✓ | ✓ | ✓ | ✓ |
-| [StartSizing](#objstartsizing) | ✓ | ✓ | ✓ | ✓ |
-| [StopMovingOrSizing](#objstopmovingorsizing) | ✓ | ✓ | ✓ | ✓ |
-| [UnlockHighlight](#objunlockhighlight) | ✓ | ✓ | ✓ | ✓ |
-| [UnregisterAllEvents](#objunregisterallevents) | ✓ | ✓ | ✓ | ✓ |
-| [UnregisterEvent](#objunregisterevent) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AbortDrag](#objabortdrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AddRoleset](#objaddroleset) | ✓ | ✓ | · | · | · |
+| [CanChangeAttribute](#objcanchangeattribute) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAlphaGradient](#objclearalphagradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAttribute](#objclearattribute) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearAttributes](#objclearattributes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateFontString](#objcreatefontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateLine](#objcreateline) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateMaskTexture](#objcreatemasktexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateTexture](#objcreatetexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CreateVectorGraphics](#objcreatevectorgraphics) | ✓ | ✓ | · | · | · |
+| [DesaturateHierarchy](#objdesaturatehierarchy) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DisableDrawLayer](#objdisabledrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesClipChildren](#objdoesclipchildren) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [DoesHyperlinkPropagateToParent](#objdoeshyperlinkpropagatetoparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableDrawLayer](#objenabledrawlayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableGamePadButton](#objenablegamepadbutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableGamePadStick](#objenablegamepadstick) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnableKeyboard](#objenablekeyboard) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ExecuteAttribute](#objexecuteattribute) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAlpha](#objgetalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetAttribute](#objgetattribute) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBoundsRect](#objgetboundsrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetChildren](#objgetchildren) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClampRectInsets](#objgetclamprectinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDontSavePosition](#objgetdontsaveposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEffectiveAlpha](#objgeteffectivealpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEffectiveScale](#objgeteffectivescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEffectivelyFlattensRenderLayers](#objgeteffectivelyflattensrenderlayers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFlattensRenderLayers](#objgetflattensrenderlayers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFrameLevel](#objgetframelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFrameStrata](#objgetframestrata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHighestFrameLevel](#objgethighestframelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHitRectInsets](#objgethitrectinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHyperlinksEnabled](#objgethyperlinksenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetID](#objgetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumChildren](#objgetnumchildren) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumRegions](#objgetnumregions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetOnUpdateMode](#objgetonupdatemode) | ✓ | ✓ | · | · | · |
+| [GetPropagateKeyboardInput](#objgetpropagatekeyboardinput) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRaisedFrameLevel](#objgetraisedframelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRegions](#objgetregions) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetResizeBounds](#objgetresizebounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRolesetNames](#objgetrolesetnames) | ✓ | ✓ | · | · | · |
+| [GetScale](#objgetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWindow](#objgetwindow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAlphaGradient](#objhasalphagradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasFixedFrameLevel](#objhasfixedframelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasFixedFrameStrata](#objhasfixedframestrata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [InterceptStartDrag](#objinterceptstartdrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsClampedToScreen](#objisclampedtoscreen) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsDrawLayerEnabled](#objisdrawlayerenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEventRegistered](#objiseventregistered) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFrameBuffer](#objisframebuffer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGamePadButtonEnabled](#objisgamepadbuttonenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGamePadStickEnabled](#objisgamepadstickenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHighlightLocked](#objishighlightlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnoringChildrenForBounds](#objisignoringchildrenforbounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnoringParentAlpha](#objisignoringparentalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsIgnoringParentScale](#objisignoringparentscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsKeyboardEnabled](#objiskeyboardenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsMovable](#objismovable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsObjectLoaded](#objisobjectloaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsResizable](#objisresizable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRolesetFiltered](#objisrolesetfiltered) | ✓ | ✓ | · | · | · |
+| [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsToplevel](#objistoplevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUserPlaced](#objisuserplaced) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsUsingParentLevel](#objisusingparentlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LockHighlight](#objlockhighlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Lower](#objlower) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Raise](#objraise) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterAllEvents](#objregisterallevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterEvent](#objregisterevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterEventCallback](#objregistereventcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterForDrag](#objregisterfordrag) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterUnitEvent](#objregisterunitevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterUnitEventCallback](#objregisteruniteventcallback) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RemoveRoleset](#objremoveroleset) | ✓ | ✓ | · | · | · |
+| [ResizeToBoundsRect](#objresizetoboundsrect) | ✓ | ✓ | · | · | · |
+| [RotateTextures](#objrotatetextures) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlpha](#objsetalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlphaFromBoolean](#objsetalphafromboolean) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAlphaGradient](#objsetalphagradient) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAttribute](#objsetattribute) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetAttributeNoHandler](#objsetattributenohandler) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClampRectInsets](#objsetclamprectinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClampedToScreen](#objsetclampedtoscreen) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetClipsChildren](#objsetclipschildren) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDontSavePosition](#objsetdontsaveposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDrawLayerEnabled](#objsetdrawlayerenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFixedFrameLevel](#objsetfixedframelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFixedFrameStrata](#objsetfixedframestrata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFlattensRenderLayers](#objsetflattensrenderlayers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFrameLevel](#objsetframelevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFrameStrata](#objsetframestrata) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHighlightLocked](#objsethighlightlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHitRectInsets](#objsethitrectinsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHyperlinkPropagateToParent](#objsethyperlinkpropagatetoparent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHyperlinksEnabled](#objsethyperlinksenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetID](#objsetid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIgnoreParentAlpha](#objsetignoreparentalpha) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIgnoreParentScale](#objsetignoreparentscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIgnoringChildrenForBounds](#objsetignoringchildrenforbounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetIsFrameBuffer](#objsetisframebuffer) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMovable](#objsetmovable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetOnUpdateMode](#objsetonupdatemode) | ✓ | ✓ | · | · | · |
+| [SetPropagateKeyboardInput](#objsetpropagatekeyboardinput) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetResizable](#objsetresizable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetResizeBounds](#objsetresizebounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRolesets](#objsetrolesets) | ✓ | ✓ | · | · | · |
+| [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToplevel](#objsettoplevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUserPlaced](#objsetuserplaced) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUsingParentLevel](#objsetusingparentlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetWindow](#objsetwindow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Show](#objshow) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartMoving](#objstartmoving) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartSizing](#objstartsizing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopMovingOrSizing](#objstopmovingorsizing) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnlockHighlight](#objunlockhighlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnregisterAllEvents](#objunregisterallevents) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnregisterEvent](#objunregisterevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AbortDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AbortDrag()
@@ -148,7 +148,7 @@ obj:AbortDrag()
 
 ### AddRoleset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:AddRoleset(roleset)
@@ -164,7 +164,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### CanChangeAttribute
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canChangeAttributes = obj:CanChangeAttribute()
@@ -178,7 +178,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### ClearAlphaGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearAlphaGradient()
@@ -186,7 +186,7 @@ obj:ClearAlphaGradient()
 
 ### ClearAttribute
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cleared = obj:ClearAttribute(attributeName)
@@ -204,7 +204,7 @@ Flags: `IsProtectedFunction`, `SecretReturnsForAspect=['Enum.SecretAspect.Attrib
 
 ### ClearAttributes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearAttributes()
@@ -214,7 +214,7 @@ Flags: `IsProtectedFunction`
 
 ### CreateFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 line = obj:CreateFontString(name?, drawLayer?, templateName?)
@@ -234,7 +234,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### CreateLine
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 line = obj:CreateLine(name?, drawLayer?, templateName?, subLevel?)
@@ -255,7 +255,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### CreateMaskTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maskTexture = obj:CreateMaskTexture(name?, drawLayer?, templateName?, subLevel?)
@@ -276,7 +276,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### CreateTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:CreateTexture(name?, drawLayer?, templateName?, subLevel?)
@@ -297,7 +297,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### CreateVectorGraphics
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 vectorGraphics = obj:CreateVectorGraphics(name?, drawLayer?, templateName?, subLevel?)
@@ -318,7 +318,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### DesaturateHierarchy
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DesaturateHierarchy(desaturation, excludeRoot)
@@ -333,7 +333,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### DisableDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:DisableDrawLayer(layer)
@@ -347,7 +347,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### DoesClipChildren
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clipsChildren = obj:DoesClipChildren()
@@ -359,7 +359,7 @@ clipsChildren = obj:DoesClipChildren()
 
 ### DoesHyperlinkPropagateToParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canPropagate = obj:DoesHyperlinkPropagateToParent()
@@ -373,7 +373,7 @@ canPropagate = obj:DoesHyperlinkPropagateToParent()
 
 ### EnableDrawLayer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableDrawLayer(layer)
@@ -387,7 +387,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### EnableGamePadButton
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableGamePadButton(enable)
@@ -401,7 +401,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### EnableGamePadStick
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableGamePadStick(enable)
@@ -415,7 +415,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### EnableKeyboard
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:EnableKeyboard(enable)
@@ -429,7 +429,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### ExecuteAttribute
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success, returns = obj:ExecuteAttribute(attributeName, arguments?)
@@ -449,7 +449,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Attributes']`, `SecretArgumen
 
 ### GetAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 alpha = obj:GetAlpha()
@@ -463,7 +463,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Alpha']`
 
 ### GetAttribute
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 value = obj:GetAttribute(attributeName)
@@ -481,7 +481,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Attributes']`, `ConstSecretAc
 
 ### GetBoundsRect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, bottom, width, height = obj:GetBoundsRect()
@@ -496,7 +496,7 @@ left, bottom, width, height = obj:GetBoundsRect()
 
 ### GetChildren
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 children = obj:GetChildren()
@@ -510,7 +510,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Hierarchy']`
 
 ### GetClampRectInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = obj:GetClampRectInsets()
@@ -525,7 +525,7 @@ left, right, top, bottom = obj:GetClampRectInsets()
 
 ### GetDontSavePosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dontSave = obj:GetDontSavePosition()
@@ -537,7 +537,7 @@ dontSave = obj:GetDontSavePosition()
 
 ### GetEffectiveAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 effectiveAlpha = obj:GetEffectiveAlpha()
@@ -551,7 +551,7 @@ Flags: `RequiresScriptObjectAlphaAccess`, `SecretReturnsForAspect=['Enum.SecretA
 
 ### GetEffectiveScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 effectiveScale = obj:GetEffectiveScale()
@@ -565,7 +565,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Scale']`
 
 ### GetEffectivelyFlattensRenderLayers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 flatten = obj:GetEffectivelyFlattensRenderLayers()
@@ -577,7 +577,7 @@ flatten = obj:GetEffectivelyFlattensRenderLayers()
 
 ### GetFlattensRenderLayers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 flatten = obj:GetFlattensRenderLayers()
@@ -589,7 +589,7 @@ flatten = obj:GetFlattensRenderLayers()
 
 ### GetFrameLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 frameLevel = obj:GetFrameLevel()
@@ -603,7 +603,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.FrameLevel']`
 
 ### GetFrameStrata
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 strata = obj:GetFrameStrata()
@@ -613,9 +613,11 @@ strata = obj:GetFrameStrata()
 |---|---|---|
 | `strata` | `FrameStrata` |  |
 
+Flags: `SecretReturnsForAspect=['Enum.SecretAspect.FrameStrata']`
+
 ### GetHighestFrameLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 frameLevel = obj:GetHighestFrameLevel(iterateAllChildren)
@@ -635,7 +637,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetHitRectInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 left, right, top, bottom = obj:GetHitRectInsets()
@@ -650,7 +652,7 @@ left, right, top, bottom = obj:GetHitRectInsets()
 
 ### GetHyperlinksEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:GetHyperlinksEnabled()
@@ -662,7 +664,7 @@ enabled = obj:GetHyperlinksEnabled()
 
 ### GetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 id = obj:GetID()
@@ -676,7 +678,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ID']`
 
 ### GetNumChildren
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numChildren = obj:GetNumChildren()
@@ -690,7 +692,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Hierarchy']`
 
 ### GetNumRegions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numRegions = obj:GetNumRegions()
@@ -704,7 +706,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Hierarchy']`
 
 ### GetOnUpdateMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 onUpdateMode = obj:GetOnUpdateMode()
@@ -718,7 +720,7 @@ onUpdateMode = obj:GetOnUpdateMode()
 
 ### GetPropagateKeyboardInput
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 propagate = obj:GetPropagateKeyboardInput()
@@ -730,7 +732,7 @@ propagate = obj:GetPropagateKeyboardInput()
 
 ### GetRaisedFrameLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 frameLevel = obj:GetRaisedFrameLevel()
@@ -742,7 +744,7 @@ frameLevel = obj:GetRaisedFrameLevel()
 
 ### GetRegions
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 regions = obj:GetRegions()
@@ -756,7 +758,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Hierarchy']`
 
 ### GetResizeBounds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 minWidth, minHeight, maxWidth, maxHeight = obj:GetResizeBounds()
@@ -771,7 +773,7 @@ minWidth, minHeight, maxWidth, maxHeight = obj:GetResizeBounds()
 
 ### GetRolesetNames
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 rolesets = obj:GetRolesetNames()
@@ -785,7 +787,7 @@ rolesets = obj:GetRolesetNames()
 
 ### GetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 frameScale = obj:GetScale()
@@ -799,7 +801,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Scale']`
 
 ### GetWindow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 window = obj:GetWindow()
@@ -811,7 +813,7 @@ window = obj:GetWindow()
 
 ### HasAlphaGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasAlphaGradient = obj:HasAlphaGradient()
@@ -823,7 +825,7 @@ hasAlphaGradient = obj:HasAlphaGradient()
 
 ### HasFixedFrameLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFixed = obj:HasFixedFrameLevel()
@@ -835,7 +837,7 @@ isFixed = obj:HasFixedFrameLevel()
 
 ### HasFixedFrameStrata
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFixed = obj:HasFixedFrameStrata()
@@ -847,7 +849,7 @@ isFixed = obj:HasFixedFrameStrata()
 
 ### Hide
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Hide()
@@ -857,7 +859,7 @@ Flags: `IsProtectedFunction`
 
 ### InterceptStartDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 success = obj:InterceptStartDrag(delegate)
@@ -875,7 +877,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsClampedToScreen
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 clampedToScreen = obj:IsClampedToScreen()
@@ -887,7 +889,7 @@ clampedToScreen = obj:IsClampedToScreen()
 
 ### IsDrawLayerEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = obj:IsDrawLayerEnabled(layer)
@@ -905,7 +907,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 
 ### IsEventRegistered
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isRegistered, units = obj:IsEventRegistered(eventName)
@@ -924,7 +926,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`, `ChecksFor
 
 ### IsFrameBuffer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isFrameBuffer = obj:IsFrameBuffer()
@@ -936,7 +938,7 @@ isFrameBuffer = obj:IsFrameBuffer()
 
 ### IsGamePadButtonEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsGamePadButtonEnabled()
@@ -948,7 +950,7 @@ enabled = obj:IsGamePadButtonEnabled()
 
 ### IsGamePadStickEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsGamePadStickEnabled()
@@ -960,7 +962,7 @@ enabled = obj:IsGamePadStickEnabled()
 
 ### IsHighlightLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 locked = obj:IsHighlightLocked()
@@ -972,7 +974,7 @@ locked = obj:IsHighlightLocked()
 
 ### IsIgnoringChildrenForBounds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ignore = obj:IsIgnoringChildrenForBounds()
@@ -984,7 +986,7 @@ ignore = obj:IsIgnoringChildrenForBounds()
 
 ### IsIgnoringParentAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ignore = obj:IsIgnoringParentAlpha()
@@ -996,7 +998,7 @@ ignore = obj:IsIgnoringParentAlpha()
 
 ### IsIgnoringParentScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 ignore = obj:IsIgnoringParentScale()
@@ -1008,7 +1010,7 @@ ignore = obj:IsIgnoringParentScale()
 
 ### IsKeyboardEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = obj:IsKeyboardEnabled()
@@ -1020,7 +1022,7 @@ enabled = obj:IsKeyboardEnabled()
 
 ### IsMovable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isMovable = obj:IsMovable()
@@ -1032,7 +1034,7 @@ isMovable = obj:IsMovable()
 
 ### IsObjectLoaded
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isLoaded = obj:IsObjectLoaded()
@@ -1044,7 +1046,7 @@ isLoaded = obj:IsObjectLoaded()
 
 ### IsResizable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 resizable = obj:IsResizable()
@@ -1056,7 +1058,7 @@ resizable = obj:IsResizable()
 
 ### IsRolesetFiltered
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRolesetFiltered = obj:IsRolesetFiltered()
@@ -1070,7 +1072,7 @@ isRolesetFiltered = obj:IsRolesetFiltered()
 
 ### IsShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isShown = obj:IsShown()
@@ -1084,7 +1086,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Shown']`
 
 ### IsToplevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isTopLevel = obj:IsToplevel()
@@ -1098,7 +1100,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Toplevel']`
 
 ### IsUserPlaced
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isUserPlaced = obj:IsUserPlaced()
@@ -1110,7 +1112,7 @@ isUserPlaced = obj:IsUserPlaced()
 
 ### IsUsingParentLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 usingParentLevel = obj:IsUsingParentLevel()
@@ -1122,7 +1124,7 @@ usingParentLevel = obj:IsUsingParentLevel()
 
 ### IsVisible
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isVisible = obj:IsVisible()
@@ -1136,7 +1138,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Shown']`
 
 ### LockHighlight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:LockHighlight()
@@ -1144,7 +1146,7 @@ obj:LockHighlight()
 
 ### Lower
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Lower()
@@ -1154,7 +1156,7 @@ Flags: `IsProtectedFunction`
 
 ### Raise
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Raise()
@@ -1164,7 +1166,7 @@ Flags: `IsProtectedFunction`
 
 ### RegisterAllEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RegisterAllEvents()
@@ -1174,7 +1176,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### RegisterEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 registered = obj:RegisterEvent(eventName)
@@ -1192,7 +1194,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### RegisterEventCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 registered = obj:RegisterEventCallback(eventName, cb)
@@ -1211,7 +1213,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### RegisterForDrag
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RegisterForDrag(buttons)
@@ -1225,7 +1227,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### RegisterUnitEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 registered = obj:RegisterUnitEvent(eventName, units)
@@ -1244,7 +1246,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### RegisterUnitEventCallback
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 registered = obj:RegisterUnitEventCallback(eventName, cb, units)
@@ -1264,7 +1266,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### RemoveRoleset
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:RemoveRoleset(roleset)
@@ -1280,7 +1282,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### ResizeToBoundsRect
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:ResizeToBoundsRect()
@@ -1290,7 +1292,7 @@ Flags: `IsProtectedFunction`
 
 ### RotateTextures
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RotateTextures(radians, x, y)
@@ -1306,7 +1308,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlpha(alpha)
@@ -1320,7 +1322,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Alpha']`, `SecretArguments=
 
 ### SetAlphaFromBoolean
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlphaFromBoolean(value, alphaIfTrue, alphaIfFalse)
@@ -1336,7 +1338,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Alpha']`, `SecretArguments=
 
 ### SetAlphaGradient
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAlphaGradient(index, gradient)
@@ -1351,7 +1353,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetAttribute
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAttribute(attributeName, value)
@@ -1366,7 +1368,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Attributes']`, `SecretArgumen
 
 ### SetAttributeNoHandler
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetAttributeNoHandler(attributeName, value)
@@ -1381,7 +1383,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Attributes']`, `SecretArgumen
 
 ### SetClampRectInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetClampRectInsets(left, right, top, bottom)
@@ -1398,7 +1400,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetClampedToScreen
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetClampedToScreen(clampedToScreen)
@@ -1412,7 +1414,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetClipsChildren
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetClipsChildren(clipsChildren)
@@ -1426,7 +1428,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDontSavePosition
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDontSavePosition(dontSave)
@@ -1440,7 +1442,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDrawLayerEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDrawLayerEnabled(layer, isEnabled)
@@ -1455,7 +1457,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFixedFrameLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFixedFrameLevel(isFixed)
@@ -1469,7 +1471,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetFixedFrameStrata
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFixedFrameStrata(isFixed)
@@ -1483,7 +1485,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetFlattensRenderLayers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFlattensRenderLayers(flatten)
@@ -1497,7 +1499,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetFrameLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFrameLevel(frameLevel)
@@ -1511,7 +1513,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Fram
 
 ### SetFrameStrata
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFrameStrata(strata)
@@ -1521,11 +1523,11 @@ obj:SetFrameStrata(strata)
 |---|---|---|
 | `strata` | `FrameStrata` |  |
 
-Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
+Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.FrameStrata']`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetHighlightLocked
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHighlightLocked(locked)
@@ -1539,7 +1541,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHitRectInsets
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHitRectInsets(left, right, top, bottom)
@@ -1556,7 +1558,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetHyperlinkPropagateToParent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHyperlinkPropagateToParent(canPropagate)
@@ -1572,7 +1574,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### SetHyperlinksEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHyperlinksEnabled(enabled)
@@ -1586,7 +1588,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetID(id)
@@ -1600,7 +1602,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.ID']
 
 ### SetIgnoreParentAlpha
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIgnoreParentAlpha(ignore)
@@ -1614,7 +1616,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIgnoreParentScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIgnoreParentScale(ignore)
@@ -1628,7 +1630,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetIgnoringChildrenForBounds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIgnoringChildrenForBounds(ignore)
@@ -1642,7 +1644,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetIsFrameBuffer
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetIsFrameBuffer(isFrameBuffer)
@@ -1656,7 +1658,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### SetMovable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMovable(movable)
@@ -1670,7 +1672,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetOnUpdateMode
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetOnUpdateMode(onUpdateMode)
@@ -1686,7 +1688,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPropagateKeyboardInput
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPropagateKeyboardInput(propagate)
@@ -1700,7 +1702,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetResizable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetResizable(resizable)
@@ -1714,7 +1716,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetResizeBounds
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetResizeBounds(minWidth, minHeight, maxWidth?, maxHeight?)
@@ -1731,7 +1733,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRolesets
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetRolesets(rolesetsString?)
@@ -1747,7 +1749,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetScale(scale)
@@ -1761,7 +1763,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Scal
 
 ### SetShown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetShown(shown)
@@ -1775,7 +1777,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Show
 
 ### SetToplevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToplevel(topLevel)
@@ -1789,7 +1791,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Topl
 
 ### SetUserPlaced
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUserPlaced(userPlaced)
@@ -1803,7 +1805,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUsingParentLevel
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUsingParentLevel(usingParentLevel)
@@ -1817,7 +1819,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetWindow
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetWindow(window?)
@@ -1831,7 +1833,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### Show
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Show()
@@ -1841,7 +1843,7 @@ Flags: `IsProtectedFunction`
 
 ### StartMoving
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StartMoving(alwaysStartFromMouse)
@@ -1855,7 +1857,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### StartSizing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StartSizing(resizePoint?, alwaysStartFromMouse)
@@ -1870,7 +1872,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### StopMovingOrSizing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopMovingOrSizing()
@@ -1880,7 +1882,7 @@ Flags: `IsProtectedFunction`
 
 ### UnlockHighlight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UnlockHighlight()
@@ -1888,7 +1890,7 @@ obj:UnlockHighlight()
 
 ### UnregisterAllEvents
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:UnregisterAllEvents()
@@ -1898,7 +1900,7 @@ Flags: `ChecksForbiddenAspects=[{'Argument': 'self', 'Aspect': 'Enum.ForbiddenAs
 
 ### UnregisterEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 registered = obj:UnregisterEvent(eventName)
@@ -1918,7 +1920,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### CreateRegionParams
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1929,7 +1931,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`, `ChecksForbiddenAspects=[{'Argume
 
 ### FrameEventCallbackType
 
-*CallbackType* · **Versions:** all flavors `[RETM]`
+*CallbackType* · **Versions:** all flavors `[FRETM]`
 
 ```lua
 function()

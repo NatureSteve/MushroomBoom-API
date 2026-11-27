@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** EventUtils
 - **Source file(s):** `EventUtilsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [IsCallbackEvent](#c_eventutilsiscallbackevent) | ✓ | ✓ | ✓ | ✓ |
-| [IsEventValid](#c_eventutilsiseventvalid) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [IsCallbackEvent](#c_eventutilsiscallbackevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEventValid](#c_eventutilsiseventvalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_EventUtils.IsCallbackEvent
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isCallbackEvent = C_EventUtils.IsCallbackEvent(eventName)
@@ -34,7 +34,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_EventUtils.IsEventValid
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 valid = C_EventUtils.IsEventValid(eventName)

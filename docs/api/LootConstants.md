@@ -5,13 +5,13 @@
 - **Blizzard system name(s):** LootConstants
 - **Source file(s):** `LootConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
 ### LootConsts
 
-*Constants* · **Versions:** all flavors `[RETM]`
+*Constants* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -21,7 +21,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.LootMethod`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -36,7 +36,7 @@ Lua: `Enum.LootMethod`
 
 Lua: `Enum.LootMethodStyles`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -47,7 +47,7 @@ Lua: `Enum.LootMethodStyles`
 
 Lua: `Enum.LootSlotType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

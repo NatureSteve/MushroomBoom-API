@@ -5,62 +5,81 @@
 - **Blizzard system name(s):** SpellBook
 - **Source file(s):** `SpellBookDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CastSpellBookItem](#c_spellbookcastspellbookitem) | ✓ | · | · | · |
-| [ContainsAnyDisenchantSpell](#c_spellbookcontainsanydisenchantspell) | ✓ | · | · | · |
-| [FindBaseSpellByID](#c_spellbookfindbasespellbyid) | ✓ | ✓ | ✓ | ✓ |
-| [FindFlyoutSlotBySpellID](#c_spellbookfindflyoutslotbyspellid) | ✓ | ✓ | ✓ | ✓ |
-| [FindSpellBookSlotForSpell](#c_spellbookfindspellbookslotforspell) | ✓ | · | · | · |
-| [FindSpellOverrideByID](#c_spellbookfindspelloverridebyid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurrentLevelSpells](#c_spellbookgetcurrentlevelspells) | ✓ | · | · | · |
-| [GetNumSpellBookSkillLines](#c_spellbookgetnumspellbookskilllines) | ✓ | · | · | · |
-| [GetSkillLineIndexByID](#c_spellbookgetskilllineindexbyid) | ✓ | · | · | · |
-| [GetSpellBookItemAutoCast](#c_spellbookgetspellbookitemautocast) | ✓ | · | · | · |
-| [GetSpellBookItemCastCount](#c_spellbookgetspellbookitemcastcount) | ✓ | · | · | · |
-| [GetSpellBookItemChargeDuration](#c_spellbookgetspellbookitemchargeduration) | ✓ | · | · | · |
-| [GetSpellBookItemCharges](#c_spellbookgetspellbookitemcharges) | ✓ | · | · | · |
-| [GetSpellBookItemCooldown](#c_spellbookgetspellbookitemcooldown) | ✓ | · | · | · |
-| [GetSpellBookItemCooldownDuration](#c_spellbookgetspellbookitemcooldownduration) | ✓ | · | · | · |
-| [GetSpellBookItemDescription](#c_spellbookgetspellbookitemdescription) | ✓ | · | · | · |
-| [GetSpellBookItemInfo](#c_spellbookgetspellbookiteminfo) | ✓ | · | · | · |
-| [GetSpellBookItemLevelLearned](#c_spellbookgetspellbookitemlevellearned) | ✓ | · | · | · |
-| [GetSpellBookItemLink](#c_spellbookgetspellbookitemlink) | ✓ | · | · | · |
-| [GetSpellBookItemLossOfControlCooldownDuration](#c_spellbookgetspellbookitemlossofcontrolcooldownduration) | ✓ | · | · | · |
-| [GetSpellBookItemLossOfControlCooldownInfo](#c_spellbookgetspellbookitemlossofcontrolcooldowninfo) | ✓ | · | · | · |
-| [GetSpellBookItemName](#c_spellbookgetspellbookitemname) | ✓ | · | · | · |
-| [GetSpellBookItemPowerCost](#c_spellbookgetspellbookitempowercost) | ✓ | · | · | · |
-| [GetSpellBookItemSkillLineIndex](#c_spellbookgetspellbookitemskilllineindex) | ✓ | · | · | · |
-| [GetSpellBookItemTexture](#c_spellbookgetspellbookitemtexture) | ✓ | · | · | · |
-| [GetSpellBookItemTradeSkillLink](#c_spellbookgetspellbookitemtradeskilllink) | ✓ | · | · | · |
-| [GetSpellBookItemType](#c_spellbookgetspellbookitemtype) | ✓ | · | · | · |
-| [GetSpellBookSkillLineInfo](#c_spellbookgetspellbookskilllineinfo) | ✓ | · | · | · |
-| [HasPetSpells](#c_spellbookhaspetspells) | ✓ | ✓ | ✓ | ✓ |
-| [IsAutoAttackSpellBookItem](#c_spellbookisautoattackspellbookitem) | ✓ | · | · | · |
-| [IsClassTalentSpellBookItem](#c_spellbookisclasstalentspellbookitem) | ✓ | · | · | · |
-| [IsPvPTalentSpellBookItem](#c_spellbookispvptalentspellbookitem) | ✓ | · | · | · |
-| [IsRangedAutoAttackSpellBookItem](#c_spellbookisrangedautoattackspellbookitem) | ✓ | · | · | · |
-| [IsSpellBookItemHarmful](#c_spellbookisspellbookitemharmful) | ✓ | · | · | · |
-| [IsSpellBookItemHelpful](#c_spellbookisspellbookitemhelpful) | ✓ | · | · | · |
-| [IsSpellBookItemInRange](#c_spellbookisspellbookiteminrange) | ✓ | · | · | · |
-| [IsSpellBookItemOffSpec](#c_spellbookisspellbookitemoffspec) | ✓ | · | · | · |
-| [IsSpellBookItemPassive](#c_spellbookisspellbookitempassive) | ✓ | · | · | · |
-| [IsSpellBookItemUsable](#c_spellbookisspellbookitemusable) | ✓ | · | · | · |
-| [IsSpellInSpellBook](#c_spellbookisspellinspellbook) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellKnown](#c_spellbookisspellknown) | ✓ | ✓ | ✓ | ✓ |
-| [IsSpellKnownOrInSpellBook](#c_spellbookisspellknownorinspellbook) | ✓ | ✓ | ✓ | ✓ |
-| [PickupSpellBookItem](#c_spellbookpickupspellbookitem) | ✓ | · | · | · |
-| [SetSpellBookItemAutoCastEnabled](#c_spellbooksetspellbookitemautocastenabled) | ✓ | · | · | · |
-| [SpellBookItemHasRange](#c_spellbookspellbookitemhasrange) | ✓ | · | · | · |
-| [ToggleSpellBookItemAutoCast](#c_spellbooktogglespellbookitemautocast) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AbortSpellIntro](#c_spellbookabortspellintro) | ✓ | · | · | · | · |
+| [CastSpellBookItem](#c_spellbookcastspellbookitem) | ✓ | ✓ | · | · | · |
+| [ContainsAnyDisenchantSpell](#c_spellbookcontainsanydisenchantspell) | ✓ | ✓ | · | · | · |
+| [FindBaseSpellByID](#c_spellbookfindbasespellbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindFlyoutSlotBySpellID](#c_spellbookfindflyoutslotbyspellid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FindSpellBookSlotForSpell](#c_spellbookfindspellbookslotforspell) | ✓ | ✓ | · | · | · |
+| [FindSpellOverrideByID](#c_spellbookfindspelloverridebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetClassSkillLineInfo](#c_spellbookgetclassskilllineinfo) | ✓ | · | · | · | · |
+| [GetCurrentLevelSpells](#c_spellbookgetcurrentlevelspells) | ✓ | ✓ | · | · | · |
+| [GetNumSpellBookSkillLines](#c_spellbookgetnumspellbookskilllines) | ✓ | ✓ | · | · | · |
+| [GetSkillLineIndexByID](#c_spellbookgetskilllineindexbyid) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemAutoCast](#c_spellbookgetspellbookitemautocast) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemCastCount](#c_spellbookgetspellbookitemcastcount) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemChargeDuration](#c_spellbookgetspellbookitemchargeduration) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemCharges](#c_spellbookgetspellbookitemcharges) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemCooldown](#c_spellbookgetspellbookitemcooldown) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemCooldownDuration](#c_spellbookgetspellbookitemcooldownduration) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemDescription](#c_spellbookgetspellbookitemdescription) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemInfo](#c_spellbookgetspellbookiteminfo) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemLevelLearned](#c_spellbookgetspellbookitemlevellearned) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemLink](#c_spellbookgetspellbookitemlink) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemLossOfControlCooldownDuration](#c_spellbookgetspellbookitemlossofcontrolcooldownduration) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemLossOfControlCooldownInfo](#c_spellbookgetspellbookitemlossofcontrolcooldowninfo) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemName](#c_spellbookgetspellbookitemname) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemPowerCost](#c_spellbookgetspellbookitempowercost) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemSkillLineIndex](#c_spellbookgetspellbookitemskilllineindex) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemTexture](#c_spellbookgetspellbookitemtexture) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemTradeSkillLink](#c_spellbookgetspellbookitemtradeskilllink) | ✓ | ✓ | · | · | · |
+| [GetSpellBookItemType](#c_spellbookgetspellbookitemtype) | ✓ | ✓ | · | · | · |
+| [GetSpellBookSkillLineInfo](#c_spellbookgetspellbookskilllineinfo) | ✓ | ✓ | · | · | · |
+| [HasPetSpells](#c_spellbookhaspetspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAutoAttackSpellBookItem](#c_spellbookisautoattackspellbookitem) | ✓ | ✓ | · | · | · |
+| [IsClassTalentSpellBookItem](#c_spellbookisclasstalentspellbookitem) | ✓ | ✓ | · | · | · |
+| [IsPvPTalentSpellBookItem](#c_spellbookispvptalentspellbookitem) | ✓ | ✓ | · | · | · |
+| [IsRangedAutoAttackSpellBookItem](#c_spellbookisrangedautoattackspellbookitem) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemHarmful](#c_spellbookisspellbookitemharmful) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemHelpful](#c_spellbookisspellbookitemhelpful) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemInRange](#c_spellbookisspellbookiteminrange) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemLooseFlyoutMember](#c_spellbookisspellbookitemlooseflyoutmember) | ✓ | · | · | · | · |
+| [IsSpellBookItemLowRank](#c_spellbookisspellbookitemlowrank) | ✓ | · | · | · | · |
+| [IsSpellBookItemOffSpec](#c_spellbookisspellbookitemoffspec) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemPassive](#c_spellbookisspellbookitempassive) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemUsable](#c_spellbookisspellbookitemusable) | ✓ | ✓ | · | · | · |
+| [IsSpellInSpellBook](#c_spellbookisspellinspellbook) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellKnown](#c_spellbookisspellknown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsSpellKnownOrInSpellBook](#c_spellbookisspellknownorinspellbook) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PickupSpellBookItem](#c_spellbookpickupspellbookitem) | ✓ | ✓ | · | · | · |
+| [SetBarSlotFromIntro](#c_spellbooksetbarslotfromintro) | ✓ | · | · | · | · |
+| [SetSpellBookItemAutoCastEnabled](#c_spellbooksetspellbookitemautocastenabled) | ✓ | ✓ | · | · | · |
+| [SpellBookItemHasRange](#c_spellbookspellbookitemhasrange) | ✓ | ✓ | · | · | · |
+| [ToggleSpellBookItemAutoCast](#c_spellbooktogglespellbookitemautocast) | ✓ | ✓ | · | · | · |
+
+### C_SpellBook.AbortSpellIntro
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_SpellBook.AbortSpellIntro(spellID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.CastSpellBookItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpellBook.CastSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank, targetSelf)
@@ -76,7 +95,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.ContainsAnyDisenchantSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 contains = C_SpellBook.ContainsAnyDisenchantSpell()
@@ -90,7 +109,7 @@ contains = C_SpellBook.ContainsAnyDisenchantSpell()
 
 ### C_SpellBook.FindBaseSpellByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 baseSpellID = C_SpellBook.FindBaseSpellByID(spellID)
@@ -108,7 +127,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.FindFlyoutSlotBySpellID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 flyoutSlot = C_SpellBook.FindFlyoutSlotBySpellID(spellID)
@@ -126,7 +145,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.FindSpellBookSlotForSpell
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellBookItemSlotIndex, spellBookItemSpellBank = C_SpellBook.FindSpellBookSlotForSpell(spellIdentifier, includeHidden, includeFlyouts, includeFutureSpells, includeOffSpec)
@@ -151,7 +170,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.FindSpellOverrideByID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 overrideSpellID = C_SpellBook.FindSpellOverrideByID(spellID)
@@ -167,9 +186,23 @@ overrideSpellID = C_SpellBook.FindSpellOverrideByID(spellID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpellBook.GetClassSkillLineInfo
+
+**Versions:** Forever `[F----]`
+
+```lua
+skillLineInfo = C_SpellBook.GetClassSkillLineInfo()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `skillLineInfo` | [`SpellBookSkillLineInfo`](#spellbookskilllineinfo) |  |
+
+Flags: `MayReturnNothing`
+
 ### C_SpellBook.GetCurrentLevelSpells
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellIDs = C_SpellBook.GetCurrentLevelSpells(level)
@@ -189,7 +222,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetNumSpellBookSkillLines
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numSpellBookSkillLines = C_SpellBook.GetNumSpellBookSkillLines()
@@ -201,7 +234,7 @@ numSpellBookSkillLines = C_SpellBook.GetNumSpellBookSkillLines()
 
 ### C_SpellBook.GetSkillLineIndexByID
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillIndex = C_SpellBook.GetSkillLineIndexByID(skillLineID)
@@ -219,7 +252,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemAutoCast
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 autoCastAllowed, autoCastEnabled = C_SpellBook.GetSpellBookItemAutoCast(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -241,7 +274,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemCastCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 castCount = C_SpellBook.GetSpellBookItemCastCount(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -262,7 +295,7 @@ Flags: `SecretWhenCooldownsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemChargeDuration
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 duration = C_SpellBook.GetSpellBookItemChargeDuration(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -283,7 +316,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemCharges
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 chargeInfo = C_SpellBook.GetSpellBookItemCharges(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -304,7 +337,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_SpellBook.GetSpellBookItemCooldown
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellCooldownInfo = C_SpellBook.GetSpellBookItemCooldown(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -325,7 +358,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_SpellBook.GetSpellBookItemCooldownDuration
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 duration = C_SpellBook.GetSpellBookItemCooldownDuration(spellBookItemSlotIndex, spellBookItemSpellBank, ignoreGCD)
@@ -347,7 +380,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemDescription
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 description = C_SpellBook.GetSpellBookItemDescription(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -366,7 +399,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellBookItemInfo = C_SpellBook.GetSpellBookItemInfo(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -385,7 +418,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemLevelLearned
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 levelLearned = C_SpellBook.GetSpellBookItemLevelLearned(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -406,7 +439,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellLink = C_SpellBook.GetSpellBookItemLink(spellBookItemSlotIndex, spellBookItemSpellBank, glyphID?)
@@ -426,7 +459,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemLossOfControlCooldownDuration
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 duration = C_SpellBook.GetSpellBookItemLossOfControlCooldownDuration(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -447,7 +480,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemLossOfControlCooldownInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 lossOfControlInfo = C_SpellBook.GetSpellBookItemLossOfControlCooldownInfo(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -468,7 +501,7 @@ Flags: `MayReturnNothing`, `SecretWhenCooldownsRestricted`, `SecretArguments=All
 
 ### C_SpellBook.GetSpellBookItemName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name, subName = C_SpellBook.GetSpellBookItemName(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -488,7 +521,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemPowerCost
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 powerCosts = C_SpellBook.GetSpellBookItemPowerCost(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -509,7 +542,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemSkillLineIndex
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineIndex = C_SpellBook.GetSpellBookItemSkillLineIndex(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -530,7 +563,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemTexture
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 iconID = C_SpellBook.GetSpellBookItemTexture(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -549,7 +582,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemTradeSkillLink
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellLink = C_SpellBook.GetSpellBookItemTradeSkillLink(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -570,7 +603,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookItemType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 itemType, actionID, spellID = C_SpellBook.GetSpellBookItemType(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -591,7 +624,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetSpellBookSkillLineInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineInfo = C_SpellBook.GetSpellBookSkillLineInfo(skillLineIndex)
@@ -609,7 +642,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.HasPetSpells
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numPetSpells, petNameToken = C_SpellBook.HasPetSpells()
@@ -626,7 +659,7 @@ Flags: `MayReturnNothing`
 
 ### C_SpellBook.IsAutoAttackSpellBookItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isAutoAttack = C_SpellBook.IsAutoAttackSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -647,7 +680,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsClassTalentSpellBookItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isClassTalent = C_SpellBook.IsClassTalentSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -668,7 +701,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsPvPTalentSpellBookItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPvPTalent = C_SpellBook.IsPvPTalentSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -689,7 +722,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsRangedAutoAttackSpellBookItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRangedAutoAttack = C_SpellBook.IsRangedAutoAttackSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -710,7 +743,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemHarmful
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isHarmful = C_SpellBook.IsSpellBookItemHarmful(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -731,7 +764,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemHelpful
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isHelpful = C_SpellBook.IsSpellBookItemHelpful(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -752,7 +785,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemInRange
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 inRange = C_SpellBook.IsSpellBookItemInRange(spellBookItemSlotIndex, spellBookItemSpellBank, targetUnit?)
@@ -772,9 +805,51 @@ inRange = C_SpellBook.IsSpellBookItemInRange(spellBookItemSlotIndex, spellBookIt
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpellBook.IsSpellBookItemLooseFlyoutMember
+
+**Versions:** Forever `[F----]`
+
+```lua
+isFlyoutMember = C_SpellBook.IsSpellBookItemLooseFlyoutMember(spellBookItemSlotIndex, spellBookItemSpellBank)
+```
+
+> Returns true if the SpellBookItem is represented in a Flyout.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellBookItemSlotIndex` | `luaIndex` |  |
+| `spellBookItemSpellBank` | [`SpellBookSpellBank`](SpellBookConstants.md#spellbookspellbank) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isFlyoutMember` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_SpellBook.IsSpellBookItemLowRank
+
+**Versions:** Forever `[F----]`
+
+```lua
+isLowRank = C_SpellBook.IsSpellBookItemLowRank(spellBookItemSlotIndex, spellBookItemSpellBank)
+```
+
+> Returns true if the SpellBookItem is a lower rank of a known higher rank spell.  Returns false if there is only a single rank or it is the highest rank known.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellBookItemSlotIndex` | `luaIndex` |  |
+| `spellBookItemSpellBank` | [`SpellBookSpellBank`](SpellBookConstants.md#spellbookspellbank) |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isLowRank` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_SpellBook.IsSpellBookItemOffSpec
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isOffSpec = C_SpellBook.IsSpellBookItemOffSpec(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -795,7 +870,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemPassive
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPassive = C_SpellBook.IsSpellBookItemPassive(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -816,7 +891,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemUsable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isUsable, insufficientPower = C_SpellBook.IsSpellBookItemUsable(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -838,7 +913,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellInSpellBook
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isInSpellBook = C_SpellBook.IsSpellInSpellBook(spellID, spellBank, includeOverrides)
@@ -860,7 +935,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellKnown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isKnown = C_SpellBook.IsSpellKnown(spellID, spellBank)
@@ -881,7 +956,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellKnownOrInSpellBook
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isKnownOrInSpellBook = C_SpellBook.IsSpellKnownOrInSpellBook(spellID, spellBank, includeOverrides)
@@ -903,7 +978,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.PickupSpellBookItem
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpellBook.PickupSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -916,9 +991,24 @@ C_SpellBook.PickupSpellBookItem(spellBookItemSlotIndex, spellBookItemSpellBank)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_SpellBook.SetBarSlotFromIntro
+
+**Versions:** Forever `[F----]`
+
+```lua
+C_SpellBook.SetBarSlotFromIntro(spellID, slotIndex)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+| `slotIndex` | `luaIndex` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_SpellBook.SetSpellBookItemAutoCastEnabled
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpellBook.SetSpellBookItemAutoCastEnabled(spellBookItemSlotIndex, spellBookItemSpellBank, enabled)
@@ -934,7 +1024,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.SpellBookItemHasRange
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasRange = C_SpellBook.SpellBookItemHasRange(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -955,7 +1045,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.ToggleSpellBookItemAutoCast
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpellBook.ToggleSpellBookItemAutoCast(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -970,31 +1060,31 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CURRENT_SPELL_CAST_CHANGED](#current_spell_cast_changed) | ✓ | ✓ | ✓ | ✓ |
-| [LEARNED_SPELL_IN_SKILL_LINE](#learned_spell_in_skill_line) | ✓ | ✓ | ✓ | ✓ |
-| [MAX_SPELL_START_RECOVERY_OFFSET_CHANGED](#max_spell_start_recovery_offset_changed) | ✓ | ✓ | ✓ | ✓ |
-| [PLAYER_TOTEM_UPDATE](#player_totem_update) | ✓ | ✓ | ✓ | ✓ |
-| [SPELLS_CHANGED](#spells_changed) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_FLYOUT_UPDATE](#spell_flyout_update) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_PUSHED_TO_ACTIONBAR](#spell_pushed_to_actionbar) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR](#spell_pushed_to_flyout_on_actionbar) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_UPDATE_CHARGES](#spell_update_charges) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_UPDATE_COOLDOWN](#spell_update_cooldown) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_UPDATE_ICON](#spell_update_icon) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_UPDATE_USABLE](#spell_update_usable) | ✓ | ✓ | ✓ | ✓ |
-| [SPELL_UPDATE_USES](#spell_update_uses) | ✓ | ✓ | ✓ | ✓ |
-| [START_AUTOREPEAT_SPELL](#start_autorepeat_spell) | ✓ | ✓ | ✓ | ✓ |
-| [STOP_AUTOREPEAT_SPELL](#stop_autorepeat_spell) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_SHAPESHIFT_COOLDOWN](#update_shapeshift_cooldown) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_SHAPESHIFT_FORM](#update_shapeshift_form) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_SHAPESHIFT_FORMS](#update_shapeshift_forms) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_SHAPESHIFT_USABLE](#update_shapeshift_usable) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CURRENT_SPELL_CAST_CHANGED](#current_spell_cast_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LEARNED_SPELL_IN_SKILL_LINE](#learned_spell_in_skill_line) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MAX_SPELL_START_RECOVERY_OFFSET_CHANGED](#max_spell_start_recovery_offset_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PLAYER_TOTEM_UPDATE](#player_totem_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELLS_CHANGED](#spells_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_FLYOUT_UPDATE](#spell_flyout_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_PUSHED_TO_ACTIONBAR](#spell_pushed_to_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR](#spell_pushed_to_flyout_on_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_UPDATE_CHARGES](#spell_update_charges) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_UPDATE_COOLDOWN](#spell_update_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_UPDATE_ICON](#spell_update_icon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_UPDATE_USABLE](#spell_update_usable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SPELL_UPDATE_USES](#spell_update_uses) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [START_AUTOREPEAT_SPELL](#start_autorepeat_spell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [STOP_AUTOREPEAT_SPELL](#stop_autorepeat_spell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_SHAPESHIFT_COOLDOWN](#update_shapeshift_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_SHAPESHIFT_FORM](#update_shapeshift_form) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_SHAPESHIFT_FORMS](#update_shapeshift_forms) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_SHAPESHIFT_USABLE](#update_shapeshift_usable) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CURRENT_SPELL_CAST_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1004,7 +1094,7 @@ Flags: `SynchronousEvent`
 
 ### LEARNED_SPELL_IN_SKILL_LINE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1016,7 +1106,7 @@ Flags: `SynchronousEvent`
 
 ### MAX_SPELL_START_RECOVERY_OFFSET_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1026,7 +1116,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_TOTEM_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1036,7 +1126,7 @@ Flags: `SynchronousEvent`
 
 ### SPELLS_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1044,7 +1134,7 @@ Flags: `UniqueEvent`
 
 ### SPELL_FLYOUT_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1056,7 +1146,19 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### SPELL_PUSHED_TO_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+| `slot` | `luaIndex` |  |
+| `page` | `luaIndex` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail, Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1068,7 +1170,7 @@ Flags: `SynchronousEvent`
 
 ### SPELL_PUSHED_TO_FLYOUT_ON_ACTIONBAR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1080,7 +1182,7 @@ Flags: `SynchronousEvent`
 
 ### SPELL_UPDATE_CHARGES
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1088,9 +1190,9 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### SPELL_UPDATE_COOLDOWN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Payload in Retail:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1115,7 +1217,7 @@ Flags: `UniqueEvent`
 
 ### SPELL_UPDATE_ICON
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1125,7 +1227,7 @@ Flags: `UniqueEvent`
 
 ### SPELL_UPDATE_USABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1133,7 +1235,7 @@ Flags: `UniqueEvent`
 
 ### SPELL_UPDATE_USES
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1144,7 +1246,7 @@ Flags: `UniqueEvent`
 
 ### START_AUTOREPEAT_SPELL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1152,7 +1254,7 @@ Flags: `SynchronousEvent`
 
 ### STOP_AUTOREPEAT_SPELL
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1160,7 +1262,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_SHAPESHIFT_COOLDOWN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1168,7 +1270,7 @@ Flags: `UniqueEvent`
 
 ### UPDATE_SHAPESHIFT_FORM
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1176,7 +1278,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_SHAPESHIFT_FORMS
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1184,7 +1286,7 @@ Flags: `UniqueEvent`
 
 ### UPDATE_SHAPESHIFT_USABLE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -1194,7 +1296,7 @@ Flags: `UniqueEvent`
 
 ### SpellBookItemInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1210,7 +1312,7 @@ Flags: `UniqueEvent`
 
 ### SpellBookSkillLineInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

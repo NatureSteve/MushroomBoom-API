@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** SimpleAnimPathAPI
 - **Source file(s):** `SimpleAnimPathAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [CreateControlPoint](#objcreatecontrolpoint) | ✓ | ✓ | ✓ | ✓ |
-| [GetControlPoints](#objgetcontrolpoints) | ✓ | ✓ | ✓ | ✓ |
-| [GetCurveType](#objgetcurvetype) | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxControlPointOrder](#objgetmaxcontrolpointorder) | ✓ | ✓ | ✓ | ✓ |
-| [SetCurveType](#objsetcurvetype) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [CreateControlPoint](#objcreatecontrolpoint) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetControlPoints](#objgetcontrolpoints) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCurveType](#objgetcurvetype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMaxControlPointOrder](#objgetmaxcontrolpointorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCurveType](#objsetcurvetype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### CreateControlPoint
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 point = obj:CreateControlPoint(name?, templateName?, order?)
@@ -39,7 +39,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### GetControlPoints
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 points = obj:GetControlPoints()
@@ -51,7 +51,7 @@ points = obj:GetControlPoints()
 
 ### GetCurveType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 curveType = obj:GetCurveType()
@@ -63,7 +63,7 @@ curveType = obj:GetCurveType()
 
 ### GetMaxControlPointOrder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxOrder = obj:GetMaxControlPointOrder()
@@ -75,7 +75,7 @@ maxOrder = obj:GetMaxControlPointOrder()
 
 ### SetCurveType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCurveType(curveType)

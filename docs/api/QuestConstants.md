@@ -5,7 +5,7 @@
 - **Blizzard system name(s):** QuestConstants
 - **Source file(s):** `QuestConstantsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Types (enums, structures, constants)
 
@@ -13,7 +13,7 @@ Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's expor
 
 Lua: `Enum.CombinedQuestLogStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -30,7 +30,7 @@ Lua: `Enum.CombinedQuestLogStatus`
 
 Lua: `Enum.CombinedQuestStatus`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -42,7 +42,7 @@ Lua: `Enum.CombinedQuestStatus`
 
 Lua: `Enum.QuestCompleteSpellType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -59,11 +59,30 @@ Lua: `Enum.QuestCompleteSpellType`
 | `QuestlineUnlockPart` | 10 |
 | `PossibleReward` | 11 |
 
+### QuestInfoLuaConsts
+
+*Constants* · **Versions:** Forever `[F----]`
+
+| Name | Type | Value |
+|---|---|---|
+| `QUEST_INFO_ELITE_ID` | `number` | `1` |
+| `QUEST_INFO_DUNGEON_ID` | `number` | `81` |
+| `QUEST_INFO_PVP_ID` | `number` | `41` |
+| `QUEST_INFO_RAID_ID` | `number` | `62` |
+
+### QuestLogConstsMainlineCamelot
+
+*Constants* · **Versions:** Forever `[F----]`
+
+| Name | Type | Value |
+|---|---|---|
+| `MAXIMUM_NUM_QUESTS_LOG_CAN_ACCEPT` | `number` | `40` |
+
 ### QuestRepeatability
 
 Lua: `Enum.QuestRepeatability`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -77,7 +96,7 @@ Lua: `Enum.QuestRepeatability`
 
 Lua: `Enum.QuestRewardContextFlags`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -89,7 +108,7 @@ Lua: `Enum.QuestRewardContextFlags`
 
 Lua: `Enum.QuestTagType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -118,7 +137,7 @@ Lua: `Enum.QuestTagType`
 
 Lua: `Enum.QuestTreasurePickerType`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -128,7 +147,7 @@ Lua: `Enum.QuestTreasurePickerType`
 
 ### QuestWatchConsts
 
-*Constants* · **Versions:** Retail `[R---]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -138,7 +157,7 @@ Lua: `Enum.QuestTreasurePickerType`
 
 ### QuestWatchConsts_Classic
 
-*Constants* · **Versions:** Era, TBC, MoP `[-ETM]`
+*Constants* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 **In Era, TBC:**
 
@@ -157,7 +176,7 @@ Lua: `Enum.QuestTreasurePickerType`
 
 ### QuestWatchConsts_ClassicPreWrath
 
-*Constants* · **Versions:** Era, TBC `[-ET-]`
+*Constants* · **Versions:** Era, TBC `[--ET-]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -167,7 +186,7 @@ Lua: `Enum.QuestTreasurePickerType`
 
 Lua: `Enum.RelativeContentDifficulty`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

@@ -5,21 +5,21 @@
 - **Blizzard system name(s):** SpecializationShared
 - **Source file(s):** `SpecializationSharedDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetSpecializationInfoForClassID](#getspecializationinfoforclassid) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecializationInfoForSpecID](#getspecializationinfoforspecid) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecializationNameForSpecID](#getspecializationnameforspecid) | ✓ | ✓ | ✓ | ✓ |
-| [GetSpecializationSystem](#getspecializationsystem) | ✓ | ✓ | ✓ | · |
-| [HasLootSpecializations](#haslootspecializations) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetSpecializationInfoForClassID](#getspecializationinfoforclassid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecializationInfoForSpecID](#getspecializationinfoforspecid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecializationNameForSpecID](#getspecializationnameforspecid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpecializationSystem](#getspecializationsystem) | ✓ | ✓ | ✓ | ✓ | · |
+| [HasLootSpecializations](#haslootspecializations) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetSpecializationInfoForClassID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 id, name, description, icon, role, recommended, allowedForBoost, masterySpell1, masterySpell2 = GetSpecializationInfoForClassID(classID, index, gender?)
@@ -47,7 +47,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetSpecializationInfoForSpecID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 id, name, description, icon, role, recommended, allowedForBoost, masterySpell1, masterySpell2 = GetSpecializationInfoForSpecID(specID, gender?)
@@ -74,7 +74,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetSpecializationNameForSpecID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = GetSpecializationNameForSpecID(specID, gender?)
@@ -93,7 +93,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetSpecializationSystem
 
-**Versions:** Retail, Era, TBC `[RET-]`
+**Versions:** Forever, Retail, Era, TBC `[FRET-]`
 
 ```lua
 system = GetSpecializationSystem()
@@ -105,7 +105,7 @@ system = GetSpecializationSystem()
 
 ### HasLootSpecializations
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasLootSpecializations = HasLootSpecializations()
@@ -119,7 +119,7 @@ hasLootSpecializations = HasLootSpecializations()
 
 ### SpecializationInfoResult
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -137,7 +137,7 @@ hasLootSpecializations = HasLootSpecializations()
 
 Lua: `Enum.SpecializationSystem`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|

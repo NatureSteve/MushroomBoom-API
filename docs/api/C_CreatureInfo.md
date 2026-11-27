@@ -5,24 +5,24 @@
 - **Blizzard system name(s):** CreatureInfo
 - **Source file(s):** `CreatureInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetClassInfo](#c_creatureinfogetclassinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCreatureFamilyIDs](#c_creatureinfogetcreaturefamilyids) | ✓ | ✓ | ✓ | ✓ |
-| [GetCreatureFamilyInfo](#c_creatureinfogetcreaturefamilyinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetCreatureID](#c_creatureinfogetcreatureid) | ✓ | ✓ | ✓ | ✓ |
-| [GetCreatureTypeIDs](#c_creatureinfogetcreaturetypeids) | ✓ | ✓ | ✓ | ✓ |
-| [GetCreatureTypeInfo](#c_creatureinfogetcreaturetypeinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetFactionInfo](#c_creatureinfogetfactioninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetRaceInfo](#c_creatureinfogetraceinfo) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetClassInfo](#c_creatureinfogetclassinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCreatureFamilyIDs](#c_creatureinfogetcreaturefamilyids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCreatureFamilyInfo](#c_creatureinfogetcreaturefamilyinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCreatureID](#c_creatureinfogetcreatureid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCreatureTypeIDs](#c_creatureinfogetcreaturetypeids) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCreatureTypeInfo](#c_creatureinfogetcreaturetypeinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFactionInfo](#c_creatureinfogetfactioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRaceInfo](#c_creatureinfogetraceinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_CreatureInfo.GetClassInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 classInfo = C_CreatureInfo.GetClassInfo(classID)
@@ -40,7 +40,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CreatureInfo.GetCreatureFamilyIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureFamilyIDs = C_CreatureInfo.GetCreatureFamilyIDs()
@@ -52,7 +52,7 @@ creatureFamilyIDs = C_CreatureInfo.GetCreatureFamilyIDs()
 
 ### C_CreatureInfo.GetCreatureFamilyInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureFamilyInfo = C_CreatureInfo.GetCreatureFamilyInfo(creatureFamilyID)
@@ -70,7 +70,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CreatureInfo.GetCreatureID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureID = C_CreatureInfo.GetCreatureID(creatureGUID)
@@ -88,7 +88,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CreatureInfo.GetCreatureTypeIDs
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureTypeIDs = C_CreatureInfo.GetCreatureTypeIDs()
@@ -100,7 +100,7 @@ creatureTypeIDs = C_CreatureInfo.GetCreatureTypeIDs()
 
 ### C_CreatureInfo.GetCreatureTypeInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 creatureTypeInfo = C_CreatureInfo.GetCreatureTypeInfo(creatureTypeID)
@@ -118,7 +118,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CreatureInfo.GetFactionInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 factionInfo = C_CreatureInfo.GetFactionInfo(raceID)
@@ -136,7 +136,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_CreatureInfo.GetRaceInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 raceInfo = C_CreatureInfo.GetRaceInfo(raceID)
@@ -156,7 +156,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ClassInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -166,7 +166,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CreatureFamilyInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -176,7 +176,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### CreatureTypeInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -185,7 +185,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### FactionInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -194,7 +194,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### RaceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

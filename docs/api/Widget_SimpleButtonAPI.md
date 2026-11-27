@@ -5,58 +5,58 @@
 - **Blizzard system name(s):** SimpleButtonAPI
 - **Source file(s):** `SimpleButtonAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ClearDisabledTexture](#objcleardisabledtexture) | ✓ | ✓ | ✓ | ✓ |
-| [ClearHighlightTexture](#objclearhighlighttexture) | ✓ | ✓ | ✓ | ✓ |
-| [ClearNormalTexture](#objclearnormaltexture) | ✓ | ✓ | ✓ | ✓ |
-| [ClearPushedTexture](#objclearpushedtexture) | ✓ | ✓ | ✓ | ✓ |
-| [Click](#objclick) | ✓ | ✓ | ✓ | ✓ |
-| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ |
-| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ |
-| [GetButtonState](#objgetbuttonstate) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisabledFontObject](#objgetdisabledfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetDisabledTexture](#objgetdisabledtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetFontString](#objgetfontstring) | ✓ | ✓ | ✓ | ✓ |
-| [GetHighlightFontObject](#objgethighlightfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetHighlightTexture](#objgethighlighttexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetMotionScriptsWhileDisabled](#objgetmotionscriptswhiledisabled) | ✓ | ✓ | ✓ | ✓ |
-| [GetNormalFontObject](#objgetnormalfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [GetNormalTexture](#objgetnormaltexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetPushedTextOffset](#objgetpushedtextoffset) | ✓ | ✓ | ✓ | ✓ |
-| [GetPushedTexture](#objgetpushedtexture) | ✓ | ✓ | ✓ | ✓ |
-| [GetText](#objgettext) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextHeight](#objgettextheight) | ✓ | ✓ | ✓ | ✓ |
-| [GetTextWidth](#objgettextwidth) | ✓ | ✓ | ✓ | ✓ |
-| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterForClicks](#objregisterforclicks) | ✓ | ✓ | ✓ | ✓ |
-| [RegisterForMouse](#objregisterformouse) | ✓ | ✓ | ✓ | ✓ |
-| [SetButtonState](#objsetbuttonstate) | ✓ | ✓ | ✓ | ✓ |
-| [SetDisabledAtlas](#objsetdisabledatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetDisabledFontObject](#objsetdisabledfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetDisabledTexture](#objsetdisabledtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetFontString](#objsetfontstring) | ✓ | ✓ | ✓ | ✓ |
-| [SetFormattedText](#objsetformattedtext) | ✓ | ✓ | ✓ | ✓ |
-| [SetHighlightAtlas](#objsethighlightatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetHighlightFontObject](#objsethighlightfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetHighlightTexture](#objsethighlighttexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetMotionScriptsWhileDisabled](#objsetmotionscriptswhiledisabled) | ✓ | ✓ | ✓ | ✓ |
-| [SetNormalAtlas](#objsetnormalatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetNormalFontObject](#objsetnormalfontobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetNormalTexture](#objsetnormaltexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetPushedAtlas](#objsetpushedatlas) | ✓ | ✓ | ✓ | ✓ |
-| [SetPushedTextOffset](#objsetpushedtextoffset) | ✓ | ✓ | ✓ | ✓ |
-| [SetPushedTexture](#objsetpushedtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ClearDisabledTexture](#objcleardisabledtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearHighlightTexture](#objclearhighlighttexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearNormalTexture](#objclearnormaltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearPushedTexture](#objclearpushedtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Click](#objclick) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Disable](#objdisable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Enable](#objenable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetButtonState](#objgetbuttonstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisabledFontObject](#objgetdisabledfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDisabledTexture](#objgetdisabledtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetFontString](#objgetfontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHighlightFontObject](#objgethighlightfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHighlightTexture](#objgethighlighttexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMotionScriptsWhileDisabled](#objgetmotionscriptswhiledisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNormalFontObject](#objgetnormalfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNormalTexture](#objgetnormaltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPushedTextOffset](#objgetpushedtextoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPushedTexture](#objgetpushedtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetText](#objgettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextHeight](#objgettextheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTextWidth](#objgettextwidth) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsEnabled](#objisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterForClicks](#objregisterforclicks) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [RegisterForMouse](#objregisterformouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetButtonState](#objsetbuttonstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDisabledAtlas](#objsetdisabledatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDisabledFontObject](#objsetdisabledfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDisabledTexture](#objsetdisabledtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEnabled](#objsetenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFontString](#objsetfontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetFormattedText](#objsetformattedtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHighlightAtlas](#objsethighlightatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHighlightFontObject](#objsethighlightfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHighlightTexture](#objsethighlighttexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMotionScriptsWhileDisabled](#objsetmotionscriptswhiledisabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNormalAtlas](#objsetnormalatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNormalFontObject](#objsetnormalfontobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetNormalTexture](#objsetnormaltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPushedAtlas](#objsetpushedatlas) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPushedTextOffset](#objsetpushedtextoffset) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPushedTexture](#objsetpushedtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetText](#objsettext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ClearDisabledTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearDisabledTexture()
@@ -64,7 +64,7 @@ obj:ClearDisabledTexture()
 
 ### ClearHighlightTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearHighlightTexture()
@@ -72,7 +72,7 @@ obj:ClearHighlightTexture()
 
 ### ClearNormalTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearNormalTexture()
@@ -80,7 +80,7 @@ obj:ClearNormalTexture()
 
 ### ClearPushedTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearPushedTexture()
@@ -88,7 +88,7 @@ obj:ClearPushedTexture()
 
 ### Click
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Click(button, isDown)
@@ -103,7 +103,7 @@ Flags: `SecretArguments=NotAllowed`, `ChecksForbiddenAspects=[{'Argument': 'self
 
 ### Disable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Disable()
@@ -113,7 +113,7 @@ Flags: `IsProtectedFunction`
 
 ### Enable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Enable()
@@ -123,7 +123,7 @@ Flags: `IsProtectedFunction`
 
 ### GetButtonState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 buttonState = obj:GetButtonState()
@@ -137,7 +137,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ButtonState']`
 
 ### GetDisabledFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetDisabledFontObject()
@@ -149,7 +149,7 @@ font = obj:GetDisabledFontObject()
 
 ### GetDisabledTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetDisabledTexture()
@@ -161,7 +161,7 @@ texture = obj:GetDisabledTexture()
 
 ### GetFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 fontString = obj:GetFontString()
@@ -173,7 +173,7 @@ fontString = obj:GetFontString()
 
 ### GetHighlightFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetHighlightFontObject()
@@ -185,7 +185,7 @@ font = obj:GetHighlightFontObject()
 
 ### GetHighlightTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetHighlightTexture()
@@ -197,7 +197,7 @@ texture = obj:GetHighlightTexture()
 
 ### GetMotionScriptsWhileDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 motionScriptsWhileDisabled = obj:GetMotionScriptsWhileDisabled()
@@ -209,7 +209,7 @@ motionScriptsWhileDisabled = obj:GetMotionScriptsWhileDisabled()
 
 ### GetNormalFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 font = obj:GetNormalFontObject()
@@ -221,7 +221,7 @@ font = obj:GetNormalFontObject()
 
 ### GetNormalTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetNormalTexture()
@@ -233,7 +233,7 @@ texture = obj:GetNormalTexture()
 
 ### GetPushedTextOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 offsetX, offsetY = obj:GetPushedTextOffset()
@@ -246,7 +246,7 @@ offsetX, offsetY = obj:GetPushedTextOffset()
 
 ### GetPushedTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 texture = obj:GetPushedTexture()
@@ -258,7 +258,7 @@ texture = obj:GetPushedTexture()
 
 ### GetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 text = obj:GetText()
@@ -272,7 +272,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Text']`
 
 ### GetTextHeight
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 height = obj:GetTextHeight()
@@ -284,7 +284,7 @@ height = obj:GetTextHeight()
 
 ### GetTextWidth
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 width = obj:GetTextWidth()
@@ -296,7 +296,7 @@ width = obj:GetTextWidth()
 
 ### IsEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = obj:IsEnabled()
@@ -310,7 +310,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ButtonState']`
 
 ### RegisterForClicks
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RegisterForClicks(buttons)
@@ -324,7 +324,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### RegisterForMouse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:RegisterForMouse(buttons)
@@ -338,7 +338,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### SetButtonState
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetButtonState(buttonState, lock)
@@ -353,7 +353,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.ButtonState']`, `SecretArgu
 
 ### SetDisabledAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDisabledAtlas(atlas)
@@ -367,7 +367,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDisabledFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDisabledFontObject(font)
@@ -381,7 +381,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetDisabledTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDisabledTexture(asset)
@@ -395,7 +395,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEnabled(enabled)
@@ -409,7 +409,7 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Butt
 
 ### SetFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFontString(fontString)
@@ -423,7 +423,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetFormattedText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetFormattedText(text)
@@ -437,7 +437,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.Text']`, `SecretArguments=A
 
 ### SetHighlightAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHighlightAtlas(atlas, blendMode?)
@@ -452,7 +452,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHighlightFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHighlightFontObject(font)
@@ -466,7 +466,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHighlightTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHighlightTexture(asset, blendMode?)
@@ -481,7 +481,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetMotionScriptsWhileDisabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetMotionScriptsWhileDisabled(motionScriptsWhileDisabled)
@@ -495,7 +495,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNormalAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNormalAtlas(atlas)
@@ -509,7 +509,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNormalFontObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNormalFontObject(font)
@@ -523,7 +523,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetNormalTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetNormalTexture(asset)
@@ -537,7 +537,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetPushedAtlas
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPushedAtlas(atlas)
@@ -551,7 +551,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPushedTextOffset
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPushedTextOffset(offsetX, offsetY)
@@ -566,7 +566,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPushedTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPushedTexture(asset)
@@ -580,7 +580,7 @@ Flags: `CheckAllowChangeParent`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetText
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetText(text)

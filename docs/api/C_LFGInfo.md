@@ -5,39 +5,39 @@
 - **Blizzard system name(s):** LFGInfo
 - **Source file(s):** `LFGInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreCrossFactionGroupQueuesAllowed](#c_lfginfoarecrossfactiongroupqueuesallowed) | ✓ | · | · | · |
-| [CanPlayerUseGroupFinder](#c_lfginfocanplayerusegroupfinder) | ✓ | ✓ | ✓ | ✓ |
-| [CanPlayerUseLFD](#c_lfginfocanplayeruselfd) | ✓ | ✓ | ✓ | ✓ |
-| [CanPlayerUseLFR](#c_lfginfocanplayeruselfr) | ✓ | ✓ | ✓ | ✓ |
-| [CanPlayerUsePVP](#c_lfginfocanplayerusepvp) | ✓ | · | · | · |
-| [CanPlayerUsePremadeGroup](#c_lfginfocanplayerusepremadegroup) | ✓ | ✓ | ✓ | ✓ |
-| [CanPlayerUseScenarioFinder](#c_lfginfocanplayerusescenariofinder) | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmLfgExpandSearch](#c_lfginfoconfirmlfgexpandsearch) | ✓ | · | · | · |
-| [DoesActivePartyMeetPremadeLaunchCount](#c_lfginfodoesactivepartymeetpremadelaunchcount) | ✓ | · | · | · |
-| [DoesCrossFactionQueueRequireFullPremade](#c_lfginfodoescrossfactionqueuerequirefullpremade) | ✓ | · | · | · |
-| [GetActiveLFGDungeonName](#c_lfginfogetactivelfgdungeonname) | ✓ | · | · | · |
-| [GetAllEntriesForCategory](#c_lfginfogetallentriesforcategory) | ✓ | ✓ | ✓ | ✓ |
-| [GetDungeonInfo](#c_lfginfogetdungeoninfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetLFDLockStates](#c_lfginfogetlfdlockstates) | ✓ | ✓ | ✓ | ✓ |
-| [GetLevelUpInstances](#c_lfginfogetlevelupinstances) | ✓ | ✓ | ✓ | ✓ |
-| [GetRoleCheckDifficultyDetails](#c_lfginfogetrolecheckdifficultydetails) | ✓ | ✓ | ✓ | ✓ |
-| [HideNameFromUI](#c_lfginfohidenamefromui) | ✓ | ✓ | ✓ | ✓ |
-| [IsGroupFinderEnabled](#c_lfginfoisgroupfinderenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsInLFGFollowerDungeon](#c_lfginfoisinlfgfollowerdungeon) | ✓ | ✓ | ✓ | ✓ |
-| [IsInMatchmadeRaidWithoutRoleRequirements](#c_lfginfoisinmatchmaderaidwithoutrolerequirements) | ✓ | · | · | · |
-| [IsLFDEnabled](#c_lfginfoislfdenabled) | ✓ | ✓ | ✓ | ✓ |
-| [IsLFGFollowerDungeon](#c_lfginfoislfgfollowerdungeon) | ✓ | ✓ | ✓ | ✓ |
-| [IsLFREnabled](#c_lfginfoislfrenabled) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreCrossFactionGroupQueuesAllowed](#c_lfginfoarecrossfactiongroupqueuesallowed) | ✓ | ✓ | · | · | · |
+| [CanPlayerUseGroupFinder](#c_lfginfocanplayerusegroupfinder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPlayerUseLFD](#c_lfginfocanplayeruselfd) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPlayerUseLFR](#c_lfginfocanplayeruselfr) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPlayerUsePVP](#c_lfginfocanplayerusepvp) | ✓ | ✓ | · | · | · |
+| [CanPlayerUsePremadeGroup](#c_lfginfocanplayerusepremadegroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanPlayerUseScenarioFinder](#c_lfginfocanplayerusescenariofinder) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmLfgExpandSearch](#c_lfginfoconfirmlfgexpandsearch) | ✓ | ✓ | · | · | · |
+| [DoesActivePartyMeetPremadeLaunchCount](#c_lfginfodoesactivepartymeetpremadelaunchcount) | ✓ | ✓ | · | · | · |
+| [DoesCrossFactionQueueRequireFullPremade](#c_lfginfodoescrossfactionqueuerequirefullpremade) | ✓ | ✓ | · | · | · |
+| [GetActiveLFGDungeonName](#c_lfginfogetactivelfgdungeonname) | ✓ | ✓ | · | · | · |
+| [GetAllEntriesForCategory](#c_lfginfogetallentriesforcategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDungeonInfo](#c_lfginfogetdungeoninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLFDLockStates](#c_lfginfogetlfdlockstates) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetLevelUpInstances](#c_lfginfogetlevelupinstances) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRoleCheckDifficultyDetails](#c_lfginfogetrolecheckdifficultydetails) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HideNameFromUI](#c_lfginfohidenamefromui) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsGroupFinderEnabled](#c_lfginfoisgroupfinderenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInLFGFollowerDungeon](#c_lfginfoisinlfgfollowerdungeon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsInMatchmadeRaidWithoutRoleRequirements](#c_lfginfoisinmatchmaderaidwithoutrolerequirements) | ✓ | ✓ | · | · | · |
+| [IsLFDEnabled](#c_lfginfoislfdenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLFGFollowerDungeon](#c_lfginfoislfgfollowerdungeon) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsLFREnabled](#c_lfginfoislfrenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_LFGInfo.AreCrossFactionGroupQueuesAllowed
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areCrossFactionGroupQueuesAllowed = C_LFGInfo.AreCrossFactionGroupQueuesAllowed(lfgDungeonID)
@@ -55,7 +55,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.CanPlayerUseGroupFinder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_LFGInfo.CanPlayerUseGroupFinder()
@@ -68,7 +68,7 @@ canUse, failureReason = C_LFGInfo.CanPlayerUseGroupFinder()
 
 ### C_LFGInfo.CanPlayerUseLFD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_LFGInfo.CanPlayerUseLFD()
@@ -81,7 +81,7 @@ canUse, failureReason = C_LFGInfo.CanPlayerUseLFD()
 
 ### C_LFGInfo.CanPlayerUseLFR
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_LFGInfo.CanPlayerUseLFR()
@@ -94,7 +94,7 @@ canUse, failureReason = C_LFGInfo.CanPlayerUseLFR()
 
 ### C_LFGInfo.CanPlayerUsePVP
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canUse, failureReason = C_LFGInfo.CanPlayerUsePVP()
@@ -107,7 +107,7 @@ canUse, failureReason = C_LFGInfo.CanPlayerUsePVP()
 
 ### C_LFGInfo.CanPlayerUsePremadeGroup
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_LFGInfo.CanPlayerUsePremadeGroup()
@@ -120,7 +120,7 @@ canUse, failureReason = C_LFGInfo.CanPlayerUsePremadeGroup()
 
 ### C_LFGInfo.CanPlayerUseScenarioFinder
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canUse, failureReason = C_LFGInfo.CanPlayerUseScenarioFinder()
@@ -133,7 +133,7 @@ canUse, failureReason = C_LFGInfo.CanPlayerUseScenarioFinder()
 
 ### C_LFGInfo.ConfirmLfgExpandSearch
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LFGInfo.ConfirmLfgExpandSearch()
@@ -141,7 +141,7 @@ C_LFGInfo.ConfirmLfgExpandSearch()
 
 ### C_LFGInfo.DoesActivePartyMeetPremadeLaunchCount
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 doesActivePartyMeetPremadeLaunchCount = C_LFGInfo.DoesActivePartyMeetPremadeLaunchCount(lfgDungeonID)
@@ -159,7 +159,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.DoesCrossFactionQueueRequireFullPremade
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 doesCrossFactionQueueRequireFullPremade = C_LFGInfo.DoesCrossFactionQueueRequireFullPremade(lfgDungeonID)
@@ -177,7 +177,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.GetActiveLFGDungeonName
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 name = C_LFGInfo.GetActiveLFGDungeonName()
@@ -189,7 +189,7 @@ name = C_LFGInfo.GetActiveLFGDungeonName()
 
 ### C_LFGInfo.GetAllEntriesForCategory
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lfgDungeonIDs = C_LFGInfo.GetAllEntriesForCategory(category)
@@ -207,7 +207,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.GetDungeonInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 dungeonInfo = C_LFGInfo.GetDungeonInfo(lfgDungeonID)
@@ -225,7 +225,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.GetLFDLockStates
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 lockInfo = C_LFGInfo.GetLFDLockStates()
@@ -237,7 +237,7 @@ lockInfo = C_LFGInfo.GetLFDLockStates()
 
 ### C_LFGInfo.GetLevelUpInstances
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 instances = C_LFGInfo.GetLevelUpInstances(currPlayerLevel, isRaid)
@@ -256,7 +256,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.GetRoleCheckDifficultyDetails
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 maxLevel, isLevelReduced = C_LFGInfo.GetRoleCheckDifficultyDetails()
@@ -269,7 +269,7 @@ maxLevel, isLevelReduced = C_LFGInfo.GetRoleCheckDifficultyDetails()
 
 ### C_LFGInfo.HideNameFromUI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 shouldHide = C_LFGInfo.HideNameFromUI(dungeonID)
@@ -287,7 +287,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.IsGroupFinderEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_LFGInfo.IsGroupFinderEnabled()
@@ -299,7 +299,7 @@ enabled = C_LFGInfo.IsGroupFinderEnabled()
 
 ### C_LFGInfo.IsInLFGFollowerDungeon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_LFGInfo.IsInLFGFollowerDungeon()
@@ -311,7 +311,7 @@ result = C_LFGInfo.IsInLFGFollowerDungeon()
 
 ### C_LFGInfo.IsInMatchmadeRaidWithoutRoleRequirements
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_LFGInfo.IsInMatchmadeRaidWithoutRoleRequirements()
@@ -323,7 +323,7 @@ result = C_LFGInfo.IsInMatchmadeRaidWithoutRoleRequirements()
 
 ### C_LFGInfo.IsLFDEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_LFGInfo.IsLFDEnabled()
@@ -335,7 +335,7 @@ enabled = C_LFGInfo.IsLFDEnabled()
 
 ### C_LFGInfo.IsLFGFollowerDungeon
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_LFGInfo.IsLFGFollowerDungeon(dungeonID)
@@ -353,7 +353,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LFGInfo.IsLFREnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 enabled = C_LFGInfo.IsLFREnabled()
@@ -365,43 +365,43 @@ enabled = C_LFGInfo.IsLFREnabled()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ISLAND_COMPLETED](#island_completed) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_BOOT_PROPOSAL_UPDATE](#lfg_boot_proposal_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_COMPLETION_REWARD](#lfg_completion_reward) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_COOLDOWNS_UPDATED](#lfg_cooldowns_updated) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ENABLED_STATE_CHANGED](#lfg_enabled_state_changed) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_INVALID_ERROR_MESSAGE](#lfg_invalid_error_message) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LOCK_INFO_RECEIVED](#lfg_lock_info_received) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_OFFER_CONTINUE](#lfg_offer_continue) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_OPEN_FROM_GOSSIP](#lfg_open_from_gossip) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_PROPOSAL_DONE](#lfg_proposal_done) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_PROPOSAL_FAILED](#lfg_proposal_failed) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_PROPOSAL_SHOW](#lfg_proposal_show) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_PROPOSAL_SUCCEEDED](#lfg_proposal_succeeded) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_PROPOSAL_UPDATE](#lfg_proposal_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_QUEUE_STATUS_UPDATE](#lfg_queue_status_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_READY_CHECK_DECLINED](#lfg_ready_check_declined) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_READY_CHECK_HIDE](#lfg_ready_check_hide) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_READY_CHECK_PLAYER_IS_READY](#lfg_ready_check_player_is_ready) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_READY_CHECK_SHOW](#lfg_ready_check_show) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_READY_CHECK_UPDATE](#lfg_ready_check_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ROLE_CHECK_DECLINED](#lfg_role_check_declined) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ROLE_CHECK_HIDE](#lfg_role_check_hide) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ROLE_CHECK_ROLE_CHOSEN](#lfg_role_check_role_chosen) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ROLE_CHECK_SHOW](#lfg_role_check_show) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ROLE_CHECK_UPDATE](#lfg_role_check_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_ROLE_UPDATE](#lfg_role_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_UPDATE](#lfg_update) | ✓ | ✓ | ✓ | ✓ |
-| [LFG_UPDATE_RANDOM_INFO](#lfg_update_random_info) | ✓ | ✓ | ✓ | ✓ |
-| [SHOW_LFG_EXPAND_SEARCH_PROMPT](#show_lfg_expand_search_prompt) | ✓ | ✓ | ✓ | ✓ |
-| [UPDATE_LFG_LIST](#update_lfg_list) | ✓ | ✓ | ✓ | ✓ |
-| [WARFRONT_COMPLETED](#warfront_completed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ISLAND_COMPLETED](#island_completed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_BOOT_PROPOSAL_UPDATE](#lfg_boot_proposal_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_COMPLETION_REWARD](#lfg_completion_reward) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_COOLDOWNS_UPDATED](#lfg_cooldowns_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ENABLED_STATE_CHANGED](#lfg_enabled_state_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_INVALID_ERROR_MESSAGE](#lfg_invalid_error_message) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_LOCK_INFO_RECEIVED](#lfg_lock_info_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_OFFER_CONTINUE](#lfg_offer_continue) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_OPEN_FROM_GOSSIP](#lfg_open_from_gossip) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_PROPOSAL_DONE](#lfg_proposal_done) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_PROPOSAL_FAILED](#lfg_proposal_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_PROPOSAL_SHOW](#lfg_proposal_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_PROPOSAL_SUCCEEDED](#lfg_proposal_succeeded) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_PROPOSAL_UPDATE](#lfg_proposal_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_QUEUE_STATUS_UPDATE](#lfg_queue_status_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_READY_CHECK_DECLINED](#lfg_ready_check_declined) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_READY_CHECK_HIDE](#lfg_ready_check_hide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_READY_CHECK_PLAYER_IS_READY](#lfg_ready_check_player_is_ready) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_READY_CHECK_SHOW](#lfg_ready_check_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_READY_CHECK_UPDATE](#lfg_ready_check_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ROLE_CHECK_DECLINED](#lfg_role_check_declined) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ROLE_CHECK_HIDE](#lfg_role_check_hide) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ROLE_CHECK_ROLE_CHOSEN](#lfg_role_check_role_chosen) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ROLE_CHECK_SHOW](#lfg_role_check_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ROLE_CHECK_UPDATE](#lfg_role_check_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_ROLE_UPDATE](#lfg_role_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_UPDATE](#lfg_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LFG_UPDATE_RANDOM_INFO](#lfg_update_random_info) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SHOW_LFG_EXPAND_SEARCH_PROMPT](#show_lfg_expand_search_prompt) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UPDATE_LFG_LIST](#update_lfg_list) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [WARFRONT_COMPLETED](#warfront_completed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### ISLAND_COMPLETED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -412,7 +412,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_BOOT_PROPOSAL_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -420,7 +420,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_COMPLETION_REWARD
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -428,7 +428,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_COOLDOWNS_UPDATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -436,7 +436,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ENABLED_STATE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -444,7 +444,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_INVALID_ERROR_MESSAGE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -456,7 +456,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LOCK_INFO_RECEIVED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -464,7 +464,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_OFFER_CONTINUE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -476,7 +476,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_OPEN_FROM_GOSSIP
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -486,7 +486,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_PROPOSAL_DONE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -494,7 +494,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_PROPOSAL_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -502,7 +502,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_PROPOSAL_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -510,7 +510,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_PROPOSAL_SUCCEEDED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -518,7 +518,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_PROPOSAL_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -526,7 +526,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_QUEUE_STATUS_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -534,7 +534,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_READY_CHECK_DECLINED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -544,7 +544,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_READY_CHECK_HIDE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -552,7 +552,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_READY_CHECK_PLAYER_IS_READY
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -562,7 +562,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_READY_CHECK_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -572,7 +572,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_READY_CHECK_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -580,7 +580,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ROLE_CHECK_DECLINED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -588,7 +588,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ROLE_CHECK_HIDE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -596,7 +596,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ROLE_CHECK_ROLE_CHOSEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -609,7 +609,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ROLE_CHECK_SHOW
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -619,7 +619,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ROLE_CHECK_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -627,7 +627,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_ROLE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -635,7 +635,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -643,7 +643,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_UPDATE_RANDOM_INFO
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -651,7 +651,7 @@ Flags: `SynchronousEvent`
 
 ### SHOW_LFG_EXPAND_SEARCH_PROMPT
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -659,7 +659,7 @@ Flags: `SynchronousEvent`
 
 ### UPDATE_LFG_LIST
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -667,7 +667,7 @@ Flags: `SynchronousEvent`
 
 ### WARFRONT_COMPLETED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -680,7 +680,7 @@ Flags: `SynchronousEvent`
 
 ### LFGDungeonInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -690,7 +690,7 @@ Flags: `SynchronousEvent`
 
 ### LFGLockInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

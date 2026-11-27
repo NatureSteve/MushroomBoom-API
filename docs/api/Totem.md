@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** Totem
 - **Source file(s):** `TotemDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [DestroyTotem](#destroytotem) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumTotemSlots](#getnumtotemslots) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotemCannotDismiss](#gettotemcannotdismiss) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotemDuration](#gettotemduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotemInfo](#gettoteminfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetTotemTimeLeft](#gettotemtimeleft) | ✓ | ✓ | ✓ | ✓ |
-| [TargetTotem](#targettotem) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [DestroyTotem](#destroytotem) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumTotemSlots](#getnumtotemslots) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotemCannotDismiss](#gettotemcannotdismiss) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotemDuration](#gettotemduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotemInfo](#gettoteminfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetTotemTimeLeft](#gettotemtimeleft) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TargetTotem](#targettotem) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### DestroyTotem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 DestroyTotem(slot)
@@ -35,7 +35,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetNumTotemSlots
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numSlots = GetNumTotemSlots()
@@ -47,7 +47,7 @@ numSlots = GetNumTotemSlots()
 
 ### GetTotemCannotDismiss
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 cannotDismiss = GetTotemCannotDismiss(slot)
@@ -65,7 +65,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetTotemDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = GetTotemDuration(slot)
@@ -83,7 +83,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetTotemInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 haveTotem, totemName, startTime, duration, icon, modRate, spellID = GetTotemInfo(slot)
@@ -107,7 +107,7 @@ Flags: `MayReturnNothing`, `SecretWhenTotemSlotSecret`, `SecretArguments=Allowed
 
 ### GetTotemTimeLeft
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 timeLeft = GetTotemTimeLeft(slot)
@@ -125,7 +125,7 @@ Flags: `SecretWhenTotemSlotSecret`, `SecretArguments=AllowedWhenUntainted`
 
 ### TargetTotem
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 TargetTotem(slot)
@@ -141,7 +141,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### TotemInfoScript
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

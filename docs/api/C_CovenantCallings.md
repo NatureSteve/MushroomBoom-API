@@ -1,22 +1,22 @@
 # C_CovenantCallings
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_CovenantCallings` (functions are called as `C_CovenantCallings.Name(...)`)
 - **Blizzard system name(s):** CovenantCallings
 - **Source file(s):** `CovenantCallingsDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AreCallingsUnlocked](#c_covenantcallingsarecallingsunlocked) | ✓ | · | · | · |
-| [RequestCallings](#c_covenantcallingsrequestcallings) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AreCallingsUnlocked](#c_covenantcallingsarecallingsunlocked) | ✓ | ✓ | · | · | · |
+| [RequestCallings](#c_covenantcallingsrequestcallings) | ✓ | ✓ | · | · | · |
 
 ### C_CovenantCallings.AreCallingsUnlocked
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 unlocked = C_CovenantCallings.AreCallingsUnlocked()
@@ -28,7 +28,7 @@ unlocked = C_CovenantCallings.AreCallingsUnlocked()
 
 ### C_CovenantCallings.RequestCallings
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CovenantCallings.RequestCallings()
@@ -36,13 +36,13 @@ C_CovenantCallings.RequestCallings()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [COVENANT_CALLINGS_UPDATED](#covenant_callings_updated) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [COVENANT_CALLINGS_UPDATED](#covenant_callings_updated) | ✓ | ✓ | · | · | · |
 
 ### COVENANT_CALLINGS_UPDATED
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

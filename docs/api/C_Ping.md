@@ -5,22 +5,22 @@
 - **Blizzard system name(s):** PingManager
 - **Source file(s):** `PingManagerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetCooldownInfo](#c_pinggetcooldowninfo) | ✓ | · | · | · |
-| [GetDefaultPingOptions](#c_pinggetdefaultpingoptions) | ✓ | · | · | · |
-| [GetTextureKitForType](#c_pinggettexturekitfortype) | ✓ | · | · | · |
-| [IsPingSystemEnabled](#c_pingispingsystemenabled) | ✓ | ✓ | ✓ | ✓ |
-| [SendMacroPing](#c_pingsendmacroping) | ✓ | · | · | · |
-| [TogglePingListener](#c_pingtogglepinglistener) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetCooldownInfo](#c_pinggetcooldowninfo) | ✓ | ✓ | · | · | · |
+| [GetDefaultPingOptions](#c_pinggetdefaultpingoptions) | ✓ | ✓ | · | · | · |
+| [GetTextureKitForType](#c_pinggettexturekitfortype) | ✓ | ✓ | · | · | · |
+| [IsPingSystemEnabled](#c_pingispingsystemenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SendMacroPing](#c_pingsendmacroping) | ✓ | ✓ | · | · | · |
+| [TogglePingListener](#c_pingtogglepinglistener) | ✓ | ✓ | · | · | · |
 
 ### C_Ping.GetCooldownInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cooldownInfo = C_Ping.GetCooldownInfo()
@@ -32,7 +32,7 @@ cooldownInfo = C_Ping.GetCooldownInfo()
 
 ### C_Ping.GetDefaultPingOptions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 pingTypes = C_Ping.GetDefaultPingOptions()
@@ -44,7 +44,7 @@ pingTypes = C_Ping.GetDefaultPingOptions()
 
 ### C_Ping.GetTextureKitForType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 uiTextureKitID = C_Ping.GetTextureKitForType(type)
@@ -62,7 +62,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Ping.IsPingSystemEnabled
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEnabled = C_Ping.IsPingSystemEnabled()
@@ -74,7 +74,7 @@ isEnabled = C_Ping.IsPingSystemEnabled()
 
 ### C_Ping.SendMacroPing
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Ping.SendMacroPing(macroInfo)
@@ -88,7 +88,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Ping.TogglePingListener
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Ping.TogglePingListener(down)
@@ -102,13 +102,13 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [PING_SYSTEM_ERROR](#ping_system_error) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [PING_SYSTEM_ERROR](#ping_system_error) | ✓ | ✓ | · | · | · |
 
 ### PING_SYSTEM_ERROR
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -120,7 +120,7 @@ Flags: `SynchronousEvent`
 
 ### PingTypeInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

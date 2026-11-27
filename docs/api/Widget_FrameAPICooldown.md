@@ -5,62 +5,62 @@
 - **Blizzard system name(s):** FrameAPICooldown
 - **Source file(s):** `FrameAPICooldownDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [Clear](#objclear) | ✓ | ✓ | ✓ | ✓ |
-| [GetCooldownDisplayDuration](#objgetcooldowndisplayduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetCooldownDuration](#objgetcooldownduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetCooldownTimes](#objgetcooldowntimes) | ✓ | ✓ | ✓ | ✓ |
-| [GetCountdownAbbrevThreshold](#objgetcountdownabbrevthreshold) | ✓ | ✓ | ✓ | ✓ |
-| [GetCountdownFontString](#objgetcountdownfontstring) | ✓ | ✓ | ✓ | ✓ |
-| [GetCountdownFormatter](#objgetcountdownformatter) | ✓ | ✓ | ✓ | ✓ |
-| [GetCountdownMillisecondsThreshold](#objgetcountdownmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ |
-| [GetDrawBling](#objgetdrawbling) | ✓ | ✓ | ✓ | ✓ |
-| [GetDrawEdge](#objgetdrawedge) | ✓ | ✓ | ✓ | ✓ |
-| [GetDrawSwipe](#objgetdrawswipe) | ✓ | ✓ | ✓ | ✓ |
-| [GetEdgeScale](#objgetedgescale) | ✓ | ✓ | ✓ | ✓ |
-| [GetHideCountdownNumbers](#objgethidecountdownnumbers) | ✓ | ✓ | ✓ | ✓ |
-| [GetMinimumCountdownDuration](#objgetminimumcountdownduration) | ✓ | ✓ | ✓ | ✓ |
-| [GetReverse](#objgetreverse) | ✓ | ✓ | ✓ | ✓ |
-| [GetRotation](#objgetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [GetUseAuraDisplayTime](#objgetuseauradisplaytime) | ✓ | ✓ | ✓ | ✓ |
-| [IsPaused](#objispaused) | ✓ | ✓ | ✓ | ✓ |
-| [Pause](#objpause) | ✓ | ✓ | ✓ | ✓ |
-| [Resume](#objresume) | ✓ | ✓ | ✓ | ✓ |
-| [SetBlingTexture](#objsetblingtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetCooldown](#objsetcooldown) | ✓ | ✓ | ✓ | ✓ |
-| [SetCooldownDuration](#objsetcooldownduration) | ✓ | ✓ | ✓ | ✓ |
-| [SetCooldownFromDurationObject](#objsetcooldownfromdurationobject) | ✓ | ✓ | ✓ | ✓ |
-| [SetCooldownFromExpirationTime](#objsetcooldownfromexpirationtime) | ✓ | ✓ | ✓ | ✓ |
-| [SetCooldownUNIX](#objsetcooldownunix) | ✓ | ✓ | ✓ | ✓ |
-| [SetCountdownAbbrevThreshold](#objsetcountdownabbrevthreshold) | ✓ | ✓ | ✓ | ✓ |
-| [SetCountdownFont](#objsetcountdownfont) | ✓ | ✓ | ✓ | ✓ |
-| [SetCountdownFormatter](#objsetcountdownformatter) | ✓ | ✓ | ✓ | ✓ |
-| [SetCountdownMillisecondsThreshold](#objsetcountdownmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ |
-| [SetDrawBling](#objsetdrawbling) | ✓ | ✓ | ✓ | ✓ |
-| [SetDrawEdge](#objsetdrawedge) | ✓ | ✓ | ✓ | ✓ |
-| [SetDrawSwipe](#objsetdrawswipe) | ✓ | ✓ | ✓ | ✓ |
-| [SetEdgeColor](#objsetedgecolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetEdgeScale](#objsetedgescale) | ✓ | ✓ | ✓ | ✓ |
-| [SetEdgeTexture](#objsetedgetexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetHideCountdownNumbers](#objsethidecountdownnumbers) | ✓ | ✓ | ✓ | ✓ |
-| [SetMinimumCountdownDuration](#objsetminimumcountdownduration) | ✓ | ✓ | ✓ | ✓ |
-| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ |
-| [SetReverse](#objsetreverse) | ✓ | ✓ | ✓ | ✓ |
-| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ |
-| [SetSwipeColor](#objsetswipecolor) | ✓ | ✓ | ✓ | ✓ |
-| [SetSwipeTexture](#objsetswipetexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetTexCoordRange](#objsettexcoordrange) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseAuraDisplayTime](#objsetuseauradisplaytime) | ✓ | ✓ | ✓ | ✓ |
-| [SetUseCircularEdge](#objsetusecircularedge) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [Clear](#objclear) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCooldownDisplayDuration](#objgetcooldowndisplayduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCooldownDuration](#objgetcooldownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCooldownTimes](#objgetcooldowntimes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCountdownAbbrevThreshold](#objgetcountdownabbrevthreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCountdownFontString](#objgetcountdownfontstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCountdownFormatter](#objgetcountdownformatter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetCountdownMillisecondsThreshold](#objgetcountdownmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDrawBling](#objgetdrawbling) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDrawEdge](#objgetdrawedge) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetDrawSwipe](#objgetdrawswipe) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEdgeScale](#objgetedgescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHideCountdownNumbers](#objgethidecountdownnumbers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMinimumCountdownDuration](#objgetminimumcountdownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetReverse](#objgetreverse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetRotation](#objgetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUseAuraDisplayTime](#objgetuseauradisplaytime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPaused](#objispaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Pause](#objpause) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [Resume](#objresume) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetBlingTexture](#objsetblingtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCooldown](#objsetcooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCooldownDuration](#objsetcooldownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCooldownFromDurationObject](#objsetcooldownfromdurationobject) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCooldownFromExpirationTime](#objsetcooldownfromexpirationtime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCooldownUNIX](#objsetcooldownunix) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCountdownAbbrevThreshold](#objsetcountdownabbrevthreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCountdownFont](#objsetcountdownfont) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCountdownFormatter](#objsetcountdownformatter) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetCountdownMillisecondsThreshold](#objsetcountdownmillisecondsthreshold) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDrawBling](#objsetdrawbling) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDrawEdge](#objsetdrawedge) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetDrawSwipe](#objsetdrawswipe) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEdgeColor](#objsetedgecolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEdgeScale](#objsetedgescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetEdgeTexture](#objsetedgetexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetHideCountdownNumbers](#objsethidecountdownnumbers) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetMinimumCountdownDuration](#objsetminimumcountdownduration) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPaused](#objsetpaused) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetReverse](#objsetreverse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetRotation](#objsetrotation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSwipeColor](#objsetswipecolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetSwipeTexture](#objsetswipetexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetTexCoordRange](#objsettexcoordrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseAuraDisplayTime](#objsetuseauradisplaytime) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUseCircularEdge](#objsetusecircularedge) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### Clear
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Clear()
@@ -70,7 +70,7 @@ Flags: `IsProtectedFunction`
 
 ### GetCooldownDisplayDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = obj:GetCooldownDisplayDuration()
@@ -86,7 +86,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Cooldown']`
 
 ### GetCooldownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 duration = obj:GetCooldownDuration()
@@ -102,7 +102,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Cooldown']`
 
 ### GetCooldownTimes
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 start, duration = obj:GetCooldownTimes()
@@ -117,9 +117,9 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Cooldown']`
 
 ### GetCountdownAbbrevThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 seconds = obj:GetCountdownAbbrevThreshold()
@@ -145,7 +145,7 @@ seconds = obj:GetCountdownAbbrevThreshold()
 
 ### GetCountdownFontString
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 countdownString = obj:GetCountdownFontString()
@@ -157,7 +157,7 @@ countdownString = obj:GetCountdownFontString()
 
 ### GetCountdownFormatter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 formatter = obj:GetCountdownFormatter()
@@ -169,9 +169,9 @@ formatter = obj:GetCountdownFormatter()
 
 ### GetCountdownMillisecondsThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 seconds = obj:GetCountdownMillisecondsThreshold()
@@ -197,7 +197,7 @@ seconds = obj:GetCountdownMillisecondsThreshold()
 
 ### GetDrawBling
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 drawBling = obj:GetDrawBling()
@@ -211,7 +211,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.CooldownStyle']`
 
 ### GetDrawEdge
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 drawEdge = obj:GetDrawEdge()
@@ -225,7 +225,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.CooldownStyle']`
 
 ### GetDrawSwipe
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 drawSwipe = obj:GetDrawSwipe()
@@ -239,7 +239,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.CooldownStyle']`
 
 ### GetEdgeScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 edgeScale = obj:GetEdgeScale()
@@ -251,7 +251,7 @@ edgeScale = obj:GetEdgeScale()
 
 ### GetHideCountdownNumbers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hideNumbers = obj:GetHideCountdownNumbers()
@@ -263,9 +263,9 @@ hideNumbers = obj:GetHideCountdownNumbers()
 
 ### GetMinimumCountdownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 milliseconds = obj:GetMinimumCountdownDuration()
@@ -287,7 +287,7 @@ milliseconds = obj:GetMinimumCountdownDuration()
 
 ### GetReverse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 reverse = obj:GetReverse()
@@ -299,7 +299,7 @@ reverse = obj:GetReverse()
 
 ### GetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 rotationRadians = obj:GetRotation()
@@ -311,7 +311,7 @@ rotationRadians = obj:GetRotation()
 
 ### GetUseAuraDisplayTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 useAuraDisplayTime = obj:GetUseAuraDisplayTime()
@@ -323,7 +323,7 @@ useAuraDisplayTime = obj:GetUseAuraDisplayTime()
 
 ### IsPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPaused = obj:IsPaused()
@@ -335,7 +335,7 @@ isPaused = obj:IsPaused()
 
 ### Pause
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Pause()
@@ -343,7 +343,7 @@ obj:Pause()
 
 ### Resume
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:Resume()
@@ -351,7 +351,7 @@ obj:Resume()
 
 ### SetBlingTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetBlingTexture(texture, colorR, colorG, colorB, colorA)
@@ -369,9 +369,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCooldown
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetCooldown(start, duration, modRate)
@@ -399,9 +399,9 @@ obj:SetCooldown(start, duration, modRate)
 
 ### SetCooldownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetCooldownDuration(duration, modRate)
@@ -427,7 +427,7 @@ obj:SetCooldownDuration(duration, modRate)
 
 ### SetCooldownFromDurationObject
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCooldownFromDurationObject(duration, clearIfZero)
@@ -442,9 +442,9 @@ Flags: `IsProtectedFunction`, `SecretArguments=AllowedWhenUntainted`
 
 ### SetCooldownFromExpirationTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetCooldownFromExpirationTime(expirationTime, duration, modRate)
@@ -472,7 +472,7 @@ obj:SetCooldownFromExpirationTime(expirationTime, duration, modRate)
 
 ### SetCooldownUNIX
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCooldownUNIX(start, duration, modRate)
@@ -488,9 +488,9 @@ Flags: `IsProtectedFunction`, `SecretArgumentsAddAspect=['Enum.SecretAspect.Cool
 
 ### SetCountdownAbbrevThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetCountdownAbbrevThreshold(seconds)
@@ -518,7 +518,7 @@ obj:SetCountdownAbbrevThreshold(seconds)
 
 ### SetCountdownFont
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCountdownFont(fontName)
@@ -532,7 +532,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCountdownFormatter
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetCountdownFormatter(formatter?)
@@ -546,9 +546,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetCountdownMillisecondsThreshold
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetCountdownMillisecondsThreshold(seconds)
@@ -576,7 +576,7 @@ obj:SetCountdownMillisecondsThreshold(seconds)
 
 ### SetDrawBling
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDrawBling(drawBling)
@@ -590,7 +590,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.CooldownStyle']`, `SecretAr
 
 ### SetDrawEdge
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDrawEdge(drawEdge)
@@ -604,7 +604,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.CooldownStyle']`, `SecretAr
 
 ### SetDrawSwipe
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetDrawSwipe(drawSwipe)
@@ -618,7 +618,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.CooldownStyle']`, `SecretAr
 
 ### SetEdgeColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEdgeColor(colorR, colorG, colorB, a?)
@@ -635,7 +635,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.CooldownStyle']`, `SecretAr
 
 ### SetEdgeScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEdgeScale(scale)
@@ -649,7 +649,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetEdgeTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetEdgeTexture(texture, colorR, colorG, colorB, colorA)
@@ -667,7 +667,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetHideCountdownNumbers
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetHideCountdownNumbers(hideNumbers)
@@ -681,9 +681,9 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetMinimumCountdownDuration
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
-**Signature in Retail:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetMinimumCountdownDuration(milliseconds)
@@ -711,7 +711,7 @@ obj:SetMinimumCountdownDuration(milliseconds)
 
 ### SetPaused
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPaused(paused)
@@ -725,7 +725,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetReverse
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetReverse(reverse)
@@ -739,7 +739,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetRotation
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetRotation(rotationRadians)
@@ -753,7 +753,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetSwipeColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetSwipeColor(colorR, colorG, colorB, a?)
@@ -770,7 +770,25 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.CooldownStyle']`, `SecretAr
 
 ### SetSwipeTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
+
+**Signature in Forever:**
+
+```lua
+obj:SetSwipeTexture(texture?, colorR, colorG, colorB, colorA)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `texture` | `FileAsset?` |  |
+| `colorR` | `number` |  |
+| `colorG` | `number` |  |
+| `colorB` | `number` |  |
+| `colorA` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail, Era, TBC, MoP:**
 
 ```lua
 obj:SetSwipeTexture(texture, colorR, colorG, colorB, colorA)
@@ -788,7 +806,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTexCoordRange
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetTexCoordRange(low, high)
@@ -803,7 +821,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseAuraDisplayTime
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseAuraDisplayTime(useAuraDisplayTime)
@@ -819,7 +837,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUseCircularEdge
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUseCircularEdge(useCircularEdge)

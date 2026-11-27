@@ -5,28 +5,28 @@
 - **Blizzard system name(s):** FrameAPIUnitPositionFrame
 - **Source file(s):** `FrameAPIUnitPositionFrameDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddUnit](#objaddunit) | ✓ | ✓ | ✓ | ✓ |
-| [ClearUnits](#objclearunits) | ✓ | ✓ | ✓ | ✓ |
-| [FinalizeUnits](#objfinalizeunits) | ✓ | ✓ | ✓ | ✓ |
-| [GetMouseOverUnits](#objgetmouseoverunits) | ✓ | ✓ | ✓ | ✓ |
-| [GetPlayerPingScale](#objgetplayerpingscale) | ✓ | ✓ | ✓ | ✓ |
-| [GetUiMapID](#objgetuimapid) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlayerPingScale](#objsetplayerpingscale) | ✓ | ✓ | ✓ | ✓ |
-| [SetPlayerPingTexture](#objsetplayerpingtexture) | ✓ | ✓ | ✓ | ✓ |
-| [SetUiMapID](#objsetuimapid) | ✓ | ✓ | ✓ | ✓ |
-| [SetUnitColor](#objsetunitcolor) | ✓ | ✓ | ✓ | ✓ |
-| [StartPlayerPing](#objstartplayerping) | ✓ | ✓ | ✓ | ✓ |
-| [StopPlayerPing](#objstopplayerping) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddUnit](#objaddunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearUnits](#objclearunits) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [FinalizeUnits](#objfinalizeunits) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMouseOverUnits](#objgetmouseoverunits) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPlayerPingScale](#objgetplayerpingscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetUiMapID](#objgetuimapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlayerPingScale](#objsetplayerpingscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPlayerPingTexture](#objsetplayerpingtexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUiMapID](#objsetuimapid) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetUnitColor](#objsetunitcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StartPlayerPing](#objstartplayerping) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [StopPlayerPing](#objstopplayerping) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddUnit
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:AddUnit(unitTokenString, asset, width?, height?, r?, g?, b?, a?, sublayer?, showFacing?)
@@ -49,7 +49,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ClearUnits
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:ClearUnits()
@@ -57,7 +57,7 @@ obj:ClearUnits()
 
 ### FinalizeUnits
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:FinalizeUnits()
@@ -65,7 +65,7 @@ obj:FinalizeUnits()
 
 ### GetMouseOverUnits
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 units = obj:GetMouseOverUnits()
@@ -77,7 +77,7 @@ units = obj:GetMouseOverUnits()
 
 ### GetPlayerPingScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 scale = obj:GetPlayerPingScale()
@@ -89,7 +89,7 @@ scale = obj:GetPlayerPingScale()
 
 ### GetUiMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 mapID = obj:GetUiMapID()
@@ -101,7 +101,7 @@ mapID = obj:GetUiMapID()
 
 ### SetPlayerPingScale
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPlayerPingScale(scale)
@@ -115,7 +115,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetPlayerPingTexture
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetPlayerPingTexture(textureType, asset, width, height)
@@ -132,7 +132,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUiMapID
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUiMapID(mapID)
@@ -146,7 +146,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUnitColor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetUnitColor(unit, colorR, colorG, colorB, colorA)
@@ -164,7 +164,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StartPlayerPing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StartPlayerPing(duration, fadeDuration)
@@ -179,7 +179,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### StopPlayerPing
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:StopPlayerPing()

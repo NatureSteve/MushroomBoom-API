@@ -1,25 +1,25 @@
 # C_LootHistory
 
-- **Present in:** Retail
+- **Present in:** Forever, Retail
 - **Namespace:** `C_LootHistory` (functions are called as `C_LootHistory.Name(...)`)
 - **Blizzard system name(s):** LootHistory
 - **Source file(s):** `LootHistoryDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAllEncounterInfos](#c_loothistorygetallencounterinfos) | ✓ | · | · | · |
-| [GetInfoForEncounter](#c_loothistorygetinfoforencounter) | ✓ | · | · | · |
-| [GetLootHistoryTime](#c_loothistorygetloothistorytime) | ✓ | · | · | · |
-| [GetSortedDropsForEncounter](#c_loothistorygetsorteddropsforencounter) | ✓ | · | · | · |
-| [GetSortedInfoForDrop](#c_loothistorygetsortedinfofordrop) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAllEncounterInfos](#c_loothistorygetallencounterinfos) | ✓ | ✓ | · | · | · |
+| [GetInfoForEncounter](#c_loothistorygetinfoforencounter) | ✓ | ✓ | · | · | · |
+| [GetLootHistoryTime](#c_loothistorygetloothistorytime) | ✓ | ✓ | · | · | · |
+| [GetSortedDropsForEncounter](#c_loothistorygetsorteddropsforencounter) | ✓ | ✓ | · | · | · |
+| [GetSortedInfoForDrop](#c_loothistorygetsortedinfofordrop) | ✓ | ✓ | · | · | · |
 
 ### C_LootHistory.GetAllEncounterInfos
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 infos = C_LootHistory.GetAllEncounterInfos()
@@ -31,7 +31,7 @@ infos = C_LootHistory.GetAllEncounterInfos()
 
 ### C_LootHistory.GetInfoForEncounter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_LootHistory.GetInfoForEncounter(encounterID)
@@ -49,7 +49,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LootHistory.GetLootHistoryTime
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 time = C_LootHistory.GetLootHistoryTime()
@@ -61,7 +61,7 @@ time = C_LootHistory.GetLootHistoryTime()
 
 ### C_LootHistory.GetSortedDropsForEncounter
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 drops = C_LootHistory.GetSortedDropsForEncounter(encounterID)
@@ -79,7 +79,26 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_LootHistory.GetSortedInfoForDrop
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
+
+```lua
+info = C_LootHistory.GetSortedInfoForDrop(encounterID, lootListKey)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `encounterID` | `number` |  |
+| `lootListKey` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `info` | [`EncounterLootDropInfo?`](#encounterlootdropinfo) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
 
 ```lua
 info = C_LootHistory.GetSortedInfoForDrop(encounterID, lootListID)
@@ -98,17 +117,17 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [LOOT_HISTORY_CLEAR_HISTORY](#loot_history_clear_history) | ✓ | · | · | · |
-| [LOOT_HISTORY_GO_TO_ENCOUNTER](#loot_history_go_to_encounter) | ✓ | · | · | · |
-| [LOOT_HISTORY_ONE_HUNDRED_ROLL](#loot_history_one_hundred_roll) | ✓ | · | · | · |
-| [LOOT_HISTORY_UPDATE_DROP](#loot_history_update_drop) | ✓ | · | · | · |
-| [LOOT_HISTORY_UPDATE_ENCOUNTER](#loot_history_update_encounter) | ✓ | · | · | · |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [LOOT_HISTORY_CLEAR_HISTORY](#loot_history_clear_history) | ✓ | ✓ | · | · | · |
+| [LOOT_HISTORY_GO_TO_ENCOUNTER](#loot_history_go_to_encounter) | ✓ | ✓ | · | · | · |
+| [LOOT_HISTORY_ONE_HUNDRED_ROLL](#loot_history_one_hundred_roll) | ✓ | ✓ | · | · | · |
+| [LOOT_HISTORY_UPDATE_DROP](#loot_history_update_drop) | ✓ | ✓ | · | · | · |
+| [LOOT_HISTORY_UPDATE_ENCOUNTER](#loot_history_update_encounter) | ✓ | ✓ | · | · | · |
 
 ### LOOT_HISTORY_CLEAR_HISTORY
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -116,7 +135,7 @@ Flags: `SynchronousEvent`
 
 ### LOOT_HISTORY_GO_TO_ENCOUNTER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -126,7 +145,18 @@ Flags: `UniqueEvent`
 
 ### LOOT_HISTORY_ONE_HUNDRED_ROLL
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `encounterID` | `number` |  |
+| `lootListKey` | `number` |  |
+
+Flags: `SynchronousEvent`
+
+**Payload in Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -137,7 +167,18 @@ Flags: `SynchronousEvent`
 
 ### LOOT_HISTORY_UPDATE_DROP
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Payload in Forever:**
+
+| Payload | Type | Notes |
+|---|---|---|
+| `encounterID` | `number` |  |
+| `lootListKey` | `number` |  |
+
+Flags: `UniqueEvent`
+
+**Payload in Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -148,7 +189,7 @@ Flags: `UniqueEvent`
 
 ### LOOT_HISTORY_UPDATE_ENCOUNTER
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -160,7 +201,24 @@ Flags: `UniqueEvent`
 
 ### EncounterLootDropInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
+
+**In Forever:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `lootListKey` | `number` |  |
+| `itemHyperlink` | `string` |  |
+| `playerRollState` | [`EncounterLootDropRollState`](#encounterlootdroprollstate) |  |
+| `currentLeader` | [`EncounterLootDropRollInfo?`](#encounterlootdroprollinfo) |  |
+| `isTied` | `bool` | default `False` |
+| `winner` | [`EncounterLootDropRollInfo?`](#encounterlootdroprollinfo) |  |
+| `allPassed` | `bool` | default `False` |
+| `rollInfos` | [`EncounterLootDropRollInfo[]`](#encounterlootdroprollinfo) |  |
+| `startTime` | `number` |  |
+| `duration` | `number` |  |
+
+**In Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -177,7 +235,7 @@ Flags: `UniqueEvent`
 
 ### EncounterLootDropRollInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -193,7 +251,7 @@ Flags: `UniqueEvent`
 
 Lua: `Enum.EncounterLootDropRollState`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -206,7 +264,7 @@ Lua: `Enum.EncounterLootDropRollState`
 
 ### EncounterLootDrops
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -215,7 +273,7 @@ Lua: `Enum.EncounterLootDropRollState`
 
 ### EncounterLootInfo
 
-*Structure* · **Versions:** Retail `[R---]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

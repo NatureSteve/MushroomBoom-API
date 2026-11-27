@@ -5,23 +5,23 @@
 - **Blizzard system name(s):** QuestLineUI
 - **Source file(s):** `QuestLineInfoDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetAvailableQuestLines](#c_questlinegetavailablequestlines) | ✓ | · | · | · |
-| [GetForceVisibleQuests](#c_questlinegetforcevisiblequests) | ✓ | · | · | · |
-| [GetQuestLineInfo](#c_questlinegetquestlineinfo) | ✓ | · | · | · |
-| [GetQuestLineQuests](#c_questlinegetquestlinequests) | ✓ | · | · | · |
-| [IsComplete](#c_questlineiscomplete) | ✓ | · | · | · |
-| [QuestLineIgnoresAccountCompletedFiltering](#c_questlinequestlineignoresaccountcompletedfiltering) | ✓ | · | · | · |
-| [RequestQuestLinesForMap](#c_questlinerequestquestlinesformap) | ✓ | · | · | · |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetAvailableQuestLines](#c_questlinegetavailablequestlines) | ✓ | ✓ | · | · | · |
+| [GetForceVisibleQuests](#c_questlinegetforcevisiblequests) | ✓ | ✓ | · | · | · |
+| [GetQuestLineInfo](#c_questlinegetquestlineinfo) | ✓ | ✓ | · | · | · |
+| [GetQuestLineQuests](#c_questlinegetquestlinequests) | ✓ | ✓ | · | · | · |
+| [IsComplete](#c_questlineiscomplete) | ✓ | ✓ | · | · | · |
+| [QuestLineIgnoresAccountCompletedFiltering](#c_questlinequestlineignoresaccountcompletedfiltering) | ✓ | ✓ | · | · | · |
+| [RequestQuestLinesForMap](#c_questlinerequestquestlinesformap) | ✓ | ✓ | · | · | · |
 
 ### C_QuestLine.GetAvailableQuestLines
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questLines = C_QuestLine.GetAvailableQuestLines(uiMapID)
@@ -39,7 +39,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLine.GetForceVisibleQuests
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questIDs = C_QuestLine.GetForceVisibleQuests(uiMapID)
@@ -57,7 +57,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLine.GetQuestLineInfo
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questLineInfo = C_QuestLine.GetQuestLineInfo(questID, uiMapID?, displayableOnly)
@@ -77,7 +77,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLine.GetQuestLineQuests
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questIDs = C_QuestLine.GetQuestLineQuests(questLineID)
@@ -95,7 +95,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLine.IsComplete
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isComplete = C_QuestLine.IsComplete(questLineID)
@@ -113,7 +113,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLine.QuestLineIgnoresAccountCompletedFiltering
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questLineIgnoresAccountCompletedFiltering = C_QuestLine.QuestLineIgnoresAccountCompletedFiltering(uiMapID, questLineID)
@@ -132,7 +132,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLine.RequestQuestLinesForMap
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_QuestLine.RequestQuestLinesForMap(uiMapID)
@@ -150,7 +150,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 Lua: `Enum.QuestLineFloorLocation`
 
-*Enumeration* · **Versions:** all flavors `[RETM]`
+*Enumeration* · **Versions:** all flavors `[FRETM]`
 
 | Name | Value |
 |---|---|
@@ -160,9 +160,9 @@ Lua: `Enum.QuestLineFloorLocation`
 
 ### QuestLineInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Retail:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|

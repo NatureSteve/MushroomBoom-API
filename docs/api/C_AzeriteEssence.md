@@ -5,37 +5,37 @@
 - **Blizzard system name(s):** AzeriteEssence
 - **Source file(s):** `AzeriteEssenceDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ActivateEssence](#c_azeriteessenceactivateessence) | ✓ | ✓ | ✓ | ✓ |
-| [CanActivateEssence](#c_azeriteessencecanactivateessence) | ✓ | ✓ | ✓ | ✓ |
-| [CanDeactivateEssence](#c_azeriteessencecandeactivateessence) | ✓ | ✓ | ✓ | ✓ |
-| [CanOpenUI](#c_azeriteessencecanopenui) | ✓ | ✓ | ✓ | ✓ |
-| [ClearPendingActivationEssence](#c_azeriteessenceclearpendingactivationessence) | ✓ | ✓ | ✓ | ✓ |
-| [CloseForge](#c_azeriteessencecloseforge) | ✓ | ✓ | ✓ | ✓ |
-| [GetEssenceHyperlink](#c_azeriteessencegetessencehyperlink) | ✓ | ✓ | ✓ | ✓ |
-| [GetEssenceInfo](#c_azeriteessencegetessenceinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetEssences](#c_azeriteessencegetessences) | ✓ | ✓ | ✓ | ✓ |
-| [GetMilestoneEssence](#c_azeriteessencegetmilestoneessence) | ✓ | ✓ | ✓ | ✓ |
-| [GetMilestoneInfo](#c_azeriteessencegetmilestoneinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMilestoneSpell](#c_azeriteessencegetmilestonespell) | ✓ | ✓ | ✓ | ✓ |
-| [GetMilestones](#c_azeriteessencegetmilestones) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumUnlockedEssences](#c_azeriteessencegetnumunlockedessences) | ✓ | ✓ | ✓ | ✓ |
-| [GetNumUsableEssences](#c_azeriteessencegetnumusableessences) | ✓ | ✓ | ✓ | ✓ |
-| [GetPendingActivationEssence](#c_azeriteessencegetpendingactivationessence) | ✓ | ✓ | ✓ | ✓ |
-| [HasNeverActivatedAnyEssences](#c_azeriteessencehasneveractivatedanyessences) | ✓ | ✓ | ✓ | ✓ |
-| [HasPendingActivationEssence](#c_azeriteessencehaspendingactivationessence) | ✓ | ✓ | ✓ | ✓ |
-| [IsAtForge](#c_azeriteessenceisatforge) | ✓ | ✓ | ✓ | ✓ |
-| [SetPendingActivationEssence](#c_azeriteessencesetpendingactivationessence) | ✓ | ✓ | ✓ | ✓ |
-| [UnlockMilestone](#c_azeriteessenceunlockmilestone) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ActivateEssence](#c_azeriteessenceactivateessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanActivateEssence](#c_azeriteessencecanactivateessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanDeactivateEssence](#c_azeriteessencecandeactivateessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CanOpenUI](#c_azeriteessencecanopenui) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ClearPendingActivationEssence](#c_azeriteessenceclearpendingactivationessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [CloseForge](#c_azeriteessencecloseforge) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEssenceHyperlink](#c_azeriteessencegetessencehyperlink) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEssenceInfo](#c_azeriteessencegetessenceinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetEssences](#c_azeriteessencegetessences) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMilestoneEssence](#c_azeriteessencegetmilestoneessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMilestoneInfo](#c_azeriteessencegetmilestoneinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMilestoneSpell](#c_azeriteessencegetmilestonespell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMilestones](#c_azeriteessencegetmilestones) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumUnlockedEssences](#c_azeriteessencegetnumunlockedessences) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetNumUsableEssences](#c_azeriteessencegetnumusableessences) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetPendingActivationEssence](#c_azeriteessencegetpendingactivationessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasNeverActivatedAnyEssences](#c_azeriteessencehasneveractivatedanyessences) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasPendingActivationEssence](#c_azeriteessencehaspendingactivationessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAtForge](#c_azeriteessenceisatforge) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetPendingActivationEssence](#c_azeriteessencesetpendingactivationessence) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [UnlockMilestone](#c_azeriteessenceunlockmilestone) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_AzeriteEssence.ActivateEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AzeriteEssence.ActivateEssence(essenceID, milestoneID)
@@ -50,7 +50,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.CanActivateEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canActivate = C_AzeriteEssence.CanActivateEssence(essenceID, milestoneID)
@@ -69,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.CanDeactivateEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canDeactivate = C_AzeriteEssence.CanDeactivateEssence(milestoneID)
@@ -87,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.CanOpenUI
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 canOpen = C_AzeriteEssence.CanOpenUI()
@@ -99,7 +99,7 @@ canOpen = C_AzeriteEssence.CanOpenUI()
 
 ### C_AzeriteEssence.ClearPendingActivationEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AzeriteEssence.ClearPendingActivationEssence()
@@ -107,7 +107,7 @@ C_AzeriteEssence.ClearPendingActivationEssence()
 
 ### C_AzeriteEssence.CloseForge
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AzeriteEssence.CloseForge()
@@ -115,7 +115,7 @@ C_AzeriteEssence.CloseForge()
 
 ### C_AzeriteEssence.GetEssenceHyperlink
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 link = C_AzeriteEssence.GetEssenceHyperlink(essenceID, rank)
@@ -134,7 +134,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.GetEssenceInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_AzeriteEssence.GetEssenceInfo(essenceID)
@@ -152,7 +152,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.GetEssences
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 essences = C_AzeriteEssence.GetEssences()
@@ -166,7 +166,7 @@ Flags: `MayReturnNothing`
 
 ### C_AzeriteEssence.GetMilestoneEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 essenceID = C_AzeriteEssence.GetMilestoneEssence(milestoneID)
@@ -184,7 +184,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.GetMilestoneInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 info = C_AzeriteEssence.GetMilestoneInfo(milestoneID)
@@ -202,7 +202,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.GetMilestoneSpell
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 spellID = C_AzeriteEssence.GetMilestoneSpell(milestoneID)
@@ -220,7 +220,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.GetMilestones
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 milestones = C_AzeriteEssence.GetMilestones()
@@ -234,7 +234,7 @@ Flags: `MayReturnNothing`
 
 ### C_AzeriteEssence.GetNumUnlockedEssences
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numUnlockedEssences = C_AzeriteEssence.GetNumUnlockedEssences()
@@ -246,7 +246,7 @@ numUnlockedEssences = C_AzeriteEssence.GetNumUnlockedEssences()
 
 ### C_AzeriteEssence.GetNumUsableEssences
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 numUsableEssences = C_AzeriteEssence.GetNumUsableEssences()
@@ -258,7 +258,7 @@ numUsableEssences = C_AzeriteEssence.GetNumUsableEssences()
 
 ### C_AzeriteEssence.GetPendingActivationEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 essenceID = C_AzeriteEssence.GetPendingActivationEssence()
@@ -270,7 +270,7 @@ essenceID = C_AzeriteEssence.GetPendingActivationEssence()
 
 ### C_AzeriteEssence.HasNeverActivatedAnyEssences
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasNeverActivatedAnyEssences = C_AzeriteEssence.HasNeverActivatedAnyEssences()
@@ -282,7 +282,7 @@ hasNeverActivatedAnyEssences = C_AzeriteEssence.HasNeverActivatedAnyEssences()
 
 ### C_AzeriteEssence.HasPendingActivationEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasEssence = C_AzeriteEssence.HasPendingActivationEssence()
@@ -294,7 +294,7 @@ hasEssence = C_AzeriteEssence.HasPendingActivationEssence()
 
 ### C_AzeriteEssence.IsAtForge
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isAtForge = C_AzeriteEssence.IsAtForge()
@@ -306,7 +306,7 @@ isAtForge = C_AzeriteEssence.IsAtForge()
 
 ### C_AzeriteEssence.SetPendingActivationEssence
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AzeriteEssence.SetPendingActivationEssence(essenceID)
@@ -320,7 +320,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AzeriteEssence.UnlockMilestone
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_AzeriteEssence.UnlockMilestone(milestoneID)
@@ -334,20 +334,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AZERITE_ESSENCE_ACTIVATED](#azerite_essence_activated) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ESSENCE_ACTIVATION_FAILED](#azerite_essence_activation_failed) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ESSENCE_CHANGED](#azerite_essence_changed) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ESSENCE_FORGE_CLOSE](#azerite_essence_forge_close) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ESSENCE_FORGE_OPEN](#azerite_essence_forge_open) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ESSENCE_MILESTONE_UNLOCKED](#azerite_essence_milestone_unlocked) | ✓ | ✓ | ✓ | ✓ |
-| [AZERITE_ESSENCE_UPDATE](#azerite_essence_update) | ✓ | ✓ | ✓ | ✓ |
-| [PENDING_AZERITE_ESSENCE_CHANGED](#pending_azerite_essence_changed) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AZERITE_ESSENCE_ACTIVATED](#azerite_essence_activated) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ESSENCE_ACTIVATION_FAILED](#azerite_essence_activation_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ESSENCE_CHANGED](#azerite_essence_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ESSENCE_FORGE_CLOSE](#azerite_essence_forge_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ESSENCE_FORGE_OPEN](#azerite_essence_forge_open) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ESSENCE_MILESTONE_UNLOCKED](#azerite_essence_milestone_unlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AZERITE_ESSENCE_UPDATE](#azerite_essence_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PENDING_AZERITE_ESSENCE_CHANGED](#pending_azerite_essence_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AZERITE_ESSENCE_ACTIVATED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -358,7 +358,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ESSENCE_ACTIVATION_FAILED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -369,7 +369,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ESSENCE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -380,7 +380,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ESSENCE_FORGE_CLOSE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -388,7 +388,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ESSENCE_FORGE_OPEN
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -396,7 +396,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ESSENCE_MILESTONE_UNLOCKED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -406,7 +406,7 @@ Flags: `SynchronousEvent`
 
 ### AZERITE_ESSENCE_UPDATE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -414,7 +414,7 @@ Flags: `UniqueEvent`
 
 ### PENDING_AZERITE_ESSENCE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -426,7 +426,7 @@ Flags: `SynchronousEvent`
 
 ### AzeriteEssenceInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -439,7 +439,7 @@ Flags: `SynchronousEvent`
 
 ### AzeriteMilestoneInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|

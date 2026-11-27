@@ -5,37 +5,37 @@
 - **Blizzard system name(s):** SimpleFrameScriptObjectAPI
 - **Source file(s):** `SimpleFrameScriptObjectAPIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [AddAccessRestrictions](#objaddaccessrestrictions) | ✓ | · | · | · |
-| [AddForbiddenAspects](#objaddforbiddenaspects) | ✓ | · | · | · |
-| [AddSecretAspect](#objaddsecretaspect) | ✓ | · | · | · |
-| [CanBeAccessedInContext](#objcanbeaccessedincontext) | ✓ | · | · | · |
-| [GetAccessRestrictions](#objgetaccessrestrictions) | ✓ | · | · | · |
-| [GetForbiddenAspects](#objgetforbiddenaspects) | ✓ | · | · | · |
-| [GetInheritableForbiddenAspects](#objgetinheritableforbiddenaspects) | ✓ | · | · | · |
-| [GetName](#objgetname) | ✓ | ✓ | ✓ | ✓ |
-| [GetObjectTable](#objgetobjecttable) | ✓ | · | · | · |
-| [GetObjectType](#objgetobjecttype) | ✓ | ✓ | ✓ | ✓ |
-| [HasAccessConstraints](#objhasaccessconstraints) | ✓ | · | · | · |
-| [HasAnyAccessRestrictions](#objhasanyaccessrestrictions) | ✓ | · | · | · |
-| [HasAnyForbiddenAspects](#objhasanyforbiddenaspects) | ✓ | · | · | · |
-| [HasAnySecretAspect](#objhasanysecretaspect) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretAspect](#objhassecretaspect) | ✓ | ✓ | ✓ | ✓ |
-| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [IsForbidden](#objisforbidden) | ✓ | ✓ | ✓ | ✓ |
-| [IsObjectType](#objisobjecttype) | ✓ | ✓ | ✓ | ✓ |
-| [IsPreventingSecretValues](#objispreventingsecretvalues) | ✓ | ✓ | ✓ | ✓ |
-| [SetForbidden](#objsetforbidden) | ✓ | ✓ | ✓ | ✓ |
-| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [AddAccessRestrictions](#objaddaccessrestrictions) | ✓ | ✓ | · | · | · |
+| [AddForbiddenAspects](#objaddforbiddenaspects) | ✓ | ✓ | · | · | · |
+| [AddSecretAspect](#objaddsecretaspect) | ✓ | ✓ | · | · | · |
+| [CanBeAccessedInContext](#objcanbeaccessedincontext) | ✓ | ✓ | · | · | · |
+| [GetAccessRestrictions](#objgetaccessrestrictions) | ✓ | ✓ | · | · | · |
+| [GetForbiddenAspects](#objgetforbiddenaspects) | ✓ | ✓ | · | · | · |
+| [GetInheritableForbiddenAspects](#objgetinheritableforbiddenaspects) | ✓ | ✓ | · | · | · |
+| [GetName](#objgetname) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetObjectTable](#objgetobjecttable) | ✓ | ✓ | · | · | · |
+| [GetObjectType](#objgetobjecttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasAccessConstraints](#objhasaccessconstraints) | ✓ | ✓ | · | · | · |
+| [HasAnyAccessRestrictions](#objhasanyaccessrestrictions) | ✓ | ✓ | · | · | · |
+| [HasAnyForbiddenAspects](#objhasanyforbiddenaspects) | ✓ | ✓ | · | · | · |
+| [HasAnySecretAspect](#objhasanysecretaspect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretAspect](#objhassecretaspect) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HasSecretValues](#objhassecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsForbidden](#objisforbidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsObjectType](#objisobjecttype) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsPreventingSecretValues](#objispreventingsecretvalues) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetForbidden](#objsetforbidden) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetToDefaults](#objsettodefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### AddAccessRestrictions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:AddAccessRestrictions(restrictions)
@@ -51,7 +51,7 @@ Flags: `HasRestrictions`, `SecretArguments=NotAllowed`
 
 ### AddForbiddenAspects
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:AddForbiddenAspects(aspects)
@@ -67,7 +67,7 @@ Flags: `HasRestrictions`, `SecretArguments=NotAllowed`
 
 ### AddSecretAspect
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:AddSecretAspect(aspect)
@@ -81,7 +81,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### CanBeAccessedInContext
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canAccess = obj:CanBeAccessedInContext()
@@ -97,7 +97,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### GetAccessRestrictions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 restrictions = obj:GetAccessRestrictions()
@@ -113,7 +113,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### GetForbiddenAspects
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 aspects = obj:GetForbiddenAspects()
@@ -129,7 +129,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### GetInheritableForbiddenAspects
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 aspects = obj:GetInheritableForbiddenAspects(path)
@@ -149,7 +149,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`, `SecretArg
 
 ### GetName
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name = obj:GetName()
@@ -163,7 +163,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectName']`
 
 ### GetObjectTable
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 objectTable = obj:GetObjectTable()
@@ -175,7 +175,7 @@ objectTable = obj:GetObjectTable()
 
 ### GetObjectType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 objectType = obj:GetObjectType()
@@ -189,7 +189,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectType']`
 
 ### HasAccessConstraints
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAccessConstraints = obj:HasAccessConstraints()
@@ -205,7 +205,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### HasAnyAccessRestrictions
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAnyAccessRestriction = obj:HasAnyAccessRestrictions(restrictions?)
@@ -225,7 +225,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`, `SecretArg
 
 ### HasAnyForbiddenAspects
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAnyForbiddenAspect = obj:HasAnyForbiddenAspects(aspects?)
@@ -245,7 +245,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`, `SecretArg
 
 ### HasAnySecretAspect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretAspect = obj:HasAnySecretAspect()
@@ -259,7 +259,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecrets']`
 
 ### HasSecretAspect
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretAspect = obj:HasSecretAspect(aspect)
@@ -277,7 +277,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecrets']`, `ConstSecre
 
 ### HasSecretValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 hasSecretValues = obj:HasSecretValues()
@@ -291,7 +291,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecrets']`
 
 ### IsForbidden
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isForbidden = obj:IsForbidden()
@@ -307,7 +307,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecurity']`
 
 ### IsObjectType
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isType = obj:IsObjectType(objectType)
@@ -325,7 +325,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectType']`, `ConstSecretAc
 
 ### IsPreventingSecretValues
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isPreventingSecretValues = obj:IsPreventingSecretValues()
@@ -339,7 +339,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.ObjectSecrets']`
 
 ### SetForbidden
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetForbidden()
@@ -349,7 +349,7 @@ Flags: `HasRestrictions`
 
 ### SetToDefaults
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 obj:SetToDefaults()

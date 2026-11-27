@@ -5,26 +5,26 @@
 - **Blizzard system name(s):** HouseEditorUI
 - **Source file(s):** `HouseEditorUIDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [ActivateHouseEditorMode](#c_houseeditoractivatehouseeditormode) | ✓ | ✓ | ✓ | ✓ |
-| [EnterHouseEditor](#c_houseeditorenterhouseeditor) | ✓ | ✓ | ✓ | ✓ |
-| [GetActiveHouseEditorMode](#c_houseeditorgetactivehouseeditormode) | ✓ | ✓ | ✓ | ✓ |
-| [GetHouseEditorAvailability](#c_houseeditorgethouseeditoravailability) | ✓ | ✓ | ✓ | ✓ |
-| [GetHouseEditorModeAvailability](#c_houseeditorgethouseeditormodeavailability) | ✓ | ✓ | ✓ | ✓ |
-| [GetHouseEditorPlayerType](#c_houseeditorgethouseeditorplayertype) | ✓ | · | · | · |
-| [IsHouseEditorActive](#c_houseeditorishouseeditoractive) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseEditorModeActive](#c_houseeditorishouseeditormodeactive) | ✓ | ✓ | ✓ | ✓ |
-| [IsHouseEditorStatusAvailable](#c_houseeditorishouseeditorstatusavailable) | ✓ | ✓ | ✓ | ✓ |
-| [LeaveHouseEditor](#c_houseeditorleavehouseeditor) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [ActivateHouseEditorMode](#c_houseeditoractivatehouseeditormode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnterHouseEditor](#c_houseeditorenterhouseeditor) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveHouseEditorMode](#c_houseeditorgetactivehouseeditormode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHouseEditorAvailability](#c_houseeditorgethouseeditoravailability) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHouseEditorModeAvailability](#c_houseeditorgethouseeditormodeavailability) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetHouseEditorPlayerType](#c_houseeditorgethouseeditorplayertype) | ✓ | ✓ | · | · | · |
+| [IsHouseEditorActive](#c_houseeditorishouseeditoractive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseEditorModeActive](#c_houseeditorishouseeditormodeactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsHouseEditorStatusAvailable](#c_houseeditorishouseeditorstatusavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LeaveHouseEditor](#c_houseeditorleavehouseeditor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_HouseEditor.ActivateHouseEditorMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_HouseEditor.ActivateHouseEditorMode(editMode)
@@ -44,7 +44,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseEditor.EnterHouseEditor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_HouseEditor.EnterHouseEditor()
@@ -58,7 +58,7 @@ result = C_HouseEditor.EnterHouseEditor()
 
 ### C_HouseEditor.GetActiveHouseEditorMode
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 editMode = C_HouseEditor.GetActiveHouseEditorMode()
@@ -70,7 +70,7 @@ editMode = C_HouseEditor.GetActiveHouseEditorMode()
 
 ### C_HouseEditor.GetHouseEditorAvailability
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_HouseEditor.GetHouseEditorAvailability()
@@ -84,7 +84,7 @@ result = C_HouseEditor.GetHouseEditorAvailability()
 
 ### C_HouseEditor.GetHouseEditorModeAvailability
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 result = C_HouseEditor.GetHouseEditorModeAvailability(editMode)
@@ -104,7 +104,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseEditor.GetHouseEditorPlayerType
 
-**Versions:** Retail `[R---]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 playerType = C_HouseEditor.GetHouseEditorPlayerType()
@@ -116,7 +116,7 @@ playerType = C_HouseEditor.GetHouseEditorPlayerType()
 
 ### C_HouseEditor.IsHouseEditorActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isEditorActive = C_HouseEditor.IsHouseEditorActive()
@@ -130,7 +130,7 @@ isEditorActive = C_HouseEditor.IsHouseEditorActive()
 
 ### C_HouseEditor.IsHouseEditorModeActive
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 isModeActive = C_HouseEditor.IsHouseEditorModeActive(editMode)
@@ -150,7 +150,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_HouseEditor.IsHouseEditorStatusAvailable
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 editorStatusAvailable = C_HouseEditor.IsHouseEditorStatusAvailable()
@@ -164,7 +164,7 @@ editorStatusAvailable = C_HouseEditor.IsHouseEditorStatusAvailable()
 
 ### C_HouseEditor.LeaveHouseEditor
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_HouseEditor.LeaveHouseEditor()
@@ -172,15 +172,15 @@ C_HouseEditor.LeaveHouseEditor()
 
 ## Events
 
-| Event | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [HOUSE_EDITOR_AVAILABILITY_CHANGED](#house_editor_availability_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSE_EDITOR_MODE_CHANGED](#house_editor_mode_changed) | ✓ | ✓ | ✓ | ✓ |
-| [HOUSE_EDITOR_MODE_CHANGE_FAILURE](#house_editor_mode_change_failure) | ✓ | ✓ | ✓ | ✓ |
+| Event | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [HOUSE_EDITOR_AVAILABILITY_CHANGED](#house_editor_availability_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSE_EDITOR_MODE_CHANGED](#house_editor_mode_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [HOUSE_EDITOR_MODE_CHANGE_FAILURE](#house_editor_mode_change_failure) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### HOUSE_EDITOR_AVAILABILITY_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 No payload.
 
@@ -188,7 +188,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSE_EDITOR_MODE_CHANGED
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -198,7 +198,7 @@ Flags: `SynchronousEvent`
 
 ### HOUSE_EDITOR_MODE_CHANGE_FAILURE
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -212,7 +212,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.HouseEditorPlayerType`
 
-*Enumeration* · **Versions:** Retail `[R---]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

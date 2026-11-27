@@ -5,18 +5,18 @@
 - **Blizzard system name(s):** MirrorTimer
 - **Source file(s):** `MirrorTimerDocumentation.lua`
 
-Columns: Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
+Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
 ## Functions
 
-| Function | Retail | Era | TBC | MoP |
-|---|---|---|---|---|
-| [GetMirrorTimerInfo](#getmirrortimerinfo) | ✓ | ✓ | ✓ | ✓ |
-| [GetMirrorTimerProgress](#getmirrortimerprogress) | ✓ | ✓ | ✓ | ✓ |
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetMirrorTimerInfo](#getmirrortimerinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetMirrorTimerProgress](#getmirrortimerprogress) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### GetMirrorTimerInfo
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 name, startValue, maxValue, scale, paused, label, spellID = GetMirrorTimerInfo(timerIndex)
@@ -40,7 +40,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetMirrorTimerProgress
 
-**Versions:** all flavors `[RETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 progress = GetMirrorTimerProgress(timerName)
@@ -60,7 +60,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### MirrorTimerInfo
 
-*Structure* · **Versions:** all flavors `[RETM]`
+*Structure* · **Versions:** all flavors `[FRETM]`
 
 | Field | Type | Notes |
 |---|---|---|
