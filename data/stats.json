@@ -1,0 +1,24 @@
+{
+  "systems": 651,
+  "documented_functions": 6761,
+  "documented_events": 1866,
+  "documented_types": 1795,
+  "all_events": 1866,
+  "deprecated_aliases": 205,
+  "framexml_functions": 6300,
+  "globals": {
+    "blizzard": 5159,
+    "wowpedia_pages": 1155,
+    "wowpedia": 250,
+    "wiki": 1863,
+    "usage": 114,
+    "none": 51
+  },
+  "builds": {
+    "forever": "1.60.1 (71139) 2026-11-25 19:16:23 +0000",
+    "retail": "12.1.5 (70961)",
+    "era": "1.15.9 (70576)",
+    "tbc": "2.5.6 (70577)",
+    "mop": "5.5.4 (71089)"
+  }
+}

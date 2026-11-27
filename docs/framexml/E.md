@@ -1,0 +1,144 @@
+# FrameXML functions: E
+
+[All letters](INDEX.md)
+
+| Function | Forever | Retail | Era | TBC | MoP | Defined in |
+|---|---|---|---|---|---|---|
+| `EasingUtil.InBack` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:101` (Forever) |
+| `EasingUtil.InCubic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:30` (Forever) |
+| `EasingUtil.InExponential` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:69` (Forever) |
+| `EasingUtil.InOutCubic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:39` (Forever) |
+| `EasingUtil.InOutExponential` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:85` (Forever) |
+| `EasingUtil.InOutQuadratic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:26` (Forever) |
+| `EasingUtil.InOutQuartic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:52` (Forever) |
+| `EasingUtil.InOutQuintic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:65` (Forever) |
+| `EasingUtil.InQuadratic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:17` (Forever) |
+| `EasingUtil.InQuartic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:43` (Forever) |
+| `EasingUtil.InQuintic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:56` (Forever) |
+| `EasingUtil.OutBack` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:95` (Forever) |
+| `EasingUtil.OutCubic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:35` (Forever) |
+| `EasingUtil.OutExponential` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:77` (Forever) |
+| `EasingUtil.OutQuadratic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:22` (Forever) |
+| `EasingUtil.OutQuartic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:48` (Forever) |
+| `EasingUtil.OutQuintic` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EasingUtil.lua:61` (Forever) |
+| `EditBox_ClearFocus` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/InputBox/InputBoxTemplates.lua:8` (Forever) |
+| `EditBox_ClearHighlight` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/InputBox/InputBoxTemplates.lua:16` (Forever) |
+| `EditBox_HandleTabbing` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:193` (Forever) |
+| `EditBox_HighlightText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/InputBox/InputBoxTemplates.lua:12` (Forever) |
+| `EditBox_OnTabPressed` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Shared/InputBox/InputBoxTemplates.lua:1` (Forever) |
+| `EditBox_SetFocus` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:218` (Forever) |
+| `EditModeLayoutManagerUtil.GetDisableReason` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModeLayoutManagerUtil.lua:9` (Forever) |
+| `EditModeLayoutManagerUtil.GetNewLayoutText` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModeLayoutManagerUtil.lua:2` (Forever) |
+| `EditModeLayoutManagerUtil.SetElementDescriptionEnabledState` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModeLayoutManagerUtil.lua:21` (Forever) |
+| `EditModeManagerFrame_EscapePressed` | ✓ | ✓ | · | · | · | `Blizzard_EditMode/Shared/EditModeManager.lua:11` (Forever) |
+| `EditModeSystemUtil.GetSystems` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModePresetLayoutSystemUtils.lua:18` (Forever) |
+| `EditModeUtil.CalculateCenterManagedSystemWidth` | ✓ | · | · | · | · |  |
+| `EditModeUtil.CreateLinePool` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModeUtil.lua:94` (Forever) |
+| `EditModeUtil.GetBottomActionBarHeight` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| `EditModeUtil.GetBottomActionBarHierarchy` | ✓ | · | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:25` (Forever) |
+| `EditModeUtil.GetBottomActionBars` | ✓ | · | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:4` (Forever) |
+| `EditModeUtil.GetCenterManagedSystems` | ✓ | · | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:30` (Forever) |
+| `EditModeUtil.GetRightActionBarWidth` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| `EditModeUtil.GetRightContainerAnchor` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| `EditModeUtil.GetSettingMapFromSettings` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| `EditModeUtil.IsBottomAnchoredActionBar` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| `EditModeUtil.IsCenterManagedFrame` | ✓ | · | · | · | · |  |
+| `EditModeUtil.IsRightAnchoredActionBar` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| `EmbeddedItemTooltip_Clear` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:782` (Forever) |
+| `EmbeddedItemTooltip_Hide` | ✓ | ✓ | · | · | · | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:777` (Forever) |
+| `EmbeddedItemTooltip_OnTooltipSetItem` | · | · | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Classic/GameTooltip.lua:836` (Era) |
+| `EmbeddedItemTooltip_PrepareForFollower` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:802` (Forever) |
+| `EmbeddedItemTooltip_PrepareForItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:789` (Forever) |
+| `EmbeddedItemTooltip_PrepareForSpell` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:796` (Forever) |
+| `EmbeddedItemTooltip_SetCurrencyByID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:923` (Forever) |
+| `EmbeddedItemTooltip_SetItemByID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:807` (Forever) |
+| `EmbeddedItemTooltip_SetItemByQuestReward` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:823` (Forever) |
+| `EmbeddedItemTooltip_SetSpellByFirstQuestReward` | ✓ | ✓ | · | · | · | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:857` (Forever) |
+| `EmbeddedItemTooltip_SetSpellByQuestReward` | ✓ | ✓ | · | · | · | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:866` (Forever) |
+| `EmbeddedItemTooltip_SetSpellWithTextureByID` | ✓ | ✓ | · | · | · | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:903` (Forever) |
+| `EmbeddedItemTooltip_UpdateSize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:764` (Forever) |
+| `Enable_BagButtons` | · | · | ✓ | ✓ | ✓ | `Blizzard_MainMenuBarBagButtons/Classic/MainMenuBarBagButtons.lua:166` (Era) |
+| `EncounterJournal_LoadUI` | · | ✓ | · | · | ✓ | `Blizzard_EncounterJournal/Blizzard_EncounterJournal_Bootstrap.lua:2` (Retail) |
+| `EncounterTimelineUtil.CreateTrackInterpolator` | · | ✓ | · | · | · | `Blizzard_EncounterTimeline/EncounterTimelineUtil.lua:197` (Retail) |
+| `EncounterTimelineUtil.CreateTrackOrientation` | · | ✓ | · | · | · | `Blizzard_EncounterTimeline/EncounterTimelineUtil.lua:99` (Retail) |
+| `EncounterTimelineUtil.GetIndicatorIconMask` | · | ✓ | · | · | · | `Blizzard_EncounterTimeline/EncounterTimelineUtil.lua:2` (Retail) |
+| `EncounterTimelineUtil.GetViewTypeFromEditMode` | · | ✓ | · | · | · | `Blizzard_EncounterTimeline/EncounterTimelineUtil.lua:25` (Retail) |
+| `EncounterTimelineUtil.IsTerminalEventState` | · | ✓ | · | · | · | `Blizzard_EncounterTimeline/EncounterTimelineUtil.lua:44` (Retail) |
+| `EncounterWarningsUtil.GenerateChatMessageIconMarkup` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:40` (Retail) |
+| `EncounterWarningsUtil.GetClassColoredTargetName` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:14` (Retail) |
+| `EncounterWarningsUtil.GetFontObjectForSeverity` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:6` (Retail) |
+| `EncounterWarningsUtil.GetMaximumTextSizeForSeverity` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:10` (Retail) |
+| `EncounterWarningsUtil.GetSeverityFromSystemIndex` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:2` (Retail) |
+| `EncounterWarningsUtil.ShouldShowFrameForSystem` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:29` (Retail) |
+| `EncounterWarningsUtil.ShowChatMessageForWarning` | · | ✓ | · | · | · | `Blizzard_EncounterWarnings/EncounterWarningsUtil.lua:46` (Retail) |
+| `EntitlementDelivered_OnClick` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:706` (Forever) |
+| `EntitlementDeliveredAlertFrame_SetUp` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:658` (Forever) |
+| `enumerate_regions` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/RegionUtil.lua:183` (Forever) |
+| `EnumUtil.GenerateNameTranslation` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/EnumUtil.lua:11` (Forever) |
+| `EnumUtil.IsValid` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/EnumUtil.lua:7` (Forever) |
+| `EnumUtil.MakeEnum` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/EnumUtil.lua:3` (Forever) |
+| `EquipmentFlyout_ChangePage` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:313` (Forever) |
+| `EquipmentFlyout_CreateButton` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:122` (Forever) |
+| `EquipmentFlyout_DisplayButton` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:532` (Forever) |
+| `EquipmentFlyout_DisplaySpecialButton` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:581` (Forever) |
+| `EquipmentFlyout_GetFrame` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:220` (Forever) |
+| `EquipmentFlyout_Hide` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:224` (Forever) |
+| `EquipmentFlyout_OnEvent` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:191` (Forever) |
+| `EquipmentFlyout_OnHide` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:175` (Forever) |
+| `EquipmentFlyout_OnLoad` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:117` (Forever) |
+| `EquipmentFlyout_OnShow` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:163` (Forever) |
+| `EquipmentFlyout_OnUpdate` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:141` (Forever) |
+| `EquipmentFlyout_SetBackgroundTexture` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:667` (Forever) |
+| `EquipmentFlyout_SetTooltipAnchor` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:660` (Forever) |
+| `EquipmentFlyout_Show` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:228` (Forever) |
+| `EquipmentFlyout_UpdateFlyout` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:645` (Forever) |
+| `EquipmentFlyout_UpdateItems` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:327` (Forever) |
+| `EquipmentFlyoutButton_OnClick` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:635` (Forever) |
+| `EquipmentFlyoutButton_OnEnter` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:629` (Forever) |
+| `EquipmentFlyoutButton_UpdateTooltip` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:811` (Forever) |
+| `EquipmentFlyoutButton_UpdateTooltipAnchors` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:800` (Forever) |
+| `EquipmentFlyoutPopoutButton_HideAll` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:766` (Forever) |
+| `EquipmentFlyoutPopoutButton_OnClick` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:788` (Forever) |
+| `EquipmentFlyoutPopoutButton_OnLoad` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:756` (Forever) |
+| `EquipmentFlyoutPopoutButton_OnStateChanged` | ✓ | · | · | · | · | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:762` (Forever) |
+| `EquipmentFlyoutPopoutButton_RefreshVisualState` | ✓ | · | · | · | · | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:730` (Forever) |
+| `EquipmentFlyoutPopoutButton_SetReversed` | · | ✓ | · | · | ✓ | `Blizzard_FrameXML/EquipmentFlyout.lua:632` (Retail) |
+| `EquipmentFlyoutPopoutButton_ShowAll` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:782` (Forever) |
+| `EquipmentManager_EquipContainerItem` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:95` (Forever) |
+| `EquipmentManager_EquipInventoryItem` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:118` (Forever) |
+| `EquipmentManager_EquipItemByLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:72` (Forever) |
+| `EquipmentManager_EquipSet` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:258` (Forever) |
+| `EquipmentManager_GetItemInfoByLocation` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:219` (Forever) |
+| `EquipmentManager_GetLocationData` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Shared/EquipmentManager.lua:1` (Forever) |
+| `EquipmentManager_OnEvent` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:50` (Forever) |
+| `EquipmentManager_PutItemInInventory` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:146` (Forever) |
+| `EquipmentManager_RunAction` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:267` (Forever) |
+| `EquipmentManager_UnequipItemInSlot` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:133` (Forever) |
+| `EquipmentManager_UnpackLocation` | · | · | · | · | ✓ | `Blizzard_FrameXML/Wrath/EquipmentManager.lua:139` (MoP) |
+| `EquipmentManager_UpdateFreeBagSpace` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:17` (Forever) |
+| `EventTrace_LoadUI` | ✓ | ✓ | · | · | · | `Blizzard_EventTrace/Blizzard_EventTrace_Bootstrap.lua:2` (Forever) |
+| `EventUtil.AreVariablesLoaded` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:42` (Era) |
+| `EventUtil.ContinueAfterAllEvents` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:37` (Forever) |
+| `EventUtil.ContinueOnAddOnLoaded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:66` (Forever) |
+| `EventUtil.ContinueOnPlayerLogin` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:76` (Forever) |
+| `EventUtil.ContinueOnVariablesLoaded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:44` (Forever) |
+| `EventUtil.CreateCallbackHandleContainer` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:129` (Forever) |
+| `EventUtil.RegisterOnceFrameEventAndCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:87` (Forever) |
+| `EventUtil.TriggerOnVariablesLoaded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:55` (Forever) |
+| `ExecuteFrameScript` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:1` (Forever) |
+| `ExpansionTrial_LoadUI` | · | ✓ | · | · | · | `Blizzard_ExpansionTrial/Classic/Blizzard_ExpansionTrial_Bootstrap.lua:1` (Retail) |
+| `ExpectedSpellResistance` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Camelot/PaperDollFrameStats.lua:233` (Forever) |
+| `Expertise_OnEnter` | ✓ | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/PaperDollFrameStats.lua:1` (Forever) |
+| `ExportUtil.ConvertFromBase64` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/ExportUtil.lua:72` (Forever) |
+| `ExportUtil.ConvertToBase64` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/ExportUtil.lua:30` (Forever) |
+| `ExportUtil.MakeExportDataStream` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/ExportUtil.lua:81` (Forever) |
+| `ExportUtil.MakeImportDataStream` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/ExportUtil.lua:85` (Forever) |
+| `ExtraActionBar_CancelForceShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ExtraActionBar.lua:55` (Forever) |
+| `ExtraActionBar_ForceEmpty` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ExtraActionBar.lua:31` (Forever) |
+| `ExtraActionBar_ForceShowIfNeeded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ExtraActionBar.lua:37` (Forever) |
+| `ExtraActionBar_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ExtraActionBar.lua:4` (Forever) |
+| `ExtraActionBar_Update` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ExtraActionBar.lua:9` (Forever) |
+| `ExtraActionButtonKey` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ExtraActionBar.lua:67` (Forever) |
+| `ExtractColorValueFromHex` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/ColorUtil.lua:5` (Forever) |
+| `ExtractHyperlinkString` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/LinkUtil.lua:112` (Forever) |
+| `ExtractQuestRewardID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/LinkUtil.lua:118` (Forever) |
