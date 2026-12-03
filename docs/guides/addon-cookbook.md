@@ -129,7 +129,6 @@ Addons cannot draw on world objects, read their screen position, or list the obj
 Nameplates are the only frames that follow things in the world, and game objects get one only as the
 **soft interact target** (the object the Interact Key would use). Facts below come from Forever's CVar dump
 (Ketho/BlizzardInterfaceResources `Resources/CVars.lua`) and Blizzard's Forever UI code.
-[MushroomBoom-Loot](https://github.com/NatureSteve/MushroomBoom-Loot) is a working example.
 
 - API: unit token `softinteract`, `UnitIsGameObject(unit)`, `UnitIsInteractable(unit)`,
   `PLAYER_SOFT_INTERACT_CHANGED (oldTarget, newTarget)`, `NAME_PLATE_UNIT_ADDED/REMOVED`,
@@ -148,7 +147,9 @@ Nameplates are the only frames that follow things in the world, and game objects
   disabled, replace passive outlines with loot sparkles". Forever hides the Outline Mode option (empty
   `InterfaceOverrides.RegisterOutlineSettings` in `Camelot/InterfaceOverrides.lua`) and `Outline` defaults
   to 0. Which objects this covers in Forever is **unverified** (passive outlines are documented for quest
-  objectives).
+  objectives). It is the only CVar in the Forever dump that controls the loot effect, and addons cannot
+  create world effects themselves. [MushroomBoom-Loot](https://github.com/NatureSteve/MushroomBoom-Loot)
+  uses this CVar alone.
 - Sparkle-like atlases in Forever's atlas list: `OBJFX_StarBurst`, `OBJFX_Glow`, `AftLevelup-WhiteStarBurst`,
   `bonusobjectives-bar-starburst`.
 
