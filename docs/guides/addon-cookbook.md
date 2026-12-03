@@ -148,8 +148,16 @@ Nameplates are the only frames that follow things in the world, and game objects
   `InterfaceOverrides.RegisterOutlineSettings` in `Camelot/InterfaceOverrides.lua`) and `Outline` defaults
   to 0. Which objects this covers in Forever is **unverified** (passive outlines are documented for quest
   objectives). It is the only CVar in the Forever dump that controls the loot effect, and addons cannot
-  create world effects themselves. [MushroomBoom-Loot](https://github.com/NatureSteve/MushroomBoom-Loot)
-  uses this CVar alone.
+  create world effects themselves. Reported by Forever loot-sparkle addons, **unverified**: it covers quest
+  objectives and quest givers but not chests, herbs or ore; graphics presets reset it; turning it off needs a
+  client restart.
+- More CVars for object nameplates (Forever defaults): `SoftTargetIconGameObject` 0 ("Show icon for soft
+  interact game objects"; reported as needed before objects get a nameplate, **unverified**),
+  `SoftTargetInteractOnlyInRange` 0, `nameplateGameObjectMaxDistance` 30 (flagged secure).
+  `UnitIsInInteractRange(unit)` `[F----]` tells "out of reach" from "can't use".
+  [MushroomBoom-Loot](https://github.com/NatureSteve/MushroomBoom-Loot) uses the sparkle CVar for quest
+  objects, and for herbs, ore and chests draws a sparkle on the interact target's nameplate with the
+  nameplate's own content hidden.
 - Sparkle-like atlases in Forever's atlas list: `OBJFX_StarBurst`, `OBJFX_Glow`, `AftLevelup-WhiteStarBurst`,
   `bonusobjectives-bar-starburst`.
 
