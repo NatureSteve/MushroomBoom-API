@@ -38,7 +38,7 @@ that means in practice.
 | [docs/framexml/INDEX.md](docs/framexml/INDEX.md) | Functions defined in Lua by Blizzard's UI (`SetCVar`, utilities), with the source file and line. |
 | [docs/wowpedia/INDEX.md](docs/wowpedia/INDEX.md) | Wowpedia notes (signature, arguments, returns, details, patch history) for 1,155 functions Blizzard doesn't document, such as the Classic auction and crafting functions. From a Wowpedia dump, CC BY-SA 3.0. |
 | [docs/battlenet/README.md](docs/battlenet/README.md) | Battle.net Game Data and Profile **web** APIs (HTTP, not in-game), Retail and Classic, converted from Blizzard's developer portal pages. |
-| [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
+| [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, world objects/soft interact, mail, sounds. |
 | [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
 | [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
 | [data/wowpedia-api.json](data/wowpedia-api.json) | The API pages of the Wowpedia dump, converted to Markdown fields (input to the generator). |

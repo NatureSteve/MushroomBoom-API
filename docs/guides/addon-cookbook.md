@@ -1,7 +1,7 @@
 # Addon cookbook: WoW Forever and Classic
 
 Hand-written notes for the kinds of addons this repo exists for: auction house scanning, combat log and
-healing meters, disenchanting and mail, and sounds. **WoW Forever is the primary target**; the Classic clients
+healing meters, disenchanting and mail, world objects (soft interact, loot sparkles), and sounds. **WoW Forever is the primary target**; the Classic clients
 are covered alongside. Everything else in `docs/` is generated; this file is not.
 
 How to read the markers:
@@ -122,6 +122,35 @@ Outside the game, the Battle.net API has Classic auction endpoints for each real
   protected for addons.
 - Loot: `LOOT_OPENED` (payload `autoLoot`), `GetNumLootItems()`, `GetLootSlotInfo(slot)`, `LootSlot(slot)`,
   `LOOT_CLOSED`.
+
+## World objects, soft interact and loot sparkles
+
+Addons cannot draw on world objects, read their screen position, or list the objects near the player.
+Nameplates are the only frames that follow things in the world, and game objects get one only as the
+**soft interact target** (the object the Interact Key would use). Facts below come from Forever's CVar dump
+(Ketho/BlizzardInterfaceResources `Resources/CVars.lua`) and Blizzard's Forever UI code.
+[MushroomBoom-Loot](https://github.com/NatureSteve/MushroomBoom-Loot) is a working example.
+
+- API: unit token `softinteract`, `UnitIsGameObject(unit)`, `UnitIsInteractable(unit)`,
+  `PLAYER_SOFT_INTERACT_CHANGED (oldTarget, newTarget)`, `NAME_PLATE_UNIT_ADDED/REMOVED`,
+  `C_NamePlate.GetNamePlateForUnit(unit)`, `SetUnitCursorTexture(texture, unit, style, includeLowPriority)`:
+  all `[FRETM]`.
+- CVars (Forever defaults): `SoftTargetInteract` 1 (0 off, 1 gamepad, 2 keyboard/mouse, 3 both;
+  `Enum.SoftTargetEnableFlags`; Blizzard's "Enable Interact Key" sets 3), `SoftTargetNameplateInteract` 0
+  ("Always show nameplates for soft interact target"), `SoftTargetInteractRange` 10, `SoftTargetInteractArc` 0
+  (0 straight ahead, 1 front arc, 2 anywhere in the targeting area). `SoftTargetInteract` and
+  `SoftTargetInteractRange` are flagged **secure**: change them outside combat.
+- With `SoftTargetInteract` including 2 and `SoftTargetNameplateInteract` 1, the interact target gets a
+  nameplate and `UnitIsGameObject(nameplateToken)` is true for objects. Blizzard's Forever nameplates hide
+  the health bar and level for game objects (`Blizzard_NamePlateHealthBar.lua`,
+  `Camelot/Blizzard_NamePlateLevelFrame.lua`). Only one soft interact target exists at a time.
+- Native loot sparkles: `outlineModeShowLootEffectWhenDisabled` (Forever default 0): "When Outline Mode is
+  disabled, replace passive outlines with loot sparkles". Forever hides the Outline Mode option (empty
+  `InterfaceOverrides.RegisterOutlineSettings` in `Camelot/InterfaceOverrides.lua`) and `Outline` defaults
+  to 0. Which objects this covers in Forever is **unverified** (passive outlines are documented for quest
+  objectives).
+- Sparkle-like atlases in Forever's atlas list: `OBJFX_StarBurst`, `OBJFX_Glow`, `AftLevelup-WhiteStarBurst`,
+  `bonusobjectives-bar-starburst`.
 
 ## Mail
 
