@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 Lua: `Enum.PetActionFeedback`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -27,7 +27,7 @@ Lua: `Enum.PetActionFeedback`
 
 Lua: `Enum.PetActionbuttonType`
 
-*Enumeration* · **Versions:** all flavors `[FRETM]`
+*Enumeration* · **Versions:** Forever, Era, TBC, MoP `[F-ETM]`
 
 **In Forever:**
 
@@ -62,7 +62,7 @@ Lua: `Enum.PetActionbuttonType`
 | `Max` | 26 |
 | `VehicleAction` | 27 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -89,7 +89,7 @@ Lua: `Enum.PetActionbuttonType`
 
 ### PetConsts
 
-*Constants* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Constants* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -116,7 +116,7 @@ Lua: `Enum.PetActionbuttonType`
 
 ### PetConsts_PostCata
 
-*Constants* · **Versions:** Retail, MoP `[-R--M]`
+*Constants* · **Versions:** MoP `[----M]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -152,11 +152,27 @@ Lua: `Enum.PetActionbuttonType`
 | `MAX_NUM_PET_SLOTS` | `number` | `Constants.PetConsts.MAX_SUMMONABLE_PETS` |
 | `PET_MAX_LEVEL_DIFFERENCE` | `number` | `70` |
 
+### PetConsts_Retail
+
+*Constants* · **Versions:** Retail `[-R---]`
+
+| Name | Type | Value |
+|---|---|---|
+| `PET_XP_LEVEL_MODIFIER` | `number` | `0.05` |
+| `NUM_PET_SLOTS_THAT_NEED_LEARNED_SPELL` | `number` | `5` |
+| `MAX_SUMMONABLE_HUNTER_PETS` | `number` | `Constants.PetConsts.NUM_PET_SLOTS_THAT_NEED_LEARNED_SPELL` |
+| `MAX_STABLE_SLOTS` | `number` | `200` |
+| `EXTRA_PET_STABLE_SLOT` | `number` | `Constants.PetConsts.MAX_SUMMONABLE_HUNTER_PETS` |
+| `STABLED_PETS_FIRST_SLOT_INDEX` | `number` | `Constants.PetConsts.EXTRA_PET_STABLE_SLOT` |
+| `NUM_PET_SLOTS_HUNTER` | `number` | `Constants.PetConsts.MAX_STABLE_SLOTS + Constants.PetConsts.NUM_PET_SLOTS_THAT_NEED_LEARNED_SPELL` |
+| `MAX_NUM_PET_SLOTS` | `number` | `Constants.PetConsts.NUM_PET_SLOTS_HUNTER` |
+| `DEFAULT_PET_PERSONALITY` | `number` | `0` |
+
 ### PetMode
 
 Lua: `Enum.PetMode`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -169,7 +185,7 @@ Lua: `Enum.PetMode`
 
 Lua: `Enum.PetOrders`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -183,7 +199,7 @@ Lua: `Enum.PetOrders`
 
 Lua: `Enum.PetOverride`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -196,7 +212,7 @@ Lua: `Enum.PetOverride`
 
 Lua: `Enum.Pettameresult`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -221,7 +237,7 @@ Lua: `Enum.Pettameresult`
 
 Lua: `Enum.StableResult`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -247,7 +263,7 @@ Lua: `Enum.StableResult`
 
 Lua: `Enum.UnitMirrorPetFlags`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|

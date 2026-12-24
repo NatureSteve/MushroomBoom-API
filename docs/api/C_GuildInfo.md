@@ -22,8 +22,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetGuildTabardInfo](#c_guildinfogetguildtabardinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetInfoText](#c_guildinfogetinfotext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetMOTD](#c_guildinfogetmotd) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetPreferredPlaySettings](#c_guildinfogetpreferredplaysettings) | ✓ | · | · | · | · |
-| [GetPreferredPlaySettingsFeatures](#c_guildinfogetpreferredplaysettingsfeatures) | ✓ | · | · | · | · |
+| [GetPreferredPlaySettings](#c_guildinfogetpreferredplaysettings) | ✓ | ✓ | · | · | · |
+| [GetPreferredPlaySettingsFeatures](#c_guildinfogetpreferredplaysettingsfeatures) | ✓ | ✓ | · | · | · |
 | [GuildControlGetRankFlags](#c_guildinfoguildcontrolgetrankflags) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GuildRoster](#c_guildinfoguildroster) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [Invite](#c_guildinfoinvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -40,7 +40,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [RemoveFromGuild](#c_guildinforemovefromguild) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RequestGuildRename](#c_guildinforequestguildrename) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RequestGuildRenameRefund](#c_guildinforequestguildrenamerefund) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [RequestPreferredPlaySettings](#c_guildinforequestpreferredplaysettings) | ✓ | · | · | · | · |
+| [RequestPreferredPlaySettings](#c_guildinforequestpreferredplaysettings) | ✓ | ✓ | · | · | · |
 | [RequestRenameNameCheck](#c_guildinforequestrenamenamecheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RequestRenameStatus](#c_guildinforequestrenamestatus) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetGuildRankOrder](#c_guildinfosetguildrankorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -48,7 +48,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SetLeader](#c_guildinfosetleader) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetMOTD](#c_guildinfosetmotd) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetNote](#c_guildinfosetnote) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetPreferredPlaySettings](#c_guildinfosetpreferredplaysettings) | ✓ | · | · | · | · |
+| [SetPreferredPlaySettings](#c_guildinfosetpreferredplaysettings) | ✓ | ✓ | · | · | · |
 | [Uninvite](#c_guildinfouninvite) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_GuildInfo.AreGuildEventsEnabled
@@ -205,7 +205,7 @@ Flags: `HasRestrictions`
 
 ### C_GuildInfo.GetPreferredPlaySettings
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 loaded, preferredLocaleID, preferredDatacenterLocalityID, lastPreferredLocaleChangeDate, lastPreferredDatacenterLocalityChangeDate, changeCooldownDays = C_GuildInfo.GetPreferredPlaySettings()
@@ -222,7 +222,7 @@ loaded, preferredLocaleID, preferredDatacenterLocalityID, lastPreferredLocaleCha
 
 ### C_GuildInfo.GetPreferredPlaySettingsFeatures
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canChangeLocale, canChangeDatacenterLocality = C_GuildInfo.GetPreferredPlaySettingsFeatures()
@@ -455,7 +455,7 @@ Flags: `HasRestrictions`
 
 ### C_GuildInfo.RequestPreferredPlaySettings
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startedSuccessfully = C_GuildInfo.RequestPreferredPlaySettings()
@@ -566,7 +566,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_GuildInfo.SetPreferredPlaySettings
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 startedSuccessfully = C_GuildInfo.SetPreferredPlaySettings(preferredLocaleID, preferredDatacenterLocalityID)
@@ -613,7 +613,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [GUILD_MOTD](#guild_motd) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GUILD_NEWS_UPDATE](#guild_news_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GUILD_PARTY_STATE_UPDATED](#guild_party_state_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GUILD_PREFERRED_PLAY_SETTINGS_UPDATED](#guild_preferred_play_settings_updated) | ✓ | · | · | · | · |
+| [GUILD_PREFERRED_PLAY_SETTINGS_UPDATED](#guild_preferred_play_settings_updated) | ✓ | ✓ | · | · | · |
 | [GUILD_RANKS_UPDATE](#guild_ranks_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GUILD_RANKS_UPDATE_ACTIVE_PLAYER](#guild_ranks_update_active_player) | ✓ | ✓ | · | · | · |
 | [GUILD_RECIPE_KNOWN_BY_MEMBERS](#guild_recipe_known_by_members) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -749,7 +749,7 @@ Flags: `SynchronousEvent`
 
 ### GUILD_PREFERRED_PLAY_SETTINGS_UPDATED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

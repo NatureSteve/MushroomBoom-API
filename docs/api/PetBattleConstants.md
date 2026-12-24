@@ -11,7 +11,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### PetBattleConsts
 
-*Constants* · **Versions:** Forever `[F----]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|

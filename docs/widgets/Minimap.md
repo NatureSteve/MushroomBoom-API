@@ -38,7 +38,7 @@
 | `SetTaskBlobRingAlpha` | ✓ | ✓ | · | · | · | [`Minimap:SetTaskBlobRingAlpha(alpha)`](../api/Widget_MinimapFrameAPI.md#settaskblobringalpha) |
 | `SetTaskBlobRingScalar` | ✓ | ✓ | · | · | · | [`Minimap:SetTaskBlobRingScalar(scalar)`](../api/Widget_MinimapFrameAPI.md#settaskblobringscalar) |
 | `SetTaskBlobRingTexture` | ✓ | ✓ | · | · | · | [`Minimap:SetTaskBlobRingTexture(asset)`](../api/Widget_MinimapFrameAPI.md#settaskblobringtexture) |
-| `SetUsingSoftCursor` | ✓ | · | · | · | · | [`Minimap:SetUsingSoftCursor(usingSoftCursor)`](../api/Widget_MinimapFrameAPI.md#setusingsoftcursor) |
+| `SetUsingSoftCursor` | ✓ | ✓ | · | · | · | [`Minimap:SetUsingSoftCursor(usingSoftCursor)`](../api/Widget_MinimapFrameAPI.md#setusingsoftcursor) |
 | `SetZoom` | ✓ | ✓ | ✓ | ✓ | ✓ | [`Minimap:SetZoom(zoomLevel)`](../api/Widget_FrameAPISimpleCheckout.md#setzoom) |
 | `UpdateBlips` | ✓ | ✓ | ✓ | ✓ | ✓ | [`Minimap:UpdateBlips()`](../api/Widget_MinimapFrameAPI.md#updateblips) |
 | `UpdateMouseoverAtPoint` | ✓ | · | · | · | · | [`Minimap:UpdateMouseoverAtPoint(pointX, pointY)`](../api/Widget_MinimapFrameAPI.md#updatemouseoveratpoint) |

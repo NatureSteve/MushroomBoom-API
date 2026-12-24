@@ -46,6 +46,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetLootCurrency](#c_tooltipinfogetlootcurrency) | ✓ | ✓ | · | · | · |
 | [GetLootItem](#c_tooltipinfogetlootitem) | ✓ | ✓ | · | · | · |
 | [GetLootRollItem](#c_tooltipinfogetlootrollitem) | ✓ | ✓ | · | · | · |
+| [GetMawBuff](#c_tooltipinfogetmawbuff) | · | ✓ | · | · | · |
 | [GetMerchantCostItem](#c_tooltipinfogetmerchantcostitem) | ✓ | ✓ | · | · | · |
 | [GetMerchantItem](#c_tooltipinfogetmerchantitem) | ✓ | ✓ | · | · | · |
 | [GetMinimapMouseover](#c_tooltipinfogetminimapmouseover) | ✓ | ✓ | · | · | · |
@@ -736,6 +737,26 @@ data = C_TooltipInfo.GetLootRollItem(id)
 | Argument | Type | Notes |
 |---|---|---|
 | `id` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `data` | `TooltipData` |  |
+
+Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+
+### C_TooltipInfo.GetMawBuff
+
+**Versions:** Retail `[-R---]`
+
+```lua
+data = C_TooltipInfo.GetMawBuff(index)
+```
+
+> Returns tooltip data for the player's MAW buff at the given index.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `index` | `luaIndex` |  |
 
 | Return | Type | Notes |
 |---|---|---|

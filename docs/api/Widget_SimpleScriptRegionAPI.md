@@ -19,8 +19,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [EnableMouse](#objenablemouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [EnableMouseMotion](#objenablemousemotion) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [EnableMouseWheel](#objenablemousewheel) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [FocusEnter](#objfocusenter) | ✓ | · | · | · | · |
-| [FocusExit](#objfocusexit) | ✓ | · | · | · | · |
+| [FocusEnter](#objfocusenter) | ✓ | ✓ | · | · | · |
+| [FocusExit](#objfocusexit) | ✓ | ✓ | · | · | · |
 | [GetBottom](#objgetbottom) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetCenter](#objgetcenter) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetHeight](#objgetheight) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -52,8 +52,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsRectValid](#objisrectvalid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [MouseDown](#objmousedown) | ✓ | · | · | · | · |
-| [MouseUp](#objmouseup) | ✓ | · | · | · | · |
+| [MouseDown](#objmousedown) | ✓ | ✓ | · | · | · |
+| [MouseUp](#objmouseup) | ✓ | ✓ | · | · | · |
 | [SetCollapsesLayout](#objsetcollapseslayout) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetMouseClickEnabled](#objsetmouseclickenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetMouseMotionEnabled](#objsetmousemotionenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -173,7 +173,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 
 ### FocusEnter
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:FocusEnter(fromMouseMotion)
@@ -187,7 +187,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`, `ChecksForbiddenAspe
 
 ### FocusExit
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:FocusExit(fromMouseMotion)
@@ -691,7 +691,7 @@ Flags: `SecretReturnsForAspect=['Enum.SecretAspect.Shown']`
 
 ### MouseDown
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:MouseDown(button)
@@ -705,7 +705,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`, `ChecksForbiddenAspe
 
 ### MouseUp
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:MouseUp(button)

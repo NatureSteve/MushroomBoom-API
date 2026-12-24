@@ -36,7 +36,7 @@ Where Blizzard documents a method (the `FrameAPI*`/`SimpleFrameAPI` exports), th
 | [Minimap](Minimap.md) | Frame | ✓ | ✓ | ✓ | ✓ | ✓ | 37 |
 | [Model](Model.md) | Frame | ✓ | ✓ | ✓ | ✓ | ✓ | 65 |
 | [ModelScene](ModelScene.md) | Frame | ✓ | ✓ | ✓ | ✓ | ✓ | 47 |
-| [ModelSceneActor](ModelSceneActor.md) | Object | ✓ | ✓ | ✓ | ✓ | ✓ | 81 |
+| [ModelSceneActor](ModelSceneActor.md) | Object | ✓ | ✓ | ✓ | ✓ | ✓ | 83 |
 | [MovieFrame](MovieFrame.md) | Frame | ✓ | ✓ | ✓ | ✓ | ✓ | 4 |
 | [Object](Object.md) | FrameScriptObject | ✓ | ✓ | ✓ | ✓ | ✓ | 6 |
 | [OffScreenFrame](OffScreenFrame.md) | Frame | ✓ | ✓ | ✓ | ✓ | ✓ | 8 |

@@ -186,7 +186,9 @@ Lua: `Enum.PlayerInteractionType`
 | `OpenNeighborhoodCharterConfirmation` | 77 |
 | `OpenHouseFinder` | 78 |
 | `TieredEntrance` | 79 |
-| `RewardsShop` | 80 |
+| `PetUntrainer` | 80 |
+| `RewardsShop` | 81 |
+| `ReservedFuture` | 82 |
 
 **In Era, TBC, MoP:**
 

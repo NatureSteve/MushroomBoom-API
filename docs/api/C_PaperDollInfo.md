@@ -11,11 +11,10 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [AmmoNeeded](#c_paperdollinfoammoneeded) | ✓ | · | · | · | · |
+| [AmmoNeeded](#c_paperdollinfoammoneeded) | ✓ | ✓ | · | · | · |
 | [CanAutoEquipCursorItem](#c_paperdollinfocanautoequipcursoritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [CanCursorCanGoInSlot](#c_paperdollinfocancursorcangoinslot) | · | ✓ | · | · | · |
 | [CancelTemporaryEnchantment](#c_paperdollinfocanceltemporaryenchantment) | ✓ | ✓ | · | · | · |
-| [CursorCanGoInSlot](#c_paperdollinfocursorcangoinslot) | ✓ | · | · | · | · |
+| [CursorCanGoInSlot](#c_paperdollinfocursorcangoinslot) | ✓ | ✓ | · | · | · |
 | [GetArmorEffectiveness](#c_paperdollinfogetarmoreffectiveness) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetArmorEffectivenessAgainstTarget](#c_paperdollinfogetarmoreffectivenessagainsttarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetInspectAzeriteItemEmpoweredChoices](#c_paperdollinfogetinspectazeriteitemempoweredchoices) | ✓ | ✓ | · | · | · |
@@ -36,7 +35,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### C_PaperDollInfo.AmmoNeeded
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 ammoNeeded = C_PaperDollInfo.AmmoNeeded()
@@ -58,24 +57,6 @@ canAutoEquip = C_PaperDollInfo.CanAutoEquipCursorItem()
 |---|---|---|
 | `canAutoEquip` | `bool` |  |
 
-### C_PaperDollInfo.CanCursorCanGoInSlot
-
-**Versions:** Retail `[-R---]`
-
-```lua
-canOccupySlot = C_PaperDollInfo.CanCursorCanGoInSlot(slotIndex)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `slotIndex` | `luaIndex` |  |
-
-| Return | Type | Notes |
-|---|---|---|
-| `canOccupySlot` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
-
 ### C_PaperDollInfo.CancelTemporaryEnchantment
 
 **Versions:** Forever, Retail `[FR---]`
@@ -94,7 +75,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_PaperDollInfo.CursorCanGoInSlot
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canOccupySlot = C_PaperDollInfo.CursorCanGoInSlot(slotIndex)
@@ -402,8 +383,8 @@ offhandHasWeapon = C_PaperDollInfo.OffhandHasWeapon()
 | [INSPECT_READY](#inspect_ready) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [LIFESTEAL_UPDATE](#lifesteal_update) | ✓ | ✓ | · | · | · |
 | [MASTERY_UPDATE](#mastery_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [PET_SPELL_POWER_UPDATE](#pet_spell_power_update) | · | ✓ | ✓ | ✓ | ✓ |
-| [PET_STATS_UPDATE](#pet_stats_update) | ✓ | · | · | · | · |
+| [PET_SPELL_POWER_UPDATE](#pet_spell_power_update) | · | · | ✓ | ✓ | ✓ |
+| [PET_STATS_UPDATE](#pet_stats_update) | ✓ | ✓ | · | · | · |
 | [PET_TALENT_UPDATE](#pet_talent_update) | · | · | ✓ | ✓ | ✓ |
 | [PLAYER_AVG_ITEM_LEVEL_UPDATE](#player_avg_item_level_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PLAYER_EQUIPMENT_CHANGED](#player_equipment_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -530,7 +511,7 @@ Flags: `SynchronousEvent`
 
 ### PET_SPELL_POWER_UPDATE
 
-**Versions:** Retail, Era, TBC, MoP `[-RETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 No payload.
 
@@ -538,7 +519,7 @@ Flags: `SynchronousEvent`
 
 ### PET_STATS_UPDATE
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

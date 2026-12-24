@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [AreAllCollectionFiltersChecked](#c_heirloominfoareallcollectionfilterschecked) | ✓ | ✓ | · | · | · |
 | [AreAllSourceFiltersChecked](#c_heirloominfoareallsourcefilterschecked) | ✓ | ✓ | · | · | · |
-| [HeirloomsAvailable](#c_heirloominfoheirloomsavailable) | ✓ | · | · | · | · |
+| [HeirloomsAvailable](#c_heirloominfoheirloomsavailable) | ✓ | ✓ | · | · | · |
 | [IsHeirloomSourceValid](#c_heirloominfoisheirloomsourcevalid) | ✓ | ✓ | · | · | · |
 | [IsUsingDefaultFilters](#c_heirloominfoisusingdefaultfilters) | ✓ | ✓ | · | · | · |
 | [SetAllCollectionFilters](#c_heirloominfosetallcollectionfilters) | ✓ | ✓ | · | · | · |
@@ -46,7 +46,7 @@ areAllSourceFiltersChecked = C_HeirloomInfo.AreAllSourceFiltersChecked()
 
 ### C_HeirloomInfo.HeirloomsAvailable
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areHeirloomsAvailable = C_HeirloomInfo.HeirloomsAvailable()

@@ -1,6 +1,6 @@
 # C_NameUtil
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_NameUtil` (functions are called as `C_NameUtil.Name(...)`)
 - **Blizzard system name(s):** NameUtil
 - **Source file(s):** `NameUtilDocumentation.lua`
@@ -11,11 +11,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [ReplaceSurnameSeparatorWithLinkSeparator](#c_nameutilreplacesurnameseparatorwithlinkseparator) | ✓ | · | · | · | · |
+| [ReplaceSurnameSeparatorWithLinkSeparator](#c_nameutilreplacesurnameseparatorwithlinkseparator) | ✓ | ✓ | · | · | · |
 
 ### C_NameUtil.ReplaceSurnameSeparatorWithLinkSeparator
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = C_NameUtil.ReplaceSurnameSeparatorWithLinkSeparator(fullName)

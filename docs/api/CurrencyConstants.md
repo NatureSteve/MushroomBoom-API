@@ -33,7 +33,7 @@ Lua: `Enum.AccountCurrencyTransferResult`
 
 *Constants* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -69,42 +69,6 @@ Lua: `Enum.AccountCurrencyTransferResult`
 | `CURRENCY_ID_PERKS_PROGRAM_DISPLAY_INFO` | `number` | `2032` |
 | `CURRENCY_ID_RENOWN_PVP_RANK` | `number` | `3473` |
 | `CURRENCY_ID_RENOWN_LEGACY` | `number` | `3485` |
-| `IMMEDIATE_CURRENCY_WALLET_ITEM_ID` | `number` | `276637` |
-| `CURRENCY_WALLET_TYPE_WOWMONEY` | `number` | `0` |
-
-**In Retail:**
-
-| Name | Type | Value |
-|---|---|---|
-| `PLAYER_CURRENCY_CLIENT_FLAGS` | `PlayerCurrencyFlagsDbFlags` | `Enum.PlayerCurrencyFlagsDbFlags.InBackpack + Enum.PlayerCurrencyFlagsDbFlags.UnusedInUI` |
-| `MAX_CURRENCY_QUANTITY` | `number` | `100000000` |
-| `CONQUEST_ARENA_AND_BG_META_CURRENCY_ID` | `number` | `483` |
-| `CONQUEST_RATED_BG_META_CURRENCY_ID` | `number` | `484` |
-| `CONQUEST_ASHRAN_META_CURRENCY_ID` | `number` | `692` |
-| `ACCOUNT_WIDE_HONOR_CURRENCY_ID` | `number` | `1585` |
-| `ACCOUNT_WIDE_HONOR_LEVEL_CURRENCY_ID` | `number` | `1586` |
-| `CONQUEST_CURRENCY_ID` | `number` | `1602` |
-| `CONQUEST_POINTS_CURRENCY_ID` | `number` | `390` |
-| `CONQUEST_ARENA_META_CURRENCY_ID` | `number` | `483` |
-| `CONQUEST_BG_META_CURRENCY_ID` | `number` | `484` |
-| `HONOR_CURRENCY_ID` | `number` | `1792` |
-| `ARTIFACT_KNOWLEDGE_CURRENCY_ID` | `number` | `1171` |
-| `WAR_RESOURCES_CURRENCY_ID` | `number` | `1560` |
-| `ECHOES_OF_NYALOTHA_CURRENCY_ID` | `number` | `1803` |
-| `DRAGON_ISLES_SUPPLIES_CURRENCY_ID` | `number` | `2003` |
-| `QUESTIONMARK_INV_ICON` | `number` | `134400` |
-| `PVP_CURRENCY_CONQUEST_ALLIANCE_INV_ICON` | `number` | `463448` |
-| `PVP_CURRENCY_CONQUEST_HORDE_INV_ICON` | `number` | `463449` |
-| `PVP_CURRENCY_HONOR_ALLIANCE_INV_ICON` | `number` | `463450` |
-| `PVP_CURRENCY_HONOR_HORDE_INV_ICON` | `number` | `463451` |
-| `CURRENCY_ID_RENOWN` | `number` | `1822` |
-| `CURRENCY_ID_RENOWN_KYRIAN` | `number` | `1829` |
-| `CURRENCY_ID_RENOWN_VENTHYR` | `number` | `1830` |
-| `CURRENCY_ID_RENOWN_NIGHT_FAE` | `number` | `1831` |
-| `CURRENCY_ID_RENOWN_NECROLORD` | `number` | `1832` |
-| `CURRENCY_ID_WILLING_SOUL` | `number` | `1810` |
-| `CURRENCY_ID_RESERVOIR_ANIMA` | `number` | `1813` |
-| `CURRENCY_ID_PERKS_PROGRAM_DISPLAY_INFO` | `number` | `2032` |
 | `IMMEDIATE_CURRENCY_WALLET_ITEM_ID` | `number` | `276637` |
 | `CURRENCY_WALLET_TYPE_WOWMONEY` | `number` | `0` |
 
@@ -265,7 +229,7 @@ Lua: `Enum.CurrencyTokenCategoryFlags`
 
 Lua: `Enum.CurrencyWeeksFromStartOption`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -309,3 +273,13 @@ Lua: `Enum.PlayerCurrencyFlagsDbFlags`
 | `InBackpack` | 4 |
 | `UnusedInUI` | 8 |
 | `Reuse2` | 16 |
+
+### RewardsVcConstants
+
+*Constants* · **Versions:** Retail `[-R---]`
+
+| Name | Type | Value |
+|---|---|---|
+| `REWARDS_VC_UPDATE_THROTTLE` | `number` | `60` |
+| `REWARDS_VC_GET_REQUEST_THROTTLE` | `number` | `5` |
+| `REWARDS_VC_GRANT_REQUEST_THROTTLE` | `number` | `5` |

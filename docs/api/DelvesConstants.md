@@ -120,19 +120,11 @@ Lua: `Enum.TieredEntranceTierFlag`
 
 *Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Name | Value |
 |---|---|
 | `None` | 0 |
 | `IsLFG` | 1 |
 | `DisableTraitSystem` | 2 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `IsLFG` | 1 |
 
 ### TieredEntranceType
 
@@ -140,7 +132,7 @@ Lua: `Enum.TieredEntranceType`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Retail:**
+**In Forever:**
 
 | Name | Value |
 |---|---|
@@ -151,6 +143,18 @@ Lua: `Enum.TieredEntranceType`
 | `Lairs` | 4 |
 | `Placeholder_5` | 5 |
 | `Placeholder_6` | 6 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `Invalid` | 0 |
+| `Delve` | 1 |
+| `Sites` | 2 |
+| `WorldTier` | 3 |
+| `Lairs` | 4 |
+| `Placeholder_5` | 5 |
+| `Tale` | 6 |
 
 **In Era, TBC, MoP:**
 

@@ -25,4 +25,5 @@
 | `WORLD_QUEST_COMPLETED_BY_SPELL` | ✓ | ✓ | · | · | · | questID: number | [C_QuestLog](../api/C_QuestLog.md#world_quest_completed_by_spell) |
 | `WORLD_STATE_TIMER_START` | ✓ | ✓ | ✓ | ✓ | ✓ | timerID: number | [C_WorldStateInfo](../api/C_WorldStateInfo.md#world_state_timer_start) |
 | `WORLD_STATE_TIMER_STOP` | ✓ | ✓ | ✓ | ✓ | ✓ | timerID: number | [C_WorldStateInfo](../api/C_WorldStateInfo.md#world_state_timer_stop) |
+| `WOW_HACK_STAT_POINTS_CHANGED` | · | ✓ | · | · | · |  | [C_WoWHackCharacterStats](../api/C_WoWHackCharacterStats.md#wow_hack_stat_points_changed) |
 | `WOW_MOUSE_NOT_FOUND` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_System](../api/C_System.md#wow_mouse_not_found) |

@@ -4,17 +4,18 @@
 
 | Event | Forever | Retail | Era | TBC | MoP | Payload | Docs |
 |---|---|---|---|---|---|---|---|
-| `GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED` | ✓ | · | · | · | · | oldOverride: GamepadPossessBarOverride, newOverride: GamepadPossessBarOverride | [C_GamepadUI](../api/C_GamepadUI.md#gamepad_possess_bar_override_changed) |
-| `GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED` | ✓ | · | · | · | · | oldOverride: GamepadStanceBarOverride, newOverride: GamepadStanceBarOverride | [C_GamepadUI](../api/C_GamepadUI.md#gamepad_stance_bar_override_changed) |
+| `GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED` | ✓ | ✓ | · | · | · | oldOverride: GamepadPossessBarOverride, newOverride: GamepadPossessBarOverride | [C_GamepadUI](../api/C_GamepadUI.md#gamepad_possess_bar_override_changed) |
+| `GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED` | ✓ | ✓ | · | · | · | oldOverride: GamepadStanceBarOverride, newOverride: GamepadStanceBarOverride | [C_GamepadUI](../api/C_GamepadUI.md#gamepad_stance_bar_override_changed) |
 | `GAME_MODE_DISPLAY_INFO_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GameRules](../api/C_GameRules.md#game_mode_display_info_updated) |
 | `GAME_MODE_DISPLAY_MODE_TOGGLE_DISABLED` | ✓ | ✓ | ✓ | ✓ | ✓ | gameModeRecordID: number, disabled: bool | [C_GameRules](../api/C_GameRules.md#game_mode_display_mode_toggle_disabled) |
+| `GAME_MODE_EXP_BAR_DATA_UPDATED` | · | ✓ | · | · | · |  | [C_GameModeExpBar](../api/C_GameModeExpBar.md#game_mode_exp_bar_data_updated) |
 | `GAME_PAD_ACTIVE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | isActive: bool | [C_GamePad](../api/C_GamePad.md#game_pad_active_changed) |
-| `GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED` | ✓ | · | · | · | · | enabled: bool | [C_GamePad](../api/C_GamePad.md#game_pad_allow_hover_events_with_free_look_changed) |
+| `GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED` | ✓ | ✓ | · | · | · | enabled: bool | [C_GamePad](../api/C_GamePad.md#game_pad_allow_hover_events_with_free_look_changed) |
 | `GAME_PAD_CONFIGS_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GamePad](../api/C_GamePad.md#game_pad_configs_changed) |
 | `GAME_PAD_CONNECTED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GamePad](../api/C_GamePad.md#game_pad_connected) |
 | `GAME_PAD_DISCONNECTED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GamePad](../api/C_GamePad.md#game_pad_disconnected) |
 | `GAME_PAD_POWER_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | powerLevel: GamePadPowerLevel | [C_GamePad](../api/C_GamePad.md#game_pad_power_changed) |
-| `GAME_RULES_CHANGED` | ✓ | · | · | · | · |  | [C_GameRules](../api/C_GameRules.md#game_rules_changed) |
+| `GAME_RULES_CHANGED` | ✓ | ✓ | · | · | · |  | [C_GameRules](../api/C_GameRules.md#game_rules_changed) |
 | `GARRISON_ARCHITECT_CLOSED` | ✓ | ✓ | · | · | · |  | [C_Garrison](../api/C_Garrison.md#garrison_architect_closed) |
 | `GARRISON_ARCHITECT_OPENED` | ✓ | ✓ | · | · | · | followerTypeID: number | [C_Garrison](../api/C_Garrison.md#garrison_architect_opened) |
 | `GARRISON_BUILDING_ACTIVATABLE` | ✓ | ✓ | · | · | · | buildingName: cstring, garrisonType: number | [C_Garrison](../api/C_Garrison.md#garrison_building_activatable) |
@@ -82,8 +83,8 @@
 | `GET_ITEM_INFO_RECEIVED` | ✓ | ✓ | ✓ | ✓ | ✓ | itemID: number, success: bool | [C_Item](../api/C_Item.md#get_item_info_received) |
 | `GLOBAL_MOUSE_DOWN` | ✓ | ✓ | ✓ | ✓ | ✓ | button: cstring | [C_System](../api/C_System.md#global_mouse_down) |
 | `GLOBAL_MOUSE_UP` | ✓ | ✓ | ✓ | ✓ | ✓ | button: cstring | [C_System](../api/C_System.md#global_mouse_up) |
-| `GLOBAL_REGION_MOUSE_DOWN` | ✓ | · | · | · | · | region: ScriptRegion, button: cstring | [C_System](../api/C_System.md#global_region_mouse_down) |
-| `GLOBAL_REGION_MOUSE_UP` | ✓ | · | · | · | · | region: ScriptRegion, button: cstring | [C_System](../api/C_System.md#global_region_mouse_up) |
+| `GLOBAL_REGION_MOUSE_DOWN` | ✓ | ✓ | · | · | · | region: ScriptRegion, button: cstring | [C_System](../api/C_System.md#global_region_mouse_down) |
+| `GLOBAL_REGION_MOUSE_UP` | ✓ | ✓ | · | · | · | region: ScriptRegion, button: cstring | [C_System](../api/C_System.md#global_region_mouse_up) |
 | `GLUE_SCREENSHOT_FAILED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VideoOptions](../api/C_VideoOptions.md#glue_screenshot_failed) |
 | `GLUE_SCREENSHOT_STARTED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VideoOptions](../api/C_VideoOptions.md#glue_screenshot_started) |
 | `GLUE_SCREENSHOT_SUCCEEDED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VideoOptions](../api/C_VideoOptions.md#glue_screenshot_succeeded) |
@@ -122,7 +123,7 @@
 | `GUILD_MOTD` | ✓ | ✓ | ✓ | ✓ | ✓ | motdText: cstring | [C_GuildInfo](../api/C_GuildInfo.md#guild_motd) |
 | `GUILD_NEWS_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GuildInfo](../api/C_GuildInfo.md#guild_news_update) |
 | `GUILD_PARTY_STATE_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ | inGuildParty: bool | [C_GuildInfo](../api/C_GuildInfo.md#guild_party_state_updated) |
-| `GUILD_PREFERRED_PLAY_SETTINGS_UPDATED` | ✓ | · | · | · | · | status: PreferredPlaySettingsStatus, preferredLocaleID: number, preferredDatacenterLocalityID: number, lastPreferredLocaleChangeDate: time_t, lastPreferredDatacenterLocalityChangeDate: time_t | [C_GuildInfo](../api/C_GuildInfo.md#guild_preferred_play_settings_updated) |
+| `GUILD_PREFERRED_PLAY_SETTINGS_UPDATED` | ✓ | ✓ | · | · | · | status: PreferredPlaySettingsStatus, preferredLocaleID: number, preferredDatacenterLocalityID: number, lastPreferredLocaleChangeDate: time_t, lastPreferredDatacenterLocalityChangeDate: time_t | [C_GuildInfo](../api/C_GuildInfo.md#guild_preferred_play_settings_updated) |
 | `GUILD_RANKS_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GuildInfo](../api/C_GuildInfo.md#guild_ranks_update) |
 | `GUILD_RANKS_UPDATE_ACTIVE_PLAYER` | ✓ | ✓ | · | · | · |  | [C_GuildInfo](../api/C_GuildInfo.md#guild_ranks_update_active_player) |
 | `GUILD_RECIPE_KNOWN_BY_MEMBERS` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GuildInfo](../api/C_GuildInfo.md#guild_recipe_known_by_members) |

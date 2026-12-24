@@ -853,7 +853,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [CHAT_MSG_CHANNEL_LIST](#chat_msg_channel_list) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CHAT_MSG_CHANNEL_NOTICE](#chat_msg_channel_notice) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CHAT_MSG_CHANNEL_NOTICE_USER](#chat_msg_channel_notice_user) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [CHAT_MSG_COLLECTED_APPEARANCE](#chat_msg_collected_appearance) | ✓ | · | · | · | · |
+| [CHAT_MSG_COLLECTED_APPEARANCE](#chat_msg_collected_appearance) | ✓ | ✓ | · | · | · |
 | [CHAT_MSG_COMBAT_FACTION_CHANGE](#chat_msg_combat_faction_change) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CHAT_MSG_COMBAT_HONOR_GAIN](#chat_msg_combat_honor_gain) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CHAT_MSG_COMBAT_MISC_INFO](#chat_msg_combat_misc_info) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -2174,7 +2174,7 @@ Flags: `SynchronousEvent`
 
 ### CHAT_MSG_COLLECTED_APPEARANCE
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

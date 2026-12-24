@@ -11,18 +11,18 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [AbandonSkill](#c_skillinfoabandonskill) | ✓ | · | · | · | · |
-| [CollapseSkillHeader](#c_skillinfocollapseskillheader) | ✓ | · | · | · | · |
-| [ExpandSkillHeader](#c_skillinfoexpandskillheader) | ✓ | · | · | · | · |
-| [GetNumSkillLines](#c_skillinfogetnumskilllines) | ✓ | · | · | · | · |
-| [GetSelectedSkill](#c_skillinfogetselectedskill) | ✓ | · | · | · | · |
-| [GetSkillLineInfo](#c_skillinfogetskilllineinfo) | ✓ | · | · | · | · |
-| [GetSkillLineInfoByID](#c_skillinfogetskilllineinfobyid) | ✓ | · | · | · | · |
-| [SetSelectedSkill](#c_skillinfosetselectedskill) | ✓ | · | · | · | · |
+| [AbandonSkill](#c_skillinfoabandonskill) | ✓ | ✓ | · | · | · |
+| [CollapseSkillHeader](#c_skillinfocollapseskillheader) | ✓ | ✓ | · | · | · |
+| [ExpandSkillHeader](#c_skillinfoexpandskillheader) | ✓ | ✓ | · | · | · |
+| [GetNumSkillLines](#c_skillinfogetnumskilllines) | ✓ | ✓ | · | · | · |
+| [GetSelectedSkill](#c_skillinfogetselectedskill) | ✓ | ✓ | · | · | · |
+| [GetSkillLineInfo](#c_skillinfogetskilllineinfo) | ✓ | ✓ | · | · | · |
+| [GetSkillLineInfoByID](#c_skillinfogetskilllineinfobyid) | ✓ | ✓ | · | · | · |
+| [SetSelectedSkill](#c_skillinfosetselectedskill) | ✓ | ✓ | · | · | · |
 
 ### C_SkillInfo.AbandonSkill
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SkillInfo.AbandonSkill(skillLineID)
@@ -36,7 +36,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SkillInfo.CollapseSkillHeader
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SkillInfo.CollapseSkillHeader(index)
@@ -50,7 +50,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SkillInfo.ExpandSkillHeader
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SkillInfo.ExpandSkillHeader(index)
@@ -64,7 +64,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SkillInfo.GetNumSkillLines
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numSkillLines = C_SkillInfo.GetNumSkillLines()
@@ -76,7 +76,7 @@ numSkillLines = C_SkillInfo.GetNumSkillLines()
 
 ### C_SkillInfo.GetSelectedSkill
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 index = C_SkillInfo.GetSelectedSkill()
@@ -88,7 +88,7 @@ index = C_SkillInfo.GetSelectedSkill()
 
 ### C_SkillInfo.GetSkillLineInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineAttributes = C_SkillInfo.GetSkillLineInfo(index)
@@ -106,7 +106,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SkillInfo.GetSkillLineInfoByID
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineAttributes = C_SkillInfo.GetSkillLineInfoByID(ID)
@@ -124,7 +124,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SkillInfo.SetSelectedSkill
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SkillInfo.SetSelectedSkill(index)
@@ -154,7 +154,7 @@ Flags: `SynchronousEvent`
 
 ### SkillLineAttributes
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

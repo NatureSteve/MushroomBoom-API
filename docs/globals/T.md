@@ -44,7 +44,7 @@
 | `ToggleRun` | ✓ | ✓ | ✓ | ✓ | ✓ | `ToggleRun()` | [wiki](https://warcraft.wiki.gg/wiki/API_ToggleRun) · [Wowpedia notes](../../docs/wowpedia/T.md#togglerun) |
 | `ToggleSelfHighlight` | ✓ | ✓ | ✓ | ✓ | ✓ | `enabled = ToggleSelfHighlight()` | [Blizzard docs](../api/PlayerScript.md#toggleselfhighlight) |
 | `ToggleSheath` | ✓ | ✓ | ✓ | ✓ | ✓ | `ToggleSheath()` | [Blizzard docs](../api/PlayerScript.md#togglesheath) |
-| `ToggleSit` | ✓ | · | · | · | · | `ToggleSit()` | [Blizzard docs](../api/PlayerScript.md#togglesit) |
+| `ToggleSit` | ✓ | ✓ | · | · | · | `ToggleSit()` | [Blizzard docs](../api/PlayerScript.md#togglesit) |
 | `ToggleSpellAutocast` | · | · | ✓ | ✓ | ✓ | `ToggleSpellAutocast(spellID/name) = C_Spell.ToggleSpellAutoCast(spellIdentifier)` | inferred from Blizzard UI (Forever `Blizzard_Deprecated/11_0_0_SpellBookAPITransitionGuide.lua:77`) · [wiki](https://warcraft.wiki.gg/wiki/API_ToggleSpellAutocast) |
 | `ToggleWindowed` | ✓ | ✓ | ✓ | ✓ | ✓ | `ToggleWindowed()` | [wiki](https://warcraft.wiki.gg/wiki/API_ToggleWindowed) |
 | `TradeSkillOnlyShowMakeable` | · | · | ✓ | ✓ | ✓ | `TradeSkillOnlyShowMakeable(not GetOnlyShowMakeable());` | inferred from Blizzard UI (Era `Blizzard_TradeSkillUI/Mists/Blizzard_TradeSkillUI.lua:141`) · [wiki](https://warcraft.wiki.gg/wiki/API_TradeSkillOnlyShowMakeable) |
@@ -56,5 +56,6 @@
 | `TurnLeftStop` | ✓ | ✓ | ✓ | ✓ | ✓ | `TurnLeftStop()` | [wiki](https://warcraft.wiki.gg/wiki/API_TurnLeftStop) · [Wowpedia notes](../../docs/wowpedia/T.md#turnleftstop) |
 | `TurnOrActionStart` | ✓ | ✓ | ✓ | ✓ | ✓ | `TurnOrActionStart()` | [wiki](https://warcraft.wiki.gg/wiki/API_TurnOrActionStart) · [Wowpedia notes](../../docs/wowpedia/T.md#turnoractionstart) |
 | `TurnOrActionStop` | ✓ | ✓ | ✓ | ✓ | ✓ | `TurnOrActionStop()` | [wiki](https://warcraft.wiki.gg/wiki/API_TurnOrActionStop) · [Wowpedia notes](../../docs/wowpedia/T.md#turnoractionstop) |
+| `TurnOrActionToggle` | · | ✓ | · | · | · | `TurnOrActionToggle()` | [Blizzard docs](../api/Camera.md#turnoractiontoggle) |
 | `TurnRightStart` | ✓ | ✓ | ✓ | ✓ | ✓ | `TurnRightStart(startTime)` | [wiki](https://warcraft.wiki.gg/wiki/API_TurnRightStart) · [Wowpedia notes](../../docs/wowpedia/T.md#turnrightstart) |
 | `TurnRightStop` | ✓ | ✓ | ✓ | ✓ | ✓ | `TurnRightStop()` | [wiki](https://warcraft.wiki.gg/wiki/API_TurnRightStop) · [Wowpedia notes](../../docs/wowpedia/T.md#turnrightstop) |

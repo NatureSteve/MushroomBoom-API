@@ -1,6 +1,6 @@
 # C_GamepadUI
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_GamepadUI` (functions are called as `C_GamepadUI.Name(...)`)
 - **Blizzard system name(s):** GamepadUI
 - **Source file(s):** `GamepadUIDocumentation.lua`
@@ -11,15 +11,15 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [GetFirstGamepadActionBarStorageSlotIndexForActiveStance](#c_gamepaduigetfirstgamepadactionbarstorageslotindexforactivestance) | ✓ | · | · | · | · |
-| [GetFirstGamepadActionStorageSlotIndex](#c_gamepaduigetfirstgamepadactionstorageslotindex) | ✓ | · | · | · | · |
-| [GetFirstGamepadPetActionStorageSlotIndex](#c_gamepaduigetfirstgamepadpetactionstorageslotindex) | ✓ | · | · | · | · |
-| [IsValidGamepadActionStorageSlotIndex](#c_gamepaduiisvalidgamepadactionstorageslotindex) | ✓ | · | · | · | · |
-| [IsValidGamepadPossessBarStorageSlotIndex](#c_gamepaduiisvalidgamepadpossessbarstorageslotindex) | ✓ | · | · | · | · |
+| [GetFirstGamepadActionBarStorageSlotIndexForActiveStance](#c_gamepaduigetfirstgamepadactionbarstorageslotindexforactivestance) | ✓ | ✓ | · | · | · |
+| [GetFirstGamepadActionStorageSlotIndex](#c_gamepaduigetfirstgamepadactionstorageslotindex) | ✓ | ✓ | · | · | · |
+| [GetFirstGamepadPetActionStorageSlotIndex](#c_gamepaduigetfirstgamepadpetactionstorageslotindex) | ✓ | ✓ | · | · | · |
+| [IsValidGamepadActionStorageSlotIndex](#c_gamepaduiisvalidgamepadactionstorageslotindex) | ✓ | ✓ | · | · | · |
+| [IsValidGamepadPossessBarStorageSlotIndex](#c_gamepaduiisvalidgamepadpossessbarstorageslotindex) | ✓ | ✓ | · | · | · |
 
 ### C_GamepadUI.GetFirstGamepadActionBarStorageSlotIndexForActiveStance
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 activeStanceFirstGamepadStorageSlotIndex = C_GamepadUI.GetFirstGamepadActionBarStorageSlotIndexForActiveStance()
@@ -31,7 +31,7 @@ activeStanceFirstGamepadStorageSlotIndex = C_GamepadUI.GetFirstGamepadActionBarS
 
 ### C_GamepadUI.GetFirstGamepadActionStorageSlotIndex
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 firstGamepadActionStorageSlotIndex = C_GamepadUI.GetFirstGamepadActionStorageSlotIndex()
@@ -43,7 +43,7 @@ firstGamepadActionStorageSlotIndex = C_GamepadUI.GetFirstGamepadActionStorageSlo
 
 ### C_GamepadUI.GetFirstGamepadPetActionStorageSlotIndex
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 firstGamepadPetActionStorageSlotID = C_GamepadUI.GetFirstGamepadPetActionStorageSlotIndex()
@@ -55,7 +55,7 @@ firstGamepadPetActionStorageSlotID = C_GamepadUI.GetFirstGamepadPetActionStorage
 
 ### C_GamepadUI.IsValidGamepadActionStorageSlotIndex
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isValid = C_GamepadUI.IsValidGamepadActionStorageSlotIndex(gamepadActionStorageSlotIndex)
@@ -73,7 +73,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GamepadUI.IsValidGamepadPossessBarStorageSlotIndex
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isValid = C_GamepadUI.IsValidGamepadPossessBarStorageSlotIndex(gamepadPossessBarStorageSlotIndex)
@@ -93,12 +93,12 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED](#gamepad_possess_bar_override_changed) | ✓ | · | · | · | · |
-| [GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED](#gamepad_stance_bar_override_changed) | ✓ | · | · | · | · |
+| [GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED](#gamepad_possess_bar_override_changed) | ✓ | ✓ | · | · | · |
+| [GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED](#gamepad_stance_bar_override_changed) | ✓ | ✓ | · | · | · |
 
 ### GAMEPAD_POSSESS_BAR_OVERRIDE_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -109,7 +109,7 @@ Flags: `UniqueEvent`
 
 ### GAMEPAD_STANCE_BAR_OVERRIDE_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -122,7 +122,7 @@ Flags: `UniqueEvent`
 
 ### GamepadActionBarConstants
 
-*Constants* · **Versions:** Forever `[F----]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -142,7 +142,7 @@ Flags: `UniqueEvent`
 
 Lua: `Enum.GamepadPossessBarOverride`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -163,7 +163,7 @@ Lua: `Enum.GamepadPossessBarOverride`
 
 Lua: `Enum.GamepadStanceBarOverride`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

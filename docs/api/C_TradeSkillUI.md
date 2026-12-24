@@ -12,7 +12,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
 | [CanStoreEnchantInItem](#c_tradeskilluicanstoreenchantinitem) | ✓ | ✓ | · | · | · |
-| [CanTradeSkillShowCraftingUI](#c_tradeskilluicantradeskillshowcraftingui) | ✓ | · | · | · | · |
+| [CanTradeSkillShowCraftingUI](#c_tradeskilluicantradeskillshowcraftingui) | ✓ | ✓ | · | · | · |
 | [CancelProfessionRespec](#c_tradeskilluicancelprofessionrespec) | ✓ | ✓ | · | · | · |
 | [CheckRespecNPC](#c_tradeskilluicheckrespecnpc) | ✓ | ✓ | · | · | · |
 | [CloseTradeSkill](#c_tradeskilluiclosetradeskill) | ✓ | ✓ | · | · | · |
@@ -77,7 +77,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetTradeSkillDisplayName](#c_tradeskilluigettradeskilldisplayname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetTradeSkillTexture](#c_tradeskilluigettradeskilltexture) | · | · | ✓ | ✓ | ✓ |
 | [HasFavoriteOrderRecipes](#c_tradeskilluihasfavoriteorderrecipes) | ✓ | ✓ | · | · | · |
-| [HasNoReagentCost](#c_tradeskilluihasnoreagentcost) | ✓ | · | · | · | · |
+| [HasNoReagentCost](#c_tradeskilluihasnoreagentcost) | ✓ | ✓ | · | · | · |
 | [IsEnchantTargetValid](#c_tradeskilluiisenchanttargetvalid) | ✓ | ✓ | · | · | · |
 | [IsGuildTradeSkillsEnabled](#c_tradeskilluiisguildtradeskillsenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsNPCCrafting](#c_tradeskilluiisnpccrafting) | ✓ | ✓ | · | · | · |
@@ -123,7 +123,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TradeSkillUI.CanTradeSkillShowCraftingUI
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canShow = C_TradeSkillUI.CanTradeSkillShowCraftingUI(tradeSkillSpellID)
@@ -1233,7 +1233,7 @@ hasFavorites = C_TradeSkillUI.HasFavoriteOrderRecipes()
 
 ### C_TradeSkillUI.HasNoReagentCost
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasNoReagentCost = C_TradeSkillUI.HasNoReagentCost(recipeID)

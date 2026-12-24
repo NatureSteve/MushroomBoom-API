@@ -1974,7 +1974,7 @@ Flags: `HasRestrictions`
 | [NOTIFY_PVP_AFK_RESULT](#notify_pvp_afk_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PLAYER_ENTERING_BATTLEGROUND](#player_entering_battleground) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PLAYER_JOINED_PVP_MATCH](#player_joined_pvp_match) | ✓ | ✓ | · | · | · |
-| [PLAYER_PVP_FLAG_CHANGED](#player_pvp_flag_changed) | ✓ | · | · | · | · |
+| [PLAYER_PVP_FLAG_CHANGED](#player_pvp_flag_changed) | ✓ | ✓ | · | · | · |
 | [POST_MATCH_CURRENCY_REWARD_UPDATE](#post_match_currency_reward_update) | ✓ | ✓ | · | · | · |
 | [POST_MATCH_ITEM_REWARD_UPDATE](#post_match_item_reward_update) | ✓ | ✓ | · | · | · |
 | [PVPQUEUE_ANYWHERE_SHOW](#pvpqueue_anywhere_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -2190,7 +2190,7 @@ Flags: `SynchronousEvent`
 
 ### PLAYER_PVP_FLAG_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2637,8 +2637,6 @@ Lua: `Enum.BrawlType`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `name` | `string` | NeverSecret |
@@ -2661,32 +2659,6 @@ Lua: `Enum.BrawlType`
 | `postmatchMMR` | `number` |  |
 | `talentSpec` | `string` |  |
 | `honorLevel` | `number` | NeverSecret |
-| `roleAssigned` | `number` |  |
-| `stats` | [`PVPStatInfo[]`](#pvpstatinfo) |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `name` | `string` | NeverSecret |
-| `guid` | `WOWGUID` |  |
-| `killingBlows` | `number` |  |
-| `honorableKills` | `number` |  |
-| `deaths` | `number` |  |
-| `honorGained` | `number` |  |
-| `faction` | `number` | NeverSecret |
-| `raceName` | `string` | NeverSecret |
-| `className` | `string` | NeverSecret |
-| `classToken` | `string` | NeverSecret |
-| `damageDone` | `number` |  |
-| `healingDone` | `number` |  |
-| `rating` | `number` |  |
-| `ratingChange` | `number` |  |
-| `prematchMMR` | `number` |  |
-| `mmrChange` | `number` |  |
-| `postmatchMMR` | `number` |  |
-| `talentSpec` | `string` |  |
-| `honorLevel` | `number` |  |
 | `roleAssigned` | `number` |  |
 | `stats` | [`PVPStatInfo[]`](#pvpstatinfo) |  |
 

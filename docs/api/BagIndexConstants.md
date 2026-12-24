@@ -15,7 +15,7 @@ Lua: `Enum.BagIndex`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -46,31 +46,6 @@ Lua: `Enum.BagIndex`
 | `AccountBankTab_7` | 21 |
 | `AccountBankTab_8` | 22 |
 | `AccountBankTab_9` | 23 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `Accountbanktab` | -3 |
-| `Characterbanktab` | -2 |
-| `Keyring` | -1 |
-| `Backpack` | 0 |
-| `Bag_1` | 1 |
-| `Bag_2` | 2 |
-| `Bag_3` | 3 |
-| `Bag_4` | 4 |
-| `ReagentBag` | 5 |
-| `CharacterBankTab_1` | 6 |
-| `CharacterBankTab_2` | 7 |
-| `CharacterBankTab_3` | 8 |
-| `CharacterBankTab_4` | 9 |
-| `CharacterBankTab_5` | 10 |
-| `CharacterBankTab_6` | 11 |
-| `AccountBankTab_1` | 12 |
-| `AccountBankTab_2` | 13 |
-| `AccountBankTab_3` | 14 |
-| `AccountBankTab_4` | 15 |
-| `AccountBankTab_5` | 16 |
 
 **In Era, TBC, MoP:**
 

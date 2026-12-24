@@ -10,7 +10,7 @@
 | `MAIL_FAILED` | ✓ | ✓ | ✓ | ✓ | ✓ | itemID: number? | [C_Mail](../api/C_Mail.md#mail_failed) |
 | `MAIL_INBOX_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Mail](../api/C_Mail.md#mail_inbox_update) |
 | `MAIL_LOCK_SEND_ITEMS` | ✓ | ✓ | ✓ | ✓ | ✓ | attachSlot: luaIndex, itemLink: cstring | [C_Mail](../api/C_Mail.md#mail_lock_send_items) |
-| `MAIL_OPEN_ALL_CANCELED` | ✓ | · | · | · | · |  | [C_Mail](../api/C_Mail.md#mail_open_all_canceled) |
+| `MAIL_OPEN_ALL_CANCELED` | ✓ | ✓ | · | · | · |  | [C_Mail](../api/C_Mail.md#mail_open_all_canceled) |
 | `MAIL_SEND_INFO_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Mail](../api/C_Mail.md#mail_send_info_update) |
 | `MAIL_SEND_SUCCESS` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Mail](../api/C_Mail.md#mail_send_success) |
 | `MAIL_SHOW` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Mail](../api/C_Mail.md#mail_show) |

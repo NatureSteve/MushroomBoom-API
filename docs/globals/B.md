@@ -44,7 +44,7 @@
 | `BNSendFriendInvite` | ✓ | ✓ | ✓ | ✓ | ✓ | `BNSendFriendInvite(text, noteText)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSendFriendInvite) |
 | `BNSendFriendInviteByID` | ✓ | ✓ | ✓ | ✓ | ✓ | `BNSendFriendInviteByID(ID, noteText)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSendFriendInviteByID) |
 | `BNSendVerifiedBattleTagInvite` | · | · | ✓ | ✓ | ✓ | `BNSendVerifiedBattleTagInvite()` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSendVerifiedBattleTagInvite) |
-| `BNSetBlocked` | · | ✓ | ✓ | ✓ | ✓ | `BNSetBlocked(ID, bool)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSetBlocked) |
+| `BNSetBlocked` | · | · | ✓ | ✓ | ✓ | `BNSetBlocked(ID, bool)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSetBlocked) |
 | `BNSetFriendFavoriteFlag` | ✓ | ✓ | ✓ | ✓ | ✓ | `BNSetFriendFavoriteFlag(id, isFavorite)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSetFriendFavoriteFlag) · [Wowpedia notes](../../docs/wowpedia/B.md#bnsetfriendfavoriteflag) |
 | `BNSetFriendNote` | ✓ | ✓ | ✓ | ✓ | ✓ | `BNSetFriendNote(bnetIDAccount, noteText)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSetFriendNote) · [Wowpedia notes](../../docs/wowpedia/B.md#bnsetfriendnote) |
 | `BNSetSelectedBlock` | ✓ | ✓ | ✓ | ✓ | ✓ | `BNSetSelectedBlock(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_BNSetSelectedBlock) |

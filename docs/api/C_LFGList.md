@@ -901,7 +901,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [LFG_LIST_SEARCH_FAILED](#lfg_list_search_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [LFG_LIST_SEARCH_RESULTS_RECEIVED](#lfg_list_search_results_received) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [LFG_LIST_SEARCH_RESULT_UPDATED](#lfg_list_search_result_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [LFG_LIST_SHOW_SEARCH](#lfg_list_show_search) | ✓ | · | · | · | · |
+| [LFG_LIST_SHOW_SEARCH](#lfg_list_show_search) | ✓ | ✓ | · | · | · |
 | [LFG_LIST_UPDATE_SEARCH_RESULTS](#lfg_list_update_search_results) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### LFG_GROUP_DELISTED_LEADERSHIP_CHANGE
@@ -1050,7 +1050,7 @@ Flags: `SynchronousEvent`
 
 ### LFG_LIST_SHOW_SEARCH
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1184,7 +1184,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1195,28 +1195,6 @@ Flags: `SynchronousEvent`
 | `comment` | `kstringLfgListApplicant` |  |
 | `voiceChat` | `kstringLfgListApplicant` |  |
 | `voiceMode` | [`LFGEntryVoiceMode`](LFGConstants.md#lfgentryvoicemode) |  |
-| `censored` | `bool` |  |
-| `duration` | `time_t` |  |
-| `autoAccept` | `bool` |  |
-| `privateGroup` | `bool` |  |
-| `questID` | `number?` |  |
-| `requiredDungeonScore` | `number?` |  |
-| `requiredPvpRating` | `number?` |  |
-| `playstyle` | [`LFGEntryPlaystyle?`](LFGConstants.md#lfgentryplaystyle) |  |
-| `generalPlaystyle` | [`LFGEntryGeneralPlaystyle?`](LFGConstants.md#lfgentrygeneralplaystyle) |  |
-| `isCrossFactionListing` | `bool` |  |
-| `newPlayerFriendly` | `bool` |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `activityIDs` | `number[]` | NeverSecret |
-| `requiredItemLevel` | `number` |  |
-| `requiredHonorLevel` | `number` |  |
-| `name` | `kstringLfgListApplicant` |  |
-| `comment` | `kstringLfgListApplicant` |  |
-| `voiceChat` | `kstringLfgListApplicant` |  |
 | `censored` | `bool` |  |
 | `duration` | `time_t` |  |
 | `autoAccept` | `bool` |  |
@@ -1254,7 +1232,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1271,7 +1249,7 @@ Flags: `SynchronousEvent`
 | `requiredPvpRating` | `number` | default `0` |
 | `voiceMode` | [`LFGEntryVoiceMode`](LFGConstants.md#lfgentryvoicemode) | default `None` |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1291,7 +1269,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1302,42 +1280,6 @@ Flags: `SynchronousEvent`
 | `comment` | `kstringLfgListSearch` |  |
 | `voiceChat` | `kstringLfgListSearch` |  |
 | `voiceMode` | [`LFGEntryVoiceMode`](LFGConstants.md#lfgentryvoicemode) |  |
-| `censored` | `bool` |  |
-| `requiredItemLevel` | `number` |  |
-| `requiredHonorLevel` | `number` |  |
-| `hasSelf` | `bool` |  |
-| `numMembers` | `number` |  |
-| `numBNetFriends` | `number` |  |
-| `numCharFriends` | `number` |  |
-| `numGuildMates` | `number` |  |
-| `isDelisted` | `bool` |  |
-| `autoAccept` | `bool` |  |
-| `isWarMode` | `bool` |  |
-| `age` | `time_t` |  |
-| `questID` | `number?` |  |
-| `leaderOverallDungeonScore` | `number?` |  |
-| `leaderDungeonScoreInfo` | [`BestDungeonScoreMapInfo[]`](#bestdungeonscoremapinfo) |  |
-| `leaderBestDungeonScoreInfo` | [`BestDungeonScoreMapInfo?`](#bestdungeonscoremapinfo) |  |
-| `leaderPvpRatingInfo` | [`PvpRatingInfo[]`](#pvpratinginfo) |  |
-| `requiredDungeonScore` | `number?` |  |
-| `requiredPvpRating` | `number?` |  |
-| `playstyle` | [`LFGEntryPlaystyle?`](LFGConstants.md#lfgentryplaystyle) |  |
-| `generalPlaystyle` | [`LFGEntryGeneralPlaystyle?`](LFGConstants.md#lfgentrygeneralplaystyle) |  |
-| `crossFactionListing` | `bool?` |  |
-| `leaderFactionGroup` | `number` |  |
-| `newPlayerFriendly` | `bool?` |  |
-| `partyGUID` | `WOWGUID` | NeverSecret |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `searchResultID` | `number` |  |
-| `activityIDs` | `number[]` |  |
-| `leaderName` | `string?` |  |
-| `name` | `kstringLfgListSearch` |  |
-| `comment` | `kstringLfgListSearch` |  |
-| `voiceChat` | `kstringLfgListSearch` |  |
 | `censored` | `bool` |  |
 | `requiredItemLevel` | `number` |  |
 | `requiredHonorLevel` | `number` |  |

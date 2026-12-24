@@ -20,6 +20,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetEventsForMap](#c_areapoiinfogeteventsformap) | ✓ | ✓ | · | · | · |
 | [GetQuestHubsForMap](#c_areapoiinfogetquesthubsformap) | ✓ | ✓ | · | · | · |
 | [IsAreaPOITimed](#c_areapoiinfoisareapoitimed) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [MarkAreaPOISeen](#c_areapoiinfomarkareapoiseen) | · | ✓ | · | · | · |
 
 ### C_AreaPoiInfo.GetAreaPOIForMap
 
@@ -217,6 +218,22 @@ isTimed = C_AreaPoiInfo.IsAreaPOITimed(areaPoiID)
 |---|---|---|
 | `isTimed` | `bool` |  |
 
+### C_AreaPoiInfo.MarkAreaPOISeen
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_AreaPoiInfo.MarkAreaPOISeen(areaPoiID)
+```
+
+> Marks the POI's current state as seen, so its unseen icon is no longer shown.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `areaPoiID` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ## Events
 
 | Event | Forever | Retail | Era | TBC | MoP |
@@ -237,7 +254,7 @@ Flags: `UniqueEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Retail:**
+**In Forever:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -261,6 +278,32 @@ Flags: `UniqueEvent`
 | `isCurrentEvent` | `bool` |  |
 | `isSuppressible` | `bool` |  |
 | `isLocked` | `bool` | default `False` |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `areaPoiID` | `number` |  |
+| `position` | `vector2 (Vector2DMixin)` |  |
+| `name` | `cstring` |  |
+| `description` | `cstring?` |  |
+| `linkedUiMapID` | `number?` |  |
+| `textureIndex` | `number?` |  |
+| `tooltipWidgetSet` | `number?` |  |
+| `iconWidgetSet` | `number?` |  |
+| `atlasName` | `string?` |  |
+| `uiTextureKit` | `textureKit?` |  |
+| `shouldGlow` | `bool` |  |
+| `factionID` | `number?` |  |
+| `isPrimaryMapForPOI` | `bool` |  |
+| `isAlwaysOnFlightmap` | `bool` |  |
+| `addPaddingAboveTooltipWidgets` | `bool?` |  |
+| `highlightWorldQuestsOnHover` | `bool` |  |
+| `highlightVignettesOnHover` | `bool` |  |
+| `isCurrentEvent` | `bool` |  |
+| `isSuppressible` | `bool` |  |
+| `isLocked` | `bool` | default `False` |
+| `hasUnseenGlow` | `bool` | default `False` |
 
 **In Era, TBC, MoP:**
 

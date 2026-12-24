@@ -120,7 +120,7 @@ Flags: `RequiresRestrictedAbbreviationBreakpoints`, `SecretArguments=NotAllowed`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 declinedNames = DeclineName(name, gender?, declensionSet, namePartType?)
@@ -139,7 +139,7 @@ declinedNames = DeclineName(name, gender?, declensionSet, namePartType?)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 declinedNames = DeclineName(name, gender?, declensionSet)
@@ -154,8 +154,6 @@ declinedNames = DeclineName(name, gender?, declensionSet)
 | Return | Type | Notes |
 |---|---|---|
 | `declinedNames` | `string` | stride 1 |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### GetDefaultAbbreviationBreakpoints
 
@@ -179,7 +177,7 @@ Flags: `Namespace=C_StringUtil`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 numDeclensionSets = GetNumDeclensionSets(name, gender?, namePartType?)
@@ -197,7 +195,7 @@ numDeclensionSets = GetNumDeclensionSets(name, gender?, namePartType?)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 numDeclensionSets = GetNumDeclensionSets(name, gender?)
@@ -211,8 +209,6 @@ numDeclensionSets = GetNumDeclensionSets(name, gender?)
 | Return | Type | Notes |
 |---|---|---|
 | `numDeclensionSets` | `number` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### IsEuropeanNumbers
 

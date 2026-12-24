@@ -38,7 +38,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetItemKeyFromItem](#c_auctionhousegetitemkeyfromitem) | ✓ | ✓ | ◦ | ◦ | ✓ |
 | [GetItemKeyInfo](#c_auctionhousegetitemkeyinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
 | [GetItemKeyRequiredLevel](#c_auctionhousegetitemkeyrequiredlevel) | ✓ | ✓ | ◦ | ◦ | ✓ |
-| [GetItemKeySampleLink](#c_auctionhousegetitemkeysamplelink) | ✓ | · | · | · | · |
+| [GetItemKeySampleLink](#c_auctionhousegetitemkeysamplelink) | ✓ | ✓ | · | · | · |
 | [GetItemSearchResultInfo](#c_auctionhousegetitemsearchresultinfo) | ✓ | ✓ | ◦ | ◦ | ✓ |
 | [GetItemSearchResultsQuantity](#c_auctionhousegetitemsearchresultsquantity) | ✓ | ✓ | ◦ | ◦ | ✓ |
 | [GetMaxBidItemBid](#c_auctionhousegetmaxbiditembid) | ✓ | ✓ | ◦ | ◦ | ✓ |
@@ -530,7 +530,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_AuctionHouse.GetItemKeySampleLink
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 sampleItemLink = C_AuctionHouse.GetItemKeySampleLink(itemKey)
@@ -1499,6 +1499,7 @@ supportsCopperValues = C_AuctionHouse.SupportsCopperValues()
 | [BIDS_UPDATED](#bids_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [BID_ADDED](#bid_added) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [COMMODITY_PRICE_UNAVAILABLE](#commodity_price_unavailable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [COMMODITY_PRICE_UNAVAILABLE_SELF_FOUND](#commodity_price_unavailable_self_found) | · | ✓ | · | · | · |
 | [COMMODITY_PRICE_UPDATED](#commodity_price_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [COMMODITY_PURCHASED](#commodity_purchased) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [COMMODITY_PURCHASE_FAILED](#commodity_purchase_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -1828,6 +1829,14 @@ Flags: `SynchronousEvent`
 ### COMMODITY_PRICE_UNAVAILABLE
 
 **Versions:** all flavors `[FRETM]`
+
+No payload.
+
+Flags: `SynchronousEvent`
+
+### COMMODITY_PRICE_UNAVAILABLE_SELF_FOUND
+
+**Versions:** Retail `[-R---]`
 
 No payload.
 

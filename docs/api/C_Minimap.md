@@ -59,9 +59,23 @@ C_Minimap.ClearAllTracking()
 
 **Versions:** Forever, Retail `[FR---]`
 
+**Signature in Forever:**
+
 ```lua
 C_Minimap.ClearMinimapInsetInfo()
 ```
+
+**Signature in Retail:**
+
+```lua
+C_Minimap.ClearMinimapInsetInfo(id)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `id` | `cstring` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Minimap.GetDefaultTrackingValue
 
@@ -314,6 +328,8 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** Forever, Retail `[FR---]`
 
+**Signature in Forever:**
+
 ```lua
 C_Minimap.SetMinimapInsetInfo(minAngle, maxAngle, scalar)
 ```
@@ -323,6 +339,22 @@ C_Minimap.SetMinimapInsetInfo(minAngle, maxAngle, scalar)
 | `minAngle` | `number` |  |
 | `maxAngle` | `number` |  |
 | `scalar` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
+
+```lua
+C_Minimap.SetMinimapInsetInfo(id, minAngle, maxAngle, scalar, isCircular)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `id` | `cstring` |  |
+| `minAngle` | `number` |  |
+| `maxAngle` | `number` |  |
+| `scalar` | `number` |  |
+| `isCircular` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 

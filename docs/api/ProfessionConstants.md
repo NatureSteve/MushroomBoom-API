@@ -82,6 +82,8 @@ Lua: `Enum.CraftingOrderResult`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `Ok` | 0 |
@@ -133,6 +135,61 @@ Lua: `Enum.CraftingOrderResult`
 | `TooManyCurrencies` | 46 |
 | `TooManyItems` | 47 |
 | `WrongVersion` | 48 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `Ok` | 0 |
+| `Aborted` | 1 |
+| `AlreadyClaimed` | 2 |
+| `AlreadyCrafted` | 3 |
+| `CannotBeOrdered` | 4 |
+| `CannotCancel` | 5 |
+| `CannotClaim` | 6 |
+| `CannotClaimOwnOrder` | 7 |
+| `CannotCraft` | 8 |
+| `CannotCreate` | 9 |
+| `CannotFulfill` | 10 |
+| `CannotRecraft` | 11 |
+| `CannotReject` | 12 |
+| `CannotRelease` | 13 |
+| `CrafterIsIgnored` | 14 |
+| `DatabaseError` | 15 |
+| `Expired` | 16 |
+| `Locked` | 17 |
+| `InvalidDuration` | 18 |
+| `InvalidMinQuality` | 19 |
+| `InvalidNotes` | 20 |
+| `InvalidReagent` | 21 |
+| `InvalidRealm` | 22 |
+| `InvalidRecipe` | 23 |
+| `InvalidRecraftItem` | 24 |
+| `InvalidSort` | 25 |
+| `InvalidTarget` | 26 |
+| `InvalidType` | 27 |
+| `MaxOrdersReached` | 28 |
+| `MissingCraftingTable` | 29 |
+| `MissingCurrency` | 30 |
+| `MissingItem` | 31 |
+| `MissingNpc` | 32 |
+| `MissingOrder` | 33 |
+| `MissingRecraftItem` | 34 |
+| `NoAccountItems` | 35 |
+| `NotClaimed` | 36 |
+| `NotCrafted` | 37 |
+| `NotInGuild` | 38 |
+| `NotYetImplemented` | 39 |
+| `OutOfPublicOrderCapacity` | 40 |
+| `ServerIsNotAvailable` | 41 |
+| `ThrottleViolation` | 42 |
+| `TargetCannotCraft` | 43 |
+| `TargetLocked` | 44 |
+| `Timeout` | 45 |
+| `TooManyCurrencies` | 46 |
+| `TooManyItems` | 47 |
+| `WrongVersion` | 48 |
+| `ClassTrial` | 49 |
 
 ### CraftingOrderSortType
 

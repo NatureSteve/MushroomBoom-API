@@ -15,7 +15,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [DoesCurrentLocaleSellExpansionLevels](#doescurrentlocalesellexpansionlevels) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAccountExpansionLevel](#getaccountexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetClientDisplayExpansionLevel](#getclientdisplayexpansionlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetCreditsDisplayInfo](#getcreditsdisplayinfo) | ✓ | · | · | · | · |
+| [GetCreditsDisplayInfo](#getcreditsdisplayinfo) | ✓ | ✓ | · | · | · |
 | [GetCurrentRegionName](#getcurrentregionname) | ✓ | ✓ | · | · | · |
 | [GetExpansionDisplayInfo](#getexpansiondisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetExpansionForLevel](#getexpansionforlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -86,7 +86,7 @@ expansionLevel = GetClientDisplayExpansionLevel()
 
 ### GetCreditsDisplayInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = GetCreditsDisplayInfo()
@@ -386,7 +386,7 @@ Flags: `SynchronousEvent`
 
 ### CreditsDisplayInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -441,19 +441,9 @@ Lua: `Enum.SubscriptionInterstitialType`
 
 *Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Name | Value |
 |---|---|
 | `Standard` | 0 |
 | `LeftNpeArea` | 1 |
 | `MaxLevel` | 2 |
 | `SubscriptionPeriod` | 3 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `Standard` | 0 |
-| `LeftNpeArea` | 1 |
-| `MaxLevel` | 2 |

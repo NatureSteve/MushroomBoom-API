@@ -11,24 +11,24 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [CanPetEatItem](#c_petinfocanpeteatitem) | ✓ | · | · | · | · |
-| [GetPetFoodTypes](#c_petinfogetpetfoodtypes) | ✓ | · | · | · | · |
-| [GetPetHappiness](#c_petinfogetpethappiness) | ✓ | · | · | · | · |
-| [GetPetLoyalty](#c_petinfogetpetloyalty) | ✓ | · | · | · | · |
+| [CanPetEatItem](#c_petinfocanpeteatitem) | ✓ | ✓ | · | · | · |
+| [GetPetFoodTypes](#c_petinfogetpetfoodtypes) | ✓ | ✓ | · | · | · |
+| [GetPetHappiness](#c_petinfogetpethappiness) | ✓ | ✓ | · | · | · |
+| [GetPetLoyalty](#c_petinfogetpetloyalty) | ✓ | ✓ | · | · | · |
 | [GetPetTalentTree](#c_petinfogetpettalenttree) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetPetTamersForMap](#c_petinfogetpettamersformap) | ✓ | ✓ | · | · | · |
-| [GetPetTrainingPoints](#c_petinfogetpettrainingpoints) | ✓ | · | · | · | · |
-| [GetPetUIModelSceneID](#c_petinfogetpetuimodelsceneid) | ✓ | · | · | · | · |
+| [GetPetTrainingPoints](#c_petinfogetpettrainingpoints) | ✓ | ✓ | · | · | · |
+| [GetPetUIModelSceneID](#c_petinfogetpetuimodelsceneid) | ✓ | ✓ | · | · | · |
 | [GetSpellForPetAction](#c_petinfogetspellforpetaction) | ✓ | ✓ | · | · | · |
 | [IsPetActionPassive](#c_petinfoispetactionpassive) | ✓ | ✓ | · | · | · |
-| [IsPetOrderMoveToPending](#c_petinfoispetordermovetopending) | ✓ | · | · | · | · |
+| [IsPetOrderMoveToPending](#c_petinfoispetordermovetopending) | ✓ | ✓ | · | · | · |
 | [PetAbandon](#c_petinfopetabandon) | ✓ | ✓ | · | · | · |
 | [PetAssistMode](#c_petinfopetassistmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PetRename](#c_petinfopetrename) | ✓ | ✓ | · | · | · |
 
 ### C_PetInfo.CanPetEatItem
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canEat = C_PetInfo.CanPetEatItem(itemID)
@@ -46,7 +46,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetInfo.GetPetFoodTypes
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 foodTypes = C_PetInfo.GetPetFoodTypes()
@@ -58,7 +58,7 @@ foodTypes = C_PetInfo.GetPetFoodTypes()
 
 ### C_PetInfo.GetPetHappiness
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 happiness, damagePercentage, loyaltyRate = C_PetInfo.GetPetHappiness()
@@ -74,7 +74,7 @@ Flags: `MayReturnNothing`
 
 ### C_PetInfo.GetPetLoyalty
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 loyaltyName = C_PetInfo.GetPetLoyalty()
@@ -120,7 +120,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetInfo.GetPetTrainingPoints
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalPoints, usedPoints = C_PetInfo.GetPetTrainingPoints()
@@ -133,7 +133,7 @@ totalPoints, usedPoints = C_PetInfo.GetPetTrainingPoints()
 
 ### C_PetInfo.GetPetUIModelSceneID
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 modelSceneID = C_PetInfo.GetPetUIModelSceneID()
@@ -181,7 +181,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PetInfo.IsPetOrderMoveToPending
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isPetOrderMoveToPending = C_PetInfo.IsPetOrderMoveToPending()
@@ -240,7 +240,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [PET_BAR_UPDATE_COOLDOWN](#pet_bar_update_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PET_DISMISS_START](#pet_dismiss_start) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PET_FORCE_NAME_DECLENSION](#pet_force_name_declension) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [PET_ORDER_MOVE_TO_PENDING_CHANGED](#pet_order_move_to_pending_changed) | ✓ | · | · | · | · |
+| [PET_ORDER_MOVE_TO_PENDING_CHANGED](#pet_order_move_to_pending_changed) | ✓ | ✓ | · | · | · |
 | [PET_UI_CLOSE](#pet_ui_close) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RAISED_AS_GHOUL](#raised_as_ghoul) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UPDATE_POSSESS_BAR](#update_possess_bar) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -314,7 +314,7 @@ Flags: `SynchronousEvent`
 
 ### PET_ORDER_MOVE_TO_PENDING_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

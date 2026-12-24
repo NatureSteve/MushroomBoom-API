@@ -8,6 +8,7 @@
 | `TABARD_SAVE_PENDING` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GuildInfo](../api/C_GuildInfo.md#tabard_save_pending) |
 | `TALENTS_INVOLUNTARILY_RESET` | ✓ | ✓ | ✓ | ✓ | ✓ | isPetTalents: bool | [C_SpecializationInfo](../api/C_SpecializationInfo.md#talents_involuntarily_reset) |
 | `TALENT_GROUP_ROLE_CHANGED` | · | · | ✓ | ✓ | ✓ | groupIndex: number, newRole: cstring | [C_PaperDollInfo](../api/C_PaperDollInfo.md#talent_group_role_changed) |
+| `TALE_RUN_CLEAR_RESULT` | · | ✓ | · | · | · | success: bool | [C_DelvesUI](../api/C_DelvesUI.md#tale_run_clear_result) |
 | `TALKINGHEAD_CLOSE` | ✓ | ✓ | · | · | · |  | [C_TalkingHead](../api/C_TalkingHead.md#talkinghead_close) |
 | `TALKINGHEAD_REQUESTED` | ✓ | ✓ | · | · | · |  | [C_TalkingHead](../api/C_TalkingHead.md#talkinghead_requested) |
 | `TASK_PROGRESS_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_QuestLog](../api/C_QuestLog.md#task_progress_update) |

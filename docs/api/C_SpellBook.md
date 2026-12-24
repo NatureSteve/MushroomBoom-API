@@ -11,14 +11,14 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [AbortSpellIntro](#c_spellbookabortspellintro) | ✓ | · | · | · | · |
+| [AbortSpellIntro](#c_spellbookabortspellintro) | ✓ | ✓ | · | · | · |
 | [CastSpellBookItem](#c_spellbookcastspellbookitem) | ✓ | ✓ | · | · | · |
 | [ContainsAnyDisenchantSpell](#c_spellbookcontainsanydisenchantspell) | ✓ | ✓ | · | · | · |
 | [FindBaseSpellByID](#c_spellbookfindbasespellbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [FindFlyoutSlotBySpellID](#c_spellbookfindflyoutslotbyspellid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [FindSpellBookSlotForSpell](#c_spellbookfindspellbookslotforspell) | ✓ | ✓ | · | · | · |
 | [FindSpellOverrideByID](#c_spellbookfindspelloverridebyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetClassSkillLineInfo](#c_spellbookgetclassskilllineinfo) | ✓ | · | · | · | · |
+| [GetClassSkillLineInfo](#c_spellbookgetclassskilllineinfo) | ✓ | ✓ | · | · | · |
 | [GetCurrentLevelSpells](#c_spellbookgetcurrentlevelspells) | ✓ | ✓ | · | · | · |
 | [GetNumSpellBookSkillLines](#c_spellbookgetnumspellbookskilllines) | ✓ | ✓ | · | · | · |
 | [GetSkillLineIndexByID](#c_spellbookgetskilllineindexbyid) | ✓ | ✓ | · | · | · |
@@ -49,8 +49,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsSpellBookItemHarmful](#c_spellbookisspellbookitemharmful) | ✓ | ✓ | · | · | · |
 | [IsSpellBookItemHelpful](#c_spellbookisspellbookitemhelpful) | ✓ | ✓ | · | · | · |
 | [IsSpellBookItemInRange](#c_spellbookisspellbookiteminrange) | ✓ | ✓ | · | · | · |
-| [IsSpellBookItemLooseFlyoutMember](#c_spellbookisspellbookitemlooseflyoutmember) | ✓ | · | · | · | · |
-| [IsSpellBookItemLowRank](#c_spellbookisspellbookitemlowrank) | ✓ | · | · | · | · |
+| [IsSpellBookItemLooseFlyoutMember](#c_spellbookisspellbookitemlooseflyoutmember) | ✓ | ✓ | · | · | · |
+| [IsSpellBookItemLowRank](#c_spellbookisspellbookitemlowrank) | ✓ | ✓ | · | · | · |
 | [IsSpellBookItemOffSpec](#c_spellbookisspellbookitemoffspec) | ✓ | ✓ | · | · | · |
 | [IsSpellBookItemPassive](#c_spellbookisspellbookitempassive) | ✓ | ✓ | · | · | · |
 | [IsSpellBookItemUsable](#c_spellbookisspellbookitemusable) | ✓ | ✓ | · | · | · |
@@ -58,14 +58,14 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsSpellKnown](#c_spellbookisspellknown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsSpellKnownOrInSpellBook](#c_spellbookisspellknownorinspellbook) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PickupSpellBookItem](#c_spellbookpickupspellbookitem) | ✓ | ✓ | · | · | · |
-| [SetBarSlotFromIntro](#c_spellbooksetbarslotfromintro) | ✓ | · | · | · | · |
+| [SetBarSlotFromIntro](#c_spellbooksetbarslotfromintro) | ✓ | ✓ | · | · | · |
 | [SetSpellBookItemAutoCastEnabled](#c_spellbooksetspellbookitemautocastenabled) | ✓ | ✓ | · | · | · |
 | [SpellBookItemHasRange](#c_spellbookspellbookitemhasrange) | ✓ | ✓ | · | · | · |
 | [ToggleSpellBookItemAutoCast](#c_spellbooktogglespellbookitemautocast) | ✓ | ✓ | · | · | · |
 
 ### C_SpellBook.AbortSpellIntro
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpellBook.AbortSpellIntro(spellID)
@@ -188,7 +188,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.GetClassSkillLineInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 skillLineInfo = C_SpellBook.GetClassSkillLineInfo()
@@ -807,7 +807,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemLooseFlyoutMember
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFlyoutMember = C_SpellBook.IsSpellBookItemLooseFlyoutMember(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -828,7 +828,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.IsSpellBookItemLowRank
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isLowRank = C_SpellBook.IsSpellBookItemLowRank(spellBookItemSlotIndex, spellBookItemSpellBank)
@@ -993,7 +993,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpellBook.SetBarSlotFromIntro
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_SpellBook.SetBarSlotFromIntro(spellID, slotIndex)
@@ -1148,7 +1148,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 **Versions:** all flavors `[FRETM]`
 
-**Payload in Forever:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1158,7 +1158,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 Flags: `SynchronousEvent`
 
-**Payload in Retail, Era, TBC, MoP:**
+**Payload in Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|

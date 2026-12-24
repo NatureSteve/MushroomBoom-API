@@ -11,7 +11,9 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
+| [EnableActionCombatActionRangeCheck](#c_actionbarenableactioncombatactionrangecheck) | · | ✓ | · | · | · |
 | [EnableActionRangeCheck](#c_actionbarenableactionrangecheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [EnterActionButton](#c_actionbarenteractionbutton) | · | ✓ | · | · | · |
 | [FindAssistedCombatActionButtons](#c_actionbarfindassistedcombatactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [FindFlyoutActionButtons](#c_actionbarfindflyoutactionbuttons) | ✓ | ✓ | · | · | · |
 | [FindPetActionButtons](#c_actionbarfindpetactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -41,8 +43,10 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetProfessionQuality](#c_actionbargetprofessionquality) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetProfessionQualityInfo](#c_actionbargetprofessionqualityinfo) | ✓ | ✓ | · | · | · |
 | [GetSpell](#c_actionbargetspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSpellTypeRestrictionForAction](#c_actionbargetspelltyperestrictionforaction) | · | ✓ | · | · | · |
 | [GetTempShapeshiftBarIndex](#c_actionbargettempshapeshiftbarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetVehicleBarIndex](#c_actionbargetvehiclebarindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetWoWHackUltimateProgressPercent](#c_actionbargetwowhackultimateprogresspercent) | · | ✓ | · | · | · |
 | [HasAction](#c_actionbarhasaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [HasAssistedCombatActionButtons](#c_actionbarhasassistedcombatactionbuttons) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [HasBonusActionBar](#c_actionbarhasbonusactionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -67,7 +71,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsEquippedGearOutfitAction](#c_actionbarisequippedgearoutfitaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsHarmfulAction](#c_actionbarisharmfulaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsHelpfulAction](#c_actionbarishelpfulaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsHighestSpellRank](#c_actionbarishighestspellrank) | ✓ | · | · | · | · |
+| [IsHighestSpellRank](#c_actionbarishighestspellrank) | ✓ | ✓ | · | · | · |
 | [IsInterruptAction](#c_actionbarisinterruptaction) | ✓ | ✓ | · | · | · |
 | [IsItemAction](#c_actionbarisitemaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsMacroActionWithShowTooltip](#c_actionbarismacroactionwithshowtooltip) | ✓ | ✓ | · | · | · |
@@ -75,15 +79,34 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsPossessBarVisible](#c_actionbarispossessbarvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsStackableAction](#c_actionbarisstackableaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsUsableAction](#c_actionbarisusableaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LeaveActionButton](#c_actionbarleaveactionbutton) | · | ✓ | · | · | · |
 | [PutActionInSlot](#c_actionbarputactioninslot) | ✓ | ✓ | · | · | · |
 | [RegisterActionUIButton](#c_actionbarregisteractionuibutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetActionBarPage](#c_actionbarsetactionbarpage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ShouldOverrideBarShowHealthBar](#c_actionbarshouldoverridebarshowhealthbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ShouldOverrideBarShowManaBar](#c_actionbarshouldoverridebarshowmanabar) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ShouldShowKeyring](#c_actionbarshouldshowkeyring) | ✓ | · | · | · | · |
+| [ShouldShowKeyring](#c_actionbarshouldshowkeyring) | ✓ | ✓ | · | · | · |
+| [SpellMatchesActionSpellTypeRestriction](#c_actionbarspellmatchesactionspelltyperestriction) | · | ✓ | · | · | · |
 | [ToggleAutoCastPetAction](#c_actionbartoggleautocastpetaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnregisterActionUIButton](#c_actionbarunregisteractionuibutton) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UsesActionText](#c_actionbarusesactiontext) | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### C_ActionBar.EnableActionCombatActionRangeCheck
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_ActionBar.EnableActionCombatActionRangeCheck(actionID, enable)
+```
+
+> Used in conjunction with ActionCombatActionRangeCheckUpdate to inform the UI when an action goes in or out of range with its current target.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `actionID` | `luaIndex` |  |
+| `enable` | `bool` | True if changes in range for the action should dispatch ActionCombatActionRangeCheckUpdate. False if the action no longer needs the event. |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.EnableActionRangeCheck
 
@@ -102,11 +125,25 @@ C_ActionBar.EnableActionRangeCheck(actionID, enable)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_ActionBar.EnterActionButton
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_ActionBar.EnterActionButton(actionID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `actionID` | `luaIndex` |  |
+
+Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
+
 ### C_ActionBar.FindAssistedCombatActionButtons
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 slots = C_ActionBar.FindAssistedCombatActionButtons(setToSearch)
@@ -124,7 +161,7 @@ slots = C_ActionBar.FindAssistedCombatActionButtons(setToSearch)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.FindAssistedCombatActionButtons()
@@ -142,8 +179,6 @@ Flags: `MayReturnNothing`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 slots = C_ActionBar.FindFlyoutActionButtons(flyoutID, setToSearch)
 ```
@@ -159,27 +194,11 @@ slots = C_ActionBar.FindFlyoutActionButtons(flyoutID, setToSearch)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail:**
-
-```lua
-slots = C_ActionBar.FindFlyoutActionButtons(flyoutID)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `flyoutID` | `number` |  |
-
-| Return | Type | Notes |
-|---|---|---|
-| `slots` | `luaIndex[]` |  |
-
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
-
 ### C_ActionBar.FindPetActionButtons
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 slots = C_ActionBar.FindPetActionButtons(petActionID, setToSearch)
@@ -196,7 +215,7 @@ slots = C_ActionBar.FindPetActionButtons(petActionID, setToSearch)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.FindPetActionButtons(petActionID)
@@ -210,13 +229,13 @@ slots = C_ActionBar.FindPetActionButtons(petActionID)
 |---|---|---|
 | `slots` | `luaIndex[]` |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_ActionBar.FindSpellActionButtons
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 slots = C_ActionBar.FindSpellActionButtons(spellID, setToSearch)
@@ -235,7 +254,7 @@ slots = C_ActionBar.FindSpellActionButtons(spellID, setToSearch)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.FindSpellActionButtons(spellID)
@@ -251,7 +270,7 @@ slots = C_ActionBar.FindSpellActionButtons(spellID)
 |---|---|---|
 | `slots` | `luaIndex[]` |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
+Flags: `MayReturnNothing`
 
 ### C_ActionBar.ForceUpdateAction
 
@@ -604,7 +623,7 @@ textureFileID = C_ActionBar.GetOverrideBarSkin()
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 slots = C_ActionBar.GetPetActionPetBarIndices(petActionID, setToSearch)
@@ -621,7 +640,7 @@ slots = C_ActionBar.GetPetActionPetBarIndices(petActionID, setToSearch)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 slots = C_ActionBar.GetPetActionPetBarIndices(petActionID)
@@ -635,7 +654,7 @@ slots = C_ActionBar.GetPetActionPetBarIndices(petActionID)
 |---|---|---|
 | `slots` | `luaIndex[]` |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_ActionBar.GetProfessionQuality
 
@@ -691,6 +710,24 @@ spellID = C_ActionBar.GetSpell(actionID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_ActionBar.GetSpellTypeRestrictionForAction
+
+**Versions:** Retail `[-R---]`
+
+```lua
+restrictionType = C_ActionBar.GetSpellTypeRestrictionForAction(actionID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `actionID` | `luaIndex` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `restrictionType` | [`ActionBarSpellTypeRestriction`](#actionbarspelltyperestriction) |  |
+
+Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
+
 ### C_ActionBar.GetTempShapeshiftBarIndex
 
 **Versions:** all flavors `[FRETM]`
@@ -714,6 +751,20 @@ vehicleBarIndex = C_ActionBar.GetVehicleBarIndex()
 | Return | Type | Notes |
 |---|---|---|
 | `vehicleBarIndex` | `luaIndex` |  |
+
+### C_ActionBar.GetWoWHackUltimateProgressPercent
+
+**Versions:** Retail `[-R---]`
+
+```lua
+percent = C_ActionBar.GetWoWHackUltimateProgressPercent()
+```
+
+> Returns the WoWHack ultimate progress as a percentage from 0 to 100. Returns 0 outside of WoWHack.
+
+| Return | Type | Notes |
+|---|---|---|
+| `percent` | `number` |  |
 
 ### C_ActionBar.HasAction
 
@@ -739,7 +790,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 hasButtons = C_ActionBar.HasAssistedCombatActionButtons(setToSearch)
@@ -755,7 +806,7 @@ hasButtons = C_ActionBar.HasAssistedCombatActionButtons(setToSearch)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 hasButtons = C_ActionBar.HasAssistedCombatActionButtons()
@@ -793,8 +844,6 @@ hasExtraActionBar = C_ActionBar.HasExtraActionBar()
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 hasFlyoutActionButtons = C_ActionBar.HasFlyoutActionButtons(flyoutID, setToSearch)
 ```
@@ -803,22 +852,6 @@ hasFlyoutActionButtons = C_ActionBar.HasFlyoutActionButtons(flyoutID, setToSearc
 |---|---|---|
 | `flyoutID` | `number` |  |
 | `setToSearch` | [`ActionBarSet`](#actionbarset) | default `All` |
-
-| Return | Type | Notes |
-|---|---|---|
-| `hasFlyoutActionButtons` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
-
-**Signature in Retail:**
-
-```lua
-hasFlyoutActionButtons = C_ActionBar.HasFlyoutActionButtons(flyoutID)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `flyoutID` | `number` |  |
 
 | Return | Type | Notes |
 |---|---|---|
@@ -842,7 +875,7 @@ hasOverrideActionBar = C_ActionBar.HasOverrideActionBar()
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 hasPetActionButtons = C_ActionBar.HasPetActionButtons(petActionID, setToSearch)
@@ -859,7 +892,7 @@ hasPetActionButtons = C_ActionBar.HasPetActionButtons(petActionID, setToSearch)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 hasPetActionButtons = C_ActionBar.HasPetActionButtons(petActionID)
@@ -873,13 +906,11 @@ hasPetActionButtons = C_ActionBar.HasPetActionButtons(petActionID)
 |---|---|---|
 | `hasPetActionButtons` | `bool` |  |
 
-Flags: `SecretArguments=AllowedWhenUntainted`
-
 ### C_ActionBar.HasPetActionPetBarIndices
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 hasPetActionPetBarIndices = C_ActionBar.HasPetActionPetBarIndices(petActionID, setToSearch)
@@ -896,7 +927,7 @@ hasPetActionPetBarIndices = C_ActionBar.HasPetActionPetBarIndices(petActionID, s
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 hasPetActionPetBarIndices = C_ActionBar.HasPetActionPetBarIndices(petActionID)
@@ -909,8 +940,6 @@ hasPetActionPetBarIndices = C_ActionBar.HasPetActionPetBarIndices(petActionID)
 | Return | Type | Notes |
 |---|---|---|
 | `hasPetActionPetBarIndices` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.HasRangeRequirements
 
@@ -934,7 +963,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 hasSpellActionButtons = C_ActionBar.HasSpellActionButtons(spellID, setToSearch)
@@ -951,7 +980,7 @@ hasSpellActionButtons = C_ActionBar.HasSpellActionButtons(spellID, setToSearch)
 
 Flags: `SecretArguments=AllowedWhenTainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 hasSpellActionButtons = C_ActionBar.HasSpellActionButtons(spellID)
@@ -964,8 +993,6 @@ hasSpellActionButtons = C_ActionBar.HasSpellActionButtons(spellID)
 | Return | Type | Notes |
 |---|---|---|
 | `hasSpellActionButtons` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ActionBar.HasTempShapeshiftActionBar
 
@@ -1214,7 +1241,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.IsHighestSpellRank
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isHighestRank = C_ActionBar.IsHighestSpellRank(spellID)
@@ -1292,7 +1319,7 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 isOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar(spellID, setToSearch)
@@ -1309,7 +1336,7 @@ isOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar(spellID, setToSearch)
 
 Flags: `SecretArguments=AllowedWhenTainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 isOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar(spellID)
@@ -1322,8 +1349,6 @@ isOnBarOrSpecialBar = C_ActionBar.IsOnBarOrSpecialBar(spellID)
 | Return | Type | Notes |
 |---|---|---|
 | `isOnBarOrSpecialBar` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenTainted`
 
 ### C_ActionBar.IsPossessBarVisible
 
@@ -1371,6 +1396,20 @@ isUsable, isLackingResources = C_ActionBar.IsUsableAction(actionID)
 |---|---|---|
 | `isUsable` | `bool` |  |
 | `isLackingResources` | `bool` |  |
+
+Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
+
+### C_ActionBar.LeaveActionButton
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_ActionBar.LeaveActionButton(actionID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `actionID` | `luaIndex` |  |
 
 Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
@@ -1444,7 +1483,7 @@ showManaBar = C_ActionBar.ShouldOverrideBarShowManaBar()
 
 ### C_ActionBar.ShouldShowKeyring
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isKeyringEnabled = C_ActionBar.ShouldShowKeyring()
@@ -1453,6 +1492,25 @@ isKeyringEnabled = C_ActionBar.ShouldShowKeyring()
 | Return | Type | Notes |
 |---|---|---|
 | `isKeyringEnabled` | `bool` |  |
+
+### C_ActionBar.SpellMatchesActionSpellTypeRestriction
+
+**Versions:** Retail `[-R---]`
+
+```lua
+actionMatchesSpellTypeRestriction = C_ActionBar.SpellMatchesActionSpellTypeRestriction(spellID, actionID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+| `actionID` | `luaIndex` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `actionMatchesSpellTypeRestriction` | `bool` |  |
+
+Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_ActionBar.ToggleAutoCastPetAction
 
@@ -1512,9 +1570,11 @@ Flags: `RequiresValidActionSlot`, `SecretArguments=AllowedWhenUntainted`
 | [ACTIONBAR_UPDATE_COOLDOWN](#actionbar_update_cooldown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ACTIONBAR_UPDATE_STATE](#actionbar_update_state) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ACTIONBAR_UPDATE_USABLE](#actionbar_update_usable) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE](#action_combat_action_range_check_update) | · | ✓ | · | · | · |
 | [ACTION_RANGE_CHECK_UPDATE](#action_range_check_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ACTION_USABLE_CHANGED](#action_usable_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PET_BAR_UPDATE](#pet_bar_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ULTIMATE_PROGRESS_CHANGED](#ultimate_progress_changed) | · | ✓ | · | · | · |
 | [UPDATE_BONUS_ACTIONBAR](#update_bonus_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UPDATE_EXTRA_ACTIONBAR](#update_extra_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UPDATE_MULTI_CAST_ACTIONBAR](#update_multi_cast_actionbar) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -1586,6 +1646,19 @@ No payload.
 
 Flags: `UniqueEvent`
 
+### ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE
+
+**Versions:** Retail `[-R---]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `slot` | `luaIndex` |  |
+| `isInRange` | `bool` | Whether or not the current target is in range of the action. Should not be used if the 'checksRange' parameter is false. |
+| `checksRange` | `bool` | Can be false if a range check was not made for any reason, for example there is not a current target. |
+
+> Used in conjunction with EnableActionCombatActionRangeCheck to inform the UI when an action goes in or out of action combat range with its current target.
+Flags: `SynchronousEvent`
+
 ### ACTION_RANGE_CHECK_UPDATE
 
 **Versions:** all flavors `[FRETM]`
@@ -1615,6 +1688,15 @@ Flags: `SynchronousEvent`
 
 No payload.
 
+Flags: `SynchronousEvent`
+
+### ULTIMATE_PROGRESS_CHANGED
+
+**Versions:** Retail `[-R---]`
+
+No payload.
+
+> Fires when the WoWHack ultimate progress value changes.
 Flags: `SynchronousEvent`
 
 ### UPDATE_BONUS_ACTIONBAR
@@ -1655,7 +1737,7 @@ Flags: `UniqueEvent`
 
 Lua: `Enum.ActionBarSet`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -1663,3 +1745,16 @@ Lua: `Enum.ActionBarSet`
 | `Mkb` | 1 |
 | `Gamepad` | 2 |
 | `All` | 3 |
+
+### ActionBarSpellTypeRestriction
+
+Lua: `Enum.ActionBarSpellTypeRestriction`
+
+*Enumeration* · **Versions:** Retail `[-R---]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `WoWHackOffensiveActions` | 1 |
+| `WoWHackDefensiveActions` | 2 |
+| `WoWHackUltimateActions` | 3 |

@@ -10,11 +10,11 @@ documentation export plus dumps of what each client really contains.
 
 | Code | Flavor | Client build | Source branch |
 |---|---|---|---|
-| F | **WoW Forever** (modern Mainline client with Classic-level content) | 1.60.1 (71139), interface 16001 | `forever` |
-| R | Retail | 12.1.5 (70961) | `live` |
-| E | Classic Era (Vanilla 1.15, incl. Hardcore/SoD realms) | 1.15.9 (70576) | `classic_era` |
-| T | Anniversary realms (TBC Classic client) | 2.5.6 (70577) | `classic_anniversary` |
-| M | Progression Classic (MoP Classic) | 5.5.4 (71089) | `classic` |
+| F | **WoW Forever** (modern Mainline client with Classic-level content) | 1.60.1 (71619), interface 16001 | `forever` |
+| R | Retail | 12.1.7 (71586), interface 120107 | `live` |
+| E | Classic Era (Vanilla 1.15, incl. Hardcore/SoD realms) | 1.15.9 (71313) | `classic_era` |
+| T | Anniversary realms (TBC Classic client) | 2.5.6 (71321) | `classic_anniversary` |
+| M | Progression Classic (MoP Classic) | 5.5.4 (71317) | `classic` |
 
 Availability is shown everywhere as five columns (Forever, Retail, Era, TBC, MoP) or a five-letter code such as
 `[F-ETM]`:
@@ -30,7 +30,7 @@ that means in practice.
 
 | Path | What it holds |
 |---|---|
-| [docs/api/INDEX.md](docs/api/INDEX.md) | One file per Blizzard API system (`C_Container.md`, `C_AuctionHouse.md`, `Unit.md` ...): functions with signatures, argument/return types, flags, events with payloads, enums, structures, constants. 651 files. |
+| [docs/api/INDEX.md](docs/api/INDEX.md) | One file per Blizzard API system (`C_Container.md`, `C_AuctionHouse.md`, `Unit.md` ...): functions with signatures, argument/return types, flags, events with payloads, enums, structures, constants. 659 files. |
 | [docs/globals/INDEX.md](docs/globals/INDEX.md) | Every global C function in each client (A–Z pages), with a signature from Blizzard's docs, the wiki, or a real call from Blizzard's UI code when undocumented. Also the Lua standard library list. |
 | [docs/globals/deprecated-aliases.md](docs/globals/deprecated-aliases.md) | Old names Blizzard keeps alive in Lua, such as `CombatLogGetCurrentEventInfo` and `GetItemInfo` in Classic. |
 | [docs/events/INDEX.md](docs/events/INDEX.md) | All events A–Z, with payloads and availability. |
@@ -39,6 +39,8 @@ that means in practice.
 | [docs/wowpedia/INDEX.md](docs/wowpedia/INDEX.md) | Wowpedia notes (signature, arguments, returns, details, patch history) for 1,155 functions Blizzard doesn't document, such as the Classic auction and crafting functions. From a Wowpedia dump, CC BY-SA 3.0. |
 | [docs/battlenet/README.md](docs/battlenet/README.md) | Battle.net Game Data and Profile **web** APIs (HTTP, not in-game), Retail and Classic, converted from Blizzard's developer portal pages. |
 | [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
+| [docs/guides/whats-new.md](docs/guides/whats-new.md) | Hand-written: what changed recently, what is coming in the test builds, and what addon code has to do about it. |
+| [docs/changes/](docs/changes/) | Generated build-to-build lists: Retail 12.1.5 to 12.1.7, and the test builds Forever 1.60.2 and Retail 12.2.0. |
 | [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
 | [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
 | [data/wowpedia-api.json](data/wowpedia-api.json) | The API pages of the Wowpedia dump, converted to Markdown fields (input to the generator). |
@@ -60,6 +62,15 @@ that means in practice.
 tools/fetch_sources.sh /tmp/wow-sources        # ~200 MB of git clones
 python3 -I tools/generate.py /tmp/wow-sources .
 ```
+
+To list what changed between two builds (test builds included):
+
+```sh
+tools/fetch_sources.sh /tmp/wow-ptr forever_ptr ptr2
+python3 -I tools/compare_builds.py /tmp/wow-sources forever /tmp/wow-ptr forever_ptr "Title" docs/changes/out.md
+```
+
+The client dumps can lag the API export by a few builds; each file in `docs/changes` names both.
 
 `data/wowpedia-api.json` is committed, so the dump isn't needed to regenerate. To refresh it from a new
 Wowpedia XML dump: `python3 -I tools/wowpedia_extract.py wowpedia_pages_current.xml data/wowpedia-api.json`.

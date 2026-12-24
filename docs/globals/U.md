@@ -4,7 +4,7 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
-| `UIReload` | ✓ | · | · | · | · | `UIReload()` | [Blizzard docs](../api/Client.md#uireload) |
+| `UIReload` | ✓ | ✓ | · | · | · | `UIReload()` | [Blizzard docs](../api/Client.md#uireload) |
 | `UnitAffectingCombat` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitAffectingCombat(unit)` | [Blizzard docs](../api/Unit.md#unitaffectingcombat) |
 | `UnitAlliedRaceInfo` | ✓ | ✓ | · | · | · | `isAlliedRace, hasHeritageArmorUnlocked = UnitAlliedRaceInfo(unit)` | [Blizzard docs](../api/Unit.md#unitalliedraceinfo) |
 | `UnitArmor` | ✓ | ✓ | ✓ | ✓ | ✓ | `base, effective, real, bonus = UnitArmor(unit)` | [Blizzard docs](../api/Unit.md#unitarmor) |
@@ -34,7 +34,7 @@
 | `UnitCreatureType` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, id = UnitCreatureType(unit)` | [Blizzard docs](../api/Unit.md#unitcreaturetype) |
 | `UnitDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, percent = UnitDamage(unit)` | [Blizzard docs](../api/Unit.md#unitdamage) |
 | `UnitDefense` | · | · | ✓ | ✓ | ✓ | `baseDefense, armorDefense = UnitDefense(unit);` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitdefense) |
-| `UnitDefenseSkill` | ✓ | · | · | · | · | `base, modifier = UnitDefenseSkill(unit)` | [Blizzard docs](../api/Unit.md#unitdefenseskill) |
+| `UnitDefenseSkill` | ✓ | ✓ | · | · | · | `base, modifier = UnitDefenseSkill(unit)` | [Blizzard docs](../api/Unit.md#unitdefenseskill) |
 | `UnitDetailedThreatSituation` | ✓ | ✓ | ✓ | ✓ | ✓ | `isTanking, status, scaledPercentage, rawPercentage, rawThreat = UnitDetailedThreatSituation(unit, mobGUID)` | [Blizzard docs](../api/Unit.md#unitdetailedthreatsituation) |
 | `UnitDistanceSquared` | ✓ | ✓ | ✓ | ✓ | ✓ | `distance, checkedDistance = UnitDistanceSquared(unit)` | [Blizzard docs](../api/Unit.md#unitdistancesquared) |
 | `UnitEffectiveLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitEffectiveLevel(name)` | [Blizzard docs](../api/Unit.md#uniteffectivelevel) |
@@ -52,12 +52,12 @@
 | `UnitGroupRolesAssigned` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGroupRolesAssigned(unit?)` | [Blizzard docs](../api/Unit.md#unitgrouprolesassigned) |
 | `UnitGroupRolesAssignedEnum` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGroupRolesAssignedEnum(unit?)` | [Blizzard docs](../api/Unit.md#unitgrouprolesassignedenum) |
 | `UnitGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGUID(unit)` | [Blizzard docs](../api/Unit.md#unitguid) |
-| `UnitHasEffectivelyTankAura` | ✓ | · | · | · | · | `result = UnitHasEffectivelyTankAura(unit?)` | [Blizzard docs](../api/Unit.md#unithaseffectivelytankaura) |
+| `UnitHasEffectivelyTankAura` | ✓ | ✓ | · | · | · | `result = UnitHasEffectivelyTankAura(unit?)` | [Blizzard docs](../api/Unit.md#unithaseffectivelytankaura) |
 | `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) · [Wowpedia notes](../../docs/wowpedia/U.md#unithasincomingresurrection) |
 | `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgdeserter) |
 | `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgrandomcooldown) |
-| `UnitHasLootInteraction` | ✓ | · | · | · | · | `result = UnitHasLootInteraction(unit)` | [Blizzard docs](../api/Unit.md#unithaslootinteraction) |
-| `UnitHasMouseoverHighlight` | ✓ | · | · | · | · | `result = UnitHasMouseoverHighlight(unit)` | [Blizzard docs](../api/Unit.md#unithasmouseoverhighlight) |
+| `UnitHasLootInteraction` | ✓ | ✓ | · | · | · | `result = UnitHasLootInteraction(unit)` | [Blizzard docs](../api/Unit.md#unithaslootinteraction) |
+| `UnitHasMouseoverHighlight` | ✓ | ✓ | · | · | · | `result = UnitHasMouseoverHighlight(unit)` | [Blizzard docs](../api/Unit.md#unithasmouseoverhighlight) |
 | `UnitHasPowerType` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasPower = UnitHasPowerType(unitToken, powerType)` | [Blizzard docs](../api/Unit.md#unithaspowertype) |
 | `UnitHasRelicSlot` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHasRelicSlot(unit)` | [Blizzard docs](../api/Unit.md#unithasrelicslot) |
 | `UnitHasVehiclePlayerFrameUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHasVehiclePlayerFrameUI(unit?)` | [Blizzard docs](../api/Unit.md#unithasvehicleplayerframeui) |
@@ -104,7 +104,7 @@
 | `UnitIsGroupAssistant` | ✓ | ✓ | ✓ | ✓ | ✓ | `isAssistant = UnitIsGroupAssistant(unit)` | [Blizzard docs](../api/Unit.md#unitisgroupassistant) |
 | `UnitIsGroupLeader` | ✓ | ✓ | ✓ | ✓ | ✓ | `isLeader = UnitIsGroupLeader(unit, partyCategory?)` | [Blizzard docs](../api/Unit.md#unitisgroupleader) |
 | `UnitIsHumanPlayer` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsHumanPlayer(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitishumanplayer) |
-| `UnitIsInInteractRange` | ✓ | · | · | · | · | `result = UnitIsInInteractRange(unit)` | [Blizzard docs](../api/Unit.md#unitisininteractrange) |
+| `UnitIsInInteractRange` | ✓ | ✓ | · | · | · | `result = UnitIsInInteractRange(unit)` | [Blizzard docs](../api/Unit.md#unitisininteractrange) |
 | `UnitIsInMyGuild` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsInMyGuild(unit)` | [Blizzard docs](../api/Unit.md#unitisinmyguild) |
 | `UnitIsInteractable` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitIsInteractable(unit?)` | [Blizzard docs](../api/Unit.md#unitisinteractable) |
 | `UnitIsLieutenant` | ✓ | ✓ | · | · | · | `result = UnitIsLieutenant(unit)` | [Blizzard docs](../api/Unit.md#unitislieutenant) |
@@ -164,7 +164,7 @@
 | `UnitRangedDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `speed, minDamage, maxDamage, posBuff, negBuff, percent = UnitRangedDamage(unit)` | [Blizzard docs](../api/Unit.md#unitrangeddamage) |
 | `UnitReaction` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitReaction(unit, target)` | [Blizzard docs](../api/Unit.md#unitreaction) |
 | `UnitRealmRelationship` | ✓ | ✓ | ✓ | ✓ | ✓ | `realmRelationship = UnitRealmRelationship(unit)` | [Blizzard docs](../api/Unit.md#unitrealmrelationship) |
-| `UnitResistance` | ✓ | · | ✓ | ✓ | ✓ | `baseResistance, realResistance, effectiveResistance, bonusResistance = UnitResistance(unit, damageClass)` | [Blizzard docs](../api/Unit.md#unitresistance) |
+| `UnitResistance` | ✓ | ✓ | ✓ | ✓ | ✓ | `baseResistance, realResistance, effectiveResistance, bonusResistance = UnitResistance(unit, damageClass)` | [Blizzard docs](../api/Unit.md#unitresistance) |
 | `UnitSelectionColor` | ✓ | ✓ | ✓ | ✓ | ✓ | `resultR, resultG, resultB, resultA = UnitSelectionColor(unit, useExtendedColors)` | [Blizzard docs](../api/Unit.md#unitselectioncolor) |
 | `UnitSelectionType` | ✓ | ✓ | · | · | · | `result = UnitSelectionType(unit, useExtendedColors)` | [Blizzard docs](../api/Unit.md#unitselectiontype) |
 | `UnitSetRole` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitSetRole(unit, roleStr?)` | [Blizzard docs](../api/UnitRole.md#unitsetrole) |
@@ -187,7 +187,7 @@
 | `UnitTreatAsPlayerForDisplay` | ✓ | ✓ | ✓ | ✓ | ✓ | `treatAsPlayer = UnitTreatAsPlayerForDisplay(unit)` | [Blizzard docs](../api/Unit.md#unittreatasplayerfordisplay) |
 | `UnitTrialBankedLevels` | ✓ | ✓ | ✓ | ✓ | ✓ | `bankedLevels, xpIntoCurrentLevel, xpForNextLevel = UnitTrialBankedLevels(unit)` | [Blizzard docs](../api/Unit.md#unittrialbankedlevels) |
 | `UnitTrialXP` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitTrialXP(unit)` | [Blizzard docs](../api/Unit.md#unittrialxp) |
-| `UnitUsesAmmo` | ✓ | · | · | · | · | `result = UnitUsesAmmo(unit)` | [Blizzard docs](../api/Unit.md#unitusesammo) |
+| `UnitUsesAmmo` | ✓ | ✓ | · | · | · | `result = UnitUsesAmmo(unit)` | [Blizzard docs](../api/Unit.md#unitusesammo) |
 | `UnitUsingVehicle` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitUsingVehicle(unit)` | [Blizzard docs](../api/Unit.md#unitusingvehicle) |
 | `UnitVehicleSeatCount` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitVehicleSeatCount(unit)` | [Blizzard docs](../api/Unit.md#unitvehicleseatcount) |
 | `UnitVehicleSeatInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `controlType, occupantName, serverName, ejectable, canSwitchSeats = UnitVehicleSeatInfo(unit, virtualSeatIndex)` | [Blizzard docs](../api/Unit.md#unitvehicleseatinfo) |

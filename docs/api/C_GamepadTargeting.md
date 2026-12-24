@@ -1,6 +1,6 @@
 # C_GamepadTargeting
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_GamepadTargeting` (functions are called as `C_GamepadTargeting.Name(...)`)
 - **Blizzard system name(s):** GamepadTargetingManager
 - **Source file(s):** `GamepadTargetingDocumentation.lua`
@@ -11,13 +11,13 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [Disable](#c_gamepadtargetingdisable) | ✓ | · | · | · | · |
-| [Enable](#c_gamepadtargetingenable) | ✓ | · | · | · | · |
-| [SetFilter](#c_gamepadtargetingsetfilter) | ✓ | · | · | · | · |
+| [Disable](#c_gamepadtargetingdisable) | ✓ | ✓ | · | · | · |
+| [Enable](#c_gamepadtargetingenable) | ✓ | ✓ | · | · | · |
+| [SetFilter](#c_gamepadtargetingsetfilter) | ✓ | ✓ | · | · | · |
 
 ### C_GamepadTargeting.Disable
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 targetAlreadySelected = C_GamepadTargeting.Disable()
@@ -29,7 +29,7 @@ targetAlreadySelected = C_GamepadTargeting.Disable()
 
 ### C_GamepadTargeting.Enable
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GamepadTargeting.Enable()
@@ -37,7 +37,7 @@ C_GamepadTargeting.Enable()
 
 ### C_GamepadTargeting.SetFilter
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GamepadTargeting.SetFilter(filter)
@@ -55,7 +55,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 Lua: `Enum.GamepadTargetingFilters`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

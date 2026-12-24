@@ -10,10 +10,11 @@ These globals are not C functions: Blizzard defines them in Lua inside the `Bliz
 | `BindEnchant` | · | · | ✓ | ✓ | ✓ | `C_Item.BindEnchant` | `Blizzard_DeprecatedItemScript/Deprecated_ItemScript.lua` |
 | `BNGetFriendInviteInfo` | ✓ | ✓ | · | · | · | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
 | `BNInviteFriend` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
+| `BNIsSelf` | · | ◦ | · | · | · | `C_BattleNet.IsSelf` | `Blizzard_Deprecated/Shared/Deprecated_12_1_7.lua` |
 | `BNSendGameData` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
 | `BNSendVerifiedBattleTagInvite` | ✓ | ✓ | · | · | · | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
 | `BNSendWhisper` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
-| `BNSetBlocked` | ✓ | · | · | · | · | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
+| `BNSetBlocked` | ✓ | ✓ | · | · | · | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
 | `BNSetCustomMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedBattleNet/Deprecated_BattleNet.lua` |
 | `CancelEmote` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua` |
 | `CancelItemTempEnchantment` | ✓ | ✓ | · | · | · | (wrapper function) | `Blizzard_Deprecated/Shared/Deprecated_12_1_0.lua` |
@@ -193,7 +194,7 @@ These globals are not C functions: Blizzard defines them in Lua inside the `Bliz
 | `ReplaceTradeskillEnchant` | · | · | ◦ | ◦ | ◦ | `C_Item.ReplaceTradeskillEnchant` | `Blizzard_DeprecatedItemScript/Deprecated_ItemScript.lua` |
 | `SendChatMessage` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedChatInfo/Deprecated_ChatInfo.lua` |
 | `SetActionUIButton` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedActionBar/Deprecated_ActionBar.lua` |
-| `SetActiveTalentGroup` | ✓ | ◦ | ✓ | ✓ | ✓ | `C_SpecializationInfo.SetActiveSpecGroup` | `Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Cata.lua` |
+| `SetActiveTalentGroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_SpecializationInfo.SetActiveSpecGroup` | `Blizzard_DeprecatedSpecialization/Deprecated_Specialization_Cata.lua` |
 | `SetEveryoneIsAssistant` | ✓ | ✓ | ✓ | ✓ | ✓ | (wrapper function) | `Blizzard_DeprecatedPartyInfo/Deprecated_PartyInfo.lua` |
 | `SetGuildInfoText` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_GuildInfo.SetInfoText` | `Blizzard_DeprecatedGuildScript/Deprecated_GuildScript.lua` |
 | `SetPVP` | · | · | ✓ | ✓ | ✓ | `C_PvP.SetPVP` | `Blizzard_DeprecatedPvpScript/Deprecated_PvpScript.lua` |

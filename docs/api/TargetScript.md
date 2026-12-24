@@ -17,7 +17,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [ClearTarget](#cleartarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [FocusUnit](#focusunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsTargetLoose](#istargetloose) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetPreferredGamepadInteractTarget](#setpreferredgamepadinteracttarget) | ✓ | · | · | · | · |
+| [SetPreferredGamepadInteractTarget](#setpreferredgamepadinteracttarget) | ✓ | ✓ | · | · | · |
 | [TargetDirectionEnemy](#targetdirectionenemy) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [TargetDirectionFinished](#targetdirectionfinished) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [TargetDirectionFriend](#targetdirectionfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -107,7 +107,7 @@ isTargetLoose = IsTargetLoose()
 
 ### SetPreferredGamepadInteractTarget
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 SetPreferredGamepadInteractTarget(unit?)

@@ -20,7 +20,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [CanDualWield](#candualwield) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CanInspect](#caninspect) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CanLootUnit](#canlootunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [CanPortGraveyard](#canportgraveyard) | ✓ | · | · | · | · |
+| [CanPortGraveyard](#canportgraveyard) | ✓ | ✓ | · | · | · |
 | [CancelAreaSpiritHeal](#cancelareaspiritheal) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CancelPendingEquip](#cancelpendingequip) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CancelTrade](#canceltrade) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -40,7 +40,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetAllowLowLevelRaid](#getallowlowlevelraid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAllowRecentAlliesSeeLocation](#getallowrecentalliesseelocation) | ✓ | ✓ | · | · | · |
 | [GetAreaSpiritHealerTime](#getareaspirithealertime) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetArmorPenetration](#getarmorpenetration) | ✓ | · | · | · | · |
+| [GetArmorPenetration](#getarmorpenetration) | ✓ | ✓ | · | · | · |
 | [GetAttackPowerForStat](#getattackpowerforstat) | ✓ | ✓ | · | · | · |
 | [GetAutoDeclineGuildInvites](#getautodeclineguildinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAutoDeclineNeighborhoodInvites](#getautodeclineneighborhoodinvites) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -56,32 +56,33 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetCorruption](#getcorruption) | ✓ | ✓ | · | · | · |
 | [GetCorruptionResistance](#getcorruptionresistance) | ✓ | ✓ | · | · | · |
 | [GetCritChance](#getcritchance) | ✓ | ✓ | · | · | · |
-| [GetCritChanceFromStat](#getcritchancefromstat) | ✓ | · | · | · | · |
+| [GetCritChanceFromStat](#getcritchancefromstat) | ✓ | ✓ | · | · | · |
 | [GetCritChanceProvidesParryEffect](#getcritchanceprovidesparryeffect) | ✓ | ✓ | · | · | · |
 | [GetDodgeChance](#getdodgechance) | ✓ | ✓ | · | · | · |
 | [GetDodgeChanceFromAttribute](#getdodgechancefromattribute) | ✓ | ✓ | · | · | · |
-| [GetEvictionTimeRemaining](#getevictiontimeremaining) | ✓ | · | · | · | · |
+| [GetEvictionTimeRemaining](#getevictiontimeremaining) | ✓ | ✓ | · | · | · |
 | [GetExpertise](#getexpertise) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetExpertisePercent](#getexpertisepercent) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetGlancingBlowChance](#getglancingblowchance) | ✓ | · | · | · | · |
-| [GetGlancingBlowPenalty](#getglancingblowpenalty) | ✓ | · | · | · | · |
+| [GetGlancingBlowChance](#getglancingblowchance) | ✓ | ✓ | · | · | · |
+| [GetGlancingBlowPenalty](#getglancingblowpenalty) | ✓ | ✓ | · | · | · |
 | [GetHaste](#gethaste) | ✓ | ✓ | · | · | · |
-| [GetHealthRegen](#gethealthregen) | ✓ | · | · | · | · |
-| [GetHealthRegenFromSpirit](#gethealthregenfromspirit) | ✓ | · | · | · | · |
+| [GetHealthRegen](#gethealthregen) | ✓ | ✓ | · | · | · |
+| [GetHealthRegenFromSpirit](#gethealthregenfromspirit) | ✓ | ✓ | · | · | · |
 | [GetHitModifier](#gethitmodifier) | ✓ | ✓ | · | · | · |
 | [GetJailersTowerLevel](#getjailerstowerlevel) | ✓ | ✓ | · | · | · |
 | [GetLifesteal](#getlifesteal) | ✓ | ✓ | · | · | · |
 | [GetLootSpecialization](#getlootspecialization) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetManaRegen](#getmanaregen) | ✓ | ✓ | · | · | · |
-| [GetManaRegenFromSpirit](#getmanaregenfromspirit) | ✓ | · | · | · | · |
+| [GetManaRegenFromSpirit](#getmanaregenfromspirit) | ✓ | ✓ | · | · | · |
 | [GetMastery](#getmastery) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetMasteryEffect](#getmasteryeffect) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetMaxPlayerLevel](#getmaxplayerlevel) | ✓ | ✓ | · | · | · |
 | [GetMeleeHaste](#getmeleehaste) | ✓ | ✓ | · | · | · |
+| [GetMeleeHitChanceTakenModifier](#getmeleehitchancetakenmodifier) | · | ✓ | · | · | · |
 | [GetModResilienceDamageReduction](#getmodresiliencedamagereduction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetMoney](#getmoney) | ✓ | ✓ | · | · | · |
 | [GetNormalizedRealmName](#getnormalizedrealmname) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetOffhandHitModifier](#getoffhandhitmodifier) | ✓ | · | · | · | · |
+| [GetOffhandHitModifier](#getoffhandhitmodifier) | ✓ | ✓ | · | · | · |
 | [GetOverrideAPBySpellPower](#getoverrideapbyspellpower) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetOverrideSpellPowerByAP](#getoverridespellpowerbyap) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetPVPDesired](#getpvpdesired) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -92,22 +93,22 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetPVPYesterdayStats](#getpvpyesterdaystats) | ✓ | ✓ | · | · | · |
 | [GetParryChance](#getparrychance) | ✓ | ✓ | · | · | · |
 | [GetParryChanceFromAttribute](#getparrychancefromattribute) | ✓ | ✓ | · | · | · |
-| [GetPetCritChance](#getpetcritchance) | ✓ | · | · | · | · |
-| [GetPetDodgeChance](#getpetdodgechance) | ✓ | · | · | · | · |
-| [GetPetHitChanceModifier](#getpethitchancemodifier) | ✓ | · | · | · | · |
+| [GetPetCritChance](#getpetcritchance) | ✓ | ✓ | · | · | · |
+| [GetPetDodgeChance](#getpetdodgechance) | ✓ | ✓ | · | · | · |
+| [GetPetHitChanceModifier](#getpethitchancemodifier) | ✓ | ✓ | · | · | · |
 | [GetPetMeleeHaste](#getpetmeleehaste) | ✓ | ✓ | · | · | · |
 | [GetPetSpellBonusDamage](#getpetspellbonusdamage) | ✓ | ✓ | · | · | · |
-| [GetPetSpellHitChanceModifier](#getpetspellhitchancemodifier) | ✓ | · | · | · | · |
+| [GetPetSpellHitChanceModifier](#getpetspellhitchancemodifier) | ✓ | ✓ | · | · | · |
 | [GetPlayerFacing](#getplayerfacing) | ✓ | ✓ | · | · | · |
 | [GetPlayerInfoByGUID](#getplayerinfobyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetPowerRegen](#getpowerregen) | ✓ | ✓ | · | · | · |
 | [GetPowerRegenForPowerType](#getpowerregenforpowertype) | ✓ | ✓ | · | · | · |
 | [GetPvpPowerDamage](#getpvppowerdamage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetPvpPowerHealing](#getpvppowerhealing) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetRangedAttackPowerForStat](#getrangedattackpowerforstat) | ✓ | · | · | · | · |
+| [GetRangedAttackPowerForStat](#getrangedattackpowerforstat) | ✓ | ✓ | · | · | · |
 | [GetRangedCritChance](#getrangedcritchance) | ✓ | ✓ | · | · | · |
 | [GetRangedHaste](#getrangedhaste) | ✓ | ✓ | · | · | · |
-| [GetRangedHitModifier](#getrangedhitmodifier) | ✓ | · | · | · | · |
+| [GetRangedHitModifier](#getrangedhitmodifier) | ✓ | ✓ | · | · | · |
 | [GetReleaseTimeRemaining](#getreleasetimeremaining) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetResSicknessDuration](#getressicknessduration) | ✓ | ✓ | · | · | · |
 | [GetRestState](#getreststate) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -120,7 +121,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetSpellBonusDamage](#getspellbonusdamage) | ✓ | ✓ | · | · | · |
 | [GetSpellBonusHealing](#getspellbonushealing) | ✓ | ✓ | · | · | · |
 | [GetSpellCritChance](#getspellcritchance) | ✓ | ✓ | · | · | · |
-| [GetSpellCritChanceFromStat](#getspellcritchancefromstat) | ✓ | · | · | · | · |
+| [GetSpellCritChanceFromStat](#getspellcritchancefromstat) | ✓ | ✓ | · | · | · |
 | [GetSpellHitModifier](#getspellhitmodifier) | ✓ | ✓ | · | · | · |
 | [GetSpellPenetration](#getspellpenetration) | ✓ | ✓ | · | · | · |
 | [GetSturdiness](#getsturdiness) | ✓ | ✓ | · | · | · |
@@ -172,7 +173,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [PlayerIsTimerunning](#playeristimerunning) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PortGraveyard](#portgraveyard) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RandomRoll](#randomroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ReagentsFromBankAllowed](#reagentsfrombankallowed) | ✓ | · | · | · | · |
+| [ReagentsFromBankAllowed](#reagentsfrombankallowed) | ✓ | ✓ | · | · | · |
 | [RepopMe](#repopme) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RequestTimePlayed](#requesttimeplayed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RespondInstanceLock](#respondinstancelock) | ✓ | ✓ | · | · | · |
@@ -187,8 +188,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SetCemeteryPreference](#setcemeterypreference) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetLootSpecialization](#setlootspecialization) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetTaxiBenchmarkMode](#settaxibenchmarkmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ShouldDisplayRaidRolesInSocialFrame](#shoulddisplayraidrolesinsocialframe) | ✓ | · | · | · | · |
-| [ShouldDisplayStoryModeTooltipInSocialFrame](#shoulddisplaystorymodetooltipinsocialframe) | ✓ | · | · | · | · |
+| [ShouldDisplayRaidRolesInSocialFrame](#shoulddisplayraidrolesinsocialframe) | ✓ | ✓ | · | · | · |
+| [ShouldDisplayStoryModeTooltipInSocialFrame](#shoulddisplaystorymodetooltipinsocialframe) | ✓ | ✓ | · | · | · |
 | [ShouldShowIslandsWeeklyPOI](#shouldshowislandsweeklypoi) | ✓ | ✓ | · | · | · |
 | [ShouldShowSpecialSplashScreen](#shouldshowspecialsplashscreen) | ✓ | ✓ | · | · | · |
 | [ShowCloak](#showcloak) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -203,7 +204,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [TimeoutResurrect](#timeoutresurrect) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ToggleSelfHighlight](#toggleselfhighlight) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ToggleSheath](#togglesheath) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ToggleSit](#togglesit) | ✓ | · | · | · | · |
+| [ToggleSit](#togglesit) | ✓ | ✓ | · | · | · |
 
 ### AcceptAreaSpiritHeal
 
@@ -315,7 +316,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### CanPortGraveyard
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canPortGraveyard = CanPortGraveyard()
@@ -525,7 +526,7 @@ result = GetAreaSpiritHealerTime()
 
 ### GetArmorPenetration
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetArmorPenetration()
@@ -751,7 +752,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetCritChanceFromStat
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 critChance = GetCritChanceFromStat(stat, value)
@@ -810,7 +811,9 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetEvictionTimeRemaining
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
+
+**Signature in Forever:**
 
 ```lua
 result = GetEvictionTimeRemaining()
@@ -819,6 +822,16 @@ result = GetEvictionTimeRemaining()
 | Return | Type | Notes |
 |---|---|---|
 | `result` | `number` |  |
+
+**Signature in Retail:**
+
+```lua
+result = GetEvictionTimeRemaining()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number?` |  |
 
 ### GetExpertise
 
@@ -854,7 +867,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetGlancingBlowChance
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetGlancingBlowChance(playerWeaponSkill?, targetDefenseSkill)
@@ -875,7 +888,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetGlancingBlowPenalty
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetGlancingBlowPenalty(playerWeaponSkill?, targetDefenseSkill)
@@ -910,7 +923,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetHealthRegen
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 healthRegen, combatHealthRegen = GetHealthRegen()
@@ -923,7 +936,7 @@ healthRegen, combatHealthRegen = GetHealthRegen()
 
 ### GetHealthRegenFromSpirit
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 healthRegen, combatHealthRegen = GetHealthRegenFromSpirit()
@@ -1003,7 +1016,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetManaRegenFromSpirit
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 powerRegen, combatPowerRegen = GetManaRegenFromSpirit()
@@ -1069,6 +1082,20 @@ result = GetMeleeHaste()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
+### GetMeleeHitChanceTakenModifier
+
+**Versions:** Retail `[-R---]`
+
+```lua
+result = GetMeleeHitChanceTakenModifier()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `number` |  |
+
+Flags: `SecretWhenUnitStatsRestricted`
+
 ### GetModResilienceDamageReduction
 
 **Versions:** all flavors `[FRETM]`
@@ -1109,7 +1136,7 @@ result = GetNormalizedRealmName()
 
 ### GetOffhandHitModifier
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetOffhandHitModifier()
@@ -1254,7 +1281,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPetCritChance
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 meleeCrit, spellCrit = GetPetCritChance()
@@ -1269,7 +1296,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPetDodgeChance
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPetDodgeChance()
@@ -1283,7 +1310,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPetHitChanceModifier
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPetHitChanceModifier()
@@ -1325,7 +1352,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetPetSpellHitChanceModifier
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetPetSpellHitChanceModifier()
@@ -1353,7 +1380,7 @@ result = GetPlayerFacing()
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 localizedClass, englishClass, localizedRace, englishRace, sex, name, realmName, level = GetPlayerInfoByGUID(guid)
@@ -1371,29 +1398,6 @@ localizedClass, englishClass, localizedRace, englishRace, sex, name, realmName, 
 | `englishRace` | `cstring` |  |
 | `sex` | `number` |  |
 | `name` | `string` |  |
-| `realmName` | `cstring` |  |
-| `level` | `number?` |  |
-
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
-
-**Signature in Retail:**
-
-```lua
-localizedClass, englishClass, localizedRace, englishRace, sex, name, realmName, level = GetPlayerInfoByGUID(guid)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `guid` | `WOWGUID` |  |
-
-| Return | Type | Notes |
-|---|---|---|
-| `localizedClass` | `cstring` |  |
-| `englishClass` | `cstring` |  |
-| `localizedRace` | `cstring` |  |
-| `englishRace` | `cstring` |  |
-| `sex` | `number` |  |
-| `name` | `cstring` |  |
 | `realmName` | `cstring` |  |
 | `level` | `number?` |  |
 
@@ -1485,7 +1489,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetRangedAttackPowerForStat
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetRangedAttackPowerForStat(stat, value)
@@ -1520,8 +1524,6 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 result, quiverHaste = GetRangedHaste()
 ```
@@ -1533,21 +1535,9 @@ result, quiverHaste = GetRangedHaste()
 
 Flags: `SecretWhenUnitStatsRestricted`
 
-**Signature in Retail:**
-
-```lua
-result = GetRangedHaste()
-```
-
-| Return | Type | Notes |
-|---|---|---|
-| `result` | `number` |  |
-
-Flags: `SecretWhenUnitStatsRestricted`
-
 ### GetRangedHitModifier
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = GetRangedHitModifier()
@@ -1739,7 +1729,7 @@ Flags: `SecretWhenUnitStatsRestricted`
 
 ### GetSpellCritChanceFromStat
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellCritChance = GetSpellCritChanceFromStat(stat, value)
@@ -2405,7 +2395,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ReagentsFromBankAllowed
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allowed = ReagentsFromBankAllowed()
@@ -2589,7 +2579,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ShouldDisplayRaidRolesInSocialFrame
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = ShouldDisplayRaidRolesInSocialFrame()
@@ -2601,7 +2591,7 @@ result = ShouldDisplayRaidRolesInSocialFrame()
 
 ### ShouldDisplayStoryModeTooltipInSocialFrame
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = ShouldDisplayStoryModeTooltipInSocialFrame()
@@ -2770,7 +2760,7 @@ ToggleSheath()
 
 ### ToggleSit
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 ToggleSit()

@@ -37,7 +37,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetValidBaseSetsCountsForCharacter](#c_transmogsetsgetvalidbasesetscountsforcharacter) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetValidClassForSet](#c_transmogsetsgetvalidclassforset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetVariantSets](#c_transmogsetsgetvariantsets) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [HasAnyValidSets](#c_transmogsetshasanyvalidsets) | ✓ | · | · | · | · |
+| [HasAnyValidSets](#c_transmogsetshasanyvalidsets) | ✓ | ✓ | · | · | · |
 | [HasAvailableSets](#c_transmogsetshasavailablesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [HasUsableSets](#c_transmogsetshasusablesets) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsBaseSetCollected](#c_transmogsetsisbasesetcollected) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -454,7 +454,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogSets.HasAnyValidSets
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAnyValidSets = C_TransmogSets.HasAnyValidSets()

@@ -22,7 +22,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetActiveDeviceID](#c_gamepadgetactivedeviceid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAllConfigIDs](#c_gamepadgetallconfigids) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAllDeviceIDs](#c_gamepadgetalldeviceids) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetAllowHoverEventsWithFreeLook](#c_gamepadgetallowhovereventswithfreelook) | ✓ | · | · | · | · |
+| [GetAllowHoverEventsWithFreeLook](#c_gamepadgetallowhovereventswithfreelook) | ✓ | ✓ | · | · | · |
 | [GetCombinedDeviceID](#c_gamepadgetcombineddeviceid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetConfig](#c_gamepadgetconfig) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetDeviceMappedState](#c_gamepadgetdevicemappedstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -30,7 +30,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetLedColor](#c_gamepadgetledcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetPowerLevel](#c_gamepadgetpowerlevel) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsEnabled](#c_gamepadisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetAllowHoverEventsWithFreeLook](#c_gamepadsetallowhovereventswithfreelook) | ✓ | · | · | · | · |
+| [SetAllowHoverEventsWithFreeLook](#c_gamepadsetallowhovereventswithfreelook) | ✓ | ✓ | · | · | · |
 | [SetConfig](#c_gamepadsetconfig) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetLedColor](#c_gamepadsetledcolor) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetVibration](#c_gamepadsetvibration) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -198,7 +198,7 @@ deviceIDs = C_GamePad.GetAllDeviceIDs()
 
 ### C_GamePad.GetAllowHoverEventsWithFreeLook
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enabled = C_GamePad.GetAllowHoverEventsWithFreeLook()
@@ -318,7 +318,7 @@ enabled = C_GamePad.IsEnabled()
 
 ### C_GamePad.SetAllowHoverEventsWithFreeLook
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GamePad.SetAllowHoverEventsWithFreeLook(enable)
@@ -404,7 +404,7 @@ C_GamePad.StopVibration()
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
 | [GAME_PAD_ACTIVE_CHANGED](#game_pad_active_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED](#game_pad_allow_hover_events_with_free_look_changed) | ✓ | · | · | · | · |
+| [GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED](#game_pad_allow_hover_events_with_free_look_changed) | ✓ | ✓ | · | · | · |
 | [GAME_PAD_CONFIGS_CHANGED](#game_pad_configs_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GAME_PAD_CONNECTED](#game_pad_connected) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GAME_PAD_DISCONNECTED](#game_pad_disconnected) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -422,7 +422,7 @@ Flags: `SynchronousEvent`
 
 ### GAME_PAD_ALLOW_HOVER_EVENTS_WITH_FREE_LOOK_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

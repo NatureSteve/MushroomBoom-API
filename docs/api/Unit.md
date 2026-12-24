@@ -45,7 +45,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [PlayerIsPVPInactive](#playerispvpinactive) | ✓ | ✓ | · | · | · |
 | [PlayerIsSpellTarget](#playerisspelltarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PlayerVehicleHasComboPoints](#playervehiclehascombopoints) | ✓ | ✓ | · | · | · |
-| [RegionalUniqueNamesEnabled](#regionaluniquenamesenabled) | ✓ | · | · | · | · |
+| [RegionalUniqueNamesEnabled](#regionaluniquenamesenabled) | ✓ | ✓ | · | · | · |
 | [ReportPlayerIsPVPAFK](#reportplayerispvpafk) | ✓ | ✓ | · | · | · |
 | [ResistancePercent](#resistancepercent) | ✓ | ✓ | · | · | · |
 | [SetPortraitTexture](#setportraittexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -78,7 +78,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [UnitCreatureID](#unitcreatureid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitCreatureType](#unitcreaturetype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitDamage](#unitdamage) | ✓ | ✓ | · | · | · |
-| [UnitDefenseSkill](#unitdefenseskill) | ✓ | · | · | · | · |
+| [UnitDefenseSkill](#unitdefenseskill) | ✓ | ✓ | · | · | · |
 | [UnitDetailedThreatSituation](#unitdetailedthreatsituation) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitDistanceSquared](#unitdistancesquared) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitEffectiveLevel](#uniteffectivelevel) | ✓ | ✓ | · | · | · |
@@ -96,9 +96,9 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [UnitGroupRolesAssigned](#unitgrouprolesassigned) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitGroupRolesAssignedEnum](#unitgrouprolesassignedenum) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitHPPerStamina](#unithpperstamina) | ✓ | ✓ | · | · | · |
-| [UnitHasEffectivelyTankAura](#unithaseffectivelytankaura) | ✓ | · | · | · | · |
-| [UnitHasLootInteraction](#unithaslootinteraction) | ✓ | · | · | · | · |
-| [UnitHasMouseoverHighlight](#unithasmouseoverhighlight) | ✓ | · | · | · | · |
+| [UnitHasEffectivelyTankAura](#unithaseffectivelytankaura) | ✓ | ✓ | · | · | · |
+| [UnitHasLootInteraction](#unithaslootinteraction) | ✓ | ✓ | · | · | · |
+| [UnitHasMouseoverHighlight](#unithasmouseoverhighlight) | ✓ | ✓ | · | · | · |
 | [UnitHasPowerType](#unithaspowertype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitHasRelicSlot](#unithasrelicslot) | ✓ | ✓ | · | · | · |
 | [UnitHasVehiclePlayerFrameUI](#unithasvehicleplayerframeui) | ✓ | ✓ | · | · | · |
@@ -141,7 +141,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [UnitIsGroupAssistant](#unitisgroupassistant) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitIsGroupLeader](#unitisgroupleader) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitIsHumanPlayer](#unitishumanplayer) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [UnitIsInInteractRange](#unitisininteractrange) | ✓ | · | · | · | · |
+| [UnitIsInInteractRange](#unitisininteractrange) | ✓ | ✓ | · | · | · |
 | [UnitIsInMyGuild](#unitisinmyguild) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitIsInteractable](#unitisinteractable) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitIsLieutenant](#unitislieutenant) | ✓ | ✓ | · | · | · |
@@ -199,7 +199,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [UnitRangedDamage](#unitrangeddamage) | ✓ | ✓ | · | · | · |
 | [UnitReaction](#unitreaction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitRealmRelationship](#unitrealmrelationship) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [UnitResistance](#unitresistance) | ✓ | · | · | · | · |
+| [UnitResistance](#unitresistance) | ✓ | ✓ | · | · | · |
 | [UnitSelectionColor](#unitselectioncolor) | ✓ | ✓ | · | · | · |
 | [UnitSelectionType](#unitselectiontype) | ✓ | ✓ | · | · | · |
 | [UnitSex](#unitsex) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -220,7 +220,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [UnitTreatAsPlayerForDisplay](#unittreatasplayerfordisplay) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UnitTrialBankedLevels](#unittrialbankedlevels) | ✓ | ✓ | · | · | · |
 | [UnitTrialXP](#unittrialxp) | ✓ | ✓ | · | · | · |
-| [UnitUsesAmmo](#unitusesammo) | ✓ | · | · | · | · |
+| [UnitUsesAmmo](#unitusesammo) | ✓ | ✓ | · | · | · |
 | [UnitUsingVehicle](#unitusingvehicle) | ✓ | ✓ | · | · | · |
 | [UnitVehicleSeatCount](#unitvehicleseatcount) | ✓ | ✓ | · | · | · |
 | [UnitVehicleSeatInfo](#unitvehicleseatinfo) | ✓ | ✓ | · | · | · |
@@ -847,7 +847,7 @@ vehicleHasComboPoints = PlayerVehicleHasComboPoints()
 
 ### RegionalUniqueNamesEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = RegionalUniqueNamesEnabled()
@@ -925,7 +925,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 hasCursor = SetUnitCursorTexture(textureObject, unit, style?, includeLowPriority?, preferGamepadIcon?)
@@ -945,7 +945,7 @@ hasCursor = SetUnitCursorTexture(textureObject, unit, style?, includeLowPriority
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 hasCursor = SetUnitCursorTexture(textureObject, unit, style?, includeLowPriority?)
@@ -961,8 +961,6 @@ hasCursor = SetUnitCursorTexture(textureObject, unit, style?, includeLowPriority
 | Return | Type | Notes |
 |---|---|---|
 | `hasCursor` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### ShouldKnowUnitHealth
 
@@ -1064,8 +1062,6 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 attackSpeed, offhandAttackSpeed, rangedAttackSpeed = UnitAttackSpeed(unit)
 ```
@@ -1079,23 +1075,6 @@ attackSpeed, offhandAttackSpeed, rangedAttackSpeed = UnitAttackSpeed(unit)
 | `attackSpeed` | `number` |  |
 | `offhandAttackSpeed` | `number?` |  |
 | `rangedAttackSpeed` | `number?` |  |
-
-Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
-
-**Signature in Retail:**
-
-```lua
-attackSpeed, offhandAttackSpeed = UnitAttackSpeed(unit)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `unit` | `UnitToken` |  |
-
-| Return | Type | Notes |
-|---|---|---|
-| `attackSpeed` | `number` |  |
-| `offhandAttackSpeed` | `number?` |  |
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
@@ -1587,7 +1566,7 @@ Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
 ### UnitDefenseSkill
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 base, modifier = UnitDefenseSkill(unit)
@@ -1928,7 +1907,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UnitHasEffectivelyTankAura
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = UnitHasEffectivelyTankAura(unit?)
@@ -1946,7 +1925,7 @@ Flags: `SecretWhenUnitIdentityRestricted`, `SecretArguments=AllowedWhenUntainted
 
 ### UnitHasLootInteraction
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = UnitHasLootInteraction(unit)
@@ -1964,7 +1943,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UnitHasMouseoverHighlight
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = UnitHasMouseoverHighlight(unit)
@@ -2759,7 +2738,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UnitIsInInteractRange
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = UnitIsInInteractRange(unit)
@@ -3852,7 +3831,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UnitResistance
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 baseResistance, realResistance, effectiveResistance, bonusResistance = UnitResistance(unit, damageClass)
@@ -4029,7 +4008,7 @@ Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 targetName = UnitSpellTargetName(unit)
@@ -4047,7 +4026,7 @@ targetName = UnitSpellTargetName(unit)
 
 Flags: `MayReturnNothing`, `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 targetName = UnitSpellTargetName(unit)
@@ -4062,8 +4041,6 @@ targetName = UnitSpellTargetName(unit)
 | Return | Type | Notes |
 |---|---|---|
 | `targetName` | `cstring` |  |
-
-Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
 ### UnitStagger
 
@@ -4273,7 +4250,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### UnitUsesAmmo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 result = UnitUsesAmmo(unit)
@@ -4547,7 +4524,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [UNIT_FACTION](#unit_faction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_FLAGS](#unit_flags) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_FORM_CHANGED](#unit_form_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [UNIT_HAPPINESS](#unit_happiness) | ✓ | · | ✓ | ✓ | ✓ |
+| [UNIT_HAPPINESS](#unit_happiness) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_HEALTH](#unit_health) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_HEALTH_FREQUENT](#unit_health_frequent) | · | · | ✓ | ✓ | ✓ |
 | [UNIT_HEAL_ABSORB_AMOUNT_CHANGED](#unit_heal_absorb_amount_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -4565,7 +4542,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [UNIT_OTHER_PARTY_CHANGED](#unit_other_party_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_PET](#unit_pet) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_PET_EXPERIENCE](#unit_pet_experience) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [UNIT_PET_TRAINING_POINTS](#unit_pet_training_points) | ✓ | · | ✓ | ✓ | ✓ |
+| [UNIT_PET_TRAINING_POINTS](#unit_pet_training_points) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_PHASE](#unit_phase) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_PORTRAIT_UPDATE](#unit_portrait_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UNIT_POWER_BAR_HIDE](#unit_power_bar_hide) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -4967,8 +4944,6 @@ Flags: `SynchronousEvent`
 
 **Versions:** all flavors `[FRETM]`
 
-**Payload in Forever, Era, TBC, MoP:**
-
 | Payload | Type | Notes |
 |---|---|---|
 | `level` | `number` |  |
@@ -4981,22 +4956,6 @@ Flags: `SynchronousEvent`
 | `staminaDelta` | `number` |  |
 | `intellectDelta` | `number` |  |
 | `spiritDelta` | `number` |  |
-
-Flags: `SynchronousEvent`
-
-**Payload in Retail:**
-
-| Payload | Type | Notes |
-|---|---|---|
-| `level` | `number` |  |
-| `healthDelta` | `number` |  |
-| `powerDelta` | `number` |  |
-| `numNewTalents` | `number` |  |
-| `numNewPvpTalentSlots` | `number` |  |
-| `strengthDelta` | `number` |  |
-| `agilityDelta` | `number` |  |
-| `staminaDelta` | `number` |  |
-| `intellectDelta` | `number` |  |
 
 Flags: `SynchronousEvent`
 
@@ -5477,7 +5436,7 @@ Flags: `SynchronousEvent`, `UniqueEvent`
 
 ### UNIT_HAPPINESS
 
-**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -5661,7 +5620,7 @@ Flags: `SynchronousEvent`
 
 ### UNIT_PET_TRAINING_POINTS
 
-**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
+**Versions:** all flavors `[FRETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -6307,7 +6266,7 @@ Lua: `Enum.PhaseReason`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -6318,7 +6277,7 @@ Lua: `Enum.PhaseReason`
 | `TimerunningHwt` | 4 |
 | `RuleSet` | 5 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

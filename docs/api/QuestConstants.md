@@ -78,6 +78,14 @@ Lua: `Enum.QuestCompleteSpellType`
 |---|---|---|
 | `MAXIMUM_NUM_QUESTS_LOG_CAN_ACCEPT` | `number` | `40` |
 
+### QuestLogConstsMainlineRetail
+
+*Constants* · **Versions:** Retail `[-R---]`
+
+| Name | Type | Value |
+|---|---|---|
+| `MAXIMUM_NUM_QUESTS_LOG_CAN_ACCEPT` | `number` | `35` |
+
 ### QuestRepeatability
 
 Lua: `Enum.QuestRepeatability`

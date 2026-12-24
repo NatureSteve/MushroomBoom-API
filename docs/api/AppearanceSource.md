@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -37,7 +37,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | `isHideVisual` | `bool?` |  |
 | `isValidForEquippedItem` | `bool?` |  |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|

@@ -13,6 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [GetCameraFOVDefaults](#getcamerafovdefaults) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetUICameraInfo](#getuicamerainfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [TurnOrActionToggle](#turnoractiontoggle) | · | ✓ | · | · | · |
 
 ### GetCameraFOVDefaults
 
@@ -54,3 +55,13 @@ posX, posY, posZ, lookAtX, lookAtY, lookAtZ, animID, animVariation, animFrame, u
 | `useModelCenter` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
+
+### TurnOrActionToggle
+
+**Versions:** Retail `[-R---]`
+
+```lua
+TurnOrActionToggle()
+```
+
+Flags: `HasRestrictions`

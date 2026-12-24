@@ -4,16 +4,16 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
-| `C_AccountServices.GetPreferredDatacenterLocalities` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredDatacenterLocalities) |
-| `C_AccountServices.GetPreferredLocales` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredLocales) |
-| `C_AccountServices.GetPreferredPlaySettings` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredPlaySettings) |
-| `C_AccountServices.GetPreferredPlaySettingsFeatures` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredPlaySettingsFeatures) |
+| `C_AccountServices.GetPreferredDatacenterLocalities` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredDatacenterLocalities) |
+| `C_AccountServices.GetPreferredLocales` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredLocales) |
+| `C_AccountServices.GetPreferredPlaySettings` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredPlaySettings) |
+| `C_AccountServices.GetPreferredPlaySettingsFeatures` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.GetPreferredPlaySettingsFeatures) |
 | `C_AccountServices.IsAccountLockedPostSave` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_AccountServices.IsAccountLockedPostSave()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.IsAccountLockedPostSave) |
 | `C_AccountServices.IsAccountSaveEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_AccountServices.IsAccountSaveEnabled()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.IsAccountSaveEnabled) |
 | `C_AccountServices.IsAccountSaveInProgress` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_AccountServices.IsAccountSaveInProgress()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.IsAccountSaveInProgress) |
-| `C_AccountServices.RequestPreferredPlaySettings` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.RequestPreferredPlaySettings) |
+| `C_AccountServices.RequestPreferredPlaySettings` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.RequestPreferredPlaySettings) |
 | `C_AccountServices.SaveAccountData` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_AccountServices.SaveAccountData()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.SaveAccountData) |
-| `C_AccountServices.SetPreferredPlaySettings` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.SetPreferredPlaySettings) |
+| `C_AccountServices.SetPreferredPlaySettings` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_AccountServices.SetPreferredPlaySettings) |
 | `C_AdventureJournal.ActivateEntry` | ✓ | ✓ | · | · | · | `C_AdventureJournal.ActivateEntry(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AdventureJournal.ActivateEntry) |
 | `C_AdventureJournal.CanBeShown` | ✓ | ✓ | · | · | · | `C_AdventureJournal.CanBeShown()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AdventureJournal.CanBeShown) |
 | `C_AdventureJournal.GetNumAvailableSuggestions` | ✓ | ✓ | · | · | · | `C_AdventureJournal.GetNumAvailableSuggestions()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_AdventureJournal.GetNumAvailableSuggestions) |
@@ -42,7 +42,7 @@
 | `C_BlackMarket.RequestItems` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_BlackMarket.RequestItems()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_BlackMarket.RequestItems) · [Wowpedia notes](../../docs/wowpedia/C.md#c_blackmarketrequestitems) |
 | `C_CharacterServices.ArePaidCharacterTransfersBetweenBnetAccountsEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.ArePaidCharacterTransfersBetweenBnetAccountsEnabled()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.ArePaidCharacterTransfersBetweenBnetAccountsEnabled) |
 | `C_CharacterServices.AssignFCMDistribution` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.AssignFCMDistribution()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.AssignFCMDistribution) |
-| `C_CharacterServices.AssignHCTDistribution` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.AssignHCTDistribution) |
+| `C_CharacterServices.AssignHCTDistribution` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.AssignHCTDistribution) |
 | `C_CharacterServices.AssignNameChangeDistribution` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.AssignNameChangeDistribution()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.AssignNameChangeDistribution) |
 | `C_CharacterServices.AssignPCTDistribution` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.AssignPCTDistribution()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.AssignPCTDistribution) |
 | `C_CharacterServices.AssignRaceOrFactionChangeDistribution` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.AssignRaceOrFactionChangeDistribution()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.AssignRaceOrFactionChangeDistribution) |
@@ -56,12 +56,12 @@
 | `C_CharacterServices.GetCharacterServiceDisplayDataByVASType` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.GetCharacterServiceDisplayDataByVASType()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetCharacterServiceDisplayDataByVASType) |
 | `C_CharacterServices.GetCharacterServiceDisplayInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.GetCharacterServiceDisplayInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetCharacterServiceDisplayInfo) |
 | `C_CharacterServices.GetCharacterServiceDisplayOrder` | · | · | ✓ | ✓ | ✓ |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetCharacterServiceDisplayOrder) |
-| `C_CharacterServices.GetHardcoreTransferSuperDistrictDestinations` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetHardcoreTransferSuperDistrictDestinations) |
-| `C_CharacterServices.GetPaidCharacterTransferSuperDistrictDestinations` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetPaidCharacterTransferSuperDistrictDestinations) |
+| `C_CharacterServices.GetHardcoreTransferSuperDistrictDestinations` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetHardcoreTransferSuperDistrictDestinations) |
+| `C_CharacterServices.GetPaidCharacterTransferSuperDistrictDestinations` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetPaidCharacterTransferSuperDistrictDestinations) |
 | `C_CharacterServices.GetVASDistributions` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.GetVASDistributions()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.GetVASDistributions) |
 | `C_CharacterServices.HasRequiredBoostForClassTrial` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.HasRequiredBoostForClassTrial()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.HasRequiredBoostForClassTrial) |
 | `C_CharacterServices.HasRequiredBoostForUnrevoke` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.HasRequiredBoostForUnrevoke()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.HasRequiredBoostForUnrevoke) |
-| `C_CharacterServices.IsRealmlessRealmSelectionEnabled` | ✓ | · | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.IsRealmlessRealmSelectionEnabled) |
+| `C_CharacterServices.IsRealmlessRealmSelectionEnabled` | ✓ | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.IsRealmlessRealmSelectionEnabled) |
 | `C_CharacterServices.SetAutomaticBoost` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.SetAutomaticBoost()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.SetAutomaticBoost) |
 | `C_CharacterServices.SetAutomaticBoostCharacter` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServices.SetAutomaticBoostCharacter()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServices.SetAutomaticBoostCharacter) |
 | `C_CharacterServicesPublic.ShouldSeeControlPopup` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_CharacterServicesPublic.ShouldSeeControlPopup()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_CharacterServicesPublic.ShouldSeeControlPopup) |
@@ -75,6 +75,9 @@
 | `C_Debug.TeleportToMapLocation` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_Debug.TeleportToMapLocation(uiMapID, mapX, mapY)` | [wiki](https://warcraft.wiki.gg/wiki/API_C_Debug.TeleportToMapLocation) |
 | `C_Debug.ToggleDebugCharInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_Debug.ToggleDebugCharInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_Debug.ToggleDebugCharInfo) |
 | `C_Debug.ToggleWindDebugMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `C_Debug.ToggleWindDebugMenu()` | [wiki](https://warcraft.wiki.gg/wiki/API_C_Debug.ToggleWindDebugMenu) |
+| `C_DistrictUtils.GetAvailableSuperDistricts` | · | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_DistrictUtils.GetAvailableSuperDistricts) |
+| `C_DistrictUtils.GetCurrentSuperDistrictInfo` | · | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_DistrictUtils.GetCurrentSuperDistrictInfo) |
+| `C_DistrictUtils.GetSuperDistrictInfo` | · | ✓ | · | · | · |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_C_DistrictUtils.GetSuperDistrictInfo) |
 | `C_FunctionContainers.CreateCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `container = C_FunctionContainers.CreateCallback(func)` | [wiki](https://warcraft.wiki.gg/wiki/API_C_FunctionContainers.CreateCallback) · [Wowpedia notes](../../docs/wowpedia/C.md#c_functioncontainerscreatecallback) |
 | `C_Garrison.AllowMissionStartAboveSoftCap` | ✓ | ✓ | · | · | · | `C_Garrison.AllowMissionStartAboveSoftCap(garrFollowerTypeID)` | [wiki](https://warcraft.wiki.gg/wiki/API_C_Garrison.AllowMissionStartAboveSoftCap) |
 | `C_Garrison.AreMissionFollowerRequirementsMet` | ✓ | ✓ | · | · | · | `C_Garrison.AreMissionFollowerRequirementsMet(missionRecID)` | [wiki](https://warcraft.wiki.gg/wiki/API_C_Garrison.AreMissionFollowerRequirementsMet) |
@@ -684,7 +687,7 @@
 | `CanMerchantRepair` | ✓ | ✓ | ✓ | ✓ | ✓ | `canRepair = CanMerchantRepair()` | [wiki](https://warcraft.wiki.gg/wiki/API_CanMerchantRepair) · [Wowpedia notes](../../docs/wowpedia/C.md#canmerchantrepair) |
 | `CannotBeResurrected` | ✓ | ✓ | ✓ | ✓ | ✓ | `CannotBeResurrected()` | [wiki](https://warcraft.wiki.gg/wiki/API_CannotBeResurrected) |
 | `CanPartyLFGBackfill` | ✓ | ✓ | ✓ | ✓ | ✓ | `CanPartyLFGBackfill()` | [wiki](https://warcraft.wiki.gg/wiki/API_CanPartyLFGBackfill) |
-| `CanPortGraveyard` | ✓ | · | · | · | · | `canPortGraveyard = CanPortGraveyard()` | [Blizzard docs](../api/PlayerScript.md#canportgraveyard) |
+| `CanPortGraveyard` | ✓ | ✓ | · | · | · | `canPortGraveyard = CanPortGraveyard()` | [Blizzard docs](../api/PlayerScript.md#canportgraveyard) |
 | `CanReplaceGuildMaster` | ✓ | ✓ | ✓ | ✓ | ✓ | `canReplace = CanReplaceGuildMaster()` | [wiki](https://warcraft.wiki.gg/wiki/API_CanReplaceGuildMaster) · [Wowpedia notes](../../docs/wowpedia/C.md#canreplaceguildmaster) |
 | `CanResetTutorials` | ✓ | ✓ | ✓ | ✓ | ✓ | `CanResetTutorials()` | [wiki](https://warcraft.wiki.gg/wiki/API_CanResetTutorials) |
 | `CanScanResearchSite` | ✓ | ✓ | · | · | ✓ | `onSite = CanScanResearchSite()` | [wiki](https://warcraft.wiki.gg/wiki/API_CanScanResearchSite) · [Wowpedia notes](../../docs/wowpedia/C.md#canscanresearchsite) |

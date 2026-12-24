@@ -44,12 +44,25 @@ Lua: `Enum.AccountDataUpdateStatus`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `Success` | 0 |
 | `Failed` | 1 |
 | `Corrupt` | 2 |
 | `Toobig` | 3 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `Success` | 0 |
+| `Failed` | 1 |
+| `Corrupt` | 2 |
+| `Toobig` | 3 |
+| `UnexpectedContentSet` | 4 |
+| `ContentSetTooLarge` | 5 |
 
 ### AccountExportResult
 
@@ -179,7 +192,7 @@ Lua: `Enum.BnetAccountFlag`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -207,7 +220,7 @@ Lua: `Enum.BnetAccountFlag`
 | `MopQuestLogFlagsFixUp` | 1048576 |
 | `Unused` | 2097152 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -310,7 +323,7 @@ Lua: `Enum.ItemCollectionType`
 
 Lua: `Enum.SdToggleUsageLocation`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

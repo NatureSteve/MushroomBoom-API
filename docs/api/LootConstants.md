@@ -11,7 +11,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### LootConsts
 
-*Constants* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Constants* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Type | Value |
 |---|---|---|

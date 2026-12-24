@@ -15,10 +15,10 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [CanPlayerUseTalentSpecUI](#c_specializationinfocanplayerusetalentspecui) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [CanPlayerUseTalentUI](#c_specializationinfocanplayerusetalentui) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetActiveSpecGroup](#c_specializationinfogetactivespecgroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetAllClassIDs](#c_specializationinfogetallclassids) | ✓ | · | · | · | · |
+| [GetAllClassIDs](#c_specializationinfogetallclassids) | ✓ | ✓ | · | · | · |
 | [GetAllSelectedPvpTalentIDs](#c_specializationinfogetallselectedpvptalentids) | ✓ | ✓ | · | · | · |
 | [GetClassIDFromSpecID](#c_specializationinfogetclassidfromspecid) | ✓ | ✓ | · | · | · |
-| [GetCombatConfigIDForSpecGroup](#c_specializationinfogetcombatconfigidforspecgroup) | ✓ | · | · | · | · |
+| [GetCombatConfigIDForSpecGroup](#c_specializationinfogetcombatconfigidforspecgroup) | ✓ | ✓ | · | · | · |
 | [GetInspectSelectedPvpTalent](#c_specializationinfogetinspectselectedpvptalent) | ✓ | ✓ | · | · | · |
 | [GetInspectSpecialization](#c_specializationinfogetinspectspecialization) | ✓ | ✓ | · | · | · |
 | [GetNumSpecializationsForClassID](#c_specializationinfogetnumspecializationsforclassid) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -33,12 +33,12 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetSpecializationMasterySpells](#c_specializationinfogetspecializationmasteryspells) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSpellsDisplay](#c_specializationinfogetspellsdisplay) | ✓ | ✓ | · | · | · |
 | [GetTalentInfo](#c_specializationinfogettalentinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [HasPlayerEarnedATalentPoint](#c_specializationinfohasplayerearnedatalentpoint) | ✓ | · | · | · | · |
+| [HasPlayerEarnedATalentPoint](#c_specializationinfohasplayerearnedatalentpoint) | ✓ | ✓ | · | · | · |
 | [IsInitialized](#c_specializationinfoisinitialized) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsPvpTalentLocked](#c_specializationinfoispvptalentlocked) | ✓ | ✓ | · | · | · |
-| [IsSpecSelectionEnabled](#c_specializationinfoisspecselectionenabled) | ✓ | · | · | · | · |
+| [IsSpecSelectionEnabled](#c_specializationinfoisspecselectionenabled) | ✓ | ✓ | · | · | · |
 | [MatchesCurrentSpecSet](#c_specializationinfomatchescurrentspecset) | ✓ | ✓ | · | · | · |
-| [SetActiveSpecGroup](#c_specializationinfosetactivespecgroup) | ✓ | · | ✓ | ✓ | ✓ |
+| [SetActiveSpecGroup](#c_specializationinfosetactivespecgroup) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetPetSpecialization](#c_specializationinfosetpetspecialization) | ✓ | ✓ | · | · | · |
 | [SetPvpTalentLocked](#c_specializationinfosetpvptalentlocked) | ✓ | ✓ | · | · | · |
 | [SetSpecialization](#c_specializationinfosetspecialization) | ✓ | ✓ | · | · | · |
@@ -103,7 +103,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetAllClassIDs
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 allClassIDs = C_SpecializationInfo.GetAllClassIDs()
@@ -145,7 +145,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.GetCombatConfigIDForSpecGroup
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 configID = C_SpecializationInfo.GetCombatConfigIDForSpecGroup(groupIndex)
@@ -430,7 +430,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.HasPlayerEarnedATalentPoint
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasEarned = C_SpecializationInfo.HasPlayerEarnedATalentPoint()
@@ -472,7 +472,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.IsSpecSelectionEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enabled = C_SpecializationInfo.IsSpecSelectionEnabled(classID)
@@ -508,7 +508,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_SpecializationInfo.SetActiveSpecGroup
 
-**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 C_SpecializationInfo.SetActiveSpecGroup(groupIndex)

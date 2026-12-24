@@ -17,7 +17,7 @@
 | `INITIATIVE_TASKS_TRACKED_LIST_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | initiativeTaskID: number, added: bool | [C_NeighborhoodInitiative](../api/C_NeighborhoodInitiative.md#initiative_tasks_tracked_list_changed) |
 | `INITIATIVE_TASKS_TRACKED_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_NeighborhoodInitiative](../api/C_NeighborhoodInitiative.md#initiative_tasks_tracked_updated) |
 | `INITIATIVE_TASK_COMPLETED` | ✓ | ✓ | ✓ | ✓ | ✓ | taskName: string | [C_NeighborhoodInitiative](../api/C_NeighborhoodInitiative.md#initiative_task_completed) |
-| `INPUT_DEVICE_INTERFACE_TRANSITION` | ✓ | · | · | · | · | newMode: InputDeviceInterfaceType, oldMode: InputDeviceInterfaceType | [Input](../api/Input.md#input_device_interface_transition) |
+| `INPUT_DEVICE_INTERFACE_TRANSITION` | ✓ | ✓ | · | · | · | newMode: InputDeviceInterfaceType, oldMode: InputDeviceInterfaceType | [Input](../api/Input.md#input_device_interface_transition) |
 | `INSPECT_ACHIEVEMENT_READY` | ✓ | ✓ | ✓ | ✓ | ✓ | guid: WOWGUID | [C_AchievementInfo](../api/C_AchievementInfo.md#inspect_achievement_ready) |
 | `INSPECT_HONOR_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#inspect_honor_update) |
 | `INSPECT_READY` | ✓ | ✓ | ✓ | ✓ | ✓ | inspecteeGUID: WOWGUID | [C_PaperDollInfo](../api/C_PaperDollInfo.md#inspect_ready) |

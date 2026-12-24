@@ -1372,10 +1372,10 @@ Returns true if the training window is used for a profession trainer.
 isTradeskillTrainer = IsTradeskillTrainer()
 ```
 
-Blizzard UI call (Retail, `Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.lua:144`):
+Blizzard UI call (Forever, `Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.lua:871`):
 
 ```lua
-local isTradeSkill = IsTradeskillTrainer();
+if ( IsTradeskillTrainer() and ClassTrainerFrame.showDialog) then
 ```
 
 **Returns**

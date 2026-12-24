@@ -12,6 +12,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
 | [GetActiveDelveTier](#c_delvesuigetactivedelvetier) | ✓ | ✓ | · | · | · |
+| [GetActiveTieredEntranceProgress](#c_delvesuigetactivetieredentranceprogress) | · | ✓ | · | · | · |
 | [GetCompanionInfoForActivePlayer](#c_delvesuigetcompanioninfoforactiveplayer) | ✓ | ✓ | · | · | · |
 | [GetCreatureDisplayInfoForCompanion](#c_delvesuigetcreaturedisplayinfoforcompanion) | ✓ | ✓ | · | · | · |
 | [GetCurioLink](#c_delvesuigetcuriolink) | ✓ | ✓ | · | · | · |
@@ -44,10 +45,13 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [HasActiveDelve](#c_delvesuihasactivedelve) | ✓ | ✓ | · | · | · |
 | [HasActiveLFGLair](#c_delvesuihasactivelfglair) | ✓ | ✓ | · | · | · |
 | [HasActiveLair](#c_delvesuihasactivelair) | ✓ | ✓ | · | · | · |
+| [HasActiveTale](#c_delvesuihasactivetale) | · | ✓ | · | · | · |
 | [IsDelveEntranceTierEnabled](#c_delvesuiisdelveentrancetierenabled) | ✓ | ✓ | · | · | · |
 | [IsEligibleForActiveDelveRewards](#c_delvesuiiseligibleforactivedelverewards) | ✓ | ✓ | · | · | · |
 | [IsInLair](#c_delvesuiisinlair) | ✓ | ✓ | · | · | · |
+| [IsPartyLeaderInTaleInstance](#c_delvesuiispartyleaderintaleinstance) | · | ✓ | · | · | · |
 | [IsTraitTreeForCompanion](#c_delvesuiistraittreeforcompanion) | ✓ | ✓ | · | · | · |
+| [RequestClearActiveTale](#c_delvesuirequestclearactivetale) | · | ✓ | · | · | · |
 | [RequestPartyEligibilityForDelveTiers](#c_delvesuirequestpartyeligibilityfordelvetiers) | ✓ | ✓ | · | · | · |
 | [SaveSeenCuriosBySlotType](#c_delvesuisaveseencuriosbyslottype) | ✓ | ✓ | · | · | · |
 | [SelectDelveEntranceTier](#c_delvesuiselectdelveentrancetier) | ✓ | ✓ | · | · | · |
@@ -65,6 +69,20 @@ tierInfo = C_DelvesUI.GetActiveDelveTier()
 | Return | Type | Notes |
 |---|---|---|
 | `tierInfo` | [`TieredEntranceTierInfo`](#tieredentrancetierinfo) |  |
+
+### C_DelvesUI.GetActiveTieredEntranceProgress
+
+**Versions:** Retail `[-R---]`
+
+```lua
+progress = C_DelvesUI.GetActiveTieredEntranceProgress()
+```
+
+> Returns the configured tracking quest progress for the active tiered entrance.
+
+| Return | Type | Notes |
+|---|---|---|
+| `progress` | [`TieredEntranceProgressInfo[]`](#tieredentranceprogressinfo) |  |
 
 ### C_DelvesUI.GetCompanionInfoForActivePlayer
 
@@ -542,6 +560,18 @@ result = C_DelvesUI.HasActiveLair()
 |---|---|---|
 | `result` | `bool` |  |
 
+### C_DelvesUI.HasActiveTale
+
+**Versions:** Retail `[-R---]`
+
+```lua
+result = C_DelvesUI.HasActiveTale()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `bool` |  |
+
 ### C_DelvesUI.IsDelveEntranceTierEnabled
 
 **Versions:** Forever, Retail `[FR---]`
@@ -591,6 +621,20 @@ result = C_DelvesUI.IsInLair()
 |---|---|---|
 | `result` | `bool` |  |
 
+### C_DelvesUI.IsPartyLeaderInTaleInstance
+
+**Versions:** Retail `[-R---]`
+
+```lua
+result = C_DelvesUI.IsPartyLeaderInTaleInstance()
+```
+
+> Gets whether or not the party leader is currently in a tale instance/map.
+
+| Return | Type | Notes |
+|---|---|---|
+| `result` | `bool` |  |
+
 ### C_DelvesUI.IsTraitTreeForCompanion
 
 **Versions:** Forever, Retail `[FR---]`
@@ -608,6 +652,14 @@ isForCompanion = C_DelvesUI.IsTraitTreeForCompanion(traitTreeID)
 | `isForCompanion` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_DelvesUI.RequestClearActiveTale
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_DelvesUI.RequestClearActiveTale()
+```
 
 ### C_DelvesUI.RequestPartyEligibilityForDelveTiers
 
@@ -663,6 +715,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [DELVE_ASSIST_ACTION](#delve_assist_action) | ✓ | ✓ | · | · | · |
 | [PARTY_ELIGIBILITY_FOR_DELVE_TIERS_CHANGED](#party_eligibility_for_delve_tiers_changed) | ✓ | ✓ | · | · | · |
 | [SHOW_DELVES_COMPANION_CONFIGURATION_UI](#show_delves_companion_configuration_ui) | ✓ | ✓ | · | · | · |
+| [TALE_RUN_CLEAR_RESULT](#tale_run_clear_result) | · | ✓ | · | · | · |
 | [WALK_IN_DATA_UPDATE](#walk_in_data_update) | ✓ | ✓ | · | · | · |
 
 ### ACTIVE_DELVE_DATA_UPDATE
@@ -715,6 +768,17 @@ No payload.
 > Signaled when SpellScript indicates that a curio has been learned or upgraded. Will show the companion config UI.
 Flags: `SynchronousEvent`
 
+### TALE_RUN_CLEAR_RESULT
+
+**Versions:** Retail `[-R---]`
+
+| Payload | Type | Notes |
+|---|---|---|
+| `success` | `bool` |  |
+
+> Signaled when a request to clear (abandon) the player's active Tale run completes.
+Flags: `SynchronousEvent`
+
 ### WALK_IN_DATA_UPDATE
 
 **Versions:** Forever, Retail `[FR---]`
@@ -748,6 +812,16 @@ Lua: `Enum.CurioType`
 |---|---|
 | `Combat` | 0 |
 | `Utility` | 1 |
+
+### TieredEntranceProgressInfo
+
+*Structure* · **Versions:** Retail `[-R---]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `questID` | `number` |  |
+| `description` | `string` |  |
+| `completed` | `bool` |  |
 
 ### TieredEntranceRewardInfo
 

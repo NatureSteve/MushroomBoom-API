@@ -38,7 +38,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetNumDisplayedMounts](#c_mountjournalgetnumdisplayedmounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNumMounts](#c_mountjournalgetnummounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNumMountsNeedingFanfare](#c_mountjournalgetnummountsneedingfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [HasDisplayableMount](#c_mountjournalhasdisplayablemount) | ✓ | · | · | · | · |
+| [HasDisplayableMount](#c_mountjournalhasdisplayablemount) | ✓ | ✓ | · | · | · |
 | [IsDragonridingUnlocked](#c_mountjournalisdragonridingunlocked) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsItemMountEquipment](#c_mountjournalisitemmountequipment) | ✓ | ✓ | · | · | · |
 | [IsMountEquipmentApplied](#c_mountjournalismountequipmentapplied) | ✓ | ✓ | · | · | · |
@@ -47,7 +47,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsUsingDefaultFilters](#c_mountjournalisusingdefaultfilters) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsValidSourceFilter](#c_mountjournalisvalidsourcefilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsValidTypeFilter](#c_mountjournalisvalidtypefilter) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [MountEquipmentAvailable](#c_mountjournalmountequipmentavailable) | ✓ | · | · | · | · |
+| [MountEquipmentAvailable](#c_mountjournalmountequipmentavailable) | ✓ | ✓ | · | · | · |
 | [NeedsFanfare](#c_mountjournalneedsfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [Pickup](#c_mountjournalpickup) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PickupDynamicFlightMode](#c_mountjournalpickupdynamicflightmode) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -515,7 +515,7 @@ numMountsNeedingFanfare = C_MountJournal.GetNumMountsNeedingFanfare()
 
 ### C_MountJournal.HasDisplayableMount
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasMount = C_MountJournal.HasDisplayableMount()
@@ -657,7 +657,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MountJournal.MountEquipmentAvailable
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isMountEquipmentAvailable = C_MountJournal.MountEquipmentAvailable()

@@ -32,6 +32,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [Hide](#objhide) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsLoaded](#objisloaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsPreferringModelCollisionBounds](#objispreferringmodelcollisionbounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsShowingFloatingProjectedTextures](#objisshowingfloatingprojectedtextures) | · | ✓ | · | · | · |
 | [IsShown](#objisshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsUsingCenterForOrigin](#objisusingcenterfororigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsVisible](#objisvisible) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -46,7 +47,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SetModelByFileID](#objsetmodelbyfileid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetModelByPath](#objsetmodelbypath) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetModelByUnit](#objsetmodelbyunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetModelByUnitCreatureDisplayID](#objsetmodelbyunitcreaturedisplayid) | ✓ | · | · | · | · |
+| [SetModelByUnitCreatureDisplayID](#objsetmodelbyunitcreaturedisplayid) | ✓ | ✓ | · | · | · |
 | [SetParticleOverrideScale](#objsetparticleoverridescale) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetPitch](#objsetpitch) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetPlayerModelFromGlues](#objsetplayermodelfromglues) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -54,6 +55,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SetPreferModelCollisionBounds](#objsetprefermodelcollisionbounds) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetRoll](#objsetroll) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetScale](#objsetscale) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SetShowFloatingProjectedTextures](#objsetshowfloatingprojectedtextures) | · | ✓ | · | · | · |
 | [SetShown](#objsetshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetSpellVisualKit](#objsetspellvisualkit) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetUseCenterForOrigin](#objsetusecenterfororigin) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -312,6 +314,18 @@ preferringCollisionBounds = obj:IsPreferringModelCollisionBounds()
 |---|---|---|
 | `preferringCollisionBounds` | `bool` |  |
 
+### IsShowingFloatingProjectedTextures
+
+**Versions:** Retail `[-R---]`
+
+```lua
+isShowing = obj:IsShowingFloatingProjectedTextures()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isShowing` | `bool` |  |
+
 ### IsShown
 
 **Versions:** all flavors `[FRETM]`
@@ -540,7 +554,7 @@ Flags: `RequiresDeclassifiedUnitIdentity`, `SecretArguments=AllowedWhenUntainted
 
 ### SetModelByUnitCreatureDisplayID
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 success = obj:SetModelByUnitCreatureDisplayID(unit)
@@ -664,6 +678,20 @@ obj:SetScale(scale)
 | Argument | Type | Notes |
 |---|---|---|
 | `scale` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### SetShowFloatingProjectedTextures
+
+**Versions:** Retail `[-R---]`
+
+```lua
+obj:SetShowFloatingProjectedTextures(show)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `show` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 

@@ -32,17 +32,17 @@
 | `EditModeLayoutManagerUtil.SetElementDescriptionEnabledState` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModeLayoutManagerUtil.lua:21` (Forever) |
 | `EditModeManagerFrame_EscapePressed` | ✓ | ✓ | · | · | · | `Blizzard_EditMode/Shared/EditModeManager.lua:11` (Forever) |
 | `EditModeSystemUtil.GetSystems` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModePresetLayoutSystemUtils.lua:18` (Forever) |
-| `EditModeUtil.CalculateCenterManagedSystemWidth` | ✓ | · | · | · | · |  |
+| `EditModeUtil.CalculateCenterManagedSystemWidth` | ✓ | ✓ | · | · | · |  |
 | `EditModeUtil.CreateLinePool` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_EditMode/Shared/EditModeUtil.lua:94` (Forever) |
 | `EditModeUtil.GetBottomActionBarHeight` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| `EditModeUtil.GetBottomActionBarHierarchy` | ✓ | · | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:25` (Forever) |
-| `EditModeUtil.GetBottomActionBars` | ✓ | · | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:4` (Forever) |
-| `EditModeUtil.GetCenterManagedSystems` | ✓ | · | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:30` (Forever) |
+| `EditModeUtil.GetBottomActionBarHierarchy` | ✓ | ✓ | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:25` (Forever) |
+| `EditModeUtil.GetBottomActionBars` | ✓ | ✓ | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:4` (Forever) |
+| `EditModeUtil.GetCenterManagedSystems` | ✓ | ✓ | · | · | · | `Blizzard_EditMode/Camelot/EditModeUtil.lua:30` (Forever) |
 | `EditModeUtil.GetRightActionBarWidth` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
 | `EditModeUtil.GetRightContainerAnchor` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
 | `EditModeUtil.GetSettingMapFromSettings` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
 | `EditModeUtil.IsBottomAnchoredActionBar` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| `EditModeUtil.IsCenterManagedFrame` | ✓ | · | · | · | · |  |
+| `EditModeUtil.IsCenterManagedFrame` | ✓ | ✓ | · | · | · |  |
 | `EditModeUtil.IsRightAnchoredActionBar` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
 | `EmbeddedItemTooltip_Clear` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:782` (Forever) |
 | `EmbeddedItemTooltip_Hide` | ✓ | ✓ | · | · | · | `Blizzard_GameTooltip/Mainline/GameTooltip.lua:777` (Forever) |
@@ -102,7 +102,7 @@
 | `EquipmentFlyoutPopoutButton_OnLoad` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:756` (Forever) |
 | `EquipmentFlyoutPopoutButton_OnStateChanged` | ✓ | · | · | · | · | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:762` (Forever) |
 | `EquipmentFlyoutPopoutButton_RefreshVisualState` | ✓ | · | · | · | · | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:730` (Forever) |
-| `EquipmentFlyoutPopoutButton_SetReversed` | · | ✓ | · | · | ✓ | `Blizzard_FrameXML/EquipmentFlyout.lua:632` (Retail) |
+| `EquipmentFlyoutPopoutButton_SetReversed` | · | ✓ | · | · | ✓ | `Blizzard_FrameXML/EquipmentFlyout.lua:628` (Retail) |
 | `EquipmentFlyoutPopoutButton_ShowAll` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Camelot/EquipmentFlyout.lua:782` (Forever) |
 | `EquipmentManager_EquipContainerItem` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:95` (Forever) |
 | `EquipmentManager_EquipInventoryItem` | ✓ | ✓ | · | · | ✓ | `Blizzard_FrameXML/Mainline/EquipmentManager.lua:118` (Forever) |
@@ -126,7 +126,7 @@
 | `EventUtil.RegisterOnceFrameEventAndCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:87` (Forever) |
 | `EventUtil.TriggerOnVariablesLoaded` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/EventUtil.lua:55` (Forever) |
 | `ExecuteFrameScript` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/FunctionUtil.lua:1` (Forever) |
-| `ExpansionTrial_LoadUI` | · | ✓ | · | · | · | `Blizzard_ExpansionTrial/Classic/Blizzard_ExpansionTrial_Bootstrap.lua:1` (Retail) |
+| `ExpansionTrial_LoadUI` | · | ✓ | · | · | · | `Blizzard_ExpansionTrial/Mainline/Blizzard_ExpansionTrial_Bootstrap.lua:2` (Retail) |
 | `ExpectedSpellResistance` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Camelot/PaperDollFrameStats.lua:233` (Forever) |
 | `Expertise_OnEnter` | ✓ | · | · | · | ✓ | `Blizzard_UIPanels_Game/Cata/PaperDollFrameStats.lua:1` (Forever) |
 | `ExportUtil.ConvertFromBase64` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/ExportUtil.lua:72` (Forever) |

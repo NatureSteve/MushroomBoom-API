@@ -16,12 +16,12 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetFileIDFromPath](#getfileidfrompath) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetFramerate](#getframerate) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsCpuBound](#iscpubound) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [PlatformIsHandheld](#platformishandheld) | ✓ | · | · | · | · |
+| [PlatformIsHandheld](#platformishandheld) | ✓ | ✓ | · | · | · |
 | [ReportBug](#reportbug) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ReportSuggestion](#reportsuggestion) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RestartGx](#restartgx) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [Screenshot](#screenshot) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [UIReload](#uireload) | ✓ | · | · | · | · |
+| [UIReload](#uireload) | ✓ | ✓ | · | · | · |
 | [UpdateWindow](#updatewindow) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### FlashClientIcon
@@ -94,7 +94,7 @@ isCpuBound = IsCpuBound()
 
 ### PlatformIsHandheld
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isHandheld = PlatformIsHandheld()
@@ -150,7 +150,7 @@ Screenshot()
 
 ### UIReload
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 UIReload()

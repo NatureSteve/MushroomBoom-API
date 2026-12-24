@@ -55,5 +55,45 @@ Character profile data updates when the character logs out; guild data updates a
 - **App token:** use the OAuth client-credentials flow (`POST https://oauth.battle.net/token` with
   `grant_type=client_credentials` and your client ID and secret), then send `Authorization: Bearer <token>`.
   This is from general knowledge; the portal's Getting Started guide wasn't among the saved pages.
-- **WoW Forever:** none of the pages mentions it, so whether Forever realms have web API data, and under which
-  namespace, is unknown.
+- **WoW Forever:** none of the saved pages mentions it. The API does serve Forever data; see below.
+
+## WoW Forever (community findings, undocumented)
+
+**Unverified by this repo:** nothing here was tested with our own API key, and we found no Blizzard documentation
+for it. It comes from developers who probed the API in November and December 2026, and it can change without
+notice. The sources agree on the namespaces and auction paths.
+
+| Kind | Namespace |
+|---|---|
+| Static | `static-forever-{region}` |
+| Dynamic | `dynamic-forever-{region}` |
+| Profile | `profile-forever-{region}` |
+
+Regions `us`, `eu`, `kr` and `tw` work.
+
+- **Rulesets replace realms.** The realm and connected-realm indexes return 404. Use `/data/wow/ruleset/index` and
+  `/data/wow/ruleset/{id}`. Community mapping of IDs: 1 PvP, 2 Normal, 3 RP, 4 Hardcore, 15 RP-PvP. In December the
+  index listed 1, 2, 3 and 15 for US and EU, and 1 and 2 for KR and TW.
+- **Auctions:**
+  - `/data/wow/ruleset/{ruleset}/auctions/` lists the houses. The trailing slash is required.
+  - `/data/wow/ruleset/{ruleset}/auctions/{house}` returns item auctions.
+  - `/data/wow/ruleset/{ruleset}/auctions/{house}/commodities` returns that house's commodities.
+  - Data refreshes about hourly.
+- **Every ruleset returns the same 15 houses**, so query one ruleset and pick houses by ID. Don't add rulesets up.
+
+  | Faction | PvP | Normal | Hardcore | RP | RP-PvP |
+  |---|---|---|---|---|---|
+  | Alliance | 110 | 111 | 112 | 119 | 123 |
+  | Horde | 113 | 114 | 115 | 120 | 124 |
+  | Blackwater | 116 | 117 | 118 | 121 | 125 |
+
+- **Characters and guilds have no realm.** A character's slug is `{name}-{surname}` in lowercase, and guilds are at
+  `/data/wow/guild/{guild-slug}`. Characters appear from level 10, after logging out. `hunter-pets` returns 404.
+- **Item data is incomplete.** Many items on the auction house return 404 from `/data/wow/item/{id}` (one sample
+  found 42 of 90 missing), so have a fallback for names.
+
+Sources: [Blizzard API forum thread](https://us.forums.blizzard.com/en/blizzard/t/wow-forever-api-what-works-so-far-plus-a-ts-client/60334)
+(5 November to 1 December, community posts only),
+[wow-auction-engine issue 125](https://github.com/ukon1990/wow-auction-engine/issues/125) (1 December),
+[wow-forever-auction-house-tracker](https://github.com/DioMenuzzo/wow-forever-auction-house-tracker) (house and
+ruleset table).

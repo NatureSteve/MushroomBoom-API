@@ -13,16 +13,16 @@
 | `VIEWED_TRANSMOG_OUTFIT_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_changed) |
 | `VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_secondary_slots_changed) |
 | `VIEWED_TRANSMOG_OUTFIT_SITUATIONS_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_situations_changed) |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED` | ✓ | · | · | · | · | slot: TransmogOutfitSlot, option: TransmogOutfitSlotOption | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_slot_option_changed) |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED` | ✓ | ✓ | · | · | · | slot: TransmogOutfitSlot, option: TransmogOutfitSlotOption | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_slot_option_changed) |
 | `VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_slot_refresh) |
 | `VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS` | ✓ | ✓ | ✓ | ✓ | ✓ | slot: TransmogOutfitSlot, type: TransmogType, option: TransmogOutfitSlotOption | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_slot_save_success) |
-| `VIEWED_TRANSMOG_OUTFIT_SLOT_WEAPON_OPTION_CHANGED` | · | ✓ | ✓ | ✓ | ✓ | slot: TransmogOutfitSlot, weaponOption: TransmogOutfitSlotOption | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_slot_weapon_option_changed) |
+| `VIEWED_TRANSMOG_OUTFIT_SLOT_WEAPON_OPTION_CHANGED` | · | · | ✓ | ✓ | ✓ | slot: TransmogOutfitSlot, weaponOption: TransmogOutfitSlotOption | [C_TransmogOutfitInfo](../api/C_TransmogOutfitInfo.md#viewed_transmog_outfit_slot_weapon_option_changed) |
 | `VIEW_HOUSES_LIST_RECIEVED` | ✓ | ✓ | ✓ | ✓ | ✓ | houseInfos: HouseInfo[] | [C_Housing](../api/C_Housing.md#view_houses_list_recieved) |
 | `VIGNETTES_UPDATED` | ✓ | ✓ | · | · | · |  | [C_VignetteInfo](../api/C_VignetteInfo.md#vignettes_updated) |
 | `VIGNETTE_MINIMAP_UPDATED` | ✓ | ✓ | · | · | · | vignetteGUID: WOWGUID, onMinimap: bool | [C_VignetteInfo](../api/C_VignetteInfo.md#vignette_minimap_updated) |
 | `VOICE_CHAT_ACTIVE_INPUT_DEVICE_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_active_input_device_updated) |
 | `VOICE_CHAT_ACTIVE_OUTPUT_DEVICE_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_active_output_device_updated) |
-| `VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED` | ✓ | · | · | · | · | voiceProviderID: VoiceProviderID | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_active_voice_provider_changed) |
+| `VOICE_CHAT_ACTIVE_VOICE_PROVIDER_CHANGED` | ✓ | ✓ | · | · | · | voiceProviderID: VoiceProviderID | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_active_voice_provider_changed) |
 | `VOICE_CHAT_AUDIO_CAPTURE_ENERGY` | ✓ | ✓ | ✓ | ✓ | ✓ | isSpeaking: bool, energy: number | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_audio_capture_energy) |
 | `VOICE_CHAT_AUDIO_CAPTURE_STARTED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_audio_capture_started) |
 | `VOICE_CHAT_AUDIO_CAPTURE_STOPPED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_audio_capture_stopped) |
@@ -50,7 +50,7 @@
 | `VOICE_CHAT_COMMUNICATION_MODE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | communicationMode: CommunicationMode | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_communication_mode_changed) |
 | `VOICE_CHAT_CONNECTION_SUCCESS` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_connection_success) |
 | `VOICE_CHAT_DEAFENED_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | isDeafened: bool | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_deafened_changed) |
-| `VOICE_CHAT_DISCORD_SETTINGS_UPDATED` | ✓ | · | · | · | · |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_discord_settings_updated) |
+| `VOICE_CHAT_DISCORD_SETTINGS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_discord_settings_updated) |
 | `VOICE_CHAT_ERROR` | ✓ | ✓ | ✓ | ✓ | ✓ | platformCode: number, statusCode: VoiceChatStatusCode | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_error) |
 | `VOICE_CHAT_INPUT_DEVICES_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_input_devices_updated) |
 | `VOICE_CHAT_LOGIN` | ✓ | ✓ | ✓ | ✓ | ✓ | status: VoiceChatStatusCode | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_login) |
@@ -69,6 +69,6 @@
 | `VOICE_CHAT_TTS_SPEAK_TEXT_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | status: VoiceTtsStatusCode, utteranceID: number | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_tts_speak_text_update) |
 | `VOICE_CHAT_TTS_VOICES_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_tts_voices_update) |
 | `VOICE_CHAT_VAD_SETTINGS_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_vad_settings_updated) |
-| `VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED` | ✓ | · | · | · | · |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_voice_providers_available_changed) |
-| `VOICE_CHAT_VOICE_PROVIDER_CHANGED` | ✓ | · | · | · | · | voiceProviderID: VoiceProviderID | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_voice_provider_changed) |
+| `VOICE_CHAT_VOICE_PROVIDERS_AVAILABLE_CHANGED` | ✓ | ✓ | · | · | · |  | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_voice_providers_available_changed) |
+| `VOICE_CHAT_VOICE_PROVIDER_CHANGED` | ✓ | ✓ | · | · | · | voiceProviderID: VoiceProviderID | [C_VoiceChat](../api/C_VoiceChat.md#voice_chat_voice_provider_changed) |
 | `VOTE_KICK_REASON_NEEDED` | ✓ | ✓ | ✓ | ✓ | ✓ | name: cstring, resultGUID: WOWGUID | [C_PartyInfo](../api/C_PartyInfo.md#vote_kick_reason_needed) |

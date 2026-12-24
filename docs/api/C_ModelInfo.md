@@ -195,6 +195,8 @@ Flags: `UniqueEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Field | Type | Notes |
 |---|---|---|
 | `modelActorID` | `number` |  |
@@ -207,6 +209,24 @@ Flags: `UniqueEvent`
 | `useCenterForOriginX` | `bool` |  |
 | `useCenterForOriginY` | `bool` |  |
 | `useCenterForOriginZ` | `bool` |  |
+| `modelActorDisplayID` | `number?` |  |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `modelActorID` | `number` |  |
+| `scriptTag` | `cstring` |  |
+| `position` | `vector3 (Vector3DMixin)` |  |
+| `yaw` | `number` |  |
+| `pitch` | `number` |  |
+| `roll` | `number` |  |
+| `normalizeScaleAggressiveness` | `number?` |  |
+| `useCenterForOriginX` | `bool` |  |
+| `useCenterForOriginY` | `bool` |  |
+| `useCenterForOriginZ` | `bool` |  |
+| `addDropShadowAtM2Feet` | `bool` |  |
+| `showFloatingProjectedTextures` | `bool` |  |
 | `modelActorDisplayID` | `number?` |  |
 
 ### UIModelSceneCameraInfo

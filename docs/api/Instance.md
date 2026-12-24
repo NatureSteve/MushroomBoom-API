@@ -149,6 +149,8 @@ result = GetInstanceBootTimeRemaining()
 
 **Versions:** all flavors `[FRETM]`
 
+**Signature in Forever, Era, TBC, MoP:**
+
 ```lua
 name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty, isDynamic, instanceID, instanceGroupSize, lfgDungeonID, hasWorldTier = GetInstanceInfo()
 ```
@@ -166,6 +168,27 @@ name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty,
 | `instanceGroupSize` | `number` |  |
 | `lfgDungeonID` | `number?` |  |
 | `hasWorldTier` | `bool` | default `False` |
+
+**Signature in Retail:**
+
+```lua
+name, instanceType, difficultyID, difficultyName, maxPlayers, dynamicDifficulty, isDynamic, instanceID, instanceGroupSize, lfgDungeonID, hasWorldTier, instanceServerID = GetInstanceInfo()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `instanceType` | `cstring` |  |
+| `difficultyID` | `number` |  |
+| `difficultyName` | `cstring` |  |
+| `maxPlayers` | `number` |  |
+| `dynamicDifficulty` | `number` |  |
+| `isDynamic` | `bool?` |  |
+| `instanceID` | `number` |  |
+| `instanceGroupSize` | `number` |  |
+| `lfgDungeonID` | `number?` |  |
+| `hasWorldTier` | `bool` | default `False` |
+| `instanceServerID` | `number?` |  |
 
 ### GetInstanceLockTimeRemaining
 
@@ -345,6 +368,8 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Field | Type | Notes |
 |---|---|---|
 | `name` | `cstring` |  |
@@ -358,3 +383,20 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | `instanceGroupSize` | `number` |  |
 | `lfgDungeonID` | `number?` |  |
 | `hasWorldTier` | `bool` | default `False` |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `cstring` |  |
+| `instanceType` | `cstring` |  |
+| `difficultyID` | `number` |  |
+| `difficultyName` | `cstring` |  |
+| `maxPlayers` | `number` |  |
+| `dynamicDifficulty` | `number` |  |
+| `isDynamic` | `bool?` |  |
+| `instanceID` | `number` |  |
+| `instanceGroupSize` | `number` |  |
+| `lfgDungeonID` | `number?` |  |
+| `hasWorldTier` | `bool` | default `False` |
+| `instanceServerID` | `number?` |  |

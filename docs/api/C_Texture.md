@@ -17,6 +17,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetAtlasExists](#c_texturegetatlasexists) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAtlasID](#c_texturegetatlasid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAtlasInfo](#c_texturegetatlasinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetBestTitleIconVersion](#c_texturegetbesttitleiconversion) | · | ✓ | · | · | · |
 | [GetFilenameFromFileDataID](#c_texturegetfilenamefromfiledataid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetTitleIconTexture](#c_texturegettitleicontexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsTitleIconTextureReady](#c_textureistitleicontextureready) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -121,6 +122,24 @@ info = C_Texture.GetAtlasInfo(atlas)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
+### C_Texture.GetBestTitleIconVersion
+
+**Versions:** Retail `[-R---]`
+
+```lua
+version = C_Texture.GetBestTitleIconVersion(texture)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `texture` | `SimpleTexture` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `version` | [`TitleIconVersion`](#titleiconversion) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_Texture.GetFilenameFromFileDataID
 
 **Versions:** all flavors `[FRETM]`
@@ -211,7 +230,7 @@ ready = C_Texture.IsTitleIconTextureReady(titleID, version)
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever, Retail:**
+**Signature in Forever:**
 
 ```lua
 C_Texture.SetTitleIconTexture(texture, titleID, version, subIcon?)
@@ -222,6 +241,21 @@ C_Texture.SetTitleIconTexture(texture, titleID, version, subIcon?)
 | `texture` | `SimpleTexture` |  |
 | `titleID` | `string` |  |
 | `version` | [`TitleIconVersion`](#titleiconversion) |  |
+| `subIcon` | `string?` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
+
+```lua
+C_Texture.SetTitleIconTexture(texture, titleID, version?, subIcon?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `texture` | `SimpleTexture` |  |
+| `titleID` | `string` |  |
+| `version` | [`TitleIconVersion?`](#titleiconversion) | Pass nil to automatically choose based on size of texture. |
 | `subIcon` | `string?` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`

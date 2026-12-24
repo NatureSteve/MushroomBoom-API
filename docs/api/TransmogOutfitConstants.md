@@ -26,7 +26,7 @@ Lua: `Enum.TransmogOutfitCostModifiersApplied`
 
 *Constants* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -34,7 +34,7 @@ Lua: `Enum.TransmogOutfitCostModifiersApplied`
 | `CLEAR_TRANSMOG_OUTFIT_MANUAL_SPELL_ID` | `number` | `1247917` |
 | `TRANSMOG_OUTFIT_SLOT_NONE` | `TransmogOutfitSlot` | `-1` |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -185,7 +185,7 @@ Lua: `Enum.TransmogOutfitSlotOption`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -206,7 +206,7 @@ Lua: `Enum.TransmogOutfitSlotOption`
 | `ArmorMail` | 14 |
 | `ArmorPlate` | 15 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -266,9 +266,18 @@ Lua: `Enum.TransmogOutfitSlotSaveFlags`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `AppearanceIsNotValid` | 1 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `AppearanceIsNotValid` | 1 |
+| `AppearanceIsOverridden` | 2 |
 
 ### TransmogOutfitSlotWarning
 
@@ -276,7 +285,7 @@ Lua: `Enum.TransmogOutfitSlotWarning`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -289,7 +298,7 @@ Lua: `Enum.TransmogOutfitSlotWarning`
 | `WeaponDoesNotSupportIllusions` | 6 |
 | `NothingEquipped` | 7 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -337,7 +346,7 @@ Lua: `Enum.TransmogOutfitTransactionType`
 
 Lua: `Enum.TransmogSettingsUpdateType`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -417,7 +426,7 @@ Lua: `Enum.TransmogSituationTrigger`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -434,7 +443,7 @@ Lua: `Enum.TransmogSituationTrigger`
 | `TimeOfDay` | 10 |
 | `SettingsUpdate` | 11 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

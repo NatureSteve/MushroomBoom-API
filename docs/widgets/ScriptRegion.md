@@ -18,8 +18,8 @@
 | `EnableMouse` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ScriptRegion:EnableMouse(enable)`](../api/Widget_SimpleScriptRegionAPI.md#enablemouse) |
 | `EnableMouseMotion` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ScriptRegion:EnableMouseMotion(enable)`](../api/Widget_SimpleScriptRegionAPI.md#enablemousemotion) |
 | `EnableMouseWheel` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ScriptRegion:EnableMouseWheel(enable)`](../api/Widget_SimpleScriptRegionAPI.md#enablemousewheel) |
-| `FocusEnter` | ✓ | · | · | · | · | [`ScriptRegion:FocusEnter(fromMouseMotion)`](../api/Widget_SimpleScriptRegionAPI.md#focusenter) |
-| `FocusExit` | ✓ | · | · | · | · | [`ScriptRegion:FocusExit(fromMouseMotion)`](../api/Widget_SimpleScriptRegionAPI.md#focusexit) |
+| `FocusEnter` | ✓ | ✓ | · | · | · | [`ScriptRegion:FocusEnter(fromMouseMotion)`](../api/Widget_SimpleScriptRegionAPI.md#focusenter) |
+| `FocusExit` | ✓ | ✓ | · | · | · | [`ScriptRegion:FocusExit(fromMouseMotion)`](../api/Widget_SimpleScriptRegionAPI.md#focusexit) |
 | `GetAlpha` | ✓ | ✓ | ✓ | ✓ | ✓ | [`alpha = ScriptRegion:GetAlpha()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#getalpha) |
 | `GetAnimationGroups` | ✓ | ✓ | ✓ | ✓ | ✓ | [`groups = ScriptRegion:GetAnimationGroups()`](../api/Widget_SimpleAnimatableObjectAPI.md#getanimationgroups) |
 | `GetBottom` | ✓ | ✓ | ✓ | ✓ | ✓ | [`bottom = ScriptRegion:GetBottom()`](../api/Widget_SimpleScriptRegionAPI.md#getbottom) |
@@ -58,8 +58,8 @@
 | `IsRectValid` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isValid = ScriptRegion:IsRectValid()`](../api/Widget_SimpleScriptRegionAPI.md#isrectvalid) |
 | `IsShown` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isShown = ScriptRegion:IsShown()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#isshown) |
 | `IsVisible` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isVisible = ScriptRegion:IsVisible()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#isvisible) |
-| `MouseDown` | ✓ | · | · | · | · | [`ScriptRegion:MouseDown(button)`](../api/Widget_SimpleScriptRegionAPI.md#mousedown) |
-| `MouseUp` | ✓ | · | · | · | · | [`ScriptRegion:MouseUp(button)`](../api/Widget_SimpleScriptRegionAPI.md#mouseup) |
+| `MouseDown` | ✓ | ✓ | · | · | · | [`ScriptRegion:MouseDown(button)`](../api/Widget_SimpleScriptRegionAPI.md#mousedown) |
+| `MouseUp` | ✓ | ✓ | · | · | · | [`ScriptRegion:MouseUp(button)`](../api/Widget_SimpleScriptRegionAPI.md#mouseup) |
 | `SetAllPoints` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ScriptRegion:SetAllPoints(relativeTo, doResize)`](../api/Widget_SimpleScriptRegionResizingAPI.md#setallpoints) |
 | `SetAlpha` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ScriptRegion:SetAlpha(alpha)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setalpha) |
 | `SetAlphaFromBoolean` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ScriptRegion:SetAlphaFromBoolean(value, alphaIfTrue, alphaIfFalse)`](../api/Widget_SimpleFrameAPI.md#setalphafromboolean) |

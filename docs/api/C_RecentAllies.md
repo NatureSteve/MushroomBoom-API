@@ -15,7 +15,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetRecentAllies](#c_recentalliesgetrecentallies) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetRecentAllyByFullName](#c_recentalliesgetrecentallybyfullname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetRecentAllyByGUID](#c_recentalliesgetrecentallybyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsInteractionCategoryFilterSupportedForCurrentGameType](#c_recentalliesisinteractioncategoryfiltersupportedforcurrentgametype) | ✓ | · | · | · | · |
+| [IsInteractionCategoryFilterSupportedForCurrentGameType](#c_recentalliesisinteractioncategoryfiltersupportedforcurrentgametype) | ✓ | ✓ | · | · | · |
 | [IsRecentAllyByFullName](#c_recentalliesisrecentallybyfullname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsRecentAllyByGUID](#c_recentalliesisrecentallybyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsRecentAllyDataReady](#c_recentalliesisrecentallydataready) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -97,7 +97,7 @@ Flags: `RequiresRecentAllies`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_RecentAllies.IsInteractionCategoryFilterSupportedForCurrentGameType
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isInteractionCategoryFilterSupportedForCurrentGameType = C_RecentAllies.IsInteractionCategoryFilterSupportedForCurrentGameType(interactionCategoryFilter)
@@ -321,8 +321,6 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `searchText` | `string` |  |
@@ -331,17 +329,6 @@ Flags: `SynchronousEvent`
 | `isAFK` | `bool` |  |
 | `isOffline` | `bool` |  |
 | `interactionCategoryFilters` | [`RecentAlliesInteractionCategoryFilter[]`](RecentAlliesConstants.md#recentalliesinteractioncategoryfilter) |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `searchText` | `string` |  |
-| `isOnline` | `bool` |  |
-| `isDND` | `bool` |  |
-| `isAFK` | `bool` |  |
-| `isOffline` | `bool` |  |
-| `interests` | [`RecentAlliesFriendTag[]`](RecentAlliesConstants.md#recentalliesfriendtag) |  |
 
 ### RecentAllyCharacterData
 

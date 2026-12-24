@@ -37,8 +37,8 @@
 | `BATTLE_NET_FRIEND_TAG_ENABLED_STATUS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_FriendList](../api/C_FriendList.md#battle_net_friend_tag_enabled_status_updated) |
 | `BATTLE_NET_TITLE_FRIEND_CUSTOM_NAME_ENABLED_STATUS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_FriendList](../api/C_FriendList.md#battle_net_title_friend_custom_name_enabled_status_updated) |
 | `BATTLE_PET_CURSOR_CLEAR` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Cursor](../api/C_Cursor.md#battle_pet_cursor_clear) |
-| `BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED` | ✓ | · | · | · | · | newEnabled: bool, oldEnabled: bool | [C_BlizzCon2026](../api/C_BlizzCon2026.md#bc_26_cold_swap_feature_enabled_changed) |
-| `BC_26_EXPERIENCE_CHANGED` | ✓ | · | · | · | · | newExperience: Bc26Experience, oldExperience: Bc26Experience | [C_BlizzCon2026](../api/C_BlizzCon2026.md#bc_26_experience_changed) |
+| `BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED` | ✓ | ✓ | · | · | · | newEnabled: bool, oldEnabled: bool | [C_BlizzCon2026](../api/C_BlizzCon2026.md#bc_26_cold_swap_feature_enabled_changed) |
+| `BC_26_EXPERIENCE_CHANGED` | ✓ | ✓ | · | · | · | newExperience: Bc26Experience, oldExperience: Bc26Experience | [C_BlizzCon2026](../api/C_BlizzCon2026.md#bc_26_experience_changed) |
 | `BEHAVIORAL_NOTIFICATION` | ✓ | ✓ | ✓ | ✓ | ✓ | notificationType: string, dbId: NotificationDbId | [C_BehavioralMessaging](../api/C_BehavioralMessaging.md#behavioral_notification) |
 | `BIDS_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_AuctionHouse](../api/C_AuctionHouse.md#bids_updated) |
 | `BID_ADDED` | ✓ | ✓ | ✓ | ✓ | ✓ | bidID: number | [C_AuctionHouse](../api/C_AuctionHouse.md#bid_added) |

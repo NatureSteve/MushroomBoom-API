@@ -44,7 +44,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SetTaskBlobRingAlpha](#objsettaskblobringalpha) | ✓ | ✓ | · | · | · |
 | [SetTaskBlobRingScalar](#objsettaskblobringscalar) | ✓ | ✓ | · | · | · |
 | [SetTaskBlobRingTexture](#objsettaskblobringtexture) | ✓ | ✓ | · | · | · |
-| [SetUsingSoftCursor](#objsetusingsoftcursor) | ✓ | · | · | · | · |
+| [SetUsingSoftCursor](#objsetusingsoftcursor) | ✓ | ✓ | · | · | · |
 | [SetZoom](#objsetzoom) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UpdateBlips](#objupdateblips) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UpdateMouseoverAtPoint](#objupdatemouseoveratpoint) | ✓ | · | · | · | · |
@@ -497,7 +497,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetUsingSoftCursor
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 obj:SetUsingSoftCursor(usingSoftCursor)

@@ -81,15 +81,15 @@
 | `PET_JOURNAL_PET_RESTORED` | ✓ | ✓ | ✓ | ✓ | ✓ | battlePetGUID: WOWGUID | [C_PetJournal](../api/C_PetJournal.md#pet_journal_pet_restored) |
 | `PET_JOURNAL_PET_REVOKED` | ✓ | ✓ | ✓ | ✓ | ✓ | battlePetGUID: WOWGUID | [C_PetJournal](../api/C_PetJournal.md#pet_journal_pet_revoked) |
 | `PET_JOURNAL_TRAP_LEVEL_SET` | ✓ | ✓ | ✓ | ✓ | ✓ | trapLevel: number | [C_PetJournal](../api/C_PetJournal.md#pet_journal_trap_level_set) |
-| `PET_ORDER_MOVE_TO_PENDING_CHANGED` | ✓ | · | · | · | · | isPetOrderMoveToPending: bool | [C_PetInfo](../api/C_PetInfo.md#pet_order_move_to_pending_changed) |
+| `PET_ORDER_MOVE_TO_PENDING_CHANGED` | ✓ | ✓ | · | · | · | isPetOrderMoveToPending: bool | [C_PetInfo](../api/C_PetInfo.md#pet_order_move_to_pending_changed) |
 | `PET_SPECIALIZATION_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SpecializationInfo](../api/C_SpecializationInfo.md#pet_specialization_changed) |
-| `PET_SPELL_POWER_UPDATE` | · | ✓ | ✓ | ✓ | ✓ |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#pet_spell_power_update) |
+| `PET_SPELL_POWER_UPDATE` | · | · | ✓ | ✓ | ✓ |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#pet_spell_power_update) |
 | `PET_STABLE_CLOSED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_StableInfo](../api/C_StableInfo.md#pet_stable_closed) |
 | `PET_STABLE_FAVORITES_UPDATED` | ✓ | ✓ | · | · | · |  | [C_StableInfo](../api/C_StableInfo.md#pet_stable_favorites_updated) |
 | `PET_STABLE_SHOW` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_StableInfo](../api/C_StableInfo.md#pet_stable_show) |
 | `PET_STABLE_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_StableInfo](../api/C_StableInfo.md#pet_stable_update) |
 | `PET_STABLE_UPDATE_PAPERDOLL` | · | · | ✓ | ✓ | ✓ |  | [C_StableInfo](../api/C_StableInfo.md#pet_stable_update_paperdoll) |
-| `PET_STATS_UPDATE` | ✓ | · | · | · | · |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#pet_stats_update) |
+| `PET_STATS_UPDATE` | ✓ | ✓ | · | · | · |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#pet_stats_update) |
 | `PET_TALENT_UPDATE` | · | · | ✓ | ✓ | ✓ |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#pet_talent_update) |
 | `PET_UI_CLOSE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_PetInfo](../api/C_PetInfo.md#pet_ui_close) |
 | `PET_UI_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [Unit](../api/Unit.md#pet_ui_update) |
@@ -145,7 +145,7 @@
 | `PLAYER_MAX_LEVEL_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#player_max_level_update) |
 | `PLAYER_MONEY` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CurrencyInfo](../api/C_CurrencyInfo.md#player_money) |
 | `PLAYER_MOUNT_DISPLAY_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [Unit](../api/Unit.md#player_mount_display_changed) |
-| `PLAYER_PVP_FLAG_CHANGED` | ✓ | · | · | · | · | isPvpFlagged: bool | [C_PvP](../api/C_PvP.md#player_pvp_flag_changed) |
+| `PLAYER_PVP_FLAG_CHANGED` | ✓ | ✓ | · | · | · | isPvpFlagged: bool | [C_PvP](../api/C_PvP.md#player_pvp_flag_changed) |
 | `PLAYER_PVP_KILLS_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#player_pvp_kills_changed) |
 | `PLAYER_PVP_RANK_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#player_pvp_rank_changed) |
 | `PLAYER_PVP_TALENT_UPDATE` | ✓ | ✓ | · | · | · |  | [C_SpecializationInfo](../api/C_SpecializationInfo.md#player_pvp_talent_update) |

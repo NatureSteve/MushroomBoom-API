@@ -1,6 +1,6 @@
 # PetConstants_Shared
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** PetConstants_Shared
 - **Source file(s):** `PetConstants_SharedDocumentation.lua`
@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 Lua: `Enum.PetActionFeedback`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -23,11 +23,48 @@ Lua: `Enum.PetActionFeedback`
 | `FriendlyTarget` | 3 |
 | `NoPath` | 4 |
 
+### PetActionbuttonType
+
+Lua: `Enum.PetActionbuttonType`
+
+*Enumeration* · **Versions:** Retail `[-R---]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Spell` | 1 |
+| `Slot1Obsolete` | 2 |
+| `Slot2Obsolete` | 3 |
+| `Slot3Obsolete` | 4 |
+| `Slot4Obsolete` | 5 |
+| `Mode` | 6 |
+| `Orders` | 7 |
+| `Slot1` | 8 |
+| `Slot2` | 9 |
+| `Slot3` | 10 |
+| `Slot4` | 11 |
+| `Slot5` | 12 |
+| `Slot6` | 13 |
+| `Slot7` | 14 |
+| `Slot8` | 15 |
+| `Slot9` | 16 |
+| `Slot10` | 17 |
+| `Slot11` | 18 |
+| `Slot12` | 19 |
+| `Slot13` | 20 |
+| `Slot14` | 21 |
+| `Slot15` | 22 |
+| `Slot16` | 23 |
+| `Slot17` | 24 |
+| `Slot18` | 25 |
+| `Max` | 26 |
+| `VehicleAction` | 27 |
+
 ### PetMode
 
 Lua: `Enum.PetMode`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -40,7 +77,7 @@ Lua: `Enum.PetMode`
 
 Lua: `Enum.PetOrders`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -54,7 +91,7 @@ Lua: `Enum.PetOrders`
 
 Lua: `Enum.PetOverride`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -67,7 +104,7 @@ Lua: `Enum.PetOverride`
 
 Lua: `Enum.Pettameresult`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -92,7 +129,7 @@ Lua: `Enum.Pettameresult`
 
 Lua: `Enum.StableResult`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -118,7 +155,7 @@ Lua: `Enum.StableResult`
 
 Lua: `Enum.UnitMirrorPetFlags`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

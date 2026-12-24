@@ -11,12 +11,12 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [ShouldDisplayInAuctionHouse](#c_wowtokenuishoulddisplayinauctionhouse) | ✓ | · | · | · | · |
+| [ShouldDisplayInAuctionHouse](#c_wowtokenuishoulddisplayinauctionhouse) | ✓ | ✓ | · | · | · |
 | [StartTokenSell](#c_wowtokenuistarttokensell) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_WowTokenUI.ShouldDisplayInAuctionHouse
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 displayInAH = C_WowTokenUI.ShouldDisplayInAuctionHouse()

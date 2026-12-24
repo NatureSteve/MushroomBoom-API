@@ -14,6 +14,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [AllowedToDoPartyConversion](#c_partyinfoallowedtodopartyconversion) | ✓ | ✓ | · | · | · |
 | [CanFormCrossFactionParties](#c_partyinfocanformcrossfactionparties) | ✓ | ✓ | · | · | · |
 | [CanInvite](#c_partyinfocaninvite) | ✓ | ✓ | · | · | · |
+| [CanPromoteToLeader](#c_partyinfocanpromotetoleader) | · | ✓ | · | · | · |
 | [CanStartInstanceAbandonVote](#c_partyinfocanstartinstanceabandonvote) | ✓ | ✓ | · | · | · |
 | [ChallengeModeRestrictionsActive](#c_partyinfochallengemoderestrictionsactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ConfirmConvertToRaid](#c_partyinfoconfirmconverttoraid) | ✓ | ✓ | · | · | · |
@@ -54,8 +55,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsPartyFull](#c_partyinfoispartyfull) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsPartyInJailersTower](#c_partyinfoispartyinjailerstower) | ✓ | ✓ | · | · | · |
 | [IsPartyWalkIn](#c_partyinfoispartywalkin) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsRaidListEnabled](#c_partyinfoisraidlistenabled) | ✓ | · | · | · | · |
-| [IsRaidListSupported](#c_partyinfoisraidlistsupported) | ✓ | · | · | · | · |
+| [IsRaidListEnabled](#c_partyinfoisraidlistenabled) | ✓ | ✓ | · | · | · |
+| [IsRaidListSupported](#c_partyinfoisraidlistsupported) | ✓ | ✓ | · | · | · |
 | [LeaveParty](#c_partyinfoleaveparty) | ✓ | ✓ | · | · | · |
 | [PromoteToAssistant](#c_partyinfopromotetoassistant) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PromoteToLeader](#c_partyinfopromotetoleader) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -108,6 +109,18 @@ allowedToInvite = C_PartyInfo.CanInvite()
 | Return | Type | Notes |
 |---|---|---|
 | `allowedToInvite` | `bool` |  |
+
+### C_PartyInfo.CanPromoteToLeader
+
+**Versions:** Retail `[-R---]`
+
+```lua
+success = C_PartyInfo.CanPromoteToLeader()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `success` | `bool` |  |
 
 ### C_PartyInfo.CanStartInstanceAbandonVote
 
@@ -694,7 +707,7 @@ isPartyWalkIn = C_PartyInfo.IsPartyWalkIn()
 
 ### C_PartyInfo.IsRaidListEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRaidListEnabled = C_PartyInfo.IsRaidListEnabled()
@@ -706,7 +719,7 @@ isRaidListEnabled = C_PartyInfo.IsRaidListEnabled()
 
 ### C_PartyInfo.IsRaidListSupported
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isRaidListSupported = C_PartyInfo.IsRaidListSupported()
@@ -911,7 +924,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 | [READY_CHECK_CONFIRM](#ready_check_confirm) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [READY_CHECK_FINISHED](#ready_check_finished) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [REQUEST_INVITE_CONFIRMATION](#request_invite_confirmation) | ✓ | ✓ | · | · | · |
-| [SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED](#social_ui_raid_list_system_status_updated) | ✓ | · | · | · | · |
+| [SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED](#social_ui_raid_list_system_status_updated) | ✓ | ✓ | · | · | · |
 | [VOTE_KICK_REASON_NEEDED](#vote_kick_reason_needed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### BNET_REQUEST_INVITE_CONFIRMATION
@@ -1090,7 +1103,7 @@ Flags: `SynchronousEvent`
 
 **Versions:** all flavors `[FRETM]`
 
-**Payload in Forever:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1100,21 +1113,6 @@ Flags: `SynchronousEvent`
 | `isDamage` | `bool` |  |
 | `isNativeRealm` | `bool` |  |
 | `isCrossShard` | `bool` |  |
-| `allowMultipleRoles` | `bool` |  |
-| `inviterGUID` | `WOWGUID` |  |
-| `questSessionActive` | `bool` |  |
-
-Flags: `SynchronousEvent`
-
-**Payload in Retail:**
-
-| Payload | Type | Notes |
-|---|---|---|
-| `name` | `cstring` |  |
-| `isTank` | `bool` |  |
-| `isHealer` | `bool` |  |
-| `isDamage` | `bool` |  |
-| `isNativeRealm` | `bool` |  |
 | `allowMultipleRoles` | `bool` |  |
 | `inviterGUID` | `WOWGUID` |  |
 | `questSessionActive` | `bool` |  |
@@ -1252,7 +1250,7 @@ Flags: `SynchronousEvent`
 
 ### SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

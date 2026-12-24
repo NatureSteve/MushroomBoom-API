@@ -1,6 +1,6 @@
 # C_BlizzCon2026
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_BlizzCon2026` (functions are called as `C_BlizzCon2026.Name(...)`)
 - **Blizzard system name(s):** BlizzCon2026Scripts
 - **Source file(s):** `BlizzCon2026Documentation.lua`
@@ -11,14 +11,14 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [GetExperience](#c_blizzcon2026getexperience) | ✓ | · | · | · | · |
-| [IsActive](#c_blizzcon2026isactive) | ✓ | · | · | · | · |
-| [IsColdSwapFeatureEnabled](#c_blizzcon2026iscoldswapfeatureenabled) | ✓ | · | · | · | · |
-| [SetExperience](#c_blizzcon2026setexperience) | ✓ | · | · | · | · |
+| [GetExperience](#c_blizzcon2026getexperience) | ✓ | ✓ | · | · | · |
+| [IsActive](#c_blizzcon2026isactive) | ✓ | ✓ | · | · | · |
+| [IsColdSwapFeatureEnabled](#c_blizzcon2026iscoldswapfeatureenabled) | ✓ | ✓ | · | · | · |
+| [SetExperience](#c_blizzcon2026setexperience) | ✓ | ✓ | · | · | · |
 
 ### C_BlizzCon2026.GetExperience
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 experience = C_BlizzCon2026.GetExperience()
@@ -30,7 +30,7 @@ experience = C_BlizzCon2026.GetExperience()
 
 ### C_BlizzCon2026.IsActive
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isActive = C_BlizzCon2026.IsActive()
@@ -42,7 +42,7 @@ isActive = C_BlizzCon2026.IsActive()
 
 ### C_BlizzCon2026.IsColdSwapFeatureEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEnabled = C_BlizzCon2026.IsColdSwapFeatureEnabled()
@@ -54,7 +54,7 @@ isEnabled = C_BlizzCon2026.IsColdSwapFeatureEnabled()
 
 ### C_BlizzCon2026.SetExperience
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_BlizzCon2026.SetExperience(experience)
@@ -70,12 +70,12 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED](#bc_26_cold_swap_feature_enabled_changed) | ✓ | · | · | · | · |
-| [BC_26_EXPERIENCE_CHANGED](#bc_26_experience_changed) | ✓ | · | · | · | · |
+| [BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED](#bc_26_cold_swap_feature_enabled_changed) | ✓ | ✓ | · | · | · |
+| [BC_26_EXPERIENCE_CHANGED](#bc_26_experience_changed) | ✓ | ✓ | · | · | · |
 
 ### BC_26_COLD_SWAP_FEATURE_ENABLED_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -86,7 +86,7 @@ Flags: `UniqueEvent`
 
 ### BC_26_EXPERIENCE_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -101,7 +101,7 @@ Flags: `UniqueEvent`
 
 Lua: `Enum.Bc26Experience`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

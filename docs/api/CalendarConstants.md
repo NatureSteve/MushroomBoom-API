@@ -356,7 +356,7 @@ Lua: `Enum.HolidayFlags`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -369,7 +369,7 @@ Lua: `Enum.HolidayFlags`
 | `BeginEventOnlyOnStageChange` | 64 |
 | `StagesUseDatetimes` | 128 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

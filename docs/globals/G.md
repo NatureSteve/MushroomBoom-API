@@ -43,7 +43,7 @@
 | `GetArenaTeamRosterInfo` | · | · | ✓ | ✓ | ✓ | `name, rank, level, class, online, played, win, seasonPlayed, seasonWin, personalRating = GetArenaTeamRosterInfo(teamindex, playerid)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getarenateamrosterinfo) |
 | `GetArenaTeamRosterSelection` | · | · | ✓ | ✓ | ✓ | `if ( GetArenaTeamRosterSelection(id) == i ) then` | inferred from Blizzard UI (Era `Blizzard_UIPanels_Game/Classic/PVPFrameBase.lua:539`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetArenaTeamRosterSelection) |
 | `GetArenaTeamRosterShowOffline` | · | · | ✓ | ✓ | ✓ |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_GetArenaTeamRosterShowOffline) |
-| `GetArmorPenetration` | ✓ | · | ✓ | ✓ | ✓ | `result = GetArmorPenetration()` | [Blizzard docs](../api/PlayerScript.md#getarmorpenetration) |
+| `GetArmorPenetration` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetArmorPenetration()` | [Blizzard docs](../api/PlayerScript.md#getarmorpenetration) |
 | `GetArtifactInfoByRace` | ✓ | ✓ | · | · | ✓ | `artifactName, artifactDescription, artifactRarity, artifactIcon, hoverDescription, keystoneCount, bgTexture, firstCompletionTime, completionCount = GetArtifactInfoByRace(raceIndex, artifactIndex)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetArtifactInfoByRace) · [Wowpedia notes](../../docs/wowpedia/G.md#getartifactinfobyrace) |
 | `GetArtifactProgress` | ✓ | ✓ | · | · | ✓ | `numFragmentsCollected, numFragmentsAdded, numFragmentsRequired = GetArtifactProgress()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetArtifactProgress) · [Wowpedia notes](../../docs/wowpedia/G.md#getartifactprogress) |
 | `GetAttackPowerForStat` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetAttackPowerForStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getattackpowerforstat) |
@@ -156,10 +156,10 @@
 | `GetCraftSkillLine` | · | · | ✓ | ✓ | ✓ | `currentCraftingWindow = GetCraftSkillLine(n)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getcraftskillline) |
 | `GetCraftSlots` | · | · | ✓ | ✓ | ✓ | `for index, slot in ipairs({GetCraftSlots()}) do -- Dropdown table can change, so ensure we do not cache this.` | inferred from Blizzard UI (Era `Blizzard_CraftUI/TBC/Blizzard_CraftUI.lua:76`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetCraftSlots) |
 | `GetCraftSpellFocus` | · | · | ✓ | ✓ | ✓ | `catalystName, number1 = GetCraftSpellFocus(index)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getcraftspellfocus) |
-| `GetCreditsDisplayInfo` | ✓ | · | · | · | · | `info = GetCreditsDisplayInfo()` | [Blizzard docs](../api/Expansion.md#getcreditsdisplayinfo) |
+| `GetCreditsDisplayInfo` | ✓ | ✓ | · | · | · | `info = GetCreditsDisplayInfo()` | [Blizzard docs](../api/Expansion.md#getcreditsdisplayinfo) |
 | `GetCritChance` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetCritChance()` | [Blizzard docs](../api/PlayerScript.md#getcritchance) |
 | `GetCritChanceFromAgility` | · | · | ✓ | ✓ | ✓ | `statFrame.tooltip2 = format(STAT_TOOLTIP_BONUS_AP, BreakUpLargeNumbers(attackPower)) .. format(statFrame.tooltip2, GetCritChanceFromAgility("player"));` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/Cata/PaperDollFrame.lua:802`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetCritChanceFromAgility) |
-| `GetCritChanceFromStat` | ✓ | · | · | · | · | `critChance = GetCritChanceFromStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getcritchancefromstat) |
+| `GetCritChanceFromStat` | ✓ | ✓ | · | · | · | `critChance = GetCritChanceFromStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getcritchancefromstat) |
 | `GetCritChanceProvidesParryEffect` | ✓ | ✓ | · | · | · | `result = GetCritChanceProvidesParryEffect()` | [Blizzard docs](../api/PlayerScript.md#getcritchanceprovidesparryeffect) |
 | `GetCriteriaSpell` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetCriteriaSpell()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetCriteriaSpell) |
 | `GetCurrencyLink` | · | · | ✓ | ✓ | ✓ | `currencyLink = GetCurrencyLink(currencyID,currencyAmount)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getcurrencylink) |
@@ -182,7 +182,7 @@
 | `GetCurrentRegionName` | ✓ | ✓ | ✓ | ✓ | ✓ | `regionName = GetCurrentRegionName()` | [Blizzard docs](../api/Expansion.md#getcurrentregionname) |
 | `GetCurrentScaledResolution` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetCurrentScaledResolution()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetCurrentScaledResolution) |
 | `GetCurrentTitle` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetCurrentTitle()` | [Blizzard docs](../api/Title.md#getcurrenttitle) |
-| `GetCursorCenterPosition` | ✓ | · | · | · | · | `posX, posY = GetCursorCenterPosition()` | [Blizzard docs](../api/Input.md#getcursorcenterposition) |
+| `GetCursorCenterPosition` | ✓ | ✓ | · | · | · | `posX, posY = GetCursorCenterPosition()` | [Blizzard docs](../api/Input.md#getcursorcenterposition) |
 | `GetCursorDelta` | ✓ | ✓ | ✓ | ✓ | ✓ | `deltaX, deltaY = GetCursorDelta()` | [Blizzard docs](../api/Input.md#getcursordelta) |
 | `GetCursorInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetCursorInfo()` | [Blizzard docs](../api/GameCursor.md#getcursorinfo) |
 | `GetCursorMoney` | ✓ | ✓ | ✓ | ✓ | ✓ | `amount = GetCursorMoney()` | [Blizzard docs](../api/GameCursor.md#getcursormoney) |
@@ -205,7 +205,7 @@
 | `geterrorhandler` | ✓ | ✓ | ✓ | ✓ | ✓ | `handler = geterrorhandler()` | [wiki](https://warcraft.wiki.gg/wiki/API_geterrorhandler) · [Wowpedia notes](../../docs/wowpedia/G.md#geterrorhandler) |
 | `GetEventCPUUsage` | ✓ | ✓ | ✓ | ✓ | ✓ | `call_time, call_count = GetEventCPUUsage()` | [Blizzard docs](../api/PerformanceScript.md#geteventcpuusage) |
 | `GetEventTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `totalElapsedTime, numExecutedHandlers, slowestHandlerName, slowestHandlerTime = GetEventTime(eventProfileIndex)` | [Blizzard docs](../api/FrameScript.md#geteventtime) |
-| `GetEvictionTimeRemaining` | ✓ | · | · | · | · | `result = GetEvictionTimeRemaining()` | [Blizzard docs](../api/PlayerScript.md#getevictiontimeremaining) |
+| `GetEvictionTimeRemaining` | ✓ | ✓ | · | · | · | `result = GetEvictionTimeRemaining()` | [Blizzard docs](../api/PlayerScript.md#getevictiontimeremaining) |
 | `GetExpansionDisplayInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `info = GetExpansionDisplayInfo(expansionLevel, desiredReleaseType?)` | [Blizzard docs](../api/Expansion.md#getexpansiondisplayinfo) |
 | `GetExpansionForLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `expansionLevel = GetExpansionForLevel(playerLevel)` | [Blizzard docs](../api/Expansion.md#getexpansionforlevel) |
 | `GetExpansionLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `expansionLevel = GetExpansionLevel()` | [Blizzard docs](../api/Expansion.md#getexpansionlevel) |
@@ -234,10 +234,12 @@
 | `GetFramerate` | ✓ | ✓ | ✓ | ✓ | ✓ | `framerate = GetFramerate()` | [Blizzard docs](../api/Client.md#getframerate) |
 | `GetFramesRegisteredForEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `... = GetFramesRegisteredForEvent(event)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetFramesRegisteredForEvent) · [Wowpedia notes](../../docs/wowpedia/G.md#getframesregisteredforevent) |
 | `GetFunctionCPUUsage` | ✓ | ✓ | ✓ | ✓ | ✓ | `call_time, call_count = GetFunctionCPUUsage()` | [Blizzard docs](../api/PerformanceScript.md#getfunctioncpuusage) |
+| `GetGameFamily` | · | ✓ | · | · | · | `gameFamily = GetGameFamily()` | [Blizzard docs](../api/Build.md#getgamefamily) |
 | `GetGameMessageInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `errorName, soundKitID, voiceID = GetGameMessageInfo(gameErrorIndex)` | [Blizzard docs](../api/GameError.md#getgamemessageinfo) |
 | `GetGameTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `hour, minute = GetGameTime()` | [Blizzard docs](../api/SystemTime.md#getgametime) |
-| `GetGlancingBlowChance` | ✓ | · | · | · | · | `result = GetGlancingBlowChance(playerWeaponSkill?, targetDefenseSkill)` | [Blizzard docs](../api/PlayerScript.md#getglancingblowchance) |
-| `GetGlancingBlowPenalty` | ✓ | · | · | · | · | `result = GetGlancingBlowPenalty(playerWeaponSkill?, targetDefenseSkill)` | [Blizzard docs](../api/PlayerScript.md#getglancingblowpenalty) |
+| `GetGameType` | · | ✓ | · | · | · | `gameType = GetGameType()` | [Blizzard docs](../api/Build.md#getgametype) |
+| `GetGlancingBlowChance` | ✓ | ✓ | · | · | · | `result = GetGlancingBlowChance(playerWeaponSkill?, targetDefenseSkill)` | [Blizzard docs](../api/PlayerScript.md#getglancingblowchance) |
+| `GetGlancingBlowPenalty` | ✓ | ✓ | · | · | · | `result = GetGlancingBlowPenalty(playerWeaponSkill?, targetDefenseSkill)` | [Blizzard docs](../api/PlayerScript.md#getglancingblowpenalty) |
 | `GetGlobalEnvironment` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetGlobalEnvironment()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetGlobalEnvironment) |
 | `GetGlyphClearInfo` | · | · | · | · | ✓ | `name, count, icon, spellId, cost = GetGlyphClearInfo()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getglyphclearinfo) |
 | `GetGlyphInfo` | · | · | · | · | ✓ | `name, glyphType, isKnown, icon, glyphId, glyphLink, spec, specMatches, excluded = GetGlyphInfo(index)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getglyphinfo) |
@@ -289,8 +291,8 @@
 | `GetGuildTabardFiles` | ✓ | ✓ | ✓ | ✓ | ✓ | `tabardBackgroundUpper, tabardBackgroundLower, tabardEmblemUpper, tabardEmblemLower, tabardBorderUpper, tabardBorderLower = GetGuildTabardFiles()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetGuildTabardFiles) · [Wowpedia notes](../../docs/wowpedia/G.md#getguildtabardfiles) |
 | `GetGuildTradeSkillInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `skillID, isCollapsed, iconTexture, headerName, numOnline, numVisible, numPlayers, playerName, playerNameWithRealm, class, online, zone, skill, classFileName, isMobile, isAway = GetGuildTradeSkillInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetGuildTradeSkillInfo) · [Wowpedia notes](../../docs/wowpedia/G.md#getguildtradeskillinfo) |
 | `GetHaste` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetHaste()` | [Blizzard docs](../api/PlayerScript.md#gethaste) |
-| `GetHealthRegen` | ✓ | · | · | · | · | `healthRegen, combatHealthRegen = GetHealthRegen()` | [Blizzard docs](../api/PlayerScript.md#gethealthregen) |
-| `GetHealthRegenFromSpirit` | ✓ | · | · | · | · | `healthRegen, combatHealthRegen = GetHealthRegenFromSpirit()` | [Blizzard docs](../api/PlayerScript.md#gethealthregenfromspirit) |
+| `GetHealthRegen` | ✓ | ✓ | · | · | · | `healthRegen, combatHealthRegen = GetHealthRegen()` | [Blizzard docs](../api/PlayerScript.md#gethealthregen) |
+| `GetHealthRegenFromSpirit` | ✓ | ✓ | · | · | · | `healthRegen, combatHealthRegen = GetHealthRegenFromSpirit()` | [Blizzard docs](../api/PlayerScript.md#gethealthregenfromspirit) |
 | `GetHitModifier` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetHitModifier()` | [Blizzard docs](../api/PlayerScript.md#gethitmodifier) |
 | `GetHomePartyInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `homePlayers = GetHomePartyInfo(homePlayers)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetHomePartyInfo) · [Wowpedia notes](../../docs/wowpedia/G.md#gethomepartyinfo) |
 | `GetInboxHeaderInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `packageIcon, stationeryIcon, sender, subject, money, CODAmount, daysLeft, hasItem, wasRead, wasReturned, textCreated, canReply, isGM = GetInboxHeaderInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetInboxHeaderInfo) · [Wowpedia notes](../../docs/wowpedia/G.md#getinboxheaderinfo) |
@@ -403,7 +405,7 @@
 | `GetMacroSpell` | ✓ | ✓ | ✓ | ✓ | ✓ | `id = GetMacroSpell(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMacroSpell) · [Wowpedia notes](../../docs/wowpedia/G.md#getmacrospell) |
 | `GetMajorTalentTreeBonuses` | · | · | ✓ | ✓ | ✓ | `bonuses =  {GetMajorTalentTreeBonuses(self.talentTree, self.inspect, self.pet)};` | inferred from Blizzard UI (Era `Blizzard_TalentUI/Cata/Blizzard_TalentUI.lua:790`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetMajorTalentTreeBonuses) |
 | `GetManaRegen` | ✓ | ✓ | ✓ | ✓ | ✓ | `baseManaRegen, castingManaRegen = GetManaRegen()` | [Blizzard docs](../api/PlayerScript.md#getmanaregen) |
-| `GetManaRegenFromSpirit` | ✓ | · | · | · | · | `powerRegen, combatPowerRegen = GetManaRegenFromSpirit()` | [Blizzard docs](../api/PlayerScript.md#getmanaregenfromspirit) |
+| `GetManaRegenFromSpirit` | ✓ | ✓ | · | · | · | `powerRegen, combatPowerRegen = GetManaRegenFromSpirit()` | [Blizzard docs](../api/PlayerScript.md#getmanaregenfromspirit) |
 | `GetMasterLootCandidate` | ✓ | ✓ | ✓ | ✓ | ✓ | `candidate = GetMasterLootCandidate(slot, index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMasterLootCandidate) · [Wowpedia notes](../../docs/wowpedia/G.md#getmasterlootcandidate) |
 | `GetMastery` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetMastery()` | [Blizzard docs](../api/PlayerScript.md#getmastery) |
 | `GetMasteryEffect` | ✓ | ✓ | ✓ | ✓ | ✓ | `masteryEffect, bonusCoefficient = GetMasteryEffect()` | [Blizzard docs](../api/PlayerScript.md#getmasteryeffect) |
@@ -420,6 +422,7 @@
 | `GetMaxRewardCurrencies` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetMaxRewardCurrencies()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMaxRewardCurrencies) |
 | `GetMaxTalentTier` | ✓ | ✓ | · | · | · | `tiers = GetMaxTalentTier()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMaxTalentTier) · [Wowpedia notes](../../docs/wowpedia/G.md#getmaxtalenttier) |
 | `GetMeleeHaste` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetMeleeHaste()` | [Blizzard docs](../api/PlayerScript.md#getmeleehaste) |
+| `GetMeleeHitChanceTakenModifier` | · | ✓ | · | · | · | `result = GetMeleeHitChanceTakenModifier()` | [Blizzard docs](../api/PlayerScript.md#getmeleehitchancetakenmodifier) |
 | `GetMerchantFilter` | ✓ | ✓ | · | · | · | `GetMerchantFilter()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMerchantFilter) |
 | `GetMerchantItemCostInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `itemCount = GetMerchantItemCostInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMerchantItemCostInfo) · [Wowpedia notes](../../docs/wowpedia/G.md#getmerchantitemcostinfo) |
 | `GetMerchantItemCostItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `itemTexture, itemValue, itemLink, currencyName = GetMerchantItemCostItem(index, itemIndex)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetMerchantItemCostItem) · [Wowpedia notes](../../docs/wowpedia/G.md#getmerchantitemcostitem) |
@@ -451,7 +454,7 @@
 | `GetNetIpTypes` | ✓ | ✓ | ✓ | ✓ | ✓ | `ipTypes = GetNetIpTypes()` | [Blizzard docs](../api/ConnectionScript.md#getnetiptypes) |
 | `GetNetStats` | ✓ | ✓ | ✓ | ✓ | ✓ | `in, out, latencyList = GetNetStats()` | [Blizzard docs](../api/ConnectionScript.md#getnetstats) |
 | `GetNextAchievement` | ✓ | ✓ | ✓ | ✓ | ✓ | `nextID, completed = GetNextAchievement(achievementID)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetNextAchievement) · [Wowpedia notes](../../docs/wowpedia/G.md#getnextachievement) |
-| `GetNextAvailableRaidTargetMarkerIndex` | ✓ | · | · | · | · | `nextAvailableRaidTargetMarkerIndex = GetNextAvailableRaidTargetMarkerIndex(startIndex, reverseSearch, wrapSearch, treatDeadNonFriendlyAsAvailable)` | [Blizzard docs](../api/RaidMarkers.md#getnextavailableraidtargetmarkerindex) |
+| `GetNextAvailableRaidTargetMarkerIndex` | ✓ | ✓ | · | · | · | `nextAvailableRaidTargetMarkerIndex = GetNextAvailableRaidTargetMarkerIndex(startIndex, reverseSearch, wrapSearch, treatDeadNonFriendlyAsAvailable)` | [Blizzard docs](../api/RaidMarkers.md#getnextavailableraidtargetmarkerindex) |
 | `GetNextCompleatedTutorial` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetNextCompleatedTutorial(tutorial)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetNextCompleatedTutorial) |
 | `GetNextPendingInviteConfirmation` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetNextPendingInviteConfirmation()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetNextPendingInviteConfirmation) |
 | `GetNextPetTalentLevel` | · | · | ✓ | ✓ | ✓ | `local nextPetTalentLevel = GetNextPetTalentLevel();` | inferred from Blizzard UI (Era `Blizzard_TalentUI/Cata/Blizzard_TalentUI.lua:1249`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetNextPetTalentLevel) |
@@ -554,7 +557,7 @@
 | `GetNumUnspentTalents` | ✓ | ✓ | ✓ | ✓ | ✓ | `numUnspentTalents = GetNumUnspentTalents()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetNumUnspentTalents) · [Wowpedia notes](../../docs/wowpedia/G.md#getnumunspenttalents) |
 | `GetNumWarGameTypes` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetNumWarGameTypes()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetNumWarGameTypes) |
 | `GetObjectiveText` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetObjectiveText()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetObjectiveText) |
-| `GetOffhandHitModifier` | ✓ | · | · | · | · | `result = GetOffhandHitModifier()` | [Blizzard docs](../api/PlayerScript.md#getoffhandhitmodifier) |
+| `GetOffhandHitModifier` | ✓ | ✓ | · | · | · | `result = GetOffhandHitModifier()` | [Blizzard docs](../api/PlayerScript.md#getoffhandhitmodifier) |
 | `GetOnlyShowMakeable` | · | · | ✓ | ✓ | ✓ | `TradeSkillOnlyShowMakeable(not GetOnlyShowMakeable());` | inferred from Blizzard UI (Era `Blizzard_TradeSkillUI/Mists/Blizzard_TradeSkillUI.lua:141`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetOnlyShowMakeable) |
 | `GetOnlyShowSkillUps` | · | · | ✓ | ✓ | ✓ | `TradeSkillOnlyShowSkillUps(not GetOnlyShowSkillUps());` | inferred from Blizzard UI (Era `Blizzard_TradeSkillUI/Mists/Blizzard_TradeSkillUI.lua:136`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetOnlyShowSkillUps) |
 | `GetOptOutOfLoot` | ✓ | ✓ | ✓ | ✓ | ✓ | `optedOut = GetOptOutOfLoot()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetOptOutOfLoot) · [Wowpedia notes](../../docs/wowpedia/G.md#getoptoutofloot) |
@@ -575,12 +578,12 @@
 | `GetPetActionInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, texture, isToken, isActive, autoCastAllowed, autoCastEnabled, spellID, checksRange, inRange = GetPetActionInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetActionInfo) · [Wowpedia notes](../../docs/wowpedia/G.md#getpetactioninfo) |
 | `GetPetActionSlotUsable` | ✓ | ✓ | ✓ | ✓ | ✓ | `isUsable = GetPetActionSlotUsable(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetActionSlotUsable) · [Wowpedia notes](../../docs/wowpedia/G.md#getpetactionslotusable) |
 | `GetPetActionsUsable` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetPetActionsUsable()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetActionsUsable) |
-| `GetPetCritChance` | ✓ | · | · | · | · | `meleeCrit, spellCrit = GetPetCritChance()` | [Blizzard docs](../api/PlayerScript.md#getpetcritchance) |
-| `GetPetDodgeChance` | ✓ | · | · | · | · | `result = GetPetDodgeChance()` | [Blizzard docs](../api/PlayerScript.md#getpetdodgechance) |
+| `GetPetCritChance` | ✓ | ✓ | · | · | · | `meleeCrit, spellCrit = GetPetCritChance()` | [Blizzard docs](../api/PlayerScript.md#getpetcritchance) |
+| `GetPetDodgeChance` | ✓ | ✓ | · | · | · | `result = GetPetDodgeChance()` | [Blizzard docs](../api/PlayerScript.md#getpetdodgechance) |
 | `GetPetExperience` | ✓ | ✓ | ✓ | ✓ | ✓ | `currXP, nextXP = GetPetExperience()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetExperience) · [Wowpedia notes](../../docs/wowpedia/G.md#getpetexperience) |
-| `GetPetFoodTypes` | · | ✓ | ✓ | ✓ | ✓ | `... = GetPetFoodTypes()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetFoodTypes) · [Wowpedia notes](../../docs/wowpedia/G.md#getpetfoodtypes) |
+| `GetPetFoodTypes` | · | · | ✓ | ✓ | ✓ | `... = GetPetFoodTypes()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetFoodTypes) · [Wowpedia notes](../../docs/wowpedia/G.md#getpetfoodtypes) |
 | `GetPetHappiness` | · | · | ✓ | ✓ | ✓ | `happiness, damagePercentage, loyaltyRate = GetPetHappiness()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getpethappiness) |
-| `GetPetHitChanceModifier` | ✓ | · | · | · | · | `result = GetPetHitChanceModifier()` | [Blizzard docs](../api/PlayerScript.md#getpethitchancemodifier) |
+| `GetPetHitChanceModifier` | ✓ | ✓ | · | · | · | `result = GetPetHitChanceModifier()` | [Blizzard docs](../api/PlayerScript.md#getpethitchancemodifier) |
 | `GetPetIcon` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetPetIcon()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetIcon) |
 | `GetPetitionInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `petitionType, title, bodyText, maxSigs, originator, isOriginator, minSigs = GetPetitionInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetitionInfo) · [Wowpedia notes](../../docs/wowpedia/G.md#getpetitioninfo) |
 | `GetPetitionItemPrice` | · | · | ✓ | ✓ | ✓ | `local price = GetPetitionItemPrice(ArenaRegistrarPurchaseFrame.id);` | inferred from Blizzard UI (Era `Blizzard_UIPanels_Game/Classic/ArenaRegistrarFrame.lua:71`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetPetitionItemPrice) |
@@ -588,7 +591,7 @@
 | `GetPetLoyalty` | · | · | ✓ | ✓ | ✓ | `petLoyaltyText = GetPetLoyalty()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getpetloyalty) |
 | `GetPetMeleeHaste` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetPetMeleeHaste()` | [Blizzard docs](../api/PlayerScript.md#getpetmeleehaste) |
 | `GetPetSpellBonusDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetPetSpellBonusDamage()` | [Blizzard docs](../api/PlayerScript.md#getpetspellbonusdamage) |
-| `GetPetSpellHitChanceModifier` | ✓ | · | · | · | · | `result = GetPetSpellHitChanceModifier()` | [Blizzard docs](../api/PlayerScript.md#getpetspellhitchancemodifier) |
+| `GetPetSpellHitChanceModifier` | ✓ | ✓ | · | · | · | `result = GetPetSpellHitChanceModifier()` | [Blizzard docs](../api/PlayerScript.md#getpetspellhitchancemodifier) |
 | `GetPetTimeRemaining` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetPetTimeRemaining()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetPetTimeRemaining) |
 | `GetPetTrainingPoints` | · | · | ✓ | ✓ | ✓ | `totalPoints, spent = GetPetTrainingPoints()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getpettrainingpoints) |
 | `GetPhysicalScreenSize` | ✓ | ✓ | ✓ | ✓ | ✓ | `sizeX, sizeY = GetPhysicalScreenSize()` | [Blizzard docs](../api/Screen.md#getphysicalscreensize) |
@@ -701,10 +704,10 @@
 | `GetRandomDungeonBestChoice` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetRandomDungeonBestChoice()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetRandomDungeonBestChoice) |
 | `GetRandomScenarioBestChoice` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetRandomScenarioBestChoice()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetRandomScenarioBestChoice) |
 | `GetRandomScenarioInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetRandomScenarioInfo(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetRandomScenarioInfo) |
-| `GetRangedAttackPowerForStat` | ✓ | · | · | · | · | `result = GetRangedAttackPowerForStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getrangedattackpowerforstat) |
+| `GetRangedAttackPowerForStat` | ✓ | ✓ | · | · | · | `result = GetRangedAttackPowerForStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getrangedattackpowerforstat) |
 | `GetRangedCritChance` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetRangedCritChance()` | [Blizzard docs](../api/PlayerScript.md#getrangedcritchance) |
 | `GetRangedHaste` | ✓ | ✓ | ✓ | ✓ | ✓ | `result, quiverHaste = GetRangedHaste()` | [Blizzard docs](../api/PlayerScript.md#getrangedhaste) |
-| `GetRangedHitModifier` | ✓ | · | · | · | · | `result = GetRangedHitModifier()` | [Blizzard docs](../api/PlayerScript.md#getrangedhitmodifier) |
+| `GetRangedHitModifier` | ✓ | ✓ | · | · | · | `result = GetRangedHitModifier()` | [Blizzard docs](../api/PlayerScript.md#getrangedhitmodifier) |
 | `GetRatedBattleGroundInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetRatedBattleGroundInfo()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetRatedBattleGroundInfo) |
 | `GetReadyCheckStatus` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetReadyCheckStatus(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_GetReadyCheckStatus) |
 | `GetReadyCheckTimeLeft` | ✓ | ✓ | ✓ | ✓ | ✓ | `GetReadyCheckTimeLeft()` | [wiki](https://warcraft.wiki.gg/wiki/API_GetReadyCheckTimeLeft) |
@@ -801,7 +804,7 @@
 | `GetSpellCount` | · | · | ✓ | ✓ | ✓ | `numCasts = GetSpellCount(spell)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getspellcount) |
 | `GetSpellCritChance` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetSpellCritChance()` | [Blizzard docs](../api/PlayerScript.md#getspellcritchance) |
 | `GetSpellCritChanceFromIntellect` | · | · | ✓ | ✓ | ✓ | `statFrame.tooltip2 = format(statFrame.tooltip2, baseInt + moreInt*MANA_PER_INTELLECT, max(0, effectiveStat-10), GetSpellCritChanceFromIntellect("player"));` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/Cata/PaperDollFrame.lua:824`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetSpellCritChanceFromIntellect) |
-| `GetSpellCritChanceFromStat` | ✓ | · | · | · | · | `spellCritChance = GetSpellCritChanceFromStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getspellcritchancefromstat) |
+| `GetSpellCritChanceFromStat` | ✓ | ✓ | · | · | · | `spellCritChance = GetSpellCritChanceFromStat(stat, value)` | [Blizzard docs](../api/PlayerScript.md#getspellcritchancefromstat) |
 | `GetSpellDescription` | · | · | ✓ | ✓ | ✓ | `desc = GetSpellDescription(spellID)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getspelldescription) |
 | `GetSpellHitModifier` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetSpellHitModifier()` | [Blizzard docs](../api/PlayerScript.md#getspellhitmodifier) |
 | `GetSpellInfo` | · | · | ✓ | ✓ | ✓ | `= GetSpellInfo(spell)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getspellinfo) |

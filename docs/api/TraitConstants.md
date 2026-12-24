@@ -49,7 +49,7 @@ Lua: `Enum.NodeOpFailureReason`
 
 Lua: `Enum.RespecType`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -76,7 +76,7 @@ Lua: `Enum.TraitCombatConfigFlags`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -85,7 +85,7 @@ Lua: `Enum.TraitCombatConfigFlags`
 | `SharedActionBars` | 4 |
 | `SecondarySpec` | 8 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -99,11 +99,22 @@ Lua: `Enum.TraitCondFlag`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `IsGate` | 1 |
 | `IsAlwaysMet` | 2 |
 | `IsSufficient` | 4 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `IsGate` | 1 |
+| `IsAlwaysMet` | 2 |
+| `IsSufficient` | 4 |
+| `SuppressGrantIfPurchased` | 8 |
 
 ### TraitConditionType
 
@@ -139,7 +150,7 @@ Lua: `Enum.TraitConfigType`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -149,7 +160,7 @@ Lua: `Enum.TraitConfigType`
 | `Generic` | 3 |
 | `CamelotCombat` | 4 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -352,7 +363,7 @@ Lua: `Enum.TraitTreeFlag`
 
 Lua: `Enum.TraitVendorResetFailureReason`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

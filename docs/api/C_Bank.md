@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [AreAnyBankTypesViewable](#c_bankareanybanktypesviewable) | ✓ | ✓ | · | · | · |
 | [AutoDepositItemsIntoBank](#c_bankautodeposititemsintobank) | ✓ | ✓ | · | · | · |
-| [BankBagTypeAndIDToInvSlot](#c_bankbankbagtypeandidtoinvslot) | ✓ | · | · | · | · |
+| [BankBagTypeAndIDToInvSlot](#c_bankbankbagtypeandidtoinvslot) | ✓ | ✓ | · | · | · |
 | [CanDepositMoney](#c_bankcandepositmoney) | ✓ | ✓ | · | · | · |
 | [CanPurchaseBankTab](#c_bankcanpurchasebanktab) | ✓ | ✓ | · | · | · |
 | [CanUseBank](#c_bankcanusebank) | ✓ | ✓ | · | · | · |
@@ -25,7 +25,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [DoesBankTypeSupportMoneyTransfer](#c_bankdoesbanktypesupportmoneytransfer) | ✓ | ✓ | · | · | · |
 | [FetchBankLockedReason](#c_bankfetchbanklockedreason) | ✓ | ✓ | · | · | · |
 | [FetchDepositedMoney](#c_bankfetchdepositedmoney) | ✓ | ✓ | · | · | · |
-| [FetchMaxNumBankTabs](#c_bankfetchmaxnumbanktabs) | ✓ | · | · | · | · |
+| [FetchMaxNumBankTabs](#c_bankfetchmaxnumbanktabs) | ✓ | ✓ | · | · | · |
 | [FetchNextPurchasableBankTabData](#c_bankfetchnextpurchasablebanktabdata) | ✓ | ✓ | · | · | · |
 | [FetchNumPurchasedBankTabs](#c_bankfetchnumpurchasedbanktabs) | ✓ | ✓ | · | · | · |
 | [FetchPurchasedBankTabData](#c_bankfetchpurchasedbanktabdata) | ✓ | ✓ | · | · | · |
@@ -34,7 +34,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [HasMaxBankTabs](#c_bankhasmaxbanktabs) | ✓ | ✓ | · | · | · |
 | [IsItemAllowedInBankType](#c_bankisitemallowedinbanktype) | ✓ | ✓ | · | · | · |
 | [PurchaseBankTab](#c_bankpurchasebanktab) | ✓ | ✓ | · | · | · |
-| [ShouldUsePlayerBagsInBank](#c_bankshoulduseplayerbagsinbank) | ✓ | · | · | · | · |
+| [ShouldUsePlayerBagsInBank](#c_bankshoulduseplayerbagsinbank) | ✓ | ✓ | · | · | · |
 | [UpdateBankTabSettings](#c_bankupdatebanktabsettings) | ✓ | ✓ | · | · | · |
 | [WithdrawMoney](#c_bankwithdrawmoney) | ✓ | ✓ | · | · | · |
 
@@ -66,7 +66,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.BankBagTypeAndIDToInvSlot
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slot = C_Bank.BankBagTypeAndIDToInvSlot(bankType, slotIndex)
@@ -270,7 +270,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.FetchMaxNumBankTabs
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numPurchasedBankTabs = C_Bank.FetchMaxNumBankTabs(bankType)
@@ -423,7 +423,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Bank.ShouldUsePlayerBagsInBank
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 shouldUsePlayerBagsInBank = C_Bank.ShouldUsePlayerBagsInBank()

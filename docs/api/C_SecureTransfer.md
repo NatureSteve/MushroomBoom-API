@@ -18,14 +18,15 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetHousingPurchaseCost](#c_securetransfergethousingpurchasecost) | ◦ | ◦ | · | · | · |
 | [GetHousingPurchaseQuantity](#c_securetransfergethousingpurchasequantity) | ◦ | ◦ | · | · | · |
 | [GetHousingVCPurchaseProductID](#c_securetransfergethousingvcpurchaseproductid) | ◦ | ◦ | · | · | · |
-| [GetMailInfo](#c_securetransfergetmailinfo) | · | ◦ | ◦ | ◦ | ◦ |
-| [GetMailReceiveInfo](#c_securetransfergetmailreceiveinfo) | ◦ | · | · | · | · |
-| [GetMailSendInfo](#c_securetransfergetmailsendinfo) | ◦ | · | · | · | · |
+| [GetMailInfo](#c_securetransfergetmailinfo) | · | · | ◦ | ◦ | ◦ |
+| [GetMailReceiveInfo](#c_securetransfergetmailreceiveinfo) | ◦ | ◦ | · | · | · |
+| [GetMailSendInfo](#c_securetransfergetmailsendinfo) | ◦ | ◦ | · | · | · |
 | [GetTradePartner](#c_securetransfergettradepartner) | ◦ | ◦ | ◦ | ◦ | ◦ |
+| [GetVCPurchaseProductID](#c_securetransfergetvcpurchaseproductid) | · | ◦ | · | · | · |
 | [SendMail](#c_securetransfersendmail) | ◦ | ◦ | ◦ | ◦ | ◦ |
 | [ShouldShowTradeOfferWarning](#c_securetransfershouldshowtradeofferwarning) | ◦ | ◦ | ◦ | ◦ | ◦ |
-| [ShouldShowTradeRMTWarning](#c_securetransfershouldshowtradermtwarning) | ◦ | · | · | · | · |
-| [TakeMailMoney](#c_securetransfertakemailmoney) | ◦ | · | · | · | · |
+| [ShouldShowTradeRMTWarning](#c_securetransfershouldshowtradermtwarning) | ◦ | ◦ | · | · | · |
+| [TakeMailMoney](#c_securetransfertakemailmoney) | ◦ | ◦ | · | · | · |
 
 ### C_SecureTransfer.AcceptTrade
 
@@ -111,7 +112,7 @@ Flags: `HasRestrictions`
 
 ### C_SecureTransfer.GetMailInfo
 
-**Versions:** none (also listed in Blizzard's export for Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[-retm]`
+**Versions:** none (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[--etm]`
 
 ```lua
 mailInfo = C_SecureTransfer.GetMailInfo()
@@ -125,7 +126,7 @@ Flags: `HasRestrictions`
 
 ### C_SecureTransfer.GetMailReceiveInfo
 
-**Versions:** none (also listed in Blizzard's export for Forever, but not found in that client's function dump, so treat it as unavailable there) `[f----]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 mailInfo = C_SecureTransfer.GetMailReceiveInfo()
@@ -139,7 +140,7 @@ Flags: `HasRestrictions`
 
 ### C_SecureTransfer.GetMailSendInfo
 
-**Versions:** none (also listed in Blizzard's export for Forever, but not found in that client's function dump, so treat it as unavailable there) `[f----]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 mailInfo = C_SecureTransfer.GetMailSendInfo()
@@ -155,7 +156,7 @@ Flags: `HasRestrictions`
 
 **Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 name = C_SecureTransfer.GetTradePartner()
@@ -167,7 +168,7 @@ name = C_SecureTransfer.GetTradePartner()
 
 Flags: `HasRestrictions`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 name = C_SecureTransfer.GetTradePartner()
@@ -176,6 +177,20 @@ name = C_SecureTransfer.GetTradePartner()
 | Return | Type | Notes |
 |---|---|---|
 | `name` | `cstring?` |  |
+
+Flags: `HasRestrictions`
+
+### C_SecureTransfer.GetVCPurchaseProductID
+
+**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[-r---]`
+
+```lua
+productID = C_SecureTransfer.GetVCPurchaseProductID()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `productID` | `number` |  |
 
 Flags: `HasRestrictions`
 
@@ -205,7 +220,7 @@ Flags: `HasRestrictions`
 
 ### C_SecureTransfer.ShouldShowTradeRMTWarning
 
-**Versions:** none (also listed in Blizzard's export for Forever, but not found in that client's function dump, so treat it as unavailable there) `[f----]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 shouldShow = C_SecureTransfer.ShouldShowTradeRMTWarning()
@@ -219,7 +234,7 @@ Flags: `HasRestrictions`
 
 ### C_SecureTransfer.TakeMailMoney
 
-**Versions:** none (also listed in Blizzard's export for Forever, but not found in that client's function dump, so treat it as unavailable there) `[f----]`
+**Versions:** none (also listed in Blizzard's export for Forever, Retail, but not found in that client's function dump, so treat it as unavailable there) `[fr---]`
 
 ```lua
 C_SecureTransfer.TakeMailMoney()
@@ -232,10 +247,11 @@ Flags: `HasRestrictions`
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
 | [SECURE_TRANSFER_CANCEL](#secure_transfer_cancel) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE](#secure_transfer_confirm_housing_purchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE](#secure_transfer_confirm_housing_purchase) | ✓ | · | ✓ | ✓ | ✓ |
 | [SECURE_TRANSFER_CONFIRM_SEND_MAIL](#secure_transfer_confirm_send_mail) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY](#secure_transfer_confirm_take_mail_money) | ✓ | · | · | · | · |
+| [SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY](#secure_transfer_confirm_take_mail_money) | ✓ | ✓ | · | · | · |
 | [SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT](#secure_transfer_confirm_trade_accept) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE](#secure_transfer_confirm_vc_product_purchase) | · | ✓ | · | · | · |
 | [SECURE_TRANSFER_HOUSING_CURRENCY_PURCHASE_CONFIRMATION](#secure_transfer_housing_currency_purchase_confirmation) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### SECURE_TRANSFER_CANCEL
@@ -248,7 +264,7 @@ Flags: `SynchronousEvent`
 
 ### SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE
 
-**Versions:** all flavors `[FRETM]`
+**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
 
 No payload.
 
@@ -264,7 +280,7 @@ Flags: `SynchronousEvent`
 
 ### SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -273,6 +289,14 @@ Flags: `SynchronousEvent`
 ### SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT
 
 **Versions:** all flavors `[FRETM]`
+
+No payload.
+
+Flags: `SynchronousEvent`
+
+### SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE
+
+**Versions:** Retail `[-R---]`
 
 No payload.
 
@@ -290,7 +314,7 @@ Flags: `SynchronousEvent`
 
 ### MailInfo
 
-*Structure* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -299,7 +323,7 @@ Flags: `SynchronousEvent`
 
 ### MailReceiveInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -308,7 +332,7 @@ Flags: `SynchronousEvent`
 
 ### MailSendInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

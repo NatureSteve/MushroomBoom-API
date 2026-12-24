@@ -13,6 +13,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [GetBuildInfo](#getbuildinfo) | ✓ | ✓ | · | · | · |
 | [GetBuildOption](#getbuildoption) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetGameFamily](#getgamefamily) | · | ✓ | · | · | · |
+| [GetGameType](#getgametype) | · | ✓ | · | · | · |
 | [Is64BitClient](#is64bitclient) | ✓ | ✓ | · | · | · |
 | [IsBetaBuild](#isbetabuild) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsDebugBuild](#isdebugbuild) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -58,6 +60,34 @@ isSet = GetBuildOption(name)
 | `isSet` | `bool?` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
+
+### GetGameFamily
+
+**Versions:** Retail `[-R---]`
+
+```lua
+gameFamily = GetGameFamily()
+```
+
+> Returns the game family as used by the AllowLoadGameType/ExcludeLoadGameType TOC directives, e.g. mainline or classic
+
+| Return | Type | Notes |
+|---|---|---|
+| `gameFamily` | `cstring` |  |
+
+### GetGameType
+
+**Versions:** Retail `[-R---]`
+
+```lua
+gameType = GetGameType()
+```
+
+> Returns the game type as used by the AllowLoadGameType/ExcludeLoadGameType TOC directives
+
+| Return | Type | Notes |
+|---|---|---|
+| `gameType` | `cstring` |  |
 
 ### Is64BitClient
 

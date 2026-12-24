@@ -7094,10 +7094,10 @@ Which is an effective way of counting the players in a battlefield.
 local numBattlefieldScores = GetNumBattlefieldScores()
 ```
 
-Blizzard UI call (Retail, `Blizzard_PVPMatch/PVPMatchUtil.lua:133`):
+Blizzard UI call (Forever, `Blizzard_PVPMatch/PVPMatchUtil.lua:131`):
 
 ```lua
-for index = 1, GetNumBattlefieldScores() do
+local numScores = GetNumBattlefieldScores();
 ```
 
 ## GetNumBattlefieldStats
@@ -8481,7 +8481,7 @@ local currXP, nextXP = GetPetExperience();
 
 ## GetPetFoodTypes
 
-**Versions:** Retail, Era, TBC, MoP `[-RETM]` · Wowpedia page edited 2022-06-09
+**Versions:** Era, TBC, MoP `[--ETM]` · Wowpedia page edited 2022-06-09
 
 Returns the food types the pet can eat.
 

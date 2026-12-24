@@ -17,26 +17,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|
 | `PIN_EXPIRATION_WARNING_DAYS` | `number` | `5` |
 
-### RecentAlliesFriendTag
-
-Lua: `Enum.RecentAlliesFriendTag`
-
-*Enumeration* · **Versions:** Retail `[-R---]`
-
-| Name | Value |
-|---|---|
-| `Professions` | 0 |
-| `PvP` | 1 |
-| `Raiding` | 2 |
-| `Dungeons` | 3 |
-| `Delves` | 4 |
-| `Questing` | 5 |
-
 ### RecentAlliesInteractionCategoryFilter
 
 Lua: `Enum.RecentAlliesInteractionCategoryFilter`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

@@ -48,7 +48,7 @@
 | `SetAuctionsTabShowing` | · | · | ✓ | ✓ | ✓ | `SetAuctionsTabShowing(false);` | inferred from Blizzard UI (Era `Blizzard_AuctionUI/Classic/Blizzard_AuctionUI.lua:413`) · [wiki](https://warcraft.wiki.gg/wiki/API_SetAuctionsTabShowing) |
 | `SetAutoDeclineGuildInvites` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetAutoDeclineGuildInvites(allow)` | [Blizzard docs](../api/PlayerScript.md#setautodeclineguildinvites) |
 | `SetAutoDeclineNeighborhoodInvites` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetAutoDeclineNeighborhoodInvites(allow)` | [Blizzard docs](../api/PlayerScript.md#setautodeclineneighborhoodinvites) |
-| `SetBarSlotFromIntro` | · | ✓ | ✓ | ✓ | ✓ | `SetBarSlotFromIntro(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetBarSlotFromIntro) |
+| `SetBarSlotFromIntro` | · | · | ✓ | ✓ | ✓ | `SetBarSlotFromIntro(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetBarSlotFromIntro) |
 | `SetBattlefieldScoreFaction` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetBattlefieldScoreFaction(faction)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetBattlefieldScoreFaction) · [Wowpedia notes](../../docs/wowpedia/S.md#setbattlefieldscorefaction) |
 | `SetBinding` | ✓ | ✓ | ✓ | ✓ | ✓ | `ok = SetBinding(key, command?, mode?)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetBinding) · [Wowpedia notes](../../docs/wowpedia/S.md#setbinding) |
 | `SetBindingClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `ok = SetBindingClick(key, buttonName, button)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetBindingClick) · [Wowpedia notes](../../docs/wowpedia/S.md#setbindingclick) |
@@ -138,7 +138,7 @@
 | `SetPortraitTexture` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetPortraitTexture(textureObject, unitToken, disableMasking)` | [Blizzard docs](../api/Unit.md#setportraittexture) |
 | `SetPortraitTextureFromCreatureDisplayID` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetPortraitTextureFromCreatureDisplayID(textureObject, creatureDisplayID)` | [Blizzard docs](../api/Unit.md#setportraittexturefromcreaturedisplayid) |
 | `SetPortraitToTexture` | · | · | ✓ | ✓ | ✓ | `SetPortraitToTexture(texture, path)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/S.md#setportraittotexture) |
-| `SetPreferredGamepadInteractTarget` | ✓ | · | · | · | · | `SetPreferredGamepadInteractTarget(unit?)` | [Blizzard docs](../api/TargetScript.md#setpreferredgamepadinteracttarget) |
+| `SetPreferredGamepadInteractTarget` | ✓ | ✓ | · | · | · | `SetPreferredGamepadInteractTarget(unit?)` | [Blizzard docs](../api/TargetScript.md#setpreferredgamepadinteracttarget) |
 | `SetPreviewPrimaryTalentTree` | · | · | ✓ | ✓ | ✓ |  | none · [wiki](https://warcraft.wiki.gg/wiki/API_SetPreviewPrimaryTalentTree) |
 | `SetPrimaryTalentTree` | · | · | ✓ | ✓ | ✓ | `SetPrimaryTalentTree(talentTabId)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/S.md#setprimarytalenttree) |
 | `SetPVPRoles` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetPVPRoles(tank, healer, dps)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetPVPRoles) · [Wowpedia notes](../../docs/wowpedia/S.md#setpvproles) |
@@ -179,8 +179,8 @@
 | `SetView` | ✓ | ✓ | ✓ | ✓ | ✓ | `SetView(viewIndex)` | [wiki](https://warcraft.wiki.gg/wiki/API_SetView) · [Wowpedia notes](../../docs/wowpedia/S.md#setview) |
 | `SetWatchedFactionIndex` | · | · | ✓ | ✓ | ✓ | `SetWatchedFactionIndex(index)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/S.md#setwatchedfactionindex) |
 | `ShiftQuestWatches` | · | · | ✓ | ✓ | ✓ | `ShiftQuestWatches(id1, id2)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/S.md#shiftquestwatches) |
-| `ShouldDisplayRaidRolesInSocialFrame` | ✓ | · | · | · | · | `result = ShouldDisplayRaidRolesInSocialFrame()` | [Blizzard docs](../api/PlayerScript.md#shoulddisplayraidrolesinsocialframe) |
-| `ShouldDisplayStoryModeTooltipInSocialFrame` | ✓ | · | · | · | · | `result = ShouldDisplayStoryModeTooltipInSocialFrame()` | [Blizzard docs](../api/PlayerScript.md#shoulddisplaystorymodetooltipinsocialframe) |
+| `ShouldDisplayRaidRolesInSocialFrame` | ✓ | ✓ | · | · | · | `result = ShouldDisplayRaidRolesInSocialFrame()` | [Blizzard docs](../api/PlayerScript.md#shoulddisplayraidrolesinsocialframe) |
+| `ShouldDisplayStoryModeTooltipInSocialFrame` | ✓ | ✓ | · | · | · | `result = ShouldDisplayStoryModeTooltipInSocialFrame()` | [Blizzard docs](../api/PlayerScript.md#shoulddisplaystorymodetooltipinsocialframe) |
 | `ShouldKnowUnitHealth` | · | · | ✓ | ✓ | ✓ | `shouldKnowUnitHealth = ShouldKnowUnitHealth(unit)` | [Blizzard docs](../api/Unit.md#shouldknowunithealth) |
 | `ShouldShowExpansionUpgradeBanner` | ✓ | ✓ | · | · | · | `showUpgradeBanner = ShouldShowExpansionUpgradeBanner()` | [Blizzard docs](../api/Expansion.md#shouldshowexpansionupgradebanner) |
 | `ShouldShowIslandsWeeklyPOI` | ✓ | ✓ | · | · | · | `result = ShouldShowIslandsWeeklyPOI()` | [Blizzard docs](../api/PlayerScript.md#shouldshowislandsweeklypoi) |
