@@ -1,0 +1,4112 @@
+{
+ "flavor": "forever",
+ "build": "1.60.1 (71346)",
+ "functions": {
+  "AcceptBattlefieldPort": {
+   "usage": [
+    "AcceptBattlefieldPort(id, accept)"
+   ]
+  },
+  "AcceptSpellConfirmationPrompt": {
+   "usage": [
+    "AcceptSpellConfirmationPrompt(spellID)"
+   ]
+  },
+  "AcknowledgeSurvey": {
+   "usage": [
+    "AcknowledgeSurvey(caseIndex)"
+   ]
+  },
+  "AddAutoQuestPopUp": {
+   "usage": [
+    "AddAutoQuestPopUp(questID, type)"
+   ]
+  },
+  "AddChatWindowChannel": {
+   "usage": [
+    "AddChatWindowChannel(index, \"channel\")"
+   ]
+  },
+  "AddChatWindowMessages": {
+   "usage": [
+    "AddChatWindowMessages(index, \"messageGroup\")"
+   ]
+  },
+  "ArchaeologyGetIconInfo": {
+   "usage": [
+    "ArchaeologyGetIconInfo(index)"
+   ]
+  },
+  "ArchaeologyMapUpdateAll": {
+   "usage": [
+    "ArchaeologyMapUpdateAll(mapID)"
+   ]
+  },
+  "ArcheologyGetVisibleBlobID": {
+   "usage": [
+    "ArcheologyGetVisibleBlobID(index)"
+   ]
+  },
+  "AttachGlyphToSpell": {
+   "usage": [
+    "AttachGlyphToSpell(spellID)"
+   ]
+  },
+  "AutoLootMailItem": {
+   "usage": [
+    "AutoLootMailItem(index)"
+   ]
+  },
+  "AutoStoreGuildBankItem": {
+   "usage": [
+    "AutoStoreGuildBankItem(tab, slot)"
+   ]
+  },
+  "BNAcceptFriendInvite": {
+   "usage": [
+    "BNAcceptFriendInvite(ID)"
+   ]
+  },
+  "BNCheckBattleTagInviteToGuildMember": {
+   "usage": [
+    "BNCheckBattleTagInviteToGuildMember(\"name\")"
+   ]
+  },
+  "BNCheckBattleTagInviteToUnit": {
+   "usage": [
+    "BNCheckBattleTagInviteToUnit(\"unit\")"
+   ]
+  },
+  "BNGetBlockedInfo": {
+   "usage": [
+    "BNGetBlockedInfo(index)"
+   ]
+  },
+  "BNGetDisplayName": {
+   "usage": [
+    "BNGetDisplayName(bnetIdAccount)"
+   ]
+  },
+  "BNGetFOFInfo": {
+   "usage": [
+    "BNGetFOFInfo(mutual, non, index)"
+   ]
+  },
+  "BNGetFriendIndex": {
+   "usage": [
+    "BNGetFriendIndex(presenceID)"
+   ]
+  },
+  "BNGetNumFOF": {
+   "usage": [
+    "BNGetNumFOF(ID)"
+   ]
+  },
+  "BNIsBlocked": {
+   "usage": [
+    "BNIsBlocked(ID)"
+   ]
+  },
+  "BNIsFriend": {
+   "usage": [
+    "BNIsFriend(bnetIdAccount)"
+   ]
+  },
+  "BNIsSelf": {
+   "usage": [
+    "BNIsSelf(presenceID)"
+   ]
+  },
+  "BNRemoveFriend": {
+   "usage": [
+    "BNRemoveFriend(ID)"
+   ]
+  },
+  "BNSendFriendInvite": {
+   "usage": [
+    "BNSendFriendInvite(battletag/email)"
+   ]
+  },
+  "BNSendFriendInviteByID": {
+   "usage": [
+    "BNSendFriendInviteByID(ID)"
+   ]
+  },
+  "BNSetFriendFavoriteFlag": {
+   "usage": [
+    "BNSetFriendFavoriteFlag(ID, bool)"
+   ]
+  },
+  "BNSetFriendNote": {
+   "usage": [
+    "BNSetFriendNote(ID, noteText)"
+   ]
+  },
+  "BNSetSelectedBlock": {
+   "usage": [
+    "BNSetSelectedBlock(index)"
+   ]
+  },
+  "BNSetSelectedFriend": {
+   "usage": [
+    "BNSetSelectedFriend(index)"
+   ]
+  },
+  "BNSummonFriendByIndex": {
+   "usage": [
+    "BNSummonFriendByIndex(friendIndex)"
+   ]
+  },
+  "BNTokenFindName": {
+   "usage": [
+    "BNTokenFindName(tokenstring)"
+   ]
+  },
+  "BuyGuildCharter": {
+   "usage": [
+    "BuyGuildCharter(guildName)"
+   ]
+  },
+  "BuyMerchantItem": {
+   "usage": [
+    "BuyMerchantItem(index [,quantity])"
+   ]
+  },
+  "BuyTrainerService": {
+   "usage": [
+    "BuyTrainerService(index)"
+   ]
+  },
+  "BuybackItem": {
+   "usage": [
+    "BuybackItem(slot)"
+   ]
+  },
+  "C_AccountServices.SetPreferredPlaySettings": {
+   "usage": [
+    "startedSuccessfully = C_AccountServices.SetPreferredPlaySettings([preferredLocaleID, preferredDatacenterLocalityID])"
+   ]
+  },
+  "C_AdventureJournal.ActivateEntry": {
+   "usage": [
+    "C_AdventureJournal.ActivateEntry( index )"
+   ]
+  },
+  "C_AdventureJournal.GetReward": {
+   "usage": [
+    "C_AdventureJournal.GetReward( index )"
+   ]
+  },
+  "C_AdventureJournal.SetPrimaryOffset": {
+   "usage": [
+    "C_AdventureJournal.SetPrimaryOffset( offset )"
+   ]
+  },
+  "C_AdventureMap.GetMapInsetDetailTileInfo": {
+   "usage": [
+    "GetMapInsetDetailTileInfo(insetIndex, tileIndex)"
+   ],
+   "bare": true
+  },
+  "C_AdventureMap.GetMapInsetInfo": {
+   "usage": [
+    "GetMapInsetInfo(insetIndex)"
+   ],
+   "bare": true
+  },
+  "C_AdventureMap.GetQuestInfo": {
+   "usage": [
+    "GetQuestInfo(questID)"
+   ],
+   "bare": true
+  },
+  "C_AdventureMap.GetQuestOfferInfo": {
+   "usage": [
+    "GetQuestOfferInfo(offerIndex)"
+   ],
+   "bare": true
+  },
+  "C_AdventureMap.GetZoneChoiceInfo": {
+   "usage": [
+    "GetZoneChoiceInfo(choiceIndex)"
+   ],
+   "bare": true
+  },
+  "C_AdventureMap.StartQuest": {
+   "usage": [
+    "StartQuest(questID)"
+   ],
+   "bare": true
+  },
+  "C_ArrowCalloutManager.AcknowledgeCallout": {
+   "usage": [
+    "C_ArrowCalloutManager.AcknowledgeCallout(calloutID)"
+   ]
+  },
+  "C_ArrowCalloutManager.HideCallout": {
+   "usage": [
+    "C_ArrowCalloutManager.HideCallout(calloutID)"
+   ]
+  },
+  "C_CharacterServices.AssignFCMDistribution": {
+   "usage": [
+    "hadArgumentError, clientToken = C_CharacterServices.AssignFCMDistribution(sourceRealm, sourcePlayer [, desiredRealm, desiredWowAccount, desiredBnetAccount], isValidateOnly)"
+   ]
+  },
+  "C_CharacterServices.AssignHCTDistribution": {
+   "usage": [
+    "hadArgumentError, clientToken = C_CharacterServices.AssignHCTDistribution(sourceRealm, sourcePlayer, desiredSuperDistrictID, isValidateOnly)"
+   ]
+  },
+  "C_CharacterServices.AssignNameChangeDistribution": {
+   "usage": [
+    "hadArgumentError, clientToken = C_CharacterServices.AssignNameChangeDistribution(sourcePlayer, characterName, surname, isValidateOnly, vasType)"
+   ]
+  },
+  "C_CharacterServices.AssignPCTDistribution": {
+   "usage": [
+    "hadArgumentError, clientToken = C_CharacterServices.AssignPCTDistribution(sourceRealm, sourcePlayer [, desiredRealm, desiredWowAccount, desiredBnetAccount, desiredSuperDistrictID], isValidateOnly)"
+   ]
+  },
+  "C_CharacterServices.AssignRaceOrFactionChangeDistribution": {
+   "usage": [
+    "hadArgumentError, clientToken = C_CharacterServices.AssignRaceOrFactionChangeDistribution(sourcePlayer, characterName, surname, isValidateOnly, vasType)"
+   ]
+  },
+  "C_CharacterServices.AssignUpgradeDistribution": {
+   "usage": [
+    "C_CharacterServices.AssignUpgradeDistribution(guid, faction, specID, classID, boostType, raceID)"
+   ]
+  },
+  "C_CharacterServices.CapitalizeCharName": {
+   "usage": [
+    "capitalizedName = C_CharacterServices.CapitalizeCharName(name)"
+   ]
+  },
+  "C_CharacterServices.GetCharacterServiceDisplayData": {
+   "usage": [
+    "info = C_CharacterServices.GetCharacterServiceDisplayData(boostType)"
+   ]
+  },
+  "C_CharacterServices.GetCharacterServiceDisplayDataByVASType": {
+   "usage": [
+    "info = C_CharacterServices.GetCharacterServiceDisplayDataByVASType(vasType)"
+   ]
+  },
+  "C_CharacterServices.GetHardcoreTransferSuperDistrictDestinations": {
+   "usage": [
+    "superDistrictInfos = C_CharacterServices.GetHardcoreTransferSuperDistrictDestinations([guid])"
+   ]
+  },
+  "C_CharacterServices.GetPaidCharacterTransferSuperDistrictDestinations": {
+   "usage": [
+    "superDistrictInfos = C_CharacterServices.GetPaidCharacterTransferSuperDistrictDestinations([guid])"
+   ]
+  },
+  "C_CharacterServices.SetAutomaticBoost": {
+   "usage": [
+    "C_CharacterServices.SetAutomaticBoost([boostType])"
+   ]
+  },
+  "C_CharacterServices.SetAutomaticBoostCharacter": {
+   "usage": [
+    "C_CharacterServices.SetAutomaticBoostCharacter([characterGUID])"
+   ]
+  },
+  "C_Debug.FrameXMLDebug": {
+   "usage": [
+    "debugLevel = C_Debug.FrameXMLDebug([newDebugLevel])"
+   ]
+  },
+  "C_Debug.GetAllPortLocsForMap": {
+   "usage": [
+    "debugPortLocInfos = C_Debug.GetAllPortLocsForMap(uiMapID)"
+   ]
+  },
+  "C_Debug.GetMapDebugObjects": {
+   "usage": [
+    "mapDebugObjects = C_Debug.GetMapDebugObjects(uiMapID)"
+   ]
+  },
+  "C_Debug.TeleportToMapDebugObject": {
+   "usage": [
+    "C_Debug.TeleportToMapDebugObject(debugObjectIndex)"
+   ]
+  },
+  "C_Debug.TeleportToMapLocation": {
+   "usage": [
+    "success = C_Debug.TeleportToMapLocation(uiMapID, mapX, mapY)"
+   ]
+  },
+  "C_FunctionContainers.CreateCallback": {
+   "usage": [
+    "C_FunctionContainers.CreateCallback(func)"
+   ]
+  },
+  "C_Garrison.AllowMissionStartAboveSoftCap": {
+   "usage": [
+    "AllowMissionStartAboveSoftCap(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.AreMissionFollowerRequirementsMet": {
+   "usage": [
+    "AreMissionFollowerRequirementsMet(missionRecID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.AssignFollowerToBuilding": {
+   "usage": [
+    "AssignFollowerToBuilding(plotInstanceID, followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.CanOpenMissionChest": {
+   "usage": [
+    "CanOpenMissionChest(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.CanSpellTargetFollowerIDWithAddAbility": {
+   "usage": [
+    "CanSpellTargetFollowerIDWithAddAbility(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.CancelConstruction": {
+   "usage": [
+    "CancelConstruction(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.CastSpellOnFollower": {
+   "usage": [
+    "CastSpellOnFollower(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.CastSpellOnFollowerAbility": {
+   "usage": [
+    "CastSpellOnFollowerAbility(followerID, abilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.CastSpellOnMission": {
+   "usage": [
+    "CastSpellOnMission(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetAllEncounterThreats": {
+   "usage": [
+    "GetAllEncounterThreats(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetAvailableMissions": {
+   "usage": [
+    "GetAvailableMissions([missionList,] garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBasicMissionInfo": {
+   "usage": [
+    "GetBasicMissionInfo(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuffedFollowersForMission": {
+   "usage": [
+    "GetBuffedFollowersForMission(missionID, displayingAbilities)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildingInfo": {
+   "usage": [
+    "GetBuildingInfo(buildingID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildingTimeRemaining": {
+   "usage": [
+    "GetBuildingTimeRemaining(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildingTooltip": {
+   "usage": [
+    "GetBuildingTooltip(buildingID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildingUpgradeInfo": {
+   "usage": [
+    "GetBuildingUpgradeInfo(buildingID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildings": {
+   "usage": [
+    "GetBuildings(garrisonType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildingsForPlot": {
+   "usage": [
+    "GetBuildingsForPlot(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetBuildingsForSize": {
+   "usage": [
+    "GetBuildingsForSize(garrisonType, uiCategoryID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetClassSpecCategoryInfo": {
+   "usage": [
+    "GetClassSpecCategoryInfo(garrFollowerType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetCombatAllyMission": {
+   "usage": [
+    "GetCombatAllyMission(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetCompleteMissions": {
+   "usage": [
+    "GetCompleteMissions([missionList,] garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetCompleteTalent": {
+   "usage": [
+    "GetCompleteTalent(garrisonType);"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetCurrencyTypes": {
+   "usage": [
+    "GetCurrencyTypes(garrType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilities": {
+   "usage": [
+    "GetFollowerAbilities(guid|id)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityAtIndexByID": {
+   "usage": [
+    "GetFollowerAbilityAtIndexByID(garrFollowerID, index)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityCountersForMechanicTypes": {
+   "usage": [
+    "GetFollowerAbilityCountersForMechanicTypes(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityDescription": {
+   "usage": [
+    "GetFollowerAbilityDescription(garrAbilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityIcon": {
+   "usage": [
+    "GetFollowerAbilityIcon(garrAbilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityInfo": {
+   "usage": [
+    "GetFollowerAbilityInfo(garrAbilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityIsTrait": {
+   "usage": [
+    "GetFollowerAbilityIsTrait(garrAbilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityLink": {
+   "usage": [
+    "GetFollowerAbilityLink(abilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerAbilityName": {
+   "usage": [
+    "GetFollowerAbilityName(garrAbilityID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerBiasForMission": {
+   "usage": [
+    "GetFollowerBiasForMission(missionID, followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerClassSpec": {
+   "usage": [
+    "GetFollowerClassSpec(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerClassSpecAtlas": {
+   "usage": [
+    "GetFollowerClassSpecAtlas(garrSpecID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerClassSpecByID": {
+   "usage": [
+    "GetFollowerClassSpecByID(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerClassSpecName": {
+   "usage": [
+    "GetFollowerClassSpecName(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerDisplayID": {
+   "usage": [
+    "GetFollowerDisplayID(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerInfo": {
+   "usage": [
+    "GetFollowerInfo(guid|id)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerIsTroop": {
+   "usage": [
+    "GetFollowerIsTroop(guid|id)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerItemLevelAverage": {
+   "usage": [
+    "GetFollowerItemLevelAverage(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerItems": {
+   "usage": [
+    "GetFollowerItems(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerLevel": {
+   "usage": [
+    "GetFollowerLevel(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerLevelXP": {
+   "usage": [
+    "GetFollowerLevelXP(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerLink": {
+   "usage": [
+    "GetFollowerLink(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerLinkByID": {
+   "usage": [
+    "GetFollowerLinkByID(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerMissionTimeLeft": {
+   "usage": [
+    "GetFollowerMissionTimeLeft(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerMissionTimeLeftSeconds": {
+   "usage": [
+    "GetFollowerMissionTimeLeftSeconds(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerModelItems": {
+   "usage": [
+    "GetFollowerModelItems(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerName": {
+   "usage": [
+    "GetFollowerName(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerNameByID": {
+   "usage": [
+    "GetFollowerNameByID(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerPortraitIconID": {
+   "usage": [
+    "GetFollowerPortraitIconID(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerPortraitIconIDByID": {
+   "usage": [
+    "GetFollowerPortraitIconIDByID(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerQuality": {
+   "usage": [
+    "GetFollowerQuality(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerQualityTable": {
+   "usage": [
+    "GetFollowerQualityTable(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerRecentlyGainedAbilityIDs": {
+   "usage": [
+    "GetFollowerRecentlyGainedAbilityIDs(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerRecentlyGainedTraitIDs": {
+   "usage": [
+    "GetFollowerRecentlyGainedTraitIDs(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerShipments": {
+   "usage": [
+    "GetFollowerShipments(garrTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerSoftCap": {
+   "usage": [
+    "GetFollowerSoftCap(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerStatus": {
+   "usage": [
+    "GetFollowerStatus(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerTraitAtIndexByID": {
+   "usage": [
+    "GetFollowerTraitAtIndexByID(garrFollowerID, index)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerTypeByID": {
+   "usage": [
+    "GetFollowerTypeByID(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerTypeByMissionID": {
+   "usage": [
+    "GetFollowerTypeByMissionID(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerXP": {
+   "usage": [
+    "GetFollowerXP(followerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerXPTable": {
+   "usage": [
+    "GetFollowerXPTable(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowerZoneSupportAbilities": {
+   "usage": [
+    "GetFollowerZoneSupportAbilities(guid|id)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowersSpellsForMission": {
+   "usage": [
+    "GetFollowersSpellsForMission(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetFollowersTraitsForMission": {
+   "usage": [
+    "GetFollowersTraitsForMission(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetGarrisonInfo": {
+   "usage": [
+    "GetGarrisonInfo(garrisonType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetGarrisonUpgradeCost": {
+   "usage": [
+    "GetGarrisonUpgradeCost(followerType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetInProgressMissions": {
+   "usage": [
+    "GetInProgressMissions([missionList,] garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetLandingPageItems": {
+   "usage": [
+    "GetLandingPageItems(garrTypeID [, noSort])"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetLandingPageShipmentInfo": {
+   "usage": [
+    "GetLandingPageShipmentInfo(buildingID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetLandingPageShipmentInfoByContainerID": {
+   "usage": [
+    "GetLandingPageShipmentInfoByContainerID(shipmentContainerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetLooseShipments": {
+   "usage": [
+    "GetLooseShipments(garrTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionBonusAbilityEffects": {
+   "usage": [
+    "GetMissionBonusAbilityEffects(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionCost": {
+   "usage": [
+    "GetMissionCost(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionDisplayIDs": {
+   "usage": [
+    "GetMissionDisplayIDs(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionLink": {
+   "usage": [
+    "GetMissionLink(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionMaxFollowers": {
+   "usage": [
+    "GetMissionMaxFollowers(garrMissionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionName": {
+   "usage": [
+    "GetMissionName(garrMissionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionRewardInfo": {
+   "usage": [
+    "GetMissionRewardInfo(garrMissionID [, missionDBID])"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionSuccessChance": {
+   "usage": [
+    "GetMissionSuccessChance(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetMissionTimes": {
+   "usage": [
+    "GetMissionTimes(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetNumFollowerActivationsRemaining": {
+   "usage": [
+    "GetNumFollowerActivationsRemaining(garrTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetNumFollowersForMechanic": {
+   "usage": [
+    "GetNumFollowersForMechanic(followerType, mechanicID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetNumFollowersOnMission": {
+   "usage": [
+    "GetNumFollowersOnMission(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetOwnedBuildingInfo": {
+   "usage": [
+    "GetOwnedBuildingInfo(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetOwnedBuildingInfoAbbrev": {
+   "usage": [
+    "GetOwnedBuildingInfoAbbrev(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPartyBuffs": {
+   "usage": [
+    "GetPartyBuffs(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPartyMentorLevels": {
+   "usage": [
+    "GetPartyMentorLevels(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPartyMissionInfo": {
+   "usage": [
+    "GetPartyMissionInfo(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPendingShipmentInfo": {
+   "usage": [
+    "GetPendingShipmentInfo(index)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPlots": {
+   "usage": [
+    "GetPlots(followerType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPlotsForBuilding": {
+   "usage": [
+    "GetPlotsForBuilding(buildingID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetPossibleFollowersForBuilding": {
+   "usage": [
+    "GetPossibleFollowersForBuilding(followerType, plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetRecruitAbilities": {
+   "usage": [
+    "GetRecruitAbilities(index)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetRecruiterAbilityList": {
+   "usage": [
+    "GetRecruiterAbilityList(traits)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetShipmentReagentCurrencyInfo": {
+   "usage": [
+    "GetShipmentReagentCurrencyInfo(currencyIndex)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetShipmentReagentInfo": {
+   "usage": [
+    "GetShipmentReagentInfo(reagentIndex)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetShipmentReagentItemLink": {
+   "usage": [
+    "GetShipmentReagentItemLink(reagentIndex)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.GetTabForPlot": {
+   "usage": [
+    "GetTabForPlot(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.IsAboveFollowerSoftCap": {
+   "usage": [
+    "IsAboveFollowerSoftCap(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.IsFollowerCollected": {
+   "usage": [
+    "IsFollowerCollected(garrFollowerID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.IsMechanicFullyCountered": {
+   "usage": [
+    "IsMechanicFullyCountered(missionID, followerID, mechanicID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.IsPlayerInGarrison": {
+   "usage": [
+    "IsPlayerInGarrison(garrType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.MarkMissionComplete": {
+   "usage": [
+    "MarkMissionComplete(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.MissionBonusRoll": {
+   "usage": [
+    "MissionBonusRoll(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.PlaceBuilding": {
+   "usage": [
+    "PlaceBuilding(plotInstanceID, buildingID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.RecruitFollower": {
+   "usage": [
+    "RecruitFollower(dbID)",
+    "RecruitFollower(followerIndex)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.RenameFollower": {
+   "usage": [
+    "RenameFollower(followerID, name)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.RequestClassSpecCategoryInfo": {
+   "usage": [
+    "RequestClassSpecCategoryInfo(garrFollowerTypeID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.RequestGarrisonUpgradeable": {
+   "usage": [
+    "RequestGarrisonUpgradeable(followerType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.ResearchTalent": {
+   "usage": [
+    "ResearchTalent(garrTalentID, garrTalentRank)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SearchForFollower": {
+   "usage": [
+    "SearchForFollower(guid|id, searchString)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SetBuildingActive": {
+   "usage": [
+    "SetBuildingActive(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SetFollowerFavorite": {
+   "usage": [
+    "SetFollowerFavorite(followerID, true/false)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SetFollowerInactive": {
+   "usage": [
+    "SetFollowerInactive(followerID, true/false)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SetRecruitmentPreferences": {
+   "usage": [
+    "SetRecruitmentPreferences(mechanicTypeID, traitID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SetUsingPartyGarrison": {
+   "usage": [
+    "SetUsingPartyGarrison(enabled)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.ShouldShowMapTab": {
+   "usage": [
+    "ShouldShowMapTab(garrType)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.ShowFollowerNameInErrorMessage": {
+   "usage": [
+    "ShowFollowerNameInErrorMessage(missionRecID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.StartMission": {
+   "usage": [
+    "StartMission(missionID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.SwapBuildings": {
+   "usage": [
+    "SwapBuildings(plotInstanceID1, plotInstanceID2)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.UpgradeBuilding": {
+   "usage": [
+    "UpgradeBuilding(plotInstanceID)"
+   ],
+   "bare": true
+  },
+  "C_Garrison.UpgradeGarrison": {
+   "usage": [
+    "UpgradeGarrison(followerType)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.CanHeirloomUpgradeFromPending": {
+   "usage": [
+    "CanHeirloomUpgradeFromPending(heirloomItemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.CreateHeirloom": {
+   "usage": [
+    "CreateHeirloom(itemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.GetHeirloomInfo": {
+   "usage": [
+    "GetHeirloomInfo(itemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.GetHeirloomItemIDFromDisplayedIndex": {
+   "usage": [
+    "GetHeirloomItemIDFromDisplayedIndex(heirloomIndex)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.GetHeirloomLink": {
+   "usage": [
+    "GetHeirloomLink(itemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.GetHeirloomMaxUpgradeLevel": {
+   "usage": [
+    "GetHeirloomMaxUpgradeLevel(itemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.IsItemHeirloom": {
+   "usage": [
+    "IsItemHeirloom(itemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.PlayerHasHeirloom": {
+   "usage": [
+    "PlayerHasHeirloom(itemID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.SetClassAndSpecFilters": {
+   "usage": [
+    "SetClassAndSpecFilters(classID, specID)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.SetCollectedHeirloomFilter": {
+   "usage": [
+    "SetCollectedHeirloomFilter(value)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.SetUncollectedHeirloomFilter": {
+   "usage": [
+    "SetUncollectedHeirloomFilter(value)"
+   ],
+   "bare": true
+  },
+  "C_Heirloom.UpgradeHeirloom": {
+   "usage": [
+    "UpgradeHeirloom(itemID)"
+   ],
+   "bare": true
+  },
+  "C_HouseExterior.GetFixtureDebugInfoForGUID": {
+   "usage": [
+    "info = C_HouseExterior.GetFixtureDebugInfoForGUID(fixtureGUID)"
+   ]
+  },
+  "C_HousingCatalog.GetCatalogEntryDebugInfoForID": {
+   "usage": [
+    "info = C_HousingCatalog.GetCatalogEntryDebugInfoForID(entryVariantID)"
+   ]
+  },
+  "C_HousingDecor.GetDecorDebugInfoForGUID": {
+   "usage": [
+    "info = C_HousingDecor.GetDecorDebugInfoForGUID(decorGUID)"
+   ]
+  },
+  "C_LFGList.AcceptInvite": {
+   "usage": [
+    "AcceptInvite(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.ApplyToGroup": {
+   "usage": [
+    "ApplyToGroup(resultID, tankOK, healerOK, damageOK)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.CancelApplication": {
+   "usage": [
+    "CancelApplication(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.DeclineApplicant": {
+   "usage": [
+    "DeclineApplicant(applicantID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.DeclineInvite": {
+   "usage": [
+    "DeclineInvite(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetActivityIDForQuestID": {
+   "usage": [
+    "GetActivityIDForQuestID(questID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetApplicantMemberInfo": {
+   "usage": [
+    "GetApplicantMemberInfo(applicantID, memberIndex)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetApplicantMemberStats": {
+   "usage": [
+    "GetApplicantMemberStats(applicantID, memberIndex)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetApplicationInfo": {
+   "usage": [
+    "GetApplicationInfo(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetSearchResultEncounterInfo": {
+   "usage": [
+    "GetSearchResultEncounterInfo(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetSearchResultFriends": {
+   "usage": [
+    "GetSearchResultFriends(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.GetSearchResultMemberCounts": {
+   "usage": [
+    "GetSearchResultMemberCounts(resultID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.InviteApplicant": {
+   "usage": [
+    "InviteApplicant(applicantID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.RemoveApplicant": {
+   "usage": [
+    "RemoveApplicant(applicantID)"
+   ],
+   "bare": true
+  },
+  "C_LFGList.SetApplicantMemberRole": {
+   "usage": [
+    "SetApplicantMemberRole(applicantID, memberIdx, \"ROLE\")"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.CanPetSwapIn": {
+   "usage": [
+    "CanPetSwapIn(petSlotIndex)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.GetAbilityEffectInfo": {
+   "usage": [
+    "GetAbilityEffectInfo(abilityID, turnIndex, effectIndex, paramName)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.GetAbilityInfoByID": {
+   "usage": [
+    "GetAbilityInfoByID(abilityID)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.GetAbilityProcTurnIndex": {
+   "usage": [
+    "GetAbilityProcTurnIndex(abilityID, procType)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.GetAbilityStateModification": {
+   "usage": [
+    "GetAbilityStateModification(abilityID, stateID)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.GetAttackModifier": {
+   "usage": [
+    "GetAttackModifier(attackType, defenseType)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.SetPendingReportBattlePetTarget": {
+   "usage": [
+    "SetPendingReportBattlePetTarget(petIndex)"
+   ],
+   "bare": true
+  },
+  "C_PetBattles.SetPendingReportTargetFromUnit": {
+   "usage": [
+    "SetPendingReportTargetFromUnit(unit)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.CagePetByID": {
+   "usage": [
+    "CagePetByID(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.FindPetIDByName": {
+   "usage": [
+    "FindPetIDByName(\"petName\")"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetNumCollectedInfo": {
+   "usage": [
+    "GetNumCollectedInfo(speciesID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetPetAbilityList": {
+   "usage": [
+    "GetPetAbilityList(speciesID, abilityIDTable, abilityLevelTable)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetPetCooldownByGUID": {
+   "usage": [
+    "GetPetCooldownByGUID(ID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetPetInfoByIndex": {
+   "usage": [
+    "GetPetInfoByIndex(index)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetPetInfoBySpeciesID": {
+   "usage": [
+    "GetPetInfoBySpeciesID(speciesID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetPetModelSceneInfoBySpeciesID": {
+   "usage": [
+    "GetPetModelSceneInfoBySpeciesID(speciesID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.GetPetStats": {
+   "usage": [
+    "GetPetStats(ID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.IsFilterChecked": {
+   "usage": [
+    "IsFilterChecked(filter)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.IsPetSourceChecked": {
+   "usage": [
+    "IsPetSourceChecked(petSourceIndex)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.IsPetTypeChecked": {
+   "usage": [
+    "IsPetTypeChecked(petTypeIndex)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetCanBeReleased": {
+   "usage": [
+    "PetCanBeReleased(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsFavorite": {
+   "usage": [
+    "PetIsFavorite(ID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsHurt": {
+   "usage": [
+    "PetIsHurt(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsLockedForConvert": {
+   "usage": [
+    "PetIsLockedForConvert(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsRevoked": {
+   "usage": [
+    "PetIsRevoked(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsSlotted": {
+   "usage": [
+    "PetIsSlotted(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsTradable": {
+   "usage": [
+    "PetIsTradable(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetIsUsable": {
+   "usage": [
+    "PetIsUsable(ID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PetNeedsFanfare": {
+   "usage": [
+    "PetNeedsFanfare(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.PickupPet": {
+   "usage": [
+    "PickupPet(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.ReleasePetByID": {
+   "usage": [
+    "ReleasePetByID(petID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetAbility": {
+   "usage": [
+    "SetAbility(slotIndex, spellIndex, petSpellID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetAllPetSourcesChecked": {
+   "usage": [
+    "SetAllPetSourcesChecked(checked)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetAllPetTypesChecked": {
+   "usage": [
+    "SetAllPetTypesChecked(checked)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetCustomName": {
+   "usage": [
+    "SetCustomName(petID, name)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetFilterChecked": {
+   "usage": [
+    "SetFilterChecked(filter, value)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetPetLoadOutInfo": {
+   "usage": [
+    "SetPetLoadOutInfo(slot, petID)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetPetSourceChecked": {
+   "usage": [
+    "SetPetSourceChecked(petSourceIndex, value)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SetPetTypeFilter": {
+   "usage": [
+    "SetPetTypeFilter(petTypeIndex, value)"
+   ],
+   "bare": true
+  },
+  "C_PetJournal.SummonPetByGUID": {
+   "usage": [
+    "SummonPetByGUID(petGUID)"
+   ],
+   "bare": true
+  },
+  "C_PrototypeDialog.EnsureRemoved": {
+   "usage": [
+    "C_PrototypeDialog.EnsureRemoved(instanceID)"
+   ]
+  },
+  "C_PrototypeDialog.SelectOption": {
+   "usage": [
+    "C_PrototypeDialog.SelectOption(instanceID, optionIndex)"
+   ]
+  },
+  "C_Reincarnation.StartReincarnation": {
+   "usage": [
+    "C_Reincarnation.StartReincarnation(guid, name, className, level)"
+   ]
+  },
+  "C_SharedCharacterServices.SetCharacterUpgradePopupSeen": {
+   "usage": [
+    "SetCharacterUpgradePopupSeen(expansion_id)"
+   ],
+   "bare": true
+  },
+  "C_SharedCharacterServices.SetExpansionTrialPopupSeen": {
+   "usage": [
+    "SetExpansionTrialPopupSeen(expansion_id)"
+   ],
+   "bare": true
+  },
+  "C_SharedCharacterServices.SetPromotionalPopupSeen": {
+   "usage": [
+    "SetPromotionalPopupSeen(seen)"
+   ],
+   "bare": true
+  },
+  "C_SpectatingUI.GetSpectatingPlayerSpellItemQuality": {
+   "usage": [
+    "quality = C_SpectatingUI.GetSpectatingPlayerSpellItemQuality(inventorySlot)"
+   ]
+  },
+  "C_SpectatingUI.SpectateChange": {
+   "usage": [
+    "C_SpectatingUI.SpectateChange(nextTarget)"
+   ]
+  },
+  "C_StringUtil.GetDefaultAbbreviationBreakpoints": {
+   "usage": [
+    "breakpoints = C_StringUtil.GetDefaultAbbreviationBreakpoints([locale])"
+   ]
+  },
+  "C_ToyBox.GetToyFromIndex": {
+   "usage": [
+    "GetToyFromIndex(itemIndex)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.GetToyInfo": {
+   "usage": [
+    "GetToyInfo(itemID)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.GetToyLink": {
+   "usage": [
+    "GetToyLink(itemID)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.IsExpansionTypeFilterChecked": {
+   "usage": [
+    "IsExpansionTypeFilterChecked(expansionIndex)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.IsToyUsable": {
+   "usage": [
+    "IsToyUsable(itemID)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.PickupToyBoxItem": {
+   "usage": [
+    "PickupToyBoxItem(itemID)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.SetExpansionTypeFilter": {
+   "usage": [
+    "SetExpansionTypeFilter(expansionIndex, checked)"
+   ],
+   "bare": true
+  },
+  "C_ToyBox.SetFilterString": {
+   "usage": [
+    "SetFilterString(string)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetFilterableInventorySlotName": {
+   "usage": [
+    "GetFilterableInventorySlotName(index)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetRecipeCooldown": {
+   "usage": [
+    "GetRecipeCooldown(recipeID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetRecipeItemLink": {
+   "usage": [
+    "GetRecipeItemLink(recipeID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetRecipeLink": {
+   "usage": [
+    "GetRecipeLink(recipeID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetRecipeSourceText": {
+   "usage": [
+    "GetRecipeSourceText(recipeID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetSubCategories": {
+   "usage": [
+    "GetSubCategories(categoryID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetTradeSkillLineForRecipe": {
+   "usage": [
+    "GetTradeSkillLineForRecipe(recipeID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.GetTradeSkillTexture": {
+   "usage": [
+    "GetTradeSkillTexture(tradeSkillID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.IsAnyRecipeFromSource": {
+   "usage": [
+    "IsAnyRecipeFromSource(sourceType)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.IsInventorySlotFiltered": {
+   "usage": [
+    "IsInventorySlotFiltered(index)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.IsRecipeCategoryFiltered": {
+   "usage": [
+    "IsRecipeCategoryFiltered(categoryID [, subCategoryID])"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.IsRecipeFavorite": {
+   "usage": [
+    "IsRecipeFavorite(recipeID)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.IsRecipeSourceTypeFiltered": {
+   "usage": [
+    "IsRecipeSourceTypeFiltered(sourceType)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.SetInventorySlotFilter": {
+   "usage": [
+    "SetInventorySlotFilter(index [, on\\off, exclusive])"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.SetRecipeCategoryFilter": {
+   "usage": [
+    "SetRecipeCategoryFilter(categoryID [, subCategoryID])"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.SetRecipeFavorite": {
+   "usage": [
+    "SetRecipeFavorite(recipeID, favorite)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.SetRecipeItemLevelFilter": {
+   "usage": [
+    "SetRecipeItemLevelFilter(minLevel, maxLevel)"
+   ],
+   "bare": true
+  },
+  "C_TradeSkillUI.SetRecipeSourceTypeFilter": {
+   "usage": [
+    "SetRecipeSourceTypeFilter(sourceIndex, filtered)",
+    "SetRecipeSourceTypeFilter(sourceType, filtered)"
+   ],
+   "bare": true
+  },
+  "C_Trophy.MonumentChangeAppearanceToTrophyID": {
+   "usage": [
+    "MonumentChangeAppearanceToTrophyID(trophyID)"
+   ],
+   "bare": true
+  },
+  "C_Trophy.MonumentSaveSelection": {
+   "usage": [
+    "MonumentSaveSelection(trophyID)"
+   ],
+   "bare": true
+  },
+  "C_WoWLabsMatchmaking.AcceptPartyInvite": {
+   "usage": [
+    "success = C_WoWLabsMatchmaking.AcceptPartyInvite(inviterGUID)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.DeclinePartyInvite": {
+   "usage": [
+    "C_WoWLabsMatchmaking.DeclinePartyInvite(inviterGUID)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.GetPartyInviteByIndex": {
+   "usage": [
+    "playerName, inviterGUID = C_WoWLabsMatchmaking.GetPartyInviteByIndex(partyInviteIndex)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.IsPlayer": {
+   "usage": [
+    "isActivePlayer = C_WoWLabsMatchmaking.IsPlayer(member)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.IsWowLabsMatchmakingMember": {
+   "usage": [
+    "isMatchmakingMember = C_WoWLabsMatchmaking.IsWowLabsMatchmakingMember(member)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.RemovePlayerFromParty": {
+   "usage": [
+    "success = C_WoWLabsMatchmaking.RemovePlayerFromParty(removeeGUID)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.SendPartyInvite": {
+   "usage": [
+    "success = C_WoWLabsMatchmaking.SendPartyInvite(inviteeBnetAccountID)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.SetAutoQueueOnLogout": {
+   "usage": [
+    "C_WoWLabsMatchmaking.SetAutoQueueOnLogout(autoQueue [, queueType])"
+   ]
+  },
+  "C_WoWLabsMatchmaking.SetPartyPlaylistEntry": {
+   "usage": [
+    "success = C_WoWLabsMatchmaking.SetPartyPlaylistEntry(playlistEntryID)"
+   ]
+  },
+  "C_WoWLabsMatchmaking.SetPlayerReady": {
+   "usage": [
+    "success = C_WoWLabsMatchmaking.SetPlayerReady(isReady)"
+   ]
+  },
+  "C_WowLabsDataManager.SelectWoWLabsArea": {
+   "usage": [
+    "C_WowLabsDataManager.SelectWoWLabsArea(wowLabsAreaID)"
+   ]
+  },
+  "C_WowTokenPublic.GetListedAuctionableTokenInfo": {
+   "usage": [
+    "GetListedAuctionableTokenInfo(index)"
+   ],
+   "bare": true
+  },
+  "CallCompanion": {
+   "usage": [
+    "CallCompanion(type, index)"
+   ]
+  },
+  "CanAffordMerchantItem": {
+   "usage": [
+    "CanAffordMerchantItem(index)"
+   ]
+  },
+  "CanEditGuildTabInfo": {
+   "usage": [
+    "CanEditGuildTabInfo(tab)"
+   ]
+  },
+  "CanViewGuildRecipes": {
+   "usage": [
+    "CanViewGuildRecipes(skillLineID)"
+   ]
+  },
+  "CancelMasterLootRoll": {
+   "usage": [
+    "CancelMasterLootRoll(slot)"
+   ]
+  },
+  "CancelSpellByName": {
+   "usage": [
+    "CancelSpellByName(name)"
+   ]
+  },
+  "CancelUnitBuff": {
+   "usage": [
+    "CancelUnitBuff(\"unit\", [index][, \"filter\"])"
+   ]
+  },
+  "CastPetAction": {
+   "usage": [
+    "CastPetAction(index, target)"
+   ]
+  },
+  "CastShapeshiftForm": {
+   "usage": [
+    "CastShapeshiftForm(index)"
+   ]
+  },
+  "CastSpellByID": {
+   "usage": [
+    "CastSpellByID(spellID[, target])"
+   ]
+  },
+  "CastSpellByName": {
+   "usage": [
+    "CastSpellByName(name[, target])"
+   ]
+  },
+  "ChangeChatColor": {
+   "usage": [
+    "ChangeChatColor(chatType, r, g, b)"
+   ]
+  },
+  "ChannelSetAllSilent": {
+   "usage": [
+    "ChannelSetAllSilent([channelNumber | channelName], memberName, silenceOn)"
+   ]
+  },
+  "ChannelSetPartyMemberSilent": {
+   "usage": [
+    "ChannelSetPartyMemberSilent(partyMemberName, silenceOn)"
+   ]
+  },
+  "ClearAllLFGDungeons": {
+   "usage": [
+    "ClearAllLFGDungeons(LE_LFG_CATEGORY)"
+   ]
+  },
+  "ClearOverrideBindings": {
+   "usage": [
+    "ClearOverrideBindings(owner)"
+   ]
+  },
+  "ClickTargetTradeButton": {
+   "usage": [
+    "ClickTargetTradeButton(index)"
+   ]
+  },
+  "ClickTradeButton": {
+   "usage": [
+    "ClickTradeButton(index)"
+   ]
+  },
+  "CollapseGuildTradeSkillHeader": {
+   "usage": [
+    "CollapseGuildTradeSkillHeader(trade skill ID)"
+   ]
+  },
+  "CollapseQuestHeader": {
+   "usage": [
+    "CollapseQuestHeader(index[, isAuto])"
+   ]
+  },
+  "CollapseWarGameHeader": {
+   "usage": [
+    "CollapseWarGameHeader(index)"
+   ]
+  },
+  "ConfirmLootRoll": {
+   "usage": [
+    "ConfirmLootRoll(id, rollType)"
+   ]
+  },
+  "CreateFont": {
+   "usage": [
+    "CreateFont(\"name\")"
+   ]
+  },
+  "CreateFrame": {
+   "usage": [
+    "CreateFrame(\"frameType\" [, \"name\"] [, parent] [, \"template\"] [, id])"
+   ]
+  },
+  "CreateMacro": {
+   "usage": [
+    "CreateMacro(name, iconFileName, body, perCharacter)"
+   ]
+  },
+  "CreateNewRaidProfile": {
+   "usage": [
+    "CreateNewRaidProfile(\"name\"[, \"baseOnProfile\"])"
+   ]
+  },
+  "DeclineSpellConfirmationPrompt": {
+   "usage": [
+    "DeclineSpellConfirmationPrompt(spellID)"
+   ]
+  },
+  "DeleteInboxItem": {
+   "usage": [
+    "DeleteInboxItem(index)"
+   ]
+  },
+  "DeleteRaidProfile": {
+   "usage": [
+    "DeleteRaidProfile(\"profile\")"
+   ]
+  },
+  "DepositGuildBankMoney": {
+   "usage": [
+    "DepositGuildBankMoney(money)"
+   ]
+  },
+  "DismissCompanion": {
+   "usage": [
+    "DismissCompanion(type)"
+   ]
+  },
+  "DoMasterLootRoll": {
+   "usage": [
+    "DoMasterLootRoll(slot)"
+   ]
+  },
+  "DoesTemplateExist": {
+   "usage": [
+    "DoesTemplateExist(\"template\")"
+   ]
+  },
+  "DungeonAppearsInRandomLFD": {
+   "usage": [
+    "DungeonAppearsInRandomLFD(dungeonID)"
+   ]
+  },
+  "EJ_GetEncounterInfo": {
+   "usage": [
+    "EJ_GetEncounterInfo(ID)"
+   ]
+  },
+  "EJ_GetEncounterInfoByIndex": {
+   "usage": [
+    "EJ_GetEncounterInfoByIndex(index, [instanceID])"
+   ]
+  },
+  "EJ_GetInstanceByIndex": {
+   "usage": [
+    "EJ_GetInstanceByIndex(index, isRaid)"
+   ]
+  },
+  "EJ_GetInstanceForMap": {
+   "usage": [
+    "EJ_GetInstanceForMap(mapID)"
+   ]
+  },
+  "EJ_GetInvTypeSortOrder": {
+   "usage": [
+    "EJ_GetInvTypeSortOrder(invType)"
+   ]
+  },
+  "EJ_GetNumEncountersForLootByIndex": {
+   "usage": [
+    "EJ_GetNumEncountersForLootByIndex(index)"
+   ]
+  },
+  "EJ_GetSectionPath": {
+   "usage": [
+    "EJ_GetSectionPath(id)"
+   ]
+  },
+  "EJ_GetTierInfo": {
+   "usage": [
+    "EJ_GetTierInfo(index)"
+   ]
+  },
+  "EJ_HandleLinkPath": {
+   "usage": [
+    "EJ_HandleLinkPath(type, id)"
+   ]
+  },
+  "EJ_IsValidInstanceDifficulty": {
+   "usage": [
+    "EJ_IsValidInstanceDifficulty(difficulty)"
+   ]
+  },
+  "EJ_SelectEncounter": {
+   "usage": [
+    "EJ_SelectEncounter(ID)"
+   ]
+  },
+  "EJ_SelectInstance": {
+   "usage": [
+    "EJ_SelectInstance(ID)"
+   ]
+  },
+  "EJ_SelectTier": {
+   "usage": [
+    "EJ_SelectTier(index)"
+   ]
+  },
+  "EJ_SetDifficulty": {
+   "usage": [
+    "EJ_SetDifficulty(difficulty)"
+   ]
+  },
+  "EJ_SetLootFilter": {
+   "usage": [
+    "EJ_SetLootFilter(classID, specID)"
+   ]
+  },
+  "EJ_SetSearch": {
+   "usage": [
+    "EJ_SetSearch(search string)"
+   ]
+  },
+  "ExpandGuildTradeSkillHeader": {
+   "usage": [
+    "ExpandGuildTradeSkillHeader(trade skill ID)"
+   ]
+  },
+  "ExpandQuestHeader": {
+   "usage": [
+    "ExpandQuestHeader(index[, isAuto])"
+   ]
+  },
+  "ExpandWarGameHeader": {
+   "usage": [
+    "ExpandWarGameHeader(index)"
+   ]
+  },
+  "FlagTutorial": {
+   "usage": [
+    "FlagTutorial(\"tutorial\")"
+   ]
+  },
+  "FlipCameraYaw": {
+   "usage": [
+    "FlipCameraYaw(degrees)"
+   ]
+  },
+  "FlyoutHasSpell": {
+   "usage": [
+    "FlyoutHasSpell(flyoutID, spellID)"
+   ]
+  },
+  "GMReportLag": {
+   "usage": [
+    "GMReportLag(number)"
+   ]
+  },
+  "GMRequestPlayerInfo": {
+   "usage": [
+    "GMRequestPlayerInfo(playerName)"
+   ]
+  },
+  "GMSurveyAnswerSubmit": {
+   "usage": [
+    "GMSurveyAnswerSubmit(question, rank, comment)"
+   ]
+  },
+  "GMSurveyCommentSubmit": {
+   "usage": [
+    "GMSurveyCommentSubmit(comment)"
+   ]
+  },
+  "GetAchievementCategory": {
+   "usage": [
+    "GetAchievementCategory(achievementID)"
+   ]
+  },
+  "GetAchievementComparisonInfo": {
+   "usage": [
+    "GetAchievementComparisonInfo(achievementID)"
+   ]
+  },
+  "GetAchievementCriteriaInfo": {
+   "usage": [
+    "GetAchievementCriteriaInfo(achievementID, criteriaIndex [,countHidden])"
+   ]
+  },
+  "GetAchievementCriteriaInfoByID": {
+   "usage": [
+    "GetAchievementCriteriaInfoByID(achievementID, criteriaIndex)"
+   ]
+  },
+  "GetAchievementInfo": {
+   "usage": [
+    "GetAchievementInfo(achievementID)"
+   ]
+  },
+  "GetAchievementLink": {
+   "usage": [
+    "GetAchievementLink(achievementID)"
+   ]
+  },
+  "GetAchievementNumCriteria": {
+   "usage": [
+    "GetAchievementNumCriteria(achievementID [,countHidden])"
+   ]
+  },
+  "GetAchievementNumRewards": {
+   "usage": [
+    "GetAchievementNumRewards(achievementID)",
+    "GetAchievementNumRewards(achievementID, rewardIndex)"
+   ]
+  },
+  "GetActionInfo": {
+   "usage": [
+    "GetActionInfo(slot)"
+   ]
+  },
+  "GetActiveQuestID": {
+   "usage": [
+    "GetActiveQuestID(index)"
+   ]
+  },
+  "GetActiveTitle": {
+   "usage": [
+    "GetActiveTitle(index)"
+   ]
+  },
+  "GetArenaOpponentSpec": {
+   "usage": [
+    "specializationID, gender = GetArenaOpponentSpec(index)"
+   ]
+  },
+  "GetAutoQuestPopUp": {
+   "usage": [
+    "GetAutoQuestPopUp(index)"
+   ]
+  },
+  "GetAvailableQuestInfo": {
+   "usage": [
+    "GetAvailableQuestInfo(index)"
+   ]
+  },
+  "GetAvailableTitle": {
+   "usage": [
+    "GetAvailableTitle(index)"
+   ]
+  },
+  "GetBattlefieldEstimatedWaitTime": {
+   "usage": [
+    "GetBattlefieldEstimatedWaitTime(id)"
+   ]
+  },
+  "GetBattlefieldPortExpiration": {
+   "usage": [
+    "GetBattlefieldPortExpiration(id)"
+   ]
+  },
+  "GetBattlefieldStatus": {
+   "usage": [
+    "GetBattlefieldStatus(id)"
+   ]
+  },
+  "GetBattlefieldTeamInfo": {
+   "usage": [
+    "GetBattlefieldTeamInfo(index)"
+   ]
+  },
+  "GetBattlefieldTimeWaited": {
+   "usage": [
+    "GetBattlefieldTimeWaited(id)"
+   ]
+  },
+  "GetBinding": {
+   "usage": [
+    "GetBinding(index, [AlwaysIncludeGamepad])"
+   ]
+  },
+  "GetBindingAction": {
+   "usage": [
+    "GetBindingAction(\"KEY\"[, checkOverride, context])"
+   ]
+  },
+  "GetBindingKey": {
+   "usage": [
+    "GetBindingKey(\"COMMAND\", [\"AlwaysIncludeGamepad\"])"
+   ]
+  },
+  "GetBuybackItemInfo": {
+   "usage": [
+    "GetBuybackItemInfo(slot)"
+   ]
+  },
+  "GetBuybackItemLink": {
+   "usage": [
+    "GetBuybackItemLink(slot)"
+   ]
+  },
+  "GetCallPetSpellInfo": {
+   "usage": [
+    "GetCallPetSpellInfo(spellID)"
+   ]
+  },
+  "GetCategoryAchievementPoints": {
+   "usage": [
+    "GetCategoryAchievementPoints(categoryID, includeSubCategories)"
+   ]
+  },
+  "GetCategoryInfo": {
+   "usage": [
+    "GetCategoryInfo(categoryID [,tableToUse])",
+    "GetCategoryInfo(categoryID)"
+   ]
+  },
+  "GetCategoryNumAchievements": {
+   "usage": [
+    "GetCategoryNumAchievements(categoryID, includeSuperceded)"
+   ]
+  },
+  "GetChannelDisplayInfo": {
+   "usage": [
+    "GetChannelDisplayInfo(index)"
+   ]
+  },
+  "GetChannelName": {
+   "usage": [
+    "GetChannelName([channelIndex] or [channelName])"
+   ]
+  },
+  "GetChatTypeIndex": {
+   "usage": [
+    "GetChatTypeIndex(type)"
+   ]
+  },
+  "GetChatWindowChannels": {
+   "usage": [
+    "GetChatWindowChannels(index)"
+   ]
+  },
+  "GetChatWindowInfo": {
+   "usage": [
+    "GetChatWindowInfo(index)"
+   ]
+  },
+  "GetChatWindowMessages": {
+   "usage": [
+    "GetChatWindowMessages(index)"
+   ]
+  },
+  "GetChatWindowSavedDimensions": {
+   "usage": [
+    "GetChatWindowSavedDimensions(index)"
+   ]
+  },
+  "GetChatWindowSavedPosition": {
+   "usage": [
+    "GetChatWindowSavedPosition(index)"
+   ]
+  },
+  "GetClassInfo": {
+   "usage": [
+    "GetClassInfo(Index)"
+   ]
+  },
+  "GetClickFrame": {
+   "usage": [
+    "GetClickFrame(\"name\")"
+   ]
+  },
+  "GetCompanionInfo": {
+   "usage": [
+    "GetCompanionInfo(type, index)"
+   ]
+  },
+  "GetComparisonCategoryNumAchievements": {
+   "usage": [
+    "GetComparisonCategoryNumAchievements(categoryID)"
+   ]
+  },
+  "GetComparisonStatistic": {
+   "usage": [
+    "GetComparisonStatistic(achievementID)"
+   ]
+  },
+  "GetCurrentGlyphNameForSpell": {
+   "usage": [
+    "GetCurrentGlyphNameForSpell(spellID)"
+   ]
+  },
+  "GetFilteredAchievementID": {
+   "usage": [
+    "GetFilteredAchievementID(index)"
+   ]
+  },
+  "GetFlexRaidDungeonInfo": {
+   "usage": [
+    "GetFlexRaidDungeonInfo(index)"
+   ]
+  },
+  "GetFramesRegisteredForEvent": {
+   "usage": [
+    "GetFramesRegisteredForEvent(\"event\")"
+   ]
+  },
+  "GetGuildAchievementMemberInfo": {
+   "usage": [
+    "GetGuildAchievementMemberInfo(achievementID, index)"
+   ]
+  },
+  "GetGuildAchievementMembers": {
+   "usage": [
+    "GetGuildAchievementMembers(achievementID)"
+   ]
+  },
+  "GetGuildAchievementNumMembers": {
+   "usage": [
+    "GetGuildAchievementNumMembers(achievementID)"
+   ]
+  },
+  "GetGuildBankItemInfo": {
+   "usage": [
+    "GetGuildBankItemInfo(tab, slot)"
+   ]
+  },
+  "GetGuildBankItemLink": {
+   "usage": [
+    "GetGuildBankItemLink(tab, slot)"
+   ]
+  },
+  "GetGuildBankMoneyTransaction": {
+   "usage": [
+    "GetGuildBankMoneyTransaction(index)"
+   ]
+  },
+  "GetGuildBankTabInfo": {
+   "usage": [
+    "GetGuildBankTabInfo(tab)"
+   ]
+  },
+  "GetGuildBankTabPermissions": {
+   "usage": [
+    "GetGuildBankTabPermissions(tab)"
+   ]
+  },
+  "GetGuildBankText": {
+   "usage": [
+    "GetGuildBankText(tab)"
+   ]
+  },
+  "GetGuildBankTransaction": {
+   "usage": [
+    "GetGuildBankTransaction(tab, index)"
+   ]
+  },
+  "GetGuildChallengeInfo": {
+   "usage": [
+    "GetGuildChallengeInfo(index)"
+   ]
+  },
+  "GetGuildEventInfo": {
+   "usage": [
+    "GetGuildEventInfo(index)"
+   ]
+  },
+  "GetGuildInfo": {
+   "usage": [
+    "GetGuildInfo(\"unit\")"
+   ]
+  },
+  "GetGuildMemberRecipes": {
+   "usage": [
+    "GetGuildMemberRecipes(name, skillLineID)"
+   ]
+  },
+  "GetGuildNewsMemberName": {
+   "usage": [
+    "GetGuildNewsMemberName(index, nameIndex)"
+   ]
+  },
+  "GetGuildRecipeMember": {
+   "usage": [
+    "GetGuildRecipeMember(index)"
+   ]
+  },
+  "GetGuildRewardInfo": {
+   "usage": [
+    "GetGuildRewardInfo(index)"
+   ]
+  },
+  "GetGuildRosterInfo": {
+   "usage": [
+    "GetGuildRosterInfo(index)"
+   ]
+  },
+  "GetGuildRosterLastOnline": {
+   "usage": [
+    "GetGuildRosterLastOnline(index)"
+   ]
+  },
+  "GetGuildTradeSkillInfo": {
+   "usage": [
+    "GetGuildTradeSkillInfo(index)"
+   ]
+  },
+  "GetInboxHeaderInfo": {
+   "usage": [
+    "GetInboxHeaderInfo(index)"
+   ]
+  },
+  "GetInboxInvoiceInfo": {
+   "usage": [
+    "GetInboxInvoiceInfo(index)"
+   ]
+  },
+  "GetInboxItem": {
+   "usage": [
+    "GetInboxItem(messageIndex, attachIndex)"
+   ]
+  },
+  "GetInboxItemLink": {
+   "usage": [
+    "GetInboxItemLink(messageIndex, attachIndex)"
+   ]
+  },
+  "GetInboxText": {
+   "usage": [
+    "GetInboxText(index)"
+   ]
+  },
+  "GetInspectArenaData": {
+   "usage": [
+    "GetInspectArenaData(bracketIndex)"
+   ]
+  },
+  "GetInventoryAlertStatus": {
+   "usage": [
+    "GetInventoryAlertStatus(index)"
+   ]
+  },
+  "GetInventoryItemDurability": {
+   "usage": [
+    "GetInventoryItemDurability(slot)"
+   ]
+  },
+  "GetInventoryItemsForSlot": {
+   "usage": [
+    "GetInventoryItemsForSlot(slot, returnTable, [\"transmogrify\"])"
+   ]
+  },
+  "GetInviteConfirmationInfo": {
+   "usage": [
+    "GetInviteConfirmationInfo(guid)"
+   ]
+  },
+  "GetJournalInfoForSpellConfirmation": {
+   "usage": [
+    "GetJournalInfoForSpellConfirmation(spellID)"
+   ]
+  },
+  "GetLFDChoiceCollapseState": {
+   "usage": [
+    "GetLFDChoiceCollapseState([table])"
+   ]
+  },
+  "GetLFDChoiceOrder": {
+   "usage": [
+    "GetLFDChoiceOrder([table])"
+   ]
+  },
+  "GetLFDLockInfo": {
+   "usage": [
+    "GetLFDLockInfo(dungeonID, playerIndex)"
+   ]
+  },
+  "GetLFDRoleLockInfo": {
+   "usage": [
+    "GetLFDRoleLockInfo(dungeonID, roleID)"
+   ]
+  },
+  "GetLFGCategoryForID": {
+   "usage": [
+    "GetLFGCategoryForID(dungeonID)"
+   ]
+  },
+  "GetLFGCompletionRewardItem": {
+   "usage": [
+    "GetLFGCompletionRewardItem(index)"
+   ]
+  },
+  "GetLFGCompletionRewardItemLink": {
+   "usage": [
+    "GetLFGCompletionRewardItemLink(index)"
+   ]
+  },
+  "GetLFGDungeonEncounterInfo": {
+   "usage": [
+    "GetLFGDungeonEncounterInfo(dungeonID, encounterIndex)"
+   ]
+  },
+  "GetLFGDungeonInfo": {
+   "usage": [
+    "GetLFGDungeonInfo(dungeonID)"
+   ]
+  },
+  "GetLFGDungeonNumEncounters": {
+   "usage": [
+    "GetLFGDungeonNumEncounters(dungeonID)"
+   ]
+  },
+  "GetLFGDungeonRewardCapBarInfo": {
+   "usage": [
+    "GetLFGDungeonRewardCapBarInfo(dungeonID)"
+   ]
+  },
+  "GetLFGDungeonRewardCapInfo": {
+   "usage": [
+    "GetLFGDungeonRewardCapInfo(dungeonID)"
+   ]
+  },
+  "GetLFGDungeonRewardInfo": {
+   "usage": [
+    "GetLFGDungeonRewardInfo(dungeonID, lootIndex)"
+   ]
+  },
+  "GetLFGDungeonRewardLink": {
+   "usage": [
+    "GetLFGDungeonRewardLink(dungeonID, lootIndex)"
+   ]
+  },
+  "GetLFGDungeonRewards": {
+   "usage": [
+    "GetLFGDungeonRewards(dungeonID)"
+   ]
+  },
+  "GetLFGDungeonShortageRewardInfo": {
+   "usage": [
+    "GetLFGDungeonShortageRewardInfo(dungeonID, shortageSeverity, lootIndex)"
+   ]
+  },
+  "GetLFGDungeonShortageRewardLink": {
+   "usage": [
+    "GetLFGDungeonShortageRewardLink(dungeonID, shortageSeverity, lootIndex)"
+   ]
+  },
+  "GetLFGInfoServer": {
+   "usage": [
+    "GetLFGInfoServer(LE_LFG_CATEGORY[, lfgID])"
+   ]
+  },
+  "GetLFGInviteRoleRestrictions": {
+   "usage": [
+    "GetLFGInviteRoleRestrictions(role)"
+   ]
+  },
+  "GetLFGProposalEncounter": {
+   "usage": [
+    "GetLFGProposalEncounter(index)"
+   ]
+  },
+  "GetLFGProposalMember": {
+   "usage": [
+    "GetLFGProposalMember(index)"
+   ]
+  },
+  "GetLFGQueueStats": {
+   "usage": [
+    "GetLFGQueueStats(LE_LFG_CATEGORY[, lfgID])"
+   ]
+  },
+  "GetLFGRandomDungeonInfo": {
+   "usage": [
+    "GetLFGRandomDungeonInfo(index)"
+   ]
+  },
+  "GetLFGRoleShortageRewards": {
+   "usage": [
+    "GetLFGRoleShortageRewards(dungeonID, shortageSeverity)"
+   ]
+  },
+  "GetLFGRoleUpdateMember": {
+   "usage": [
+    "GetLFGRoleUpdateMember(index)"
+   ]
+  },
+  "GetLFGRoleUpdateSlot": {
+   "usage": [
+    "GetLFGRoleUpdateSlot(index)"
+   ]
+  },
+  "GetLFGSuspendedPlayers": {
+   "usage": [
+    "GetLFGSuspendedPlayers(LE_LFG_CATEGORY)"
+   ]
+  },
+  "GetLFRChoiceOrder": {
+   "usage": [
+    "GetLFRChoiceOrder([table])"
+   ]
+  },
+  "GetLanguageByIndex": {
+   "usage": [
+    "GetLanguageByIndex(index)"
+   ]
+  },
+  "GetLooseMacroIcons": {
+   "usage": [
+    "GetLooseMacroIcons([table])"
+   ]
+  },
+  "GetLooseMacroItemIcons": {
+   "usage": [
+    "GetLooseMacroItemIcons([table])"
+   ]
+  },
+  "GetLootRollItemInfo": {
+   "usage": [
+    "GetLootRollItemInfo(id)"
+   ]
+  },
+  "GetLootRollItemLink": {
+   "usage": [
+    "GetLootRollItemLink(id)"
+   ]
+  },
+  "GetLootRollTimeLeft": {
+   "usage": [
+    "GetLootRollTimeLeft(id)"
+   ]
+  },
+  "GetLootSlotInfo": {
+   "usage": [
+    "GetLootSlotInfo(slot)"
+   ]
+  },
+  "GetLootSlotLink": {
+   "usage": [
+    "GetLootSlotLink(slot)"
+   ]
+  },
+  "GetLootSlotType": {
+   "usage": [
+    "GetLootSlotType(slot)"
+   ]
+  },
+  "GetLootSourceInfo": {
+   "usage": [
+    "GetLootSourceInfo(slot)"
+   ]
+  },
+  "GetMacroIcons": {
+   "usage": [
+    "GetMacroIcons([table])"
+   ]
+  },
+  "GetMacroIndexByName": {
+   "usage": [
+    "GetMacroIndexByName(name)"
+   ]
+  },
+  "GetMacroItemIcons": {
+   "usage": [
+    "GetMacroItemIcons([table])"
+   ]
+  },
+  "GetMasterLootCandidate": {
+   "usage": [
+    "GetMasterLootCandidate(slot, index)"
+   ]
+  },
+  "GetMerchantItemCostInfo": {
+   "usage": [
+    "GetMerchantItemCostInfo(index)"
+   ]
+  },
+  "GetMerchantItemCostItem": {
+   "usage": [
+    "GetMerchantItemCostItem(index, itemIndex)"
+   ]
+  },
+  "GetMerchantItemID": {
+   "usage": [
+    "GetMerchantItemID(index)"
+   ]
+  },
+  "GetMerchantItemLink": {
+   "usage": [
+    "GetMerchantItemLink(index)"
+   ]
+  },
+  "GetMerchantItemMaxStack": {
+   "usage": [
+    "GetMerchantItemMaxStack(index)"
+   ]
+  },
+  "GetModifiedClick": {
+   "usage": [
+    "GetModifiedClick(\"action\")"
+   ]
+  },
+  "GetModifiedClickAction": {
+   "usage": [
+    "GetModifiedClickAction(index)"
+   ]
+  },
+  "GetMultiCastTotemSpells": {
+   "usage": [
+    "GetMultiCastTotemSpells(slot)"
+   ]
+  },
+  "GetNextAchievement": {
+   "usage": [
+    "GetNextAchievement(achievementID)"
+   ]
+  },
+  "GetNextCompleatedTutorial": {
+   "usage": [
+    "GetNextCompleatedTutorial(\"tutorial\")"
+   ]
+  },
+  "GetNumCompanions": {
+   "usage": [
+    "GetNumCompanions(type)"
+   ]
+  },
+  "GetNumDungeonForRandomSlot": {
+   "usage": [
+    "GetNumDungeonForRandomSlot(randomID)",
+    "GetNumDungeonForRandomSlot(randomID, index)"
+   ]
+  },
+  "GetNumGuildBankTransactions": {
+   "usage": [
+    "GetNumGuildBankTransactions(tab)"
+   ]
+  },
+  "GetNumMembersInRank": {
+   "usage": [
+    "GetNumMembersInRank(index)"
+   ]
+  },
+  "GetNumQuestLogChoices": {
+   "usage": [
+    "GetNumQuestLogChoices(questID, [includeCurrencies])"
+   ]
+  },
+  "GetPartyAssignment": {
+   "usage": [
+    "GetPartyAssignment(\"assignment\" [,\"raidmember\"] [,exactMatch])"
+   ]
+  },
+  "GetPersonalRatedInfo": {
+   "usage": [
+    "GetPersonalRatedInfo(bracketIndex)"
+   ]
+  },
+  "GetPetActionCooldown": {
+   "usage": [
+    "GetPetActionCooldown(index)"
+   ]
+  },
+  "GetPetActionInfo": {
+   "usage": [
+    "GetPetActionInfo(index)"
+   ]
+  },
+  "GetPetitionNameInfo": {
+   "usage": [
+    "GetPetitionNameInfo(index)"
+   ]
+  },
+  "GetPossessInfo": {
+   "usage": [
+    "GetPossessInfo(index)"
+   ]
+  },
+  "GetPrevCompleatedTutorial": {
+   "usage": [
+    "GetPrevCompleatedTutorial(\"tutorial\")"
+   ]
+  },
+  "GetPreviousAchievement": {
+   "usage": [
+    "GetPreviousAchievement(achievementID)"
+   ]
+  },
+  "GetProfessionInfo": {
+   "usage": [
+    "GetProfessionInfo(index)"
+   ]
+  },
+  "GetQuestItemLink": {
+   "usage": [
+    "GetQuestItemLink(\"type\", index)"
+   ]
+  },
+  "GetQuestLink": {
+   "usage": [
+    "GetQuestLink(questID)"
+   ]
+  },
+  "GetQuestLogChoiceInfoLootType": {
+   "usage": [
+    "GetQuestLogChoiceInfoLootType(index)"
+   ]
+  },
+  "GetQuestLogItemDrop": {
+   "usage": [
+    "GetQuestLogItemDrop(index)"
+   ]
+  },
+  "GetQuestLogItemLink": {
+   "usage": [
+    "GetQuestLogItemLink(\"type\", index)"
+   ]
+  },
+  "GetQuestLogLeaderBoard": {
+   "usage": [
+    "GetQuestLogLeaderBoard(index)"
+   ]
+  },
+  "GetQuestLogRewardFactionInfo": {
+   "usage": [
+    "GetQuestLogRewardFactionInfo(questIndex)"
+   ]
+  },
+  "GetQuestLogRewardInfo": {
+   "usage": [
+    "GetQuestLogRewardInfo(index)",
+    "GetQuestLogRewardInfo(index, [questID])"
+   ]
+  },
+  "GetQuestLogSpecialItemCooldown": {
+   "usage": [
+    "GetQuestLogSpecialItemCooldown(index)"
+   ]
+  },
+  "GetQuestLogSpecialItemInfo": {
+   "usage": [
+    "GetQuestLogSpecialItemInfo(index)"
+   ]
+  },
+  "GetQuestObjectiveInfo": {
+   "usage": [
+    "GetQuestObjectiveInfo(questID, index, displayComplete)"
+   ]
+  },
+  "GetQuestPOIBlobCount": {
+   "usage": [
+    "GetQuestPOIBlobCount(questID)"
+   ]
+  },
+  "GetQuestPOIs": {
+   "usage": [
+    "GetQuestPOIs([table])"
+   ]
+  },
+  "GetQuestSortIndex": {
+   "usage": [
+    "GetQuestSortIndex(questIndex)"
+   ]
+  },
+  "GetQuestUiMapID": {
+   "usage": [
+    "GetQuestUiMapID(questID [,ignoreWaypoints])"
+   ]
+  },
+  "GetRFDungeonInfo": {
+   "usage": [
+    "GetRFDungeonInfo(index)"
+   ]
+  },
+  "GetRaidProfileName": {
+   "usage": [
+    "GetRaidProfileName(index)"
+   ]
+  },
+  "GetRaidProfileOption": {
+   "usage": [
+    "GetRaidProfileOption(\"profile\", \"optionName\")"
+   ]
+  },
+  "GetRaidProfileSavedPosition": {
+   "usage": [
+    "GetRaidProfileSavedPosition(\"profile\")"
+   ]
+  },
+  "GetRaidRosterInfo": {
+   "usage": [
+    "GetRaidRosterInfo(index)"
+   ]
+  },
+  "GetRewardPackArtifactPower": {
+   "usage": [
+    "GetRewardPackArtifactPower(rewardPackID);"
+   ]
+  },
+  "GetRewardPackItems": {
+   "usage": [
+    "GetRewardPackItems(rewardPackID);"
+   ]
+  },
+  "GetRewardPackMoney": {
+   "usage": [
+    "GetRewardPackMoney(rewardPackID);"
+   ]
+  },
+  "GetRewardPackTitle": {
+   "usage": [
+    "GetRewardPackTitle(rewardPackID);"
+   ]
+  },
+  "GetRewardPackTitleName": {
+   "usage": [
+    "GetRewardPackTitleName(titleID);"
+   ]
+  },
+  "GetSavedInstanceEncounterInfo": {
+   "usage": [
+    "GetSavedInstanceEncounterInfo(instanceIndex, encounterIndex)"
+   ]
+  },
+  "GetSavedInstanceInfo": {
+   "usage": [
+    "GetSavedInstanceInfo(index)"
+   ]
+  },
+  "GetSavedWorldBossInfo": {
+   "usage": [
+    "GetSavedWorldBossInfo(index)"
+   ]
+  },
+  "GetScenariosChoiceOrder": {
+   "usage": [
+    "GetScenariosChoiceOrder([table])"
+   ]
+  },
+  "GetSendMailItem": {
+   "usage": [
+    "GetSendMailItem(sendMailIndex)"
+   ]
+  },
+  "GetSendMailItemLink": {
+   "usage": [
+    "GetSendMailItemLink(sendMailIndex)"
+   ]
+  },
+  "GetShapeshiftFormCooldown": {
+   "usage": [
+    "GetShapeshiftFormCooldown(index)"
+   ]
+  },
+  "GetShapeshiftFormInfo": {
+   "usage": [
+    "GetShapeshiftFormInfo(index)"
+   ]
+  },
+  "GetSoundEntryCount": {
+   "usage": [
+    "GetSoundEntryCount(soundKitID)"
+   ]
+  },
+  "GetSpecializationInfoByID": {
+   "usage": [
+    "GetSpecializationInfoByID(specID)",
+    "GetSpecializationInfoByID(specID[, sex])"
+   ]
+  },
+  "GetSpecializationRole": {
+   "usage": [
+    "GetSpecializationRole(specIndex[, isInspect[, isPet]])"
+   ]
+  },
+  "GetSpecializationSpells": {
+   "usage": [
+    "GetSpecializationSpells(specIndex[, isInspect[, isPet[, ignorePetOverrideSpec]]])"
+   ]
+  },
+  "GetSpellBaseCooldown": {
+   "usage": [
+    "GetSpellBaseCooldown(spellID)"
+   ]
+  },
+  "GetSpellsForCharacterUpgradeTier": {
+   "usage": [
+    "GetSpellsForCharacterUpgradeTier(tierIndex)"
+   ]
+  },
+  "GetStatistic": {
+   "usage": [
+    "GetStatistic(achievementID)"
+   ]
+  },
+  "GetTalentInfoByID": {
+   "usage": [
+    "GetTalentInfoByID(talentID, specGroupIndex [, isInspect, inspectUnit])"
+   ]
+  },
+  "GetTalentInfoBySpecialization": {
+   "usage": [
+    "GetTalentInfoBySpecialization(specGroupIndex, tier, column)"
+   ]
+  },
+  "GetTalentLink": {
+   "usage": [
+    "GetTalentLink(talentID)"
+   ]
+  },
+  "GetTalentTierInfo": {
+   "usage": [
+    "GetTalentTierInfo(tier)"
+   ]
+  },
+  "GetTaskInfo": {
+   "usage": [
+    "GetTaskInfo(questID)"
+   ]
+  },
+  "GetTaskPOIs": {
+   "usage": [
+    "GetTaskPOIs([table])"
+   ]
+  },
+  "GetTasksTable": {
+   "usage": [
+    "GetTasksTable([table])"
+   ]
+  },
+  "GetText": {
+   "usage": [
+    "GetText(\"token\" [,gender] [,ordinal])"
+   ]
+  },
+  "GetTradePlayerItemInfo": {
+   "usage": [
+    "GetTradePlayerItemInfo(index)"
+   ]
+  },
+  "GetTradePlayerItemLink": {
+   "usage": [
+    "GetTradePlayerItemLink(index)"
+   ]
+  },
+  "GetTradeTargetItemInfo": {
+   "usage": [
+    "GetTradeTargetItemInfo(index)"
+   ]
+  },
+  "GetTradeTargetItemLink": {
+   "usage": [
+    "GetTradeTargetItemLink(index)"
+   ]
+  },
+  "GetTrainerServiceAbilityReq": {
+   "usage": [
+    "GetTrainerServiceAbilityReq(index)"
+   ]
+  },
+  "GetTrainerServiceCost": {
+   "usage": [
+    "GetTrainerServiceCost(index)"
+   ]
+  },
+  "GetTrainerServiceDescription": {
+   "usage": [
+    "GetTrainerServiceDescription(index)"
+   ]
+  },
+  "GetTrainerServiceIcon": {
+   "usage": [
+    "GetTrainerServiceIcon(index)"
+   ]
+  },
+  "GetTrainerServiceInfo": {
+   "usage": [
+    "GetTrainerServiceInfo(index)"
+   ]
+  },
+  "GetTrainerServiceItemLink": {
+   "usage": [
+    "GetTrainerServiceItemLink(index)"
+   ]
+  },
+  "GetTrainerServiceLevelReq": {
+   "usage": [
+    "GetTrainerServiceLevelReq(index)"
+   ]
+  },
+  "GetTrainerServiceSkillLine": {
+   "usage": [
+    "GetTrainerServiceSkillLine(index)"
+   ]
+  },
+  "GetTrainerServiceSkillReq": {
+   "usage": [
+    "GetTrainerServiceSkillReq(index)"
+   ]
+  },
+  "GetTrainerServiceTypeFilter": {
+   "usage": [
+    "GetTrainerServiceTypeFilter(\"type\")"
+   ]
+  },
+  "GetTreasurePickerItemInfo": {
+   "usage": [
+    "GetTreasurePickerItemInfo(index, [questID])"
+   ]
+  },
+  "GetWorldElapsedTime": {
+   "usage": [
+    "GetWorldElapsedTime(timerID)"
+   ]
+  },
+  "GetWorldPVPQueueStatus": {
+   "usage": [
+    "GetWorldPVPQueueStatus(index)"
+   ]
+  },
+  "GiveMasterLoot": {
+   "usage": [
+    "GiveMasterLoot(slot, index)"
+   ]
+  },
+  "GuildControlAddRank": {
+   "usage": [
+    "GuildControlAddRank(name)"
+   ]
+  },
+  "GuildControlDelRank": {
+   "usage": [
+    "GuildControlDelRank(rankOrder)"
+   ]
+  },
+  "GuildControlGetAllowedShifts": {
+   "usage": [
+    "GuildControlGetAllowedShifts(rankOrder)"
+   ]
+  },
+  "GuildControlGetRankName": {
+   "usage": [
+    "GuildControlGetRankName(index)"
+   ]
+  },
+  "GuildControlSetRank": {
+   "usage": [
+    "GuildControlSetRank(rankOrder)"
+   ]
+  },
+  "GuildControlSetRankFlag": {
+   "usage": [
+    "GuildControlSetRankFlag(index, enabled)"
+   ]
+  },
+  "GuildControlShiftRankDown": {
+   "usage": [
+    "GuildControlShiftRankDown(rankOrder)"
+   ]
+  },
+  "GuildControlShiftRankUp": {
+   "usage": [
+    "GuildControlShiftRankUp(rankOrder)"
+   ]
+  },
+  "GuildNewsSetSticky": {
+   "usage": [
+    "GuildNewsSetSticky(index, bool)"
+   ]
+  },
+  "GuildNewsSort": {
+   "usage": [
+    "GuildNewsSort(byDate)"
+   ]
+  },
+  "HandleAtlasMemberCommand": {
+   "usage": [
+    "HandleAtlasMemberCommand(atlas)"
+   ]
+  },
+  "HasAttachedGlyph": {
+   "usage": [
+    "HasAttachedGlyph(spellID)"
+   ]
+  },
+  "HasInboxItem": {
+   "usage": [
+    "HasInboxItem(messageIndex, attachIndex)"
+   ]
+  },
+  "HasSendMailItem": {
+   "usage": [
+    "HasSendMailItem(sendMailIndex)"
+   ]
+  },
+  "HaveQuestRewardData": {
+   "usage": [
+    "HaveQuestRewardData(questID)"
+   ]
+  },
+  "InboxItemCanDelete": {
+   "usage": [
+    "InboxItemCanDelete(index)"
+   ]
+  },
+  "IsAchievementEligible": {
+   "usage": [
+    "IsAchievementEligible(achievementID)"
+   ]
+  },
+  "IsActiveQuestTrivial": {
+   "usage": [
+    "IsActiveQuestTrivial(index)"
+   ]
+  },
+  "IsAvailableQuestTrivial": {
+   "usage": [
+    "IsAvailableQuestTrivial(index)"
+   ]
+  },
+  "IsBindingForGamePad": {
+   "usage": [
+    "IsBindingForGamePad(\"KEY\")"
+   ]
+  },
+  "IsGraphicsCVarValueSupported": {
+   "usage": [
+    "IsGraphicsCVarValueSupported(cvar, optionIndex)"
+   ]
+  },
+  "IsGraphicsSettingValueSupported": {
+   "usage": [
+    "IsGraphicsSettingValueSupported(cvar, optionIndex [, isRaid])"
+   ]
+  },
+  "IsGuildMember": {
+   "usage": [
+    "IsGuildMember(guid or \"unitToken\")"
+   ]
+  },
+  "IsGuildRankAssignmentAllowed": {
+   "usage": [
+    "IsGuildRankAssignmentAllowed(player index, rank index)"
+   ]
+  },
+  "IsLFGDungeonJoinable": {
+   "usage": [
+    "IsLFGDungeonJoinable(dungeonID)"
+   ]
+  },
+  "IsPetAttackAction": {
+   "usage": [
+    "IsPetAttackAction(index)"
+   ]
+  },
+  "IsQuestItemHidden": {
+   "usage": [
+    "IsQuestItemHidden(index)"
+   ]
+  },
+  "IsQuestLogSpecialItemInRange": {
+   "usage": [
+    "IsQuestLogSpecialItemInRange(index [,target])"
+   ]
+  },
+  "IsSpecializationActivateSpell": {
+   "usage": [
+    "IsSpecializationActivateSpell(spellID)"
+   ]
+  },
+  "IsSpellValidForPendingGlyph": {
+   "usage": [
+    "IsSpellValidForPendingGlyph(spellID)"
+   ]
+  },
+  "ItemCanTargetGarrisonFollowerAbility": {
+   "usage": [
+    "ItemCanTargetGarrisonFollowerAbility(followerID, garrAbilityID)"
+   ]
+  },
+  "JoinLFG": {
+   "usage": [
+    "JoinLFG(LE_LFG_CATEGORY)"
+   ]
+  },
+  "JoinSingleLFG": {
+   "usage": [
+    "JoinSingleLFG(LE_LFG_CATEGORY, lfgID)"
+   ]
+  },
+  "JoinSkirmish": {
+   "usage": [
+    "JoinSkirmish(id)"
+   ]
+  },
+  "LearnPvpTalents": {
+   "usage": [
+    "LearnPvpTalents(index, talentID1, [talentID2, ...])"
+   ]
+  },
+  "LearnTalent": {
+   "usage": [
+    "LearnTalent(talentID)",
+    "LearnTalent(talentID, index)"
+   ]
+  },
+  "LearnTalents": {
+   "usage": [
+    "LearnTalents(talentID1 [, talentID2, ...])"
+   ]
+  },
+  "LeaveChannelByLocalID": {
+   "usage": [
+    "LeaveChannelByLocalID(\"localID\")"
+   ]
+  },
+  "LeaveChannelByName": {
+   "usage": [
+    "LeaveChannelByName(\"name\")"
+   ]
+  },
+  "LeaveLFG": {
+   "usage": [
+    "LeaveLFG(LE_LFG_CATEGORY)"
+   ]
+  },
+  "LeaveSingleLFG": {
+   "usage": [
+    "LeaveSingleLFG(LE_LFG_CATEGORY, lfgID)"
+   ]
+  },
+  "LoadBindings": {
+   "usage": [
+    "LoadBindings(0||1||2)"
+   ]
+  },
+  "LootMoneyNotify": {
+   "usage": [
+    "LootMoneyNotify(money, soleLooter)"
+   ]
+  },
+  "LootSlot": {
+   "usage": [
+    "LootSlot(slot)"
+   ]
+  },
+  "LootSlotHasItem": {
+   "usage": [
+    "LootSlotHasItem(slot)"
+   ]
+  },
+  "MuteSoundFile": {
+   "usage": [
+    "MuteSoundFile(\"soundFile\" or fileDataID)"
+   ]
+  },
+  "PickupAction": {
+   "usage": [
+    "PickupAction(slot)"
+   ]
+  },
+  "PickupCompanion": {
+   "usage": [
+    "PickupCompanion(type, index)"
+   ]
+  },
+  "PickupGuildBankItem": {
+   "usage": [
+    "PickupGuildBankItem(tab, slot)"
+   ]
+  },
+  "PickupGuildBankMoney": {
+   "usage": [
+    "PickupGuildBankMoney(amount)"
+   ]
+  },
+  "PickupPetAction": {
+   "usage": [
+    "PickupPetAction(index)"
+   ]
+  },
+  "PickupTalent": {
+   "usage": [
+    "PickupTalent(talentID)"
+   ]
+  },
+  "PlaceAction": {
+   "usage": [
+    "PlaceAction(slot)"
+   ]
+  },
+  "PlayMusic": {
+   "usage": [
+    "PlayMusic(\"musicfile\" or fileDataID)"
+   ]
+  },
+  "PlaySoundFile": {
+   "usage": [
+    "PlaySoundFile(\"soundFile\" or soundFileID, optional[\"SFX\",\"Music\",\"Ambience\" or \"Master\"])"
+   ]
+  },
+  "PlayerHasToy": {
+   "usage": [
+    "PlayerHasToy(itemID)"
+   ]
+  },
+  "ProcessExceptionClient": {
+   "usage": [
+    "ProcessExceptionClient(description, summary, luaFramesToSkip)"
+   ]
+  },
+  "QueryGuildBankLog": {
+   "usage": [
+    "QueryGuildBankLog(tab)"
+   ]
+  },
+  "QueryGuildBankTab": {
+   "usage": [
+    "QueryGuildBankTab(tab)"
+   ]
+  },
+  "QuestHasPOIInfo": {
+   "usage": [
+    "QuestHasPOIInfo(questID)"
+   ]
+  },
+  "RaidProfileExists": {
+   "usage": [
+    "RaidProfileExists(\"profile\")"
+   ]
+  },
+  "RegisterStaticConstants": {
+   "usage": [
+    "RegisterStaticConstants(table)"
+   ]
+  },
+  "ReleaseAction": {
+   "usage": [
+    "ReleaseAction(slot, [, target] [, button])"
+   ]
+  },
+  "RemoveChatWindowChannel": {
+   "usage": [
+    "RemoveChatWindowChannel(index, \"channel\")"
+   ]
+  },
+  "RemoveChatWindowMessages": {
+   "usage": [
+    "RemoveChatWindowMessages(index, \"messageGroup\")"
+   ]
+  },
+  "RemovePvpTalent": {
+   "usage": [
+    "RemovePvpTalent(talentID)"
+   ]
+  },
+  "RemoveTalent": {
+   "usage": [
+    "RemoveTalent(talentID)"
+   ]
+  },
+  "RenamePetition": {
+   "usage": [
+    "RenamePetition(\"name\")"
+   ]
+  },
+  "RequestBattlegroundInstanceInfo": {
+   "usage": [
+    "RequestBattlegroundInstanceInfo(index)"
+   ]
+  },
+  "ResetView": {
+   "usage": [
+    "ResetView(viewModeIndex)"
+   ]
+  },
+  "RespondMailLockSendItem": {
+   "usage": [
+    "RespondMailLockSendItem(slot, keepItem)"
+   ]
+  },
+  "RespondToInviteConfirmation": {
+   "usage": [
+    "RespondToInviteConfirmation(guid, accept)"
+   ]
+  },
+  "ReturnInboxItem": {
+   "usage": [
+    "ReturnInboxItem(index)"
+   ]
+  },
+  "RollOnLoot": {
+   "usage": [
+    "RollOnLoot(id, rollType)"
+   ]
+  },
+  "RunBinding": {
+   "usage": [
+    "RunBinding(\"COMMAND\")"
+   ]
+  },
+  "SaveBindings": {
+   "usage": [
+    "SaveBindings(1||2)"
+   ]
+  },
+  "SaveRaidProfileCopy": {
+   "usage": [
+    "SaveRaidProfileCopy(\"profile\")"
+   ]
+  },
+  "SaveView": {
+   "usage": [
+    "SaveView(viewModeIndex)"
+   ]
+  },
+  "SearchLFGGetEncounterResults": {
+   "usage": [
+    "SearchLFGGetEncounterResults(index, encounterIndex)"
+   ]
+  },
+  "SearchLFGJoin": {
+   "usage": [
+    "SearchLFGJoin(typeID, lfgID)"
+   ]
+  },
+  "SearchLFGSort": {
+   "usage": [
+    "SearchLFGSort(\"type\")"
+   ]
+  },
+  "SecureCmdOptionParse": {
+   "usage": [
+    "SecureCmdOptionParse(\"options\")"
+   ]
+  },
+  "SelectActiveQuest": {
+   "usage": [
+    "SelectActiveQuest(index)"
+   ]
+  },
+  "SelectAvailableQuest": {
+   "usage": [
+    "SelectAvailableQuest(index)"
+   ]
+  },
+  "SelectTrainerService": {
+   "usage": [
+    "SelectTrainerService(index)"
+   ]
+  },
+  "SendMail": {
+   "usage": [
+    "SendMail(target, subject, body[, replyMessageIndex])"
+   ]
+  },
+  "SendSystemMessage": {
+   "usage": [
+    "SendSystemMessage(\"message\")"
+   ]
+  },
+  "SetAchievementSearchString": {
+   "usage": [
+    "SetAchievementSearchString(updatedSearch)"
+   ]
+  },
+  "SetBinding": {
+   "usage": [
+    "SetBinding(\"KEY\"[, \"COMMAND\", \"CONTEXT\"])"
+   ]
+  },
+  "SetBindingClick": {
+   "usage": [
+    "SetBindingClick(\"KEY\", \"buttonName\"[, \"mouseButton\", \"context\"])"
+   ]
+  },
+  "SetBindingItem": {
+   "usage": [
+    "SetBindingItem(\"KEY\", \"itemname\"[, \"context\"])"
+   ]
+  },
+  "SetBindingMacro": {
+   "usage": [
+    "SetBindingMacro(\"KEY\", \"macroname\"|macroid[, \"context\"])"
+   ]
+  },
+  "SetBindingSpell": {
+   "usage": [
+    "SetBindingSpell(\"KEY\", \"spellname\"[, \"context\"])"
+   ]
+  },
+  "SetChannelPassword": {
+   "usage": [
+    "SetChannelPassword(\"name\", \"password\")"
+   ]
+  },
+  "SetChatColorNameByClass": {
+   "usage": [
+    "SetChatColorNameByClass(chatType, colorNameByClass)"
+   ]
+  },
+  "SetChatWindowAlpha": {
+   "usage": [
+    "SetChatWindowAlpha(index, alpha)"
+   ]
+  },
+  "SetChatWindowColor": {
+   "usage": [
+    "SetChatWindowColor(index, r, g, b)"
+   ]
+  },
+  "SetChatWindowDocked": {
+   "usage": [
+    "SetChatWindowDocked(index, docked)"
+   ]
+  },
+  "SetChatWindowLocked": {
+   "usage": [
+    "SetChatWindowLocked(index, locked)"
+   ]
+  },
+  "SetChatWindowName": {
+   "usage": [
+    "SetChatWindowName(index, \"name\")"
+   ]
+  },
+  "SetChatWindowSavedDimensions": {
+   "usage": [
+    "SetChatWindowSavedDimensions(index, width, height)"
+   ]
+  },
+  "SetChatWindowSavedPosition": {
+   "usage": [
+    "SetChatWindowSavedPosition(index, \"point\", xOffsetRatio, yOffsetRatio)"
+   ]
+  },
+  "SetChatWindowShown": {
+   "usage": [
+    "SetChatWindowShown(index, shown)"
+   ]
+  },
+  "SetChatWindowSize": {
+   "usage": [
+    "SetChatWindowSize(index, size)"
+   ]
+  },
+  "SetChatWindowUninteractable": {
+   "usage": [
+    "SetChatWindowUninteractable(index, uninteractable)"
+   ]
+  },
+  "SetCurrentGraphicsSetting": {
+   "usage": [
+    "SetCurrentGraphicsSetting(setting{0=normal, 1=force raid/BG on})"
+   ]
+  },
+  "SetGuildBankTabInfo": {
+   "usage": [
+    "SetGuildBankTabInfo(tab, name, iconFileName)"
+   ]
+  },
+  "SetGuildBankTabItemWithdraw": {
+   "usage": [
+    "SetGuildBankTabItemWithdraw(tab, amount)"
+   ]
+  },
+  "SetGuildBankText": {
+   "usage": [
+    "SetGuildBankText(tab, text)"
+   ]
+  },
+  "SetGuildMemberRank": {
+   "usage": [
+    "SetGuildMemberRank(player index, rank index)"
+   ]
+  },
+  "SetGuildNewsFilter": {
+   "usage": [
+    "SetGuildNewsFilter(index, bool)"
+   ]
+  },
+  "SetGuildRosterSelection": {
+   "usage": [
+    "SetGuildRosterSelection(index)"
+   ]
+  },
+  "SetGuildTradeSkillCategoryFilter": {
+   "usage": [
+    "SetGuildTradeSkillCategoryFilter(trade skill ID)"
+   ]
+  },
+  "SetGuildTradeSkillItemNameFilter": {
+   "usage": [
+    "SetGuildTradeSkillItemNameFilter(item name)"
+   ]
+  },
+  "SetLFGDungeon": {
+   "usage": [
+    "SetLFGDungeon(LE_LFG_CATEGORY, type)"
+   ]
+  },
+  "SetLFGDungeonEnabled": {
+   "usage": [
+    "SetLFGDungeonEnabled(dungeonID, isEnabled)"
+   ]
+  },
+  "SetLFGHeaderCollapsed": {
+   "usage": [
+    "SetLFGHeaderCollapsed(headerID, isCollapsed)"
+   ]
+  },
+  "SetMacroItem": {
+   "usage": [
+    "SetMacroItem(macro, item [,target])"
+   ]
+  },
+  "SetMacroSpell": {
+   "usage": [
+    "SetMacroSpell(macro, spell [,target])"
+   ]
+  },
+  "SetModifiedClick": {
+   "usage": [
+    "SetModifiedClick(\"action\", \"binding\")"
+   ]
+  },
+  "SetMouselookOverrideBinding": {
+   "usage": [
+    "SetMouselookOverrideBinding(\"key\", \"binding\" or nil)"
+   ]
+  },
+  "SetMultiCastSpell": {
+   "usage": [
+    "SetMultiCastSpell(slot, spellID)"
+   ]
+  },
+  "SetOverrideBinding": {
+   "usage": [
+    "SetOverrideBinding(owner, isPriority, \"KEY\"[, \"COMMAND\"])"
+   ]
+  },
+  "SetOverrideBindingClick": {
+   "usage": [
+    "SetOverrideBindingClick(owner, isPriority, \"KEY\", \"buttonName\"[, \"mouseButton\"])"
+   ]
+  },
+  "SetOverrideBindingItem": {
+   "usage": [
+    "SetOverrideBindingItem(owner, isPriority, \"KEY\", \"itemname\")"
+   ]
+  },
+  "SetOverrideBindingMacro": {
+   "usage": [
+    "SetOverrideBindingMacro(owner, isPriority, \"KEY\", \"macroname\"|macroid)"
+   ]
+  },
+  "SetOverrideBindingSpell": {
+   "usage": [
+    "SetOverrideBindingSpell(owner, isPriority, \"KEY\", \"spellname\")"
+   ]
+  },
+  "SetPOIIconOverlapDistance": {
+   "usage": [
+    "SetPOIIconOverlapDistance(index)"
+   ]
+  },
+  "SetPOIIconOverlapPushDistance": {
+   "usage": [
+    "SetPOIIconOverlapPushDistance(index)"
+   ]
+  },
+  "SetRaidProfileOption": {
+   "usage": [
+    "SetRaidProfileOption(\"profile\", \"optionName\", value)"
+   ]
+  },
+  "SetRaidProfileSavedPosition": {
+   "usage": [
+    "SetRaidProfileSavedPosition(\"profile\", isDynamic, \"topPoint\", topOffset, \"bottomPoint\", bottomOffset, \"leftPoint\", leftOffset)"
+   ]
+  },
+  "SetRaidSubgroup": {
+   "usage": [
+    "SetRaidSubgroup(index, subgroup)"
+   ]
+  },
+  "SetSavedInstanceExtend": {
+   "usage": [
+    "SetSavedInstanceExtend(index, extend)"
+   ]
+  },
+  "SetSelectedScreenResolutionIndex": {
+   "usage": [
+    "SetSelectedScreenResolutionIndex(integer index)"
+   ]
+  },
+  "SetSelectedWarGameType": {
+   "usage": [
+    "SetSelectedWarGameType(index)"
+   ]
+  },
+  "SetSendMailCOD": {
+   "usage": [
+    "SetSendMailCOD(amount)"
+   ]
+  },
+  "SetSendMailMoney": {
+   "usage": [
+    "SetSendMailMoney(amount)"
+   ]
+  },
+  "SetSendMailShowing": {
+   "usage": [
+    "SetSendMailShowing(bool)"
+   ]
+  },
+  "SetSpellbookPetAction": {
+   "usage": [
+    "SetSpellbookPetAction(slot, target)"
+   ]
+  },
+  "SetTradeCurrency": {
+   "usage": [
+    "SetTradeCurrency(type, amount)"
+   ]
+  },
+  "SetTrainerServiceTypeFilter": {
+   "usage": [
+    "SetTrainerServiceTypeFilter(type (string), on/off (bool) [, exclusive])"
+   ]
+  },
+  "SetView": {
+   "usage": [
+    "SetView(viewModeIndex)"
+   ]
+  },
+  "SetupFullscreenScale": {
+   "usage": [
+    "SetupFullscreenScale(frame)"
+   ]
+  },
+  "ShowBuybackSellCursor": {
+   "usage": [
+    "ShowBuybackSellCursor(index)"
+   ]
+  },
+  "ShowQuestComplete": {
+   "usage": [
+    "ShowQuestComplete(questID)"
+   ]
+  },
+  "ShowQuestOffer": {
+   "usage": [
+    "ShowQuestOffer(questID)"
+   ]
+  },
+  "SortBattlefieldScoreData": {
+   "usage": [
+    "SortBattlefieldScoreData(\"type\")"
+   ]
+  },
+  "SortGuildRoster": {
+   "usage": [
+    "SortGuildRoster(\"type\")"
+   ]
+  },
+  "Sound_ChatSystem_GetInputDriverNameByIndex": {
+   "usage": [
+    "Sound_ChatSystem_GetInputDriverNameByIndex(InputDriverIndex)"
+   ]
+  },
+  "Sound_ChatSystem_GetOutputDriverNameByIndex": {
+   "usage": [
+    "Sound_ChatSystem_GetOutputDriverNameByIndex(OutputDriverIndex)"
+   ]
+  },
+  "Sound_GameSystem_GetInputDriverNameByIndex": {
+   "usage": [
+    "Sound_GameSystem_GetInputDriverNameByIndex(InputDriverIndex)"
+   ]
+  },
+  "SpellCanTargetGarrisonFollowerAbility": {
+   "usage": [
+    "SpellCanTargetGarrisonFollowerAbility(followerID, garrAbilityID)"
+   ]
+  },
+  "SpellCanTargetUnit": {
+   "usage": [
+    "SpellCanTargetUnit(\"unit\")"
+   ]
+  },
+  "SpellTargetItem": {
+   "usage": [
+    "SpellTargetItem(itemID|\"name\"|\"itemlink\")"
+   ]
+  },
+  "SpellTargetUnit": {
+   "usage": [
+    "SpellTargetUnit(\"unit\")"
+   ]
+  },
+  "SplitGuildBankItem": {
+   "usage": [
+    "SplitGuildBankItem(tab, slot, amount)"
+   ]
+  },
+  "StopSound": {
+   "usage": [
+    "StopSound(soundHandleID, [optional: fadeout time in ms])"
+   ]
+  },
+  "StoreSecureReference": {
+   "usage": [
+    "StoreSecureReference(\"name\", obj)"
+   ]
+  },
+  "SwapRaidSubgroup": {
+   "usage": [
+    "SwapRaidSubgroup(index1, index2)"
+   ]
+  },
+  "SwitchAchievementSearchTab": {
+   "usage": [
+    "SwitchAchievementSearchTab(index)"
+   ]
+  },
+  "TakeInboxItem": {
+   "usage": [
+    "TakeInboxItem(messageIndex, attachIndex)"
+   ]
+  },
+  "TakeInboxMoney": {
+   "usage": [
+    "TakeInboxMoney(index)"
+   ]
+  },
+  "TakeInboxTextItem": {
+   "usage": [
+    "TakeInboxTextItem(index)"
+   ]
+  },
+  "TakeTaxiNode": {
+   "usage": [
+    "TakeTaxiNode(slot)"
+   ]
+  },
+  "TaxiNodeCost": {
+   "usage": [
+    "TaxiNodeCost(slot)"
+   ]
+  },
+  "TaxiNodeGetType": {
+   "usage": [
+    "TaxiNodeGetType(slot)"
+   ]
+  },
+  "TaxiNodeName": {
+   "usage": [
+    "TaxiNodeName(slot)"
+   ]
+  },
+  "TaxiNodePosition": {
+   "usage": [
+    "TaxiNodePosition(slot)"
+   ]
+  },
+  "TogglePetAutocast": {
+   "usage": [
+    "TogglePetAutocast(index)"
+   ]
+  },
+  "UnitHasIncomingResurrection": {
+   "usage": [
+    "UnitHasIncomingResurrection(\"unit\")"
+   ]
+  },
+  "UnitHasLFGDeserter": {
+   "usage": [
+    "UnitHasLFGDeserter(\"unit\")"
+   ]
+  },
+  "UnitHasLFGRandomCooldown": {
+   "usage": [
+    "UnitHasLFGRandomCooldown(\"unit\")"
+   ]
+  },
+  "UnlearnSpecialization": {
+   "usage": [
+    "UnlearnSpecialization(index)"
+   ]
+  },
+  "UnmuteSoundFile": {
+   "usage": [
+    "UnmuteSoundFile(\"soundFile\" or fileDataID)"
+   ]
+  },
+  "UseAction": {
+   "usage": [
+    "UseAction(slot, [, target] [, button] [, isKeyPress])"
+   ]
+  },
+  "UseQuestLogSpecialItem": {
+   "usage": [
+    "UseQuestLogSpecialItem(index)"
+   ]
+  },
+  "UseToy": {
+   "usage": [
+    "UseToy(itemID)"
+   ]
+  },
+  "UseToyByName": {
+   "usage": [
+    "UseToyByName(toyName)"
+   ]
+  },
+  "UseWorldMapActionButtonSpellOnQuest": {
+   "usage": [
+    "UseWorldMapActionButtonSpellOnQuest(questID)"
+   ]
+  },
+  "ViewGuildRecipes": {
+   "usage": [
+    "ViewGuildRecipes(skillLineID)"
+   ]
+  },
+  "WarGameRespond": {
+   "usage": [
+    "WarGameRespond(accept)"
+   ]
+  },
+  "WithdrawGuildBankMoney": {
+   "usage": [
+    "WithdrawGuildBankMoney(money)"
+   ]
+  },
+  "addframetext": {
+   "usage": [
+    "addframetext(\"text\")"
+   ]
+  },
+  "hooksecurefunc": {
+   "usage": [
+    "hooksecurefunc([table,] \"function\", hookfunc)"
+   ]
+  },
+  "import": {
+   "usage": [
+    "import(moduleName)"
+   ]
+  },
+  "issecurevariable": {
+   "usage": [
+    "issecurevariable([table,] \"variable\")"
+   ]
+  },
+  "pcallwithenv": {
+   "usage": [
+    "success, ... = pcallwithenv(f, env, [args...])"
+   ]
+  },
+  "secureexecuterange": {
+   "usage": [
+    "secureexecuterange(table, callback)"
+   ]
+  },
+  "seterrorhandler": {
+   "usage": [
+    "seterrorhandler(errfunc)"
+   ]
+  },
+  "setsecurehookforbidden": {
+   "usage": [
+    "setsecurehookforbidden(function)"
+   ]
+  }
+ }
+}

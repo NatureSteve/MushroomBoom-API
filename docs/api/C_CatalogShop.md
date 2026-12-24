@@ -370,6 +370,8 @@ productInfo = C_CatalogShop.GetProductInfo(productID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_CatalogShop.GetProductSortOrder
 
 **Versions:** all flavors `[FRETM]`
@@ -621,6 +623,8 @@ C_CatalogShop.ProductDisplayedTelemetry(categoryId, sectionId, catalogShopProduc
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_CatalogShop.ProductSelectedTelemetry
 
 **Versions:** all flavors `[FRETM]`
@@ -637,6 +641,8 @@ C_CatalogShop.ProductSelectedTelemetry(categoryId, sectionId, catalogShopProduct
 | `wasCodeSelection` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_CatalogShop.PurchaseProduct
 

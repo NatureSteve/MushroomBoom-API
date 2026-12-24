@@ -336,6 +336,8 @@ SendSubscriptionInterstitialResponse(response)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### ShouldShowExpansionUpgradeBanner
 
 **Versions:** Forever, Retail `[FR---]`

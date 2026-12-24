@@ -33,7 +33,7 @@
 | `TOKEN_SELL_RESULT` | ✓ | ✓ | ✓ | ✓ | ✓ | result: number | [C_WowTokenUI](../api/C_WowTokenUI.md#token_sell_result) |
 | `TOKEN_STATUS_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_WowTokenUI](../api/C_WowTokenUI.md#token_status_changed) |
 | `TOOLTIP_DATA_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | dataInstanceID: number? | [C_TooltipInfo](../api/C_TooltipInfo.md#tooltip_data_update) |
-| `TOOLTIP_SHOW_ITEM_COMPARISON` | ✓ | ✓ | ✓ | ✓ | ✓ | comparisonItem: TooltipComparisonItem, tooltip: Tooltip, anchorFrame: SimpleFrame? | [C_TooltipComparison](../api/C_TooltipComparison.md#tooltip_show_item_comparison) |
+| `TOOLTIP_SHOW_ITEM_COMPARISON` | ✓ | ✓ | ✓ | ✓ | ✓ | comparisonItem: TooltipComparisonItem, tooltip: Tooltip, anchorFrame: SimpleFrame? | [C_TooltipComparison](../api/C_TooltipComparison.md#tooltip_show_item_comparison) · **Callback event** |
 | `TOYS_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ | itemID: number?, isNew: bool?, hasFanfare: bool? | [C_ToyBoxInfo](../api/C_ToyBoxInfo.md#toys_updated) |
 | `TRACKABLE_INFO_UPDATE` | ✓ | ✓ | · | · | · | type: ContentTrackingType, id: number | [C_ContentTracking](../api/C_ContentTracking.md#trackable_info_update) |
 | `TRACKED_ACHIEVEMENT_LIST_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | achievementID: number?, added: bool? | [C_AchievementInfo](../api/C_AchievementInfo.md#tracked_achievement_list_changed) |

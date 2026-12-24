@@ -123,7 +123,7 @@ Flags: `RequiresRestrictedAbbreviationBreakpoints`, `SecretArguments=NotAllowed`
 **Signature in Forever, Retail:**
 
 ```lua
-declinedNames = DeclineName(name, gender?, declensionSet, namePartType?)
+declinedNames, ... = DeclineName(name, gender?, declensionSet, namePartType?)
 ```
 
 | Argument | Type | Notes |
@@ -142,7 +142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Signature in Era, TBC, MoP:**
 
 ```lua
-declinedNames = DeclineName(name, gender?, declensionSet)
+declinedNames, ... = DeclineName(name, gender?, declensionSet)
 ```
 
 | Argument | Type | Notes |

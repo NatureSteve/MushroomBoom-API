@@ -8,7 +8,7 @@
 | `AddUnit` | ✓ | ✓ | ✓ | ✓ | ✓ | [`UnitPositionFrame:AddUnit(unitTokenString, asset, width?, height?, r?, g?, b?, a?, sublayer?, showFacing?)`](../api/Widget_FrameAPIUnitPositionFrame.md#addunit) |
 | `ClearUnits` | ✓ | ✓ | ✓ | ✓ | ✓ | [`UnitPositionFrame:ClearUnits()`](../api/Widget_FrameAPIUnitPositionFrame.md#clearunits) |
 | `FinalizeUnits` | ✓ | ✓ | ✓ | ✓ | ✓ | [`UnitPositionFrame:FinalizeUnits()`](../api/Widget_FrameAPIUnitPositionFrame.md#finalizeunits) |
-| `GetMouseOverUnits` | ✓ | ✓ | ✓ | ✓ | ✓ | [`units = UnitPositionFrame:GetMouseOverUnits()`](../api/Widget_FrameAPIUnitPositionFrame.md#getmouseoverunits) |
+| `GetMouseOverUnits` | ✓ | ✓ | ✓ | ✓ | ✓ | [`units, ... = UnitPositionFrame:GetMouseOverUnits()`](../api/Widget_FrameAPIUnitPositionFrame.md#getmouseoverunits) |
 | `GetPlayerPingScale` | ✓ | ✓ | ✓ | ✓ | ✓ | [`scale = UnitPositionFrame:GetPlayerPingScale()`](../api/Widget_FrameAPIUnitPositionFrame.md#getplayerpingscale) |
 | `GetUiMapID` | ✓ | ✓ | ✓ | ✓ | ✓ | [`uiMapID = UnitPositionFrame:GetUiMapID()`](../api/Widget_FrameAPIFogOfWarFrame.md#getuimapid) |
 | `SetPlayerPingScale` | ✓ | ✓ | ✓ | ✓ | ✓ | [`UnitPositionFrame:SetPlayerPingScale(scale)`](../api/Widget_FrameAPIUnitPositionFrame.md#setplayerpingscale) |

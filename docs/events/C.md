@@ -149,10 +149,10 @@
 | `CHEST_REWARDS_UPDATED_FROM_SERVER` | ✓ | ✓ | · | · | · |  | [C_PerksProgram](../api/C_PerksProgram.md#chest_rewards_updated_from_server) |
 | `CINEMATIC_START` | ✓ | ✓ | ✓ | ✓ | ✓ | canBeCancelled: bool, forcedAspectRatio: CameraModeAspectRatio | [Cinematic](../api/Cinematic.md#cinematic_start) |
 | `CINEMATIC_STOP` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [Cinematic](../api/Cinematic.md#cinematic_stop) |
-| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX` | ✓ | ✓ | · | · | · | loadoutIndex: number | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_loadout_by_index) |
-| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME` | ✓ | ✓ | · | · | · | loadoutName: cstring | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_loadout_by_name) |
-| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX` | ✓ | ✓ | · | · | · | specIndex: number | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_specialization_by_index) |
-| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME` | ✓ | ✓ | · | · | · | specName: cstring | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_specialization_by_name) |
+| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX` | ✓ | ✓ | · | · | · | loadoutIndex: number | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_loadout_by_index) · **Callback event** |
+| `CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME` | ✓ | ✓ | · | · | · | loadoutName: cstring | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_loadout_by_name) · **Callback event** |
+| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX` | ✓ | ✓ | · | · | · | specIndex: number | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_specialization_by_index) · **Callback event** |
+| `CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME` | ✓ | ✓ | · | · | · | specName: cstring | [C_ClassTalents](../api/C_ClassTalents.md#class_talents_switch_to_specialization_by_name) · **Callback event** |
 | `CLASS_TRIAL_TIMER_START` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ClassTrial](../api/C_ClassTrial.md#class_trial_timer_start) |
 | `CLASS_TRIAL_UPGRADE_COMPLETE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ClassTrial](../api/C_ClassTrial.md#class_trial_upgrade_complete) |
 | `CLEAR_BOSS_EMOTES` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ChatInfo](../api/C_ChatInfo.md#clear_boss_emotes) |
@@ -209,14 +209,14 @@
 | `CLUB_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ | clubId: ClubId | [C_Club](../api/C_Club.md#club_updated) |
 | `COLOR_OVERRIDES_RESET` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ColorOverrides](../api/C_ColorOverrides.md#color_overrides_reset) |
 | `COLOR_OVERRIDE_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ | overrideType: ColorOverride | [C_ColorOverrides](../api/C_ColorOverrides.md#color_override_updated) |
-| `COMBAT_LOG_APPLY_FILTER_SETTINGS` | ✓ | ✓ | ✓ | ✓ | ✓ | filterSettings: LuaValueVariant | [C_CombatLogSecure](../api/C_CombatLogSecure.md#combat_log_apply_filter_settings) |
+| `COMBAT_LOG_APPLY_FILTER_SETTINGS` | ✓ | ✓ | ✓ | ✓ | ✓ | filterSettings: LuaValueVariant | [C_CombatLogSecure](../api/C_CombatLogSecure.md#combat_log_apply_filter_settings) · **Callback event** |
 | `COMBAT_LOG_ENTRIES_CLEARED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLog](../api/C_CombatLog.md#combat_log_entries_cleared) |
-| `COMBAT_LOG_EVENT` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLog](../api/C_CombatLog.md#combat_log_event) |
-| `COMBAT_LOG_EVENT_INTERNAL_UNFILTERED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLogInternal](../api/C_CombatLogInternal.md#combat_log_event_internal_unfiltered) |
-| `COMBAT_LOG_EVENT_UNFILTERED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLog](../api/C_CombatLog.md#combat_log_event_unfiltered) |
+| `COMBAT_LOG_EVENT` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLog](../api/C_CombatLog.md#combat_log_event) · **Callback event** |
+| `COMBAT_LOG_EVENT_INTERNAL_UNFILTERED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLogInternal](../api/C_CombatLogInternal.md#combat_log_event_internal_unfiltered) · **Callback event** |
+| `COMBAT_LOG_EVENT_UNFILTERED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLog](../api/C_CombatLog.md#combat_log_event_unfiltered) · **Callback event** |
 | `COMBAT_LOG_MESSAGE` | ✓ | ✓ | ✓ | ✓ | ✓ | message: string, colorR: number, colorG: number, colorB: number, order: CombatLogMessageOrder | [C_CombatLogSecure](../api/C_CombatLogSecure.md#combat_log_message) |
 | `COMBAT_LOG_MESSAGE_LIMIT_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | messageLimit: number | [C_CombatLog](../api/C_CombatLog.md#combat_log_message_limit_changed) |
-| `COMBAT_LOG_REFILTER_ENTRIES` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLogSecure](../api/C_CombatLogSecure.md#combat_log_refilter_entries) |
+| `COMBAT_LOG_REFILTER_ENTRIES` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_CombatLogSecure](../api/C_CombatLogSecure.md#combat_log_refilter_entries) · **Callback event** |
 | `COMBAT_RATING_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_PaperDollInfo](../api/C_PaperDollInfo.md#combat_rating_update) |
 | `COMBAT_TEXT_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | combatTextType: cstring | [C_CombatText](../api/C_CombatText.md#combat_text_update) |
 | `COMBO_TARGET_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [Unit](../api/Unit.md#combo_target_changed) |

@@ -432,7 +432,7 @@ Flags: `IsProtectedFunction`, `SecretArguments=NotAllowed`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-success, returns = obj:ExecuteAttribute(attributeName, arguments?)
+success, returns, ... = obj:ExecuteAttribute(attributeName, arguments?)
 ```
 
 | Argument | Type | Notes |
@@ -499,7 +499,7 @@ left, bottom, width, height = obj:GetBoundsRect()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-children = obj:GetChildren()
+children, ... = obj:GetChildren()
 ```
 
 | Return | Type | Notes |
@@ -747,7 +747,7 @@ frameLevel = obj:GetRaisedFrameLevel()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-regions = obj:GetRegions()
+regions, ... = obj:GetRegions()
 ```
 
 | Return | Type | Notes |
@@ -910,7 +910,7 @@ Flags: `ConstSecretAccessor`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-isRegistered, units = obj:IsEventRegistered(eventName)
+isRegistered, units, ... = obj:IsEventRegistered(eventName)
 ```
 
 | Argument | Type | Notes |

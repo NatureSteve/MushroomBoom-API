@@ -399,7 +399,7 @@ Flags: `RequiresUnitAuraAccess`, `RequiresValidUnitAuraInstance`, `SecretArgumen
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-outContinuationToken, slots = C_UnitAuras.GetAuraSlots(unit, filter?, maxSlots?, continuationToken?)
+outContinuationToken, slots, ... = C_UnitAuras.GetAuraSlots(unit, filter?, maxSlots?, continuationToken?)
 ```
 
 | Argument | Type | Notes |

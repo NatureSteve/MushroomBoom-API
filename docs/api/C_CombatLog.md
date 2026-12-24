@@ -303,6 +303,8 @@ No payload.
 
 Flags: `SynchronousEvent`, `HasRestrictions`, `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` is refused, `RegisterEventCallback` is refused.**
+
 ### COMBAT_LOG_EVENT_UNFILTERED
 
 **Versions:** all flavors `[FRETM]`
@@ -310,6 +312,8 @@ Flags: `SynchronousEvent`, `HasRestrictions`, `CallbackEvent`
 No payload.
 
 Flags: `SynchronousEvent`, `HasRestrictions`, `CallbackEvent`
+
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` is refused, `RegisterEventCallback` is refused.**
 
 ### COMBAT_LOG_MESSAGE_LIMIT_CHANGED
 

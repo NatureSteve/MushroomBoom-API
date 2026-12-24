@@ -406,6 +406,8 @@ shouldUse = C_Minimap.ShouldUseHybridMinimap()
 
 Flags: `SecretPayloads`, `HasRestrictions`, `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` is refused.**
+
 ### MINIMAP_UPDATE_TRACKING
 
 **Versions:** all flavors `[FRETM]`

@@ -1,0 +1,343 @@
+{
+ "flavor": "forever",
+ "build": "1.60.1 (71346)",
+ "counts": {
+  "functions": 7013,
+  "called": 5130,
+  "not_visible": 78
+ },
+ "forbidden": [
+  "C_AchievementTelemetry.LinkAchievementInClub",
+  "C_AchievementTelemetry.LinkAchievementInWhisper",
+  "C_AddOnProfiler.AddPerformanceMessageShown",
+  "C_BattleNet.SearchFriends",
+  "C_BattleNet.SetBlocked",
+  "C_CatalogShop.GetProductInfo",
+  "C_CatalogShop.ProductDisplayedTelemetry",
+  "C_CatalogShop.ProductSelectedTelemetry",
+  "C_CharacterServices.AssignFCMDistribution",
+  "C_CharacterServices.AssignHCTDistribution",
+  "C_CharacterServices.AssignNameChangeDistribution",
+  "C_CharacterServices.AssignPCTDistribution",
+  "C_CharacterServices.AssignRaceOrFactionChangeDistribution",
+  "C_CharacterServices.AssignUpgradeDistribution",
+  "C_CharacterServices.CapitalizeCharName",
+  "C_CharacterServices.GetCharacterServiceDisplayData",
+  "C_CharacterServices.GetCharacterServiceDisplayDataByVASType",
+  "C_ClickBindings.ExecuteBinding",
+  "C_Club.AcceptInvitation",
+  "C_Club.AssignMemberRole",
+  "C_Club.CreateClub",
+  "C_Club.CreateStream",
+  "C_Club.CreateTicket",
+  "C_Club.DeclineInvitation",
+  "C_Club.EditClub",
+  "C_Club.EditStream",
+  "C_Club.GetLastTicketResponse",
+  "C_Club.KickMember",
+  "C_Club.RedeemTicket",
+  "C_Club.RevokeInvitation",
+  "C_Club.SendCharacterInvitation",
+  "C_Club.SendInvitation",
+  "C_Club.SetClubMemberNote",
+  "C_CombatAudioAlert.AddToKnownTargetingList",
+  "C_CombatAudioAlert.RemoveFromKnownTargetingList",
+  "C_CurrencyInfo.RequestCurrencyFromAccountCharacter",
+  "C_Discord.GetDiscordChannelName",
+  "C_Discord.GetDiscordUserID",
+  "C_Discord.GetDiscordUserName",
+  "C_Discord.GetDisplayNameType",
+  "C_Discord.GetGuildLinkStatus",
+  "C_Discord.GetNumDiscordChannels",
+  "C_Discord.GetNumDiscordServers",
+  "C_Discord.GetServerLinkableChannels",
+  "C_Discord.GetServerName",
+  "C_Discord.GuildLink",
+  "C_Discord.IsGuildChannelLinked",
+  "C_Discord.IsGuildSettingSet",
+  "C_Discord.IsUserOAuthed",
+  "C_Discord.SetGuildSetting",
+  "C_EncounterJournal.SetTab",
+  "C_GuildInfo.RemoveFromGuild",
+  "C_GuildInfo.RequestGuildRename",
+  "C_GuildInfo.SetGuildRankOrder",
+  "C_GuildInfo.SetInfoText",
+  "C_GuildInfo.SetMOTD",
+  "C_GuildInfo.SetNote",
+  "C_Housing.TeleportHome",
+  "C_Housing.VisitHouse",
+  "C_HousingCatalog.HousingMarketActionAddToCart",
+  "C_HousingCatalog.HousingMarketActionRemoveFromCart",
+  "C_HousingCatalog.HousingMarketActionViewBundle",
+  "C_HousingCatalog.HousingMarketActionViewInStore",
+  "C_HousingDecor.RemovePlacedDecorEntry",
+  "C_HousingDecor.SetPlacedDecorEntryHovered",
+  "C_HousingDecor.SetPlacedDecorEntrySelected",
+  "C_Navigation.GetNearestPartyMemberToken",
+  "C_PaperDollInfo.CancelTemporaryEnchantment",
+  "C_Ping.SendMacroPing",
+  "C_PlayerInteractionManager.InteractUnit",
+  "C_PvP.JoinBattlefield",
+  "C_Reincarnation.GetReincarnatingCharacter",
+  "C_Reincarnation.IsReincarnating",
+  "C_Reincarnation.StartReincarnation",
+  "C_ReportSystem.SendReport",
+  "C_SocialRestrictions.IsAgeVerificationRestrictedMinor",
+  "C_Spell.CancelItemTempEnchantment",
+  "C_Texture.SetURLTexture",
+  "C_TradeInfo.SetTradeMoney",
+  "C_TransmogOutfitInfo.AddNewOutfit",
+  "CopyToClipboard",
+  "LaunchURL",
+  "PlaceRaidMarker",
+  "ReportPlayerIsPVPAFK",
+  "SendSubscriptionInterstitialResponse",
+  "SetRaidTarget",
+  "SpellTargetItem",
+  "UseWorldMapActionButtonSpellOnQuest"
+ ],
+ "blocked": [
+  "C_AnimaDiversion.SelectAnimaNode",
+  "C_AuctionHouse.CancelAuction",
+  "C_AuctionHouse.ConfirmPostCommodity",
+  "C_AuctionHouse.ConfirmPostItem",
+  "C_AuctionHouse.PlaceBid",
+  "C_AuctionHouse.PostCommodity",
+  "C_AuctionHouse.PostItem",
+  "C_BattleNet.SendTitleFriendInviteByName",
+  "C_Club.EditMessage",
+  "C_Club.SendMessage",
+  "C_Club.SendTitleFriendRequest",
+  "C_Club.SetAvatarTexture",
+  "C_ClubFinder.ApplicantAcceptClubInvite",
+  "C_ClubFinder.ApplicantDeclineClubInvite",
+  "C_ClubFinder.CancelMembershipRequest",
+  "C_ClubFinder.PostClub",
+  "C_ClubFinder.RequestClubsList",
+  "C_ClubFinder.RequestMembershipToClub",
+  "C_ClubFinder.RespondToApplicant",
+  "C_CraftingOrders.ClaimOrder",
+  "C_CraftingOrders.PlaceNewOrder",
+  "C_CurrencyInfo.SetCurrencyFilter",
+  "C_FriendList.SendWho",
+  "C_LFGList.CreateListing",
+  "C_LFGList.ReportGroupAsAdvertisement",
+  "C_LFGList.Search",
+  "C_LFGList.SetEntryTitle",
+  "C_LFGList.UpdateListing",
+  "C_PartyInfo.UninviteUnit",
+  "C_RecruitAFriend.ClaimActivityReward",
+  "C_RecruitAFriend.RemoveRAFRecruit"
+ ],
+ "secret_idle": {
+  "GetUnitEmpowerHoldAtMaxTime": [
+   "target"
+  ],
+  "GetUnitEmpowerMinHoldTime": [
+   "target"
+  ],
+  "UnitGetIncomingHeals": [
+   "player"
+  ],
+  "UnitGetTotalAbsorbs": [
+   "player",
+   "target"
+  ],
+  "UnitGetTotalHealAbsorbs": [
+   "player",
+   "target"
+  ],
+  "UnitHealth": [
+   "player",
+   "target"
+  ],
+  "UnitHealthMax": [
+   "target"
+  ],
+  "UnitHealthMissing": [
+   "player",
+   "target"
+  ],
+  "UnitHealthPercent": [
+   "player",
+   "target"
+  ],
+  "UnitInRange": [
+   "player",
+   "target"
+  ],
+  "UnitPartialPower": [
+   "player"
+  ],
+  "UnitPower": [
+   "player"
+  ],
+  "UnitPowerMissing": [
+   "player"
+  ],
+  "UnitPowerPercent": [
+   "player"
+  ],
+  "UnitStagger": [
+   "target"
+  ],
+  "UnitThreatPercentageOfLead": [
+   "player",
+   "target"
+  ]
+ },
+ "secret_combat": {
+  "GetUnitEmpowerHoldAtMaxTime": [
+   "target"
+  ],
+  "GetUnitEmpowerMinHoldTime": [
+   "target"
+  ],
+  "GetUnitSpeed": [
+   "player",
+   "target"
+  ],
+  "UnitArmor": [
+   "player",
+   "target"
+  ],
+  "UnitAttackPower": [
+   "player",
+   "target"
+  ],
+  "UnitAttackSpeed": [
+   "player",
+   "target"
+  ],
+  "UnitDamage": [
+   "player",
+   "target"
+  ],
+  "UnitDefenseSkill": [
+   "player",
+   "target"
+  ],
+  "UnitGetIncomingHeals": [
+   "player"
+  ],
+  "UnitGetTotalAbsorbs": [
+   "player",
+   "target"
+  ],
+  "UnitGetTotalHealAbsorbs": [
+   "player",
+   "target"
+  ],
+  "UnitHealth": [
+   "player",
+   "target"
+  ],
+  "UnitHealthMax": [
+   "target"
+  ],
+  "UnitHealthMissing": [
+   "player",
+   "target"
+  ],
+  "UnitHealthPercent": [
+   "player",
+   "target"
+  ],
+  "UnitInRange": [
+   "player",
+   "target"
+  ],
+  "UnitPartialPower": [
+   "player",
+   "target"
+  ],
+  "UnitPower": [
+   "player",
+   "target"
+  ],
+  "UnitPowerMax": [
+   "target"
+  ],
+  "UnitPowerMissing": [
+   "player",
+   "target"
+  ],
+  "UnitPowerPercent": [
+   "player",
+   "target"
+  ],
+  "UnitRangedAttackPower": [
+   "player",
+   "target"
+  ],
+  "UnitRangedDamage": [
+   "player",
+   "target"
+  ],
+  "UnitSpellHaste": [
+   "player",
+   "target"
+  ],
+  "UnitStagger": [
+   "target"
+  ],
+  "UnitThreatPercentageOfLead": [
+   "player",
+   "target"
+  ],
+  "UnitWeaponAttackPower": [
+   "player",
+   "target"
+  ]
+ },
+ "events": {
+  "CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_INDEX": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "ok"
+  },
+  "CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "ok"
+  },
+  "CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "ok"
+  },
+  "CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "ok"
+  },
+  "COMBAT_LOG_APPLY_FILTER_SETTINGS": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "refused"
+  },
+  "COMBAT_LOG_EVENT": {
+   "RegisterEvent": "refused",
+   "RegisterEventCallback": "refused"
+  },
+  "COMBAT_LOG_EVENT_INTERNAL_UNFILTERED": "unknown",
+  "COMBAT_LOG_EVENT_UNFILTERED": {
+   "RegisterEvent": "refused",
+   "RegisterEventCallback": "refused"
+  },
+  "COMBAT_LOG_REFILTER_ENTRIES": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "refused"
+  },
+  "ENCOUNTER_STATE_CHANGED": {
+   "RegisterEvent": "ok",
+   "RegisterEventCallback": "ok"
+  },
+  "MINIMAP_PING": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "refused"
+  },
+  "TOOLTIP_SHOW_ITEM_COMPARISON": {
+   "RegisterEvent": "unknown",
+   "RegisterEventCallback": "ok"
+  },
+  "TUTORIAL_COMBAT_EVENT": "refused",
+  "UNIT_PING_PIN_ADDED": "refused",
+  "UNIT_PING_PIN_REMOVED": "refused"
+ }
+}

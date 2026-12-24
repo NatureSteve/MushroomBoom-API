@@ -98,6 +98,8 @@ isMinor = C_SocialRestrictions.IsAgeVerificationRestrictedMinor()
 
 Flags: `HasRestrictions`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_SocialRestrictions.IsChatDisabled
 
 **Versions:** all flavors `[FRETM]`

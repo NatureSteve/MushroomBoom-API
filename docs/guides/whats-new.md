@@ -26,7 +26,7 @@ The three Classic clients have newer builds than in November, but Blizzard's API
 No functions were added to or removed from the export between builds 71139 and 71619. What breaks addons is hotfixes to
 what existing functions return:
 
-- **Realm names and IDs are blank [notes].** Since the hotfix announced 19 November, functions that return a realm name
+- **Realm names and IDs are blank [notes], [confirmed in a 1.60.1 client](forever-client-check.md#tested-in-the-game).** Since the hotfix announced 19 November, functions that return a realm name
   or ID return `""` or `0`, including `GetRealmName`, `GetRealmID` and the `C_BattleNet` game account data. Saved data
   keyed `Name-Realm` stops matching. Forever characters have surnames, so
   [one addon author's fix](https://github.com/ryan-flan/DOINK/issues/11) is to key by full name and to treat `""` as

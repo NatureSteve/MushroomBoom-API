@@ -429,6 +429,8 @@ C_GuildInfo.RemoveFromGuild(guid)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_GuildInfo.RequestGuildRename
 
 **Versions:** all flavors `[FRETM]`
@@ -442,6 +444,8 @@ C_GuildInfo.RequestGuildRename(desiredName)
 | `desiredName` | `cstring` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_GuildInfo.RequestGuildRenameRefund
 
@@ -506,6 +510,8 @@ C_GuildInfo.SetGuildRankOrder(guid, rankOrder)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_GuildInfo.SetInfoText
 
 **Versions:** all flavors `[FRETM]`
@@ -519,6 +525,8 @@ C_GuildInfo.SetInfoText(infoText)
 | `infoText` | `cstring` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_GuildInfo.SetLeader
 
@@ -548,6 +556,8 @@ C_GuildInfo.SetMOTD(motd)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_GuildInfo.SetNote
 
 **Versions:** all flavors `[FRETM]`
@@ -563,6 +573,8 @@ C_GuildInfo.SetNote(guid, note, isPublic)
 | `isPublic` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_GuildInfo.SetPreferredPlaySettings
 

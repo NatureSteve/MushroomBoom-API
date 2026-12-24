@@ -81,6 +81,8 @@ C_ClubFinder.ApplicantAcceptClubInvite(clubFinderGUID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_ClubFinder.ApplicantDeclineClubInvite
 
 **Versions:** all flavors `[FRETM]`
@@ -95,6 +97,8 @@ C_ClubFinder.ApplicantDeclineClubInvite(clubFinderGUID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_ClubFinder.CancelMembershipRequest
 
 **Versions:** all flavors `[FRETM]`
@@ -108,6 +112,8 @@ C_ClubFinder.CancelMembershipRequest(clubFinderGUID)
 | `clubFinderGUID` | `WOWGUID` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_ClubFinder.CheckAllPlayerApplicantSettings
 
@@ -575,6 +581,8 @@ succesful = C_ClubFinder.PostClub(clubId, itemLevelRequirement, name, descriptio
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_ClubFinder.RequestApplicantList
 
 **Versions:** all flavors `[FRETM]`
@@ -605,6 +613,8 @@ C_ClubFinder.RequestClubsList(guildListRequested, searchString, specIDs)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_ClubFinder.RequestMembershipToClub
 
 **Versions:** all flavors `[FRETM]`
@@ -620,6 +630,8 @@ C_ClubFinder.RequestMembershipToClub(clubFinderGUID, comment, specIDs)
 | `specIDs` | `number[]` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_ClubFinder.RequestNextCommunityPage
 
@@ -704,6 +716,8 @@ C_ClubFinder.RespondToApplicant(clubFinderGUID, playerGUID, shouldAccept, reques
 | `reported` | `bool?` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_ClubFinder.ReturnClubApplicantList
 

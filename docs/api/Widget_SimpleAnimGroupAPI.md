@@ -85,7 +85,7 @@ animationSpeedMultiplier = obj:GetAnimationSpeedMultiplier()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-anims = obj:GetAnimations()
+anims, ... = obj:GetAnimations()
 ```
 
 | Return | Type | Notes |

@@ -7,10 +7,10 @@
 | `UIReload` | ✓ | ✓ | · | · | · | `UIReload()` | [Blizzard docs](../api/Client.md#uireload) |
 | `UnitAffectingCombat` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitAffectingCombat(unit)` | [Blizzard docs](../api/Unit.md#unitaffectingcombat) |
 | `UnitAlliedRaceInfo` | ✓ | ✓ | · | · | · | `isAlliedRace, hasHeritageArmorUnlocked = UnitAlliedRaceInfo(unit)` | [Blizzard docs](../api/Unit.md#unitalliedraceinfo) |
-| `UnitArmor` | ✓ | ✓ | ✓ | ✓ | ✓ | `base, effective, real, bonus = UnitArmor(unit)` | [Blizzard docs](../api/Unit.md#unitarmor) |
+| `UnitArmor` | ✓ | ✓ | ✓ | ✓ | ✓ | `base, effective, real, bonus = UnitArmor(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitarmor) |
 | `UnitAttackBothHands` | · | · | ✓ | ✓ | ✓ | `mainBase, mainMod, offBase, offMod = UnitAttackBothHands(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitattackbothhands) |
-| `UnitAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackPower, posBuff, negBuff = UnitAttackPower(unit)` | [Blizzard docs](../api/Unit.md#unitattackpower) |
-| `UnitAttackSpeed` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackSpeed, offhandAttackSpeed, rangedAttackSpeed = UnitAttackSpeed(unit)` | [Blizzard docs](../api/Unit.md#unitattackspeed) |
+| `UnitAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackPower, posBuff, negBuff = UnitAttackPower(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitattackpower) |
+| `UnitAttackSpeed` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackSpeed, offhandAttackSpeed, rangedAttackSpeed = UnitAttackSpeed(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitattackspeed) |
 | `UnitBattlePetLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitBattlePetLevel(unit)` | [Blizzard docs](../api/Unit.md#unitbattlepetlevel) |
 | `UnitBattlePetSpeciesID` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitBattlePetSpeciesID(unit)` | [Blizzard docs](../api/Unit.md#unitbattlepetspeciesid) |
 | `UnitBattlePetType` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitBattlePetType(unit)` | [Blizzard docs](../api/Unit.md#unitbattlepettype) |
@@ -32,9 +32,9 @@
 | `UnitCreatureFamily` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, id = UnitCreatureFamily(unit)` | [Blizzard docs](../api/Unit.md#unitcreaturefamily) |
 | `UnitCreatureID` | ✓ | ✓ | ✓ | ✓ | ✓ | `creatureID = UnitCreatureID(unit)` | [Blizzard docs](../api/Unit.md#unitcreatureid) |
 | `UnitCreatureType` | ✓ | ✓ | ✓ | ✓ | ✓ | `name, id = UnitCreatureType(unit)` | [Blizzard docs](../api/Unit.md#unitcreaturetype) |
-| `UnitDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, percent = UnitDamage(unit)` | [Blizzard docs](../api/Unit.md#unitdamage) |
+| `UnitDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, percent = UnitDamage(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitdamage) |
 | `UnitDefense` | · | · | ✓ | ✓ | ✓ | `baseDefense, armorDefense = UnitDefense(unit);` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitdefense) |
-| `UnitDefenseSkill` | ✓ | ✓ | · | · | · | `base, modifier = UnitDefenseSkill(unit)` | [Blizzard docs](../api/Unit.md#unitdefenseskill) |
+| `UnitDefenseSkill` | ✓ | ✓ | · | · | · | `base, modifier = UnitDefenseSkill(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitdefenseskill) |
 | `UnitDetailedThreatSituation` | ✓ | ✓ | ✓ | ✓ | ✓ | `isTanking, status, scaledPercentage, rawPercentage, rawThreat = UnitDetailedThreatSituation(unit, mobGUID)` | [Blizzard docs](../api/Unit.md#unitdetailedthreatsituation) |
 | `UnitDistanceSquared` | ✓ | ✓ | ✓ | ✓ | ✓ | `distance, checkedDistance = UnitDistanceSquared(unit)` | [Blizzard docs](../api/Unit.md#unitdistancesquared) |
 | `UnitEffectiveLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitEffectiveLevel(name)` | [Blizzard docs](../api/Unit.md#uniteffectivelevel) |
@@ -46,26 +46,26 @@
 | `UnitFullName` | ✓ | ✓ | ✓ | ✓ | ✓ | `unitName, unitServer = UnitFullName(unit)` | [Blizzard docs](../api/Unit.md#unitfullname) |
 | `UnitGetAvailableRoles` | ✓ | ✓ | ✓ | ✓ | ✓ | `tank, healer, dps = UnitGetAvailableRoles(unit)` | [Blizzard docs](../api/UnitRole.md#unitgetavailableroles) |
 | `UnitGetDetailedHealPrediction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnitGetDetailedHealPrediction(unit, healerUnit?, healPredictionCalculator)` | [Blizzard docs](../api/Unit.md#unitgetdetailedhealprediction) |
-| `UnitGetIncomingHeals` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGetIncomingHeals(unit, healerGUID?)` | [Blizzard docs](../api/Unit.md#unitgetincomingheals) |
-| `UnitGetTotalAbsorbs` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGetTotalAbsorbs(unit)` | [Blizzard docs](../api/Unit.md#unitgettotalabsorbs) |
-| `UnitGetTotalHealAbsorbs` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGetTotalHealAbsorbs(unit)` | [Blizzard docs](../api/Unit.md#unitgettotalhealabsorbs) |
+| `UnitGetIncomingHeals` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGetIncomingHeals(unit, healerGUID?)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player")** · [Blizzard docs](../api/Unit.md#unitgetincomingheals) |
+| `UnitGetTotalAbsorbs` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGetTotalAbsorbs(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitgettotalabsorbs) |
+| `UnitGetTotalHealAbsorbs` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGetTotalHealAbsorbs(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitgettotalhealabsorbs) |
 | `UnitGroupRolesAssigned` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGroupRolesAssigned(unit?)` | [Blizzard docs](../api/Unit.md#unitgrouprolesassigned) |
 | `UnitGroupRolesAssignedEnum` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGroupRolesAssignedEnum(unit?)` | [Blizzard docs](../api/Unit.md#unitgrouprolesassignedenum) |
 | `UnitGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGUID(unit)` | [Blizzard docs](../api/Unit.md#unitguid) |
 | `UnitHasEffectivelyTankAura` | ✓ | ✓ | · | · | · | `result = UnitHasEffectivelyTankAura(unit?)` | [Blizzard docs](../api/Unit.md#unithaseffectivelytankaura) |
-| `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) · [Wowpedia notes](../../docs/wowpedia/U.md#unithasincomingresurrection) |
-| `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgdeserter) |
-| `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgrandomcooldown) |
+| `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | Forever client 1.60.1 (71346): `UnitHasIncomingResurrection("unit")` · [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) · [Wowpedia notes](../../docs/wowpedia/U.md#unithasincomingresurrection) |
+| `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | Forever client 1.60.1 (71346): `UnitHasLFGDeserter("unit")` · [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgdeserter) |
+| `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | Forever client 1.60.1 (71346): `UnitHasLFGRandomCooldown("unit")` · [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgrandomcooldown) |
 | `UnitHasLootInteraction` | ✓ | ✓ | · | · | · | `result = UnitHasLootInteraction(unit)` | [Blizzard docs](../api/Unit.md#unithaslootinteraction) |
 | `UnitHasMouseoverHighlight` | ✓ | ✓ | · | · | · | `result = UnitHasMouseoverHighlight(unit)` | [Blizzard docs](../api/Unit.md#unithasmouseoverhighlight) |
 | `UnitHasPowerType` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasPower = UnitHasPowerType(unitToken, powerType)` | [Blizzard docs](../api/Unit.md#unithaspowertype) |
 | `UnitHasRelicSlot` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHasRelicSlot(unit)` | [Blizzard docs](../api/Unit.md#unithasrelicslot) |
 | `UnitHasVehiclePlayerFrameUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHasVehiclePlayerFrameUI(unit?)` | [Blizzard docs](../api/Unit.md#unithasvehicleplayerframeui) |
 | `UnitHasVehicleUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHasVehicleUI(unit?)` | [Blizzard docs](../api/Unit.md#unithasvehicleui) |
-| `UnitHealth` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealth(unit, usePredicted)` | [Blizzard docs](../api/Unit.md#unithealth) |
-| `UnitHealthMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealthMax(unit)` | [Blizzard docs](../api/Unit.md#unithealthmax) |
-| `UnitHealthMissing` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealthMissing(unit, usePredicted)` | [Blizzard docs](../api/Unit.md#unithealthmissing) |
-| `UnitHealthPercent` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealthPercent(unit, usePredicted, curve?)` | [Blizzard docs](../api/Unit.md#unithealthpercent) |
+| `UnitHealth` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealth(unit, usePredicted)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unithealth) |
+| `UnitHealthMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealthMax(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target")** · [Blizzard docs](../api/Unit.md#unithealthmax) |
+| `UnitHealthMissing` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealthMissing(unit, usePredicted)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unithealthmissing) |
+| `UnitHealthPercent` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitHealthPercent(unit, usePredicted, curve?)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unithealthpercent) |
 | `UnitHonor` | ✓ | ✓ | · | · | · | `result = UnitHonor(unit)` | [Blizzard docs](../api/Unit.md#unithonor) |
 | `UnitHonorLevel` | ✓ | ✓ | · | · | · | `result = UnitHonorLevel(unit)` | [Blizzard docs](../api/Unit.md#unithonorlevel) |
 | `UnitHonorMax` | ✓ | ✓ | · | · | · | `result = UnitHonorMax(unit)` | [Blizzard docs](../api/Unit.md#unithonormax) |
@@ -79,7 +79,7 @@
 | `UnitInPartyShard` | ✓ | ✓ | · | · | · | `inPartyShard = UnitInPartyShard(unit)` | [Blizzard docs](../api/Unit.md#unitinpartyshard) |
 | `UnitInPhase` | · | · | ✓ | ✓ | ✓ | `inPhase = UnitInPhase(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitinphase) |
 | `UnitInRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInRaid(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitinraid) |
-| `UnitInRange` | ✓ | ✓ | ✓ | ✓ | ✓ | `inRange, checkedRange = UnitInRange(unit)` | [Blizzard docs](../api/Unit.md#unitinrange) |
+| `UnitInRange` | ✓ | ✓ | ✓ | ✓ | ✓ | `inRange, checkedRange = UnitInRange(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitinrange) |
 | `UnitInSubgroup` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInSubgroup(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitinsubgroup) |
 | `UnitInVehicle` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInVehicle(unit)` | [Blizzard docs](../api/Unit.md#unitinvehicle) |
 | `UnitInVehicleControlSeat` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitInVehicleControlSeat(unit?)` | [Blizzard docs](../api/Unit.md#unitinvehiclecontrolseat) |
@@ -138,20 +138,20 @@
 | `UnitNumPowerBarTimers` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitNumPowerBarTimers(unit)` | [Blizzard docs](../api/Unit.md#unitnumpowerbartimers) |
 | `UnitOnTaxi` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitOnTaxi(unit)` | [Blizzard docs](../api/Unit.md#unitontaxi) |
 | `UnitOwnerGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `ownerGUID = UnitOwnerGUID(unit)` | [Blizzard docs](../api/Unit.md#unitownerguid) |
-| `UnitPartialPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `partialPower = UnitPartialPower(unitToken, powerType?, unmodified)` | [Blizzard docs](../api/Unit.md#unitpartialpower) |
+| `UnitPartialPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `partialPower = UnitPartialPower(unitToken, powerType?, unmodified)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitpartialpower) |
 | `UnitPercentHealthFromGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `percentHealth = UnitPercentHealthFromGUID(unitGUID)` | [Blizzard docs](../api/Unit.md#unitpercenthealthfromguid) |
 | `UnitPhaseReason` | ✓ | ✓ | ✓ | ✓ | ✓ | `reason = UnitPhaseReason(unit)` | [Blizzard docs](../api/Unit.md#unitphasereason) |
 | `UnitPlayerControlled` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPlayerControlled(unit?)` | [Blizzard docs](../api/Unit.md#unitplayercontrolled) |
 | `UnitPlayerOrPetInParty` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPlayerOrPetInParty(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitplayerorpetinparty) |
 | `UnitPlayerOrPetInRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPlayerOrPetInRaid(unit?, partyIndex?)` | [Blizzard docs](../api/Unit.md#unitplayerorpetinraid) |
 | `UnitPosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `positionX, positionY, positionZ, mapID = UnitPosition(unit)` | [Blizzard docs](../api/Unit.md#unitposition) |
-| `UnitPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `power = UnitPower(unitToken, powerType?, unmodified)` | [Blizzard docs](../api/Unit.md#unitpower) |
+| `UnitPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `power = UnitPower(unitToken, powerType?, unmodified)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitpower) |
 | `UnitPowerBarID` | ✓ | ✓ | ✓ | ✓ | ✓ | `barID = UnitPowerBarID(unitToken)` | [Blizzard docs](../api/Unit.md#unitpowerbarid) |
 | `UnitPowerBarTimerInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `duration, expiration, barID, auraID = UnitPowerBarTimerInfo(unit, index)` | [Blizzard docs](../api/Unit.md#unitpowerbartimerinfo) |
 | `UnitPowerDisplayMod` | ✓ | ✓ | ✓ | ✓ | ✓ | `displayMod = UnitPowerDisplayMod(powerType)` | [Blizzard docs](../api/Unit.md#unitpowerdisplaymod) |
-| `UnitPowerMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `maxPower = UnitPowerMax(unitToken, powerType?, unmodified)` | [Blizzard docs](../api/Unit.md#unitpowermax) |
-| `UnitPowerMissing` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPowerMissing(unitToken, powerType?, unmodified)` | [Blizzard docs](../api/Unit.md#unitpowermissing) |
-| `UnitPowerPercent` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPowerPercent(unitToken, powerType?, unmodified, curve?)` | [Blizzard docs](../api/Unit.md#unitpowerpercent) |
+| `UnitPowerMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `maxPower = UnitPowerMax(unitToken, powerType?, unmodified)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("target")** · [Blizzard docs](../api/Unit.md#unitpowermax) |
+| `UnitPowerMissing` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPowerMissing(unitToken, powerType?, unmodified)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitpowermissing) |
+| `UnitPowerPercent` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPowerPercent(unitToken, powerType?, unmodified, curve?)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitpowerpercent) |
 | `UnitPowerType` | ✓ | ✓ | ✓ | ✓ | ✓ | `powerType, powerTypeToken, rgbX, rgbY, rgbZ = UnitPowerType(unit, index)` | [Blizzard docs](../api/Unit.md#unitpowertype) |
 | `UnitPvpClassification` | ✓ | ✓ | ✓ | ✓ | ✓ | `classification = UnitPvpClassification(unit)` | [Blizzard docs](../api/Unit.md#unitpvpclassification) |
 | `UnitPVPName` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitPVPName(unit)` | [Blizzard docs](../api/Unit.md#unitpvpname) |
@@ -160,8 +160,8 @@
 | `UnitQuestTrivialLevelRangeScaling` | ✓ | ✓ | · | · | · | `levelRange = UnitQuestTrivialLevelRangeScaling(unit)` | [Blizzard docs](../api/Unit.md#unitquesttriviallevelrangescaling) |
 | `UnitRace` | ✓ | ✓ | ✓ | ✓ | ✓ | `localizedRaceName, englishRaceName, raceID = UnitRace(unit)` | [Blizzard docs](../api/Unit.md#unitrace) |
 | `UnitRangedAttack` | · | · | ✓ | ✓ | ✓ | `base, modifier = UnitRangedAttack(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/U.md#unitrangedattack) |
-| `UnitRangedAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackPower, posBuff, negBuff = UnitRangedAttackPower(unit)` | [Blizzard docs](../api/Unit.md#unitrangedattackpower) |
-| `UnitRangedDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `speed, minDamage, maxDamage, posBuff, negBuff, percent = UnitRangedDamage(unit)` | [Blizzard docs](../api/Unit.md#unitrangeddamage) |
+| `UnitRangedAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `attackPower, posBuff, negBuff = UnitRangedAttackPower(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitrangedattackpower) |
+| `UnitRangedDamage` | ✓ | ✓ | ✓ | ✓ | ✓ | `speed, minDamage, maxDamage, posBuff, negBuff, percent = UnitRangedDamage(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitrangeddamage) |
 | `UnitReaction` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitReaction(unit, target)` | [Blizzard docs](../api/Unit.md#unitreaction) |
 | `UnitRealmRelationship` | ✓ | ✓ | ✓ | ✓ | ✓ | `realmRelationship = UnitRealmRelationship(unit)` | [Blizzard docs](../api/Unit.md#unitrealmrelationship) |
 | `UnitResistance` | ✓ | ✓ | ✓ | ✓ | ✓ | `baseResistance, realResistance, effectiveResistance, bonusResistance = UnitResistance(unit, damageClass)` | [Blizzard docs](../api/Unit.md#unitresistance) |
@@ -173,15 +173,15 @@
 | `UnitSexBase` | ✓ | ✓ | ✓ | ✓ | ✓ | `sex = UnitSexBase(unit)` | [Blizzard docs](../api/Unit.md#unitsexbase) |
 | `UnitShouldDisplayName` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitShouldDisplayName(unit)` | [Blizzard docs](../api/Unit.md#unitshoulddisplayname) |
 | `UnitShouldDisplaySpellTargetName` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitShouldDisplaySpellTargetName(unit)` | [Blizzard docs](../api/Unit.md#unitshoulddisplayspelltargetname) |
-| `UnitSpellHaste` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitSpellHaste(unit)` | [Blizzard docs](../api/Unit.md#unitspellhaste) |
+| `UnitSpellHaste` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitSpellHaste(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitspellhaste) |
 | `UnitSpellTargetClass` | ✓ | ✓ | ✓ | ✓ | ✓ | `classFilename = UnitSpellTargetClass(unit)` | [Blizzard docs](../api/Unit.md#unitspelltargetclass) |
 | `UnitSpellTargetName` | ✓ | ✓ | ✓ | ✓ | ✓ | `targetName = UnitSpellTargetName(unit)` | [Blizzard docs](../api/Unit.md#unitspelltargetname) |
-| `UnitStagger` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitStagger(unit)` | [Blizzard docs](../api/Unit.md#unitstagger) |
+| `UnitStagger` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitStagger(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target")** · [Blizzard docs](../api/Unit.md#unitstagger) |
 | `UnitStat` | ✓ | ✓ | ✓ | ✓ | ✓ | `currentStat, effectiveStat, statPositiveBuff, statNegativeBuff = UnitStat(unit, index)` | [Blizzard docs](../api/Unit.md#unitstat) |
 | `UnitSwitchToVehicleSeat` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnitSwitchToVehicleSeat(unit, virtualSeatIndex)` | [Blizzard docs](../api/Unit.md#unitswitchtovehicleseat) |
 | `UnitTargetsVehicleInRaidUI` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitTargetsVehicleInRaidUI(unit?)` | [Blizzard docs](../api/Unit.md#unittargetsvehicleinraidui) |
 | `UnitThreatLeadSituation` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitThreatLeadSituation(unit, mobGUID)` | [Blizzard docs](../api/Unit.md#unitthreatleadsituation) |
-| `UnitThreatPercentageOfLead` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitThreatPercentageOfLead(unit, mobGUID)` | [Blizzard docs](../api/Unit.md#unitthreatpercentageoflead) |
+| `UnitThreatPercentageOfLead` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitThreatPercentageOfLead(unit, mobGUID)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitthreatpercentageoflead) |
 | `UnitThreatSituation` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitThreatSituation(unit, mobGUID?)` | [Blizzard docs](../api/Unit.md#unitthreatsituation) |
 | `UnitTokenFromGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `unitToken = UnitTokenFromGUID(unitGUID)` | [Blizzard docs](../api/Unit.md#unittokenfromguid) |
 | `UnitTreatAsPlayerForDisplay` | ✓ | ✓ | ✓ | ✓ | ✓ | `treatAsPlayer = UnitTreatAsPlayerForDisplay(unit)` | [Blizzard docs](../api/Unit.md#unittreatasplayerfordisplay) |
@@ -193,12 +193,12 @@
 | `UnitVehicleSeatInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `controlType, occupantName, serverName, ejectable, canSwitchSeats = UnitVehicleSeatInfo(unit, virtualSeatIndex)` | [Blizzard docs](../api/Unit.md#unitvehicleseatinfo) |
 | `UnitVehicleSkin` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitVehicleSkin(unit?)` | [Blizzard docs](../api/Unit.md#unitvehicleskin) |
 | `UnitVehicleSkinType` | · | · | ✓ | ✓ | ✓ | `PlayerFrame_ToVehicleArt(self, UnitVehicleSkinType("player"));` | inferred from Blizzard UI (Era `Blizzard_UnitFrame/Classic/PlayerFrame.lua:322`) · [wiki](https://warcraft.wiki.gg/wiki/API_UnitVehicleSkinType) |
-| `UnitWeaponAttackPower` | ✓ | ✓ | · | · | · | `mainHandWeaponAttackPower, offHandWeaponAttackPower, rangedWeaponAttackPower = UnitWeaponAttackPower(unit)` | [Blizzard docs](../api/Unit.md#unitweaponattackpower) |
+| `UnitWeaponAttackPower` | ✓ | ✓ | · | · | · | `mainHandWeaponAttackPower, offHandWeaponAttackPower, rangedWeaponAttackPower = UnitWeaponAttackPower(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#unitweaponattackpower) |
 | `UnitWidgetSet` | ✓ | ✓ | ✓ | ✓ | ✓ | `uiWidgetSet = UnitWidgetSet(unit)` | [Blizzard docs](../api/Unit.md#unitwidgetset) |
 | `UnitXP` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitXP(unit)` | [Blizzard docs](../api/Unit.md#unitxp) |
 | `UnitXPMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitXPMax(unit)` | [Blizzard docs](../api/Unit.md#unitxpmax) |
-| `UnlearnSpecialization` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnlearnSpecialization(specIndex, isPet)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnlearnSpecialization) |
-| `UnmuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnmuteSoundFile(sound)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnmuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/U.md#unmutesoundfile) |
+| `UnlearnSpecialization` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnlearnSpecialization(specIndex, isPet)` | Forever client 1.60.1 (71346): `UnlearnSpecialization(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_UnlearnSpecialization) |
+| `UnmuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnmuteSoundFile(sound)` | Forever client 1.60.1 (71346): `UnmuteSoundFile("soundFile" or fileDataID)` · [wiki](https://warcraft.wiki.gg/wiki/API_UnmuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/U.md#unmutesoundfile) |
 | `UnregisterEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnregisterEventCallback(eventName, callback)` | [Blizzard docs](../api/FrameScript.md#unregistereventcallback) |
 | `UnregisterUnitEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnregisterUnitEventCallback(eventName, callback, unit)` | [Blizzard docs](../api/FrameScript.md#unregisteruniteventcallback) |
 | `UpdateAddOnCPUUsage` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateAddOnCPUUsage()` | [Blizzard docs](../api/PerformanceScript.md#updateaddoncpuusage) |
@@ -206,9 +206,9 @@
 | `UpdateInventoryAlertStatus` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateInventoryAlertStatus()` | [wiki](https://warcraft.wiki.gg/wiki/API_UpdateInventoryAlertStatus) |
 | `UpdateWarGamesList` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateWarGamesList()` | [wiki](https://warcraft.wiki.gg/wiki/API_UpdateWarGamesList) |
 | `UpdateWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateWindow()` | [Blizzard docs](../api/Client.md#updatewindow) |
-| `UseAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseAction(slot, checkCursor?, onSelf?)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseAction) · [Wowpedia notes](../../docs/wowpedia/U.md#useaction) |
+| `UseAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseAction(slot, checkCursor?, onSelf?)` | Forever client 1.60.1 (71346): `UseAction(slot, [, target] [, button] [, isKeyPress])` · [wiki](https://warcraft.wiki.gg/wiki/API_UseAction) · [Wowpedia notes](../../docs/wowpedia/U.md#useaction) |
 | `UseInventoryItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseInventoryItem(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseInventoryItem) · [Wowpedia notes](../../docs/wowpedia/U.md#useinventoryitem) |
-| `UseQuestLogSpecialItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseQuestLogSpecialItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseQuestLogSpecialItem) |
-| `UseToy` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToy(itemId)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToy) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoy) |
-| `UseToyByName` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToyByName(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToyByName) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoybyname) |
-| `UseWorldMapActionButtonSpellOnQuest` | ✓ | ✓ | · | · | · | `UseWorldMapActionButtonSpellOnQuest()` | [wiki](https://warcraft.wiki.gg/wiki/API_UseWorldMapActionButtonSpellOnQuest) |
+| `UseQuestLogSpecialItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseQuestLogSpecialItem(index)` | Forever client 1.60.1 (71346): `UseQuestLogSpecialItem(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseQuestLogSpecialItem) |
+| `UseToy` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToy(itemId)` | Forever client 1.60.1 (71346): `UseToy(itemID)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseToy) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoy) |
+| `UseToyByName` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToyByName(name)` | Forever client 1.60.1 (71346): `UseToyByName(toyName)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseToyByName) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoybyname) |
+| `UseWorldMapActionButtonSpellOnQuest` | ✓ | ✓ | · | · | · | `UseWorldMapActionButtonSpellOnQuest()` | **Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon** · Forever client 1.60.1 (71346): `UseWorldMapActionButtonSpellOnQuest(questID)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseWorldMapActionButtonSpellOnQuest) |

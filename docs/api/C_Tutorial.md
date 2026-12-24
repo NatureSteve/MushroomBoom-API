@@ -91,6 +91,8 @@ No payload.
 
 Flags: `SynchronousEvent`, `RequireNPERestricted`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` is refused.**
+
 ### TUTORIAL_HIGHLIGHT_SPELL
 
 **Versions:** Forever, Retail `[FR---]`

@@ -140,7 +140,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-deps = C_AddOns.GetAddOnDependencies(name)
+deps, ... = C_AddOns.GetAddOnDependencies(name)
 ```
 
 | Argument | Type | Notes |
@@ -293,7 +293,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-deps = C_AddOns.GetAddOnOptionalDependencies(name)
+deps, ... = C_AddOns.GetAddOnOptionalDependencies(name)
 ```
 
 | Argument | Type | Notes |

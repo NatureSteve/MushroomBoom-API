@@ -581,7 +581,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-mapped = mapvalues(func, values)
+mapped, ... = mapvalues(func, values)
 ```
 
 > Applies a given function over all supplied values individually, replacing the value with the result of the call.
@@ -602,7 +602,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-scrubbed = scrub(values)
+scrubbed, ... = scrub(values)
 ```
 
 > Returns a transformed list of values with inputs that are either secret or are not string, number, or boolean type replaced by nil values.
@@ -622,7 +622,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-scrubbed = scrubsecretvalues(values)
+scrubbed, ... = scrubsecretvalues(values)
 ```
 
 > Returns a transformed list of values with inputs that are secret values replaced by nil values.
@@ -642,7 +642,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** none (also listed in Blizzard's export for Forever, Retail, Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[fretm]`
 
 ```lua
-unwrapped = secretunwrap(values)
+unwrapped, ... = secretunwrap(values)
 ```
 
 > Unwraps all supplied secrets, converting them back to regular values.
@@ -662,7 +662,7 @@ Flags: `SecureHooksAllowed=False`, `HasRestrictions`, `SecretArguments=AllowedWh
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-wrapped = secretwrap(values)
+wrapped, ... = secretwrap(values)
 ```
 
 > Converts all supplied values to secret values, preventing most operations on them from occurring on tainted code paths.
@@ -682,7 +682,7 @@ Flags: `SecureHooksAllowed=False`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-results = securecallmethod(object, method, arguments)
+results, ... = securecallmethod(object, method, arguments)
 ```
 
 > Invokes a named method on an object with a secure call barrier that prevents errors or taint from function lookup and execution from propagating to the caller.

@@ -54,6 +54,8 @@ C_AddOnProfiler.AddPerformanceMessageShown(msg)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_AddOnProfiler.CheckForPerformanceMessage
 
 **Versions:** all flavors `[FRETM]`
@@ -185,7 +187,7 @@ enabled = C_AddOnProfiler.IsEnabled()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-results, returns = C_AddOnProfiler.MeasureCall(func, arguments)
+results, returns, ... = C_AddOnProfiler.MeasureCall(func, arguments)
 ```
 
 > Performs a profiled measurement of a single function call with any supplied arguments.

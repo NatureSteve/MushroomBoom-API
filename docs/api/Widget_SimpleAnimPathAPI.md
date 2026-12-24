@@ -42,7 +42,7 @@ Flags: `SecretArguments=NotAllowed`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-points = obj:GetControlPoints()
+points, ... = obj:GetControlPoints()
 ```
 
 | Return | Type | Notes |

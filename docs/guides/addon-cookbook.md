@@ -22,15 +22,17 @@ like **Retail, not like Classic Era**:
 
 - Auction house: the modern `C_AuctionHouse` API (`C_AuctionHouse.SendBrowseQuery` and friends are `[FRetM]`);
   the legacy `QueryAuctionItems` / `GetAuctionItemInfo` family is **not** in Forever (`[--ETM]`).
-- Combat log: `COMBAT_LOG_EVENT_UNFILTERED` exists, but `C_CombatLog.GetCurrentEventInfo` (and so the
+- Combat log: addons **can't register** `COMBAT_LOG_EVENT_UNFILTERED` ([tested](forever-client-check.md#tested-in-the-game)),
+  and `C_CombatLog.GetCurrentEventInfo` (and so the
   `CombatLogGetCurrentEventInfo` alias) is **not** in the Forever client: Blizzard's deprecation file says those
   readers "have been relocated to the secure environment". Forever does have `C_DamageMeter`
   (`GetCombatSessionFromType`, `GetCombatSessionSourceFromID`, ...), the built-in meter's data. A healing meter
   for Forever likely has to be built on `C_DamageMeter` (unverified: read
   [../api/C_DamageMeter.md](../api/C_DamageMeter.md) and test).
 - Secret values: Forever's API export carries the same `SecretArguments`/`SecretReturns` flags as Retail 12.x
-  (about 4,000 of them), so values returned in combat may be "secret" and unusable for arithmetic (unverified how
-  strictly Forever enforces it).
+  (about 4,000 of them), so values returned in combat may be "secret" and unusable for arithmetic. In a client
+  test, `UnitHealth("player")` and `UnitPower("player")` were secret even before combat; see
+  [forever-client-check.md](forever-client-check.md#tested-in-the-game).
 - Old global names (`GetItemInfo`, `GetSpellInfo`, `GetContainerItemInfo`) are gone; use `C_Item`, `C_Spell`,
   `C_Container`. Bags, mail, loot and sound functions below are all `[FRETM]`.
 - **No realm names:** since the 1.60.1 hotfix of about 20 November 2026, `GetRealmName()` returns `""` and realm
@@ -87,7 +89,7 @@ Outside the game, the Battle.net API has Classic auction endpoints for each real
 
 ## Combat log and healing meters
 
-- Register `COMBAT_LOG_EVENT_UNFILTERED`. It has **no payload**; in the handler call
+- In the Classic clients, register `COMBAT_LOG_EVENT_UNFILTERED` (Forever refuses this to addons). It has **no payload**; in the handler call
   `C_CombatLog.GetCurrentEventInfo()` in the Classic clients. The old name `CombatLogGetCurrentEventInfo()` is a
   Lua alias that only exists while the `loadDeprecationFallbacks` CVar is on (default `1`), see
   [../globals/deprecated-aliases.md](../globals/deprecated-aliases.md)). `C_CombatLog.GetCurrentEventInfo` is

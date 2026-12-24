@@ -420,6 +420,8 @@ C_HousingCatalog.HousingMarketActionAddToCart(productID, withPreview)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_HousingCatalog.HousingMarketActionClearCart
 
 **Versions:** all flavors `[FRETM]`
@@ -444,6 +446,8 @@ C_HousingCatalog.HousingMarketActionRemoveFromCart(productID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_HousingCatalog.HousingMarketActionViewBundle
 
 **Versions:** all flavors `[FRETM]`
@@ -458,6 +462,8 @@ C_HousingCatalog.HousingMarketActionViewBundle(productID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_HousingCatalog.HousingMarketActionViewInStore
 
 **Versions:** all flavors `[FRETM]`
@@ -471,6 +477,8 @@ C_HousingCatalog.HousingMarketActionViewInStore(productID)
 | `productID` | `number` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_HousingCatalog.IsPreviewCartItemShown
 

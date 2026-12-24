@@ -68,7 +68,7 @@ obj:FinalizeUnits()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-units = obj:GetMouseOverUnits()
+units, ... = obj:GetMouseOverUnits()
 ```
 
 | Return | Type | Notes |

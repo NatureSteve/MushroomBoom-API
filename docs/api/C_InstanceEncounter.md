@@ -86,6 +86,8 @@ shouldShow = C_InstanceEncounter.ShouldShowTimelineForEncounter()
 > Signaled when the in-progress state of an encounter changes.
 Flags: `SynchronousEvent`, `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` works, `RegisterEventCallback` works.**
+
 ### INSTANCE_ENCOUNTER_ADD_TIMER
 
 **Versions:** all flavors `[FRETM]`

@@ -57,7 +57,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** Forever, Retail `[FR---]`
 
 ```lua
-contributionID = C_ContributionCollector.GetActive()
+contributionID, ... = C_ContributionCollector.GetActive()
 ```
 
 | Return | Type | Notes |
@@ -87,7 +87,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** Forever, Retail `[FR---]`
 
 ```lua
-spellID = C_ContributionCollector.GetBuffs(contributionID)
+spellID, ... = C_ContributionCollector.GetBuffs(contributionID)
 ```
 
 | Argument | Type | Notes |
@@ -178,7 +178,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** Forever, Retail `[FR---]`
 
 ```lua
-contributionID = C_ContributionCollector.GetManagedContributionsForCreatureID(creatureID)
+contributionID, ... = C_ContributionCollector.GetManagedContributionsForCreatureID(creatureID)
 ```
 
 | Argument | Type | Notes |

@@ -8,7 +8,7 @@
 | `CreateAnimation` | ✓ | ✓ | ✓ | ✓ | ✓ | [`anim = AnimationGroup:CreateAnimation(animationType?, name?, templateName?)`](../api/Widget_SimpleAnimGroupAPI.md#createanimation) |
 | `Finish` | ✓ | ✓ | ✓ | ✓ | ✓ | [`AnimationGroup:Finish()`](../api/Widget_SimpleAnimGroupAPI.md#finish) |
 | `GetAnimationSpeedMultiplier` | ✓ | ✓ | ✓ | ✓ | ✓ | [`animationSpeedMultiplier = AnimationGroup:GetAnimationSpeedMultiplier()`](../api/Widget_SimpleAnimGroupAPI.md#getanimationspeedmultiplier) |
-| `GetAnimations` | ✓ | ✓ | ✓ | ✓ | ✓ | [`anims = AnimationGroup:GetAnimations()`](../api/Widget_SimpleAnimGroupAPI.md#getanimations) |
+| `GetAnimations` | ✓ | ✓ | ✓ | ✓ | ✓ | [`anims, ... = AnimationGroup:GetAnimations()`](../api/Widget_SimpleAnimGroupAPI.md#getanimations) |
 | `GetDuration` | ✓ | ✓ | ✓ | ✓ | ✓ | [`duration = AnimationGroup:GetDuration()`](../api/Widget_DurationTextBindingObjectAPI.md#getduration) |
 | `GetElapsed` | ✓ | ✓ | ✓ | ✓ | ✓ | [`elapsedSec = AnimationGroup:GetElapsed()`](../api/Widget_SimpleAnimAPI.md#getelapsed) |
 | `GetLoopState` | ✓ | ✓ | ✓ | ✓ | ✓ | [`loopState = AnimationGroup:GetLoopState()`](../api/Widget_SimpleAnimGroupAPI.md#getloopstate) |

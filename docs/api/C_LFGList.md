@@ -170,6 +170,8 @@ success = C_LFGList.CreateListing(createData)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_LFGList.CreateScenarioListing
 
 **Versions:** Forever, Retail `[FR---]`
@@ -712,6 +714,8 @@ C_LFGList.ReportGroupAsAdvertisement(searchResultID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_LFGList.RevealCensoredActiveEntry
 
 **Versions:** Forever, Retail `[FR---]`
@@ -768,6 +772,8 @@ C_LFGList.Search(categoryID, filter, preferredFilters, languageFilter?, searchCr
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_LFGList.SetEntryTitle
 
 **Versions:** all flavors `[FRETM]`
@@ -784,6 +790,8 @@ C_LFGList.SetEntryTitle(activityID, groupID, playstyle?, generalPlaystyle?)
 | `generalPlaystyle` | [`LFGEntryGeneralPlaystyle?`](LFGConstants.md#lfgentrygeneralplaystyle) |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_LFGList.SetSearchToActivity
 
@@ -844,6 +852,8 @@ success = C_LFGList.UpdateListing(createData)
 | `success` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_LFGList.ValidateRequiredDungeonScore
 

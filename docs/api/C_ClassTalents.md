@@ -589,6 +589,8 @@ Flags: `SynchronousEvent`
 
 Flags: `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` works.**
+
 ### CLASS_TALENTS_SWITCH_TO_LOADOUT_BY_NAME
 
 **Versions:** Forever, Retail `[FR---]`
@@ -598,6 +600,8 @@ Flags: `CallbackEvent`
 | `loadoutName` | `cstring` |  |
 
 Flags: `CallbackEvent`
+
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` works.**
 
 ### CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_INDEX
 
@@ -609,6 +613,8 @@ Flags: `CallbackEvent`
 
 Flags: `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` works.**
+
 ### CLASS_TALENTS_SWITCH_TO_SPECIALIZATION_BY_NAME
 
 **Versions:** Forever, Retail `[FR---]`
@@ -618,6 +624,8 @@ Flags: `CallbackEvent`
 | `specName` | `cstring` |  |
 
 Flags: `CallbackEvent`
+
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` works.**
 
 ### SELECTED_LOADOUT_CHANGED
 

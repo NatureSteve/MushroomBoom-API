@@ -73,6 +73,8 @@ C_PaperDollInfo.CancelTemporaryEnchantment(slot)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_PaperDollInfo.CursorCanGoInSlot
 
 **Versions:** Forever, Retail `[FR---]`

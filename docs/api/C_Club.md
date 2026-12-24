@@ -110,6 +110,8 @@ C_Club.AcceptInvitation(clubId)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.AddClubStreamChatChannel
 
 **Versions:** all flavors `[FRETM]`
@@ -173,6 +175,8 @@ C_Club.AssignMemberRole(clubId, memberId, roleId)
 | `roleId` | [`ClubRoleIdentifier`](ClubShared.md#clubroleidentifier) |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Club.CanResolvePlayerLocationFromClubMessageData
 
@@ -254,6 +258,8 @@ C_Club.CreateClub(name, shortName?, description, clubType, avatarId, isCrossFact
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.CreateStream
 
 **Versions:** all flavors `[FRETM]`
@@ -272,6 +278,8 @@ C_Club.CreateStream(clubId, name, subject, leadersAndModeratorsOnly)
 | `leadersAndModeratorsOnly` | `bool` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Club.CreateTicket
 
@@ -293,6 +301,8 @@ C_Club.CreateTicket(clubId, allowedRedeemCount?, duration?, defaultStreamId?, is
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.DeclineInvitation
 
 **Versions:** all flavors `[FRETM]`
@@ -306,6 +316,8 @@ C_Club.DeclineInvitation(clubId)
 | `clubId` | `ClubId` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Club.DestroyClub
 
@@ -427,6 +439,8 @@ C_Club.EditClub(clubId, name?, shortName?, description?, avatarId?, broadcast?, 
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.EditMessage
 
 **Versions:** all flavors `[FRETM]`
@@ -443,6 +457,8 @@ C_Club.EditMessage(clubId, streamId, messageId, message)
 | `message` | `string` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_Club.EditStream
 
@@ -463,6 +479,8 @@ C_Club.EditStream(clubId, streamId, name?, subject?, leadersAndModeratorsOnly?)
 | `leadersAndModeratorsOnly` | `bool?` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Club.Flush
 
@@ -812,6 +830,8 @@ error, info, showError = C_Club.GetLastTicketResponse(ticket)
 
 Flags: `MayReturnNothing`, `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.GetMemberInfo
 
 **Versions:** all flavors `[FRETM]`
@@ -1134,6 +1154,8 @@ C_Club.KickMember(clubId, memberId)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.LeaveClub
 
 **Versions:** all flavors `[FRETM]`
@@ -1161,6 +1183,8 @@ C_Club.RedeemTicket(ticketId)
 | `ticketId` | `string` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Club.RequestInvitationsForClub
 
@@ -1248,6 +1272,8 @@ C_Club.RevokeInvitation(clubId, memberId)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.SendBattleTagFriendRequest
 
 **Versions:** all flavors `[FRETM]`
@@ -1278,6 +1304,8 @@ C_Club.SendCharacterInvitation(clubId, character)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.SendInvitation
 
 **Versions:** all flavors `[FRETM]`
@@ -1295,6 +1323,8 @@ C_Club.SendInvitation(clubId, memberId)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Club.SendMessage
 
 **Versions:** all flavors `[FRETM]`
@@ -1311,6 +1341,8 @@ C_Club.SendMessage(clubId, streamId, message)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_Club.SendTitleFriendRequest
 
 **Versions:** Forever, Retail `[FR---]`
@@ -1325,6 +1357,8 @@ C_Club.SendTitleFriendRequest(guildClubId, memberId)
 | `memberId` | `ClubMemberOpaqueId` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_Club.SetAutoAdvanceStreamViewMarker
 
@@ -1359,6 +1393,8 @@ C_Club.SetAvatarTexture(texture, avatarId, clubType)
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_Club.SetClubMemberNote
 
 **Versions:** all flavors `[FRETM]`
@@ -1376,6 +1412,8 @@ C_Club.SetClubMemberNote(clubId, memberId, note)
 | `note` | `string` |  |
 
 Flags: `HasRestrictions`, `RequiresClubsInitialized`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Club.SetClubPresenceSubscription
 

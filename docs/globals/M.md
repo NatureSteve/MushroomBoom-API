@@ -5,7 +5,7 @@
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
 | `MakeModifiers` | ✓ | ✓ | ✓ | ✓ | ✓ | `modifiers = MakeModifiers()` | [Blizzard docs](../api/Input.md#makemodifiers) |
-| `mapvalues` | ✓ | ✓ | ✓ | ✓ | ✓ | `mapped = mapvalues(func, values)` | [Blizzard docs](../api/FrameScript.md#mapvalues) |
+| `mapvalues` | ✓ | ✓ | ✓ | ✓ | ✓ | `mapped, ... = mapvalues(func, values)` | [Blizzard docs](../api/FrameScript.md#mapvalues) |
 | `Mixin` | ✓ | ✓ | ✓ | ✓ | ✓ | `outObject = Mixin(object, mixins)` | [Blizzard docs](../api/FrameScript.md#mixin) |
 | `MouselookStart` | ✓ | ✓ | ✓ | ✓ | ✓ | `MouselookStart()` | [wiki](https://warcraft.wiki.gg/wiki/API_MouselookStart) · [Wowpedia notes](../../docs/wowpedia/M.md#mouselookstart) |
 | `MouselookStop` | ✓ | ✓ | ✓ | ✓ | ✓ | `MouselookStop()` | [wiki](https://warcraft.wiki.gg/wiki/API_MouselookStop) · [Wowpedia notes](../../docs/wowpedia/M.md#mouselookstop) |
@@ -29,4 +29,4 @@
 | `MoveViewUpStart` | ✓ | ✓ | ✓ | ✓ | ✓ | `MoveViewUpStart(speed)` | [wiki](https://warcraft.wiki.gg/wiki/API_MoveViewUpStart) · [Wowpedia notes](../../docs/wowpedia/M.md#moveviewupstart) |
 | `MoveViewUpStop` | ✓ | ✓ | ✓ | ✓ | ✓ | `MoveViewUpStop()` | [wiki](https://warcraft.wiki.gg/wiki/API_MoveViewUpStop) · [Wowpedia notes](../../docs/wowpedia/M.md#moveviewupstop) |
 | `MultiSampleAntiAliasingSupported` | ✓ | ✓ | ✓ | ✓ | ✓ | `MultiSampleAntiAliasingSupported()` | [wiki](https://warcraft.wiki.gg/wiki/API_MultiSampleAntiAliasingSupported) |
-| `MuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `MuteSoundFile(sound)` | [wiki](https://warcraft.wiki.gg/wiki/API_MuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/M.md#mutesoundfile) |
+| `MuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `MuteSoundFile(sound)` | Forever client 1.60.1 (71346): `MuteSoundFile("soundFile" or fileDataID)` · [wiki](https://warcraft.wiki.gg/wiki/API_MuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/M.md#mutesoundfile) |

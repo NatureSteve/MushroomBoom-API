@@ -1772,6 +1772,8 @@ C_PvP.JoinBattlefield(battlemasterListId, joinAsGroup?, instanceIndex?)
 
 Flags: `HasRestrictions`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_PvP.JoinBrawl
 
 **Versions:** Forever, Retail `[FR---]`

@@ -46,6 +46,8 @@ added = C_CombatAudioAlert.AddToKnownTargetingList(unit)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_CombatAudioAlert.GetCategoryVoice
 
 **Versions:** all flavors `[FRETM]`
@@ -178,6 +180,8 @@ removed = C_CombatAudioAlert.RemoveFromKnownTargetingList(unit)
 | `removed` | `bool` | SecretValue |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_CombatAudioAlert.SetCategoryVoice
 

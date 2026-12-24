@@ -24,10 +24,10 @@
 | `EnableGamePadButton` | ✓ | ✓ | ✓ | ✓ | ✓ | [`Frame:EnableGamePadButton(enable)`](../api/Widget_SimpleFrameAPI.md#enablegamepadbutton) |
 | `EnableGamePadStick` | ✓ | ✓ | ✓ | ✓ | ✓ | [`Frame:EnableGamePadStick(enable)`](../api/Widget_SimpleFrameAPI.md#enablegamepadstick) |
 | `EnableKeyboard` | ✓ | ✓ | ✓ | ✓ | ✓ | [`Frame:EnableKeyboard(enable)`](../api/Widget_SimpleFrameAPI.md#enablekeyboard) |
-| `ExecuteAttribute` | ✓ | ✓ | ✓ | ✓ | ✓ | [`success, returns = Frame:ExecuteAttribute(attributeName, arguments?)`](../api/Widget_SimpleFrameAPI.md#executeattribute) |
+| `ExecuteAttribute` | ✓ | ✓ | ✓ | ✓ | ✓ | [`success, returns, ... = Frame:ExecuteAttribute(attributeName, arguments?)`](../api/Widget_SimpleFrameAPI.md#executeattribute) |
 | `GetAttribute` | ✓ | ✓ | ✓ | ✓ | ✓ | [`value = Frame:GetAttribute(attributeName)`](../api/Widget_SimpleFrameAPI.md#getattribute) |
 | `GetBoundsRect` | ✓ | ✓ | ✓ | ✓ | ✓ | [`left, bottom, width, height = Frame:GetBoundsRect()`](../api/Widget_SimpleFrameAPI.md#getboundsrect) |
-| `GetChildren` | ✓ | ✓ | ✓ | ✓ | ✓ | [`children = Frame:GetChildren()`](../api/Widget_SimpleFrameAPI.md#getchildren) |
+| `GetChildren` | ✓ | ✓ | ✓ | ✓ | ✓ | [`children, ... = Frame:GetChildren()`](../api/Widget_SimpleFrameAPI.md#getchildren) |
 | `GetClampRectInsets` | ✓ | ✓ | ✓ | ✓ | ✓ | [`left, right, top, bottom = Frame:GetClampRectInsets()`](../api/Widget_SimpleFrameAPI.md#getclamprectinsets) |
 | `GetDontSavePosition` | ✓ | ✓ | ✓ | ✓ | ✓ | [`dontSave = Frame:GetDontSavePosition()`](../api/Widget_SimpleFrameAPI.md#getdontsaveposition) |
 | `GetEffectiveAlpha` | ✓ | ✓ | ✓ | ✓ | ✓ | [`effectiveAlpha = Frame:GetEffectiveAlpha()`](../api/Widget_SimpleFrameAPI.md#geteffectivealpha) |
@@ -44,7 +44,7 @@
 | `GetOnUpdateMode` | ✓ | ✓ | · | · | · | [`onUpdateMode = Frame:GetOnUpdateMode()`](../api/Widget_SimpleFrameAPI.md#getonupdatemode) |
 | `GetPropagateKeyboardInput` | ✓ | ✓ | ✓ | ✓ | ✓ | [`propagate = Frame:GetPropagateKeyboardInput()`](../api/Widget_SimpleFrameAPI.md#getpropagatekeyboardinput) |
 | `GetRaisedFrameLevel` | ✓ | ✓ | ✓ | ✓ | ✓ | [`frameLevel = Frame:GetRaisedFrameLevel()`](../api/Widget_SimpleFrameAPI.md#getraisedframelevel) |
-| `GetRegions` | ✓ | ✓ | ✓ | ✓ | ✓ | [`regions = Frame:GetRegions()`](../api/Widget_SimpleFrameAPI.md#getregions) |
+| `GetRegions` | ✓ | ✓ | ✓ | ✓ | ✓ | [`regions, ... = Frame:GetRegions()`](../api/Widget_SimpleFrameAPI.md#getregions) |
 | `GetResizeBounds` | ✓ | ✓ | ✓ | ✓ | ✓ | [`minWidth, minHeight, maxWidth, maxHeight = Frame:GetResizeBounds()`](../api/Widget_SimpleFrameAPI.md#getresizebounds) |
 | `GetRolesetNames` | ✓ | ✓ | · | · | · | [`rolesets = Frame:GetRolesetNames()`](../api/Widget_SimpleFrameAPI.md#getrolesetnames) |
 | `GetWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | [`window = Frame:GetWindow()`](../api/Widget_SimpleFrameAPI.md#getwindow) |
@@ -54,7 +54,7 @@
 | `InterceptStartDrag` | ✓ | ✓ | ✓ | ✓ | ✓ | [`success = Frame:InterceptStartDrag(delegate)`](../api/Widget_SimpleFrameAPI.md#interceptstartdrag) |
 | `IsClampedToScreen` | ✓ | ✓ | ✓ | ✓ | ✓ | [`clampedToScreen = Frame:IsClampedToScreen()`](../api/Widget_SimpleFrameAPI.md#isclampedtoscreen) |
 | `IsDrawLayerEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isEnabled = Frame:IsDrawLayerEnabled(layer)`](../api/Widget_SimpleFrameAPI.md#isdrawlayerenabled) |
-| `IsEventRegistered` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isRegistered, units = Frame:IsEventRegistered(eventName)`](../api/Widget_SimpleFrameAPI.md#iseventregistered) |
+| `IsEventRegistered` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isRegistered, units, ... = Frame:IsEventRegistered(eventName)`](../api/Widget_SimpleFrameAPI.md#iseventregistered) |
 | `IsFrameBuffer` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isFrameBuffer = Frame:IsFrameBuffer()`](../api/Widget_SimpleFrameAPI.md#isframebuffer) |
 | `IsGamePadButtonEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | [`enabled = Frame:IsGamePadButtonEnabled()`](../api/Widget_SimpleFrameAPI.md#isgamepadbuttonenabled) |
 | `IsGamePadStickEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | [`enabled = Frame:IsGamePadStickEnabled()`](../api/Widget_SimpleFrameAPI.md#isgamepadstickenabled) |

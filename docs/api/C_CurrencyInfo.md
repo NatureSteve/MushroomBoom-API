@@ -706,6 +706,8 @@ C_CurrencyInfo.RequestCurrencyFromAccountCharacter(sourceCharacterGUID, currency
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_CurrencyInfo.SetCurrencyBackpack
 
 **Versions:** Forever, Retail `[FR---]`
@@ -749,6 +751,8 @@ C_CurrencyInfo.SetCurrencyFilter(filterType)
 | `filterType` | [`CurrencyFilterType`](CurrencyConstants.md#currencyfiltertype) |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_CurrencyInfo.SetCurrencyUnused
 

@@ -34,3 +34,5 @@ C_CombatLogInternal.GetCurrentEventInfo()
 No payload.
 
 Flags: `SynchronousEvent`, `CallbackEvent`
+
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event".**

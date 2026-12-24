@@ -62,6 +62,8 @@ name = C_Discord.GetDiscordChannelName(serverIndex, channelIndex)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.GetDiscordUserID
 
 **Versions:** Forever, Retail `[FR---]`
@@ -75,6 +77,8 @@ userID = C_Discord.GetDiscordUserID()
 | `userID` | `DiscordMemberOpaqueID` |  |
 
 Flags: `HasRestrictions`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.GetDiscordUserName
 
@@ -94,6 +98,8 @@ userName = C_Discord.GetDiscordUserName(userID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.GetDisplayNameType
 
 **Versions:** Forever, Retail `[FR---]`
@@ -107,6 +113,8 @@ type = C_Discord.GetDisplayNameType()
 | `type` | [`DiscordDisplayNameType`](DiscordConstants.md#discorddisplaynametype) |  |
 
 Flags: `HasRestrictions`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.GetGuildLinkStatus
 
@@ -123,6 +131,8 @@ isFullyLinked, linkedChannelName, linkedServerName = C_Discord.GetGuildLinkStatu
 | `linkedServerName` | `string` |  |
 
 Flags: `HasRestrictions`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.GetNumDiscordChannels
 
@@ -143,6 +153,8 @@ count, valid = C_Discord.GetNumDiscordChannels(serverIndex)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.GetNumDiscordServers
 
 **Versions:** Forever, Retail `[FR---]`
@@ -157,6 +169,8 @@ count = C_Discord.GetNumDiscordServers()
 
 Flags: `HasRestrictions`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.GetServerLinkableChannels
 
 **Versions:** Forever, Retail `[FR---]`
@@ -170,6 +184,8 @@ C_Discord.GetServerLinkableChannels(index)
 | `index` | `luaIndex` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.GetServerName
 
@@ -189,6 +205,8 @@ name = C_Discord.GetServerName(index)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.GuildLink
 
 **Versions:** Forever, Retail `[FR---]`
@@ -203,6 +221,8 @@ C_Discord.GuildLink(serverIndex, channelIndex)
 | `channelIndex` | `luaIndex` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.GuildUnlink
 
@@ -240,6 +260,8 @@ isLinked = C_Discord.IsGuildChannelLinked()
 
 Flags: `HasRestrictions`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.IsGuildSettingSet
 
 **Versions:** Forever, Retail `[FR---]`
@@ -258,6 +280,8 @@ isSet = C_Discord.IsGuildSettingSet(setting)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Discord.IsUserOAuthed
 
 **Versions:** Forever, Retail `[FR---]`
@@ -271,6 +295,8 @@ hasOAuth = C_Discord.IsUserOAuthed()
 | `hasOAuth` | `bool` |  |
 
 Flags: `HasRestrictions`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.IsVoiceEnabled
 
@@ -308,6 +334,8 @@ C_Discord.SetGuildSetting(setting, set)
 | `set` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_Discord.UpdateDiscordServers
 

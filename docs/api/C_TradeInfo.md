@@ -58,6 +58,8 @@ C_TradeInfo.SetTradeMoney(amount)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_TradeInfo.ShouldShowTradeOfferWarning
 
 **Versions:** all flavors `[FRETM]`
