@@ -66,7 +66,9 @@ pages, marked *Addon test*, and in [../../data/client-probe.json](../../data/cli
 **Events**
 
 - **Combat log events are closed to addons.** `COMBAT_LOG_EVENT` and `COMBAT_LOG_EVENT_UNFILTERED` are refused with both
-  `RegisterEvent` and `RegisterEventCallback`. The three other `COMBAT_LOG_...` callback events are closed as well.
+  `RegisterEvent` and `RegisterEventCallback`. `COMBAT_LOG_APPLY_FILTER_SETTINGS` and
+  `COMBAT_LOG_REFILTER_ENTRIES` are closed as well. `COMBAT_LOG_EVENT_INTERNAL_UNFILTERED` is an unknown event to
+  `RegisterEvent`, and it wasn't tried with the other call.
 - **`MINIMAP_PING` is closed too.** `RegisterEvent` calls it an unknown event and `RegisterEventCallback` is refused.
 - **`TOOLTIP_SHOW_ITEM_COMPARISON` and the `CLASS_TALENTS_SWITCH_TO_...` events** work only with `RegisterEventCallback`.
 - **Also refused:** `TUTORIAL_COMBAT_EVENT`, `UNIT_PING_PIN_ADDED` and `UNIT_PING_PIN_REMOVED`.
