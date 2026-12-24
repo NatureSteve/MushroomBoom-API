@@ -41,16 +41,19 @@ that means in practice.
 | [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
 | [docs/guides/whats-new.md](docs/guides/whats-new.md) | Hand-written: what changed recently, what is coming in the test builds, and what addon code has to do about it. |
 | [docs/changes/](docs/changes/) | Generated build-to-build lists: Retail 12.1.5 to 12.1.7, and the test builds Forever 1.60.2 and Retail 12.2.0. |
+| [docs/guides/forever-client-check.md](docs/guides/forever-client-check.md) | What a real WoW Forever client file confirms or corrects in these docs. |
 | [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
 | [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
 | [data/wowpedia-api.json](data/wowpedia-api.json) | The API pages of the Wowpedia dump, converted to Markdown fields (input to the generator). |
+| [data/client-usage.json](data/client-usage.json) | Usage lines read from a Forever client for functions Blizzard does not document (input to the generator). |
 | [tools/](tools/) | The generator. |
 
 ## For Claude sessions using this repo
 
 1. Find the item: `grep -P "\tGetAuctionItemInfo\t" data/lookup.tsv` (or grep the name without anchors).
    The third column tells you which flavors have it; the fourth is the file and anchor to open.
-2. Open that file and read the entry. Signatures in `docs/api` are Blizzard's. Signatures marked *wiki* or
+2. Open that file and read the entry. Signatures in `docs/api` are Blizzard's. A *Forever client* line in
+   `docs/globals` is also from Blizzard and beats the wiki signature beside it. Signatures marked *wiki* or
    *inferred from Blizzard UI* in `docs/globals` are secondary; check the linked wiki page when the details matter.
 3. Anything marked **unverified** is a guess. Test in game or check the wiki before relying on it.
 4. For a Forever addon, check the F letter (the first one). For a Classic addon, check E/T/M. Don't assume
@@ -74,6 +77,7 @@ The client dumps can lag the API export by a few builds; each file in `docs/chan
 
 `data/wowpedia-api.json` is committed, so the dump isn't needed to regenerate. To refresh it from a new
 Wowpedia XML dump: `python3 -I tools/wowpedia_extract.py wowpedia_pages_current.xml data/wowpedia-api.json`.
+To refresh the client usage lines, see [forever-client-check.md](docs/guides/forever-client-check.md).
 To refresh a Battle.net page from a saved copy of the portal: `python3 -I tools/bnet_from_html.py page.htm`.
 
 Sources: [Gethe/wow-ui-source](https://github.com/Gethe/wow-ui-source) (Blizzard's UI code and API export, per

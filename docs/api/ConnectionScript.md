@@ -66,7 +66,7 @@ nativeRealmID = GetNativeRealmID()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-ipTypes = GetNetIpTypes()
+ipTypes, ... = GetNetIpTypes()
 ```
 
 | Return | Type | Notes |
@@ -78,7 +78,7 @@ ipTypes = GetNetIpTypes()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-in, out, latencyList = GetNetStats()
+in, out, latencyList, ... = GetNetStats()
 ```
 
 | Return | Type | Notes |
@@ -92,7 +92,7 @@ in, out, latencyList = GetNetStats()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-protocolTypes = GetProtocolTypes()
+protocolTypes, ... = GetProtocolTypes()
 ```
 
 | Return | Type | Notes |

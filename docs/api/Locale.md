@@ -40,7 +40,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-localeName = GetAvailableLocales(ignoreLocaleRestrictions)
+localeName, ... = GetAvailableLocales(ignoreLocaleRestrictions)
 ```
 
 | Argument | Type | Notes |

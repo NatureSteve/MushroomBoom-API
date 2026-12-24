@@ -31,7 +31,7 @@
 | `MERCHANT_FILTER_ITEM_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | itemID: number | [C_MerchantFrame](../api/C_MerchantFrame.md#merchant_filter_item_update) |
 | `MERCHANT_SHOW` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_MerchantFrame](../api/C_MerchantFrame.md#merchant_show) |
 | `MERCHANT_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_MerchantFrame](../api/C_MerchantFrame.md#merchant_update) |
-| `MINIMAP_PING` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant, y: number, x: number | [C_Minimap](../api/C_Minimap.md#minimap_ping) |
+| `MINIMAP_PING` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant, y: number, x: number | [C_Minimap](../api/C_Minimap.md#minimap_ping) · **Callback event** |
 | `MINIMAP_UPDATE_TRACKING` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Minimap](../api/C_Minimap.md#minimap_update_tracking) |
 | `MINIMAP_UPDATE_ZOOM` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Minimap](../api/C_Minimap.md#minimap_update_zoom) |
 | `MIN_EXPANSION_LEVEL_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [Expansion](../api/Expansion.md#min_expansion_level_updated) |

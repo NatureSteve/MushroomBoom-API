@@ -4,6 +4,8 @@ Every event each client can fire (Ketho's dumps plus Blizzard's docs). Payloads 
 
 Note: `COMBAT_LOG_EVENT_UNFILTERED` has no payload; call `CombatLogGetCurrentEventInfo()` in the handler. See [../guides/addon-cookbook.md](../guides/addon-cookbook.md).
 
+**Callback event** marks events that Blizzard's export flags `CallbackEvent`. Blizzard's own UI listens to them with `RegisterEventCallback` rather than `RegisterEvent`; `C_EventUtils.IsCallbackEvent(name)` tells them apart in game.
+
 | Letter | Count |
 |---|---|
 | [A](A.md) | 143 |

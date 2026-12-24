@@ -4,9 +4,9 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
-| `import` | ✓ | ✓ | · | · | · | `local FocusFX = import('.ActionBarFocusFX');` | inferred from Blizzard UI (Forever `Blizzard_GamepadActionBars/ActionBarEditFrame.lua:24`) · [wiki](https://warcraft.wiki.gg/wiki/API_import) |
+| `import` | ✓ | ✓ | · | · | · | `local FocusFX = import('.ActionBarFocusFX');` | Forever client 1.60.1 (71346): `import(moduleName)` · inferred from Blizzard UI (Forever `Blizzard_GamepadActionBars/ActionBarEditFrame.lua:24`) · [wiki](https://warcraft.wiki.gg/wiki/API_import) |
 | `InActiveBattlefield` | · | · | ✓ | ✓ | ✓ | `inBattlefield = InActiveBattlefield()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#inactivebattlefield) |
-| `InboxItemCanDelete` | ✓ | ✓ | ✓ | ✓ | ✓ | `canDelete = InboxItemCanDelete(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_InboxItemCanDelete) · [Wowpedia notes](../../docs/wowpedia/I.md#inboxitemcandelete) |
+| `InboxItemCanDelete` | ✓ | ✓ | ✓ | ✓ | ✓ | `canDelete = InboxItemCanDelete(index)` | Forever client 1.60.1 (71346): `InboxItemCanDelete(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_InboxItemCanDelete) · [Wowpedia notes](../../docs/wowpedia/I.md#inboxitemcandelete) |
 | `InCinematic` | ✓ | ✓ | ✓ | ✓ | ✓ | `inCinematic = InCinematic()` | [Blizzard docs](../api/Cinematic.md#incinematic) |
 | `InCombatLockdown` | ✓ | ✓ | ✓ | ✓ | ✓ | `inLockdown = InCombatLockdown()` | [wiki](https://warcraft.wiki.gg/wiki/API_InCombatLockdown) · [Wowpedia notes](../../docs/wowpedia/I.md#incombatlockdown) |
 | `InGuildParty` | ✓ | ✓ | ✓ | ✓ | ✓ | `inGroup, numGuildPresent, numGuildRequired, xpMultiplier = InGuildParty()` | [wiki](https://warcraft.wiki.gg/wiki/API_InGuildParty) · [Wowpedia notes](../../docs/wowpedia/I.md#inguildparty) |
@@ -15,10 +15,10 @@
 | `InRepairMode` | ✓ | ✓ | ✓ | ✓ | ✓ | `inRepairMode = InRepairMode()` | [wiki](https://warcraft.wiki.gg/wiki/API_InRepairMode) · [Wowpedia notes](../../docs/wowpedia/I.md#inrepairmode) |
 | `Is64BitClient` | ✓ | ✓ | ✓ | ✓ | ✓ | `is64Bit = Is64BitClient()` | [Blizzard docs](../api/Build.md#is64bitclient) |
 | `IsAccountSecured` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsAccountSecured()` | [Blizzard docs](../api/PlayerScript.md#isaccountsecured) |
-| `IsAchievementEligible` | ✓ | ✓ | ✓ | ✓ | ✓ | `eligible = IsAchievementEligible(achievementID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsAchievementEligible) · [Wowpedia notes](../../docs/wowpedia/I.md#isachievementeligible) |
+| `IsAchievementEligible` | ✓ | ✓ | ✓ | ✓ | ✓ | `eligible = IsAchievementEligible(achievementID)` | Forever client 1.60.1 (71346): `IsAchievementEligible(achievementID)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsAchievementEligible) · [Wowpedia notes](../../docs/wowpedia/I.md#isachievementeligible) |
 | `IsActiveBattlefieldArena` | ✓ | ✓ | ✓ | ✓ | ✓ | `isArena, isRegistered = IsActiveBattlefieldArena()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsActiveBattlefieldArena) · [Wowpedia notes](../../docs/wowpedia/I.md#isactivebattlefieldarena) |
 | `IsActiveQuestLegendary` | · | · | ✓ | ✓ | ✓ | `if ( IsActiveQuestLegendary(i) ) then` | inferred from Blizzard UI (Era `Blizzard_UIPanels_Game/Classic/QuestFrame.lua:342`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsActiveQuestLegendary) |
-| `IsActiveQuestTrivial` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsActiveQuestTrivial(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsActiveQuestTrivial) |
+| `IsActiveQuestTrivial` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsActiveQuestTrivial(index)` | Forever client 1.60.1 (71346): `IsActiveQuestTrivial(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsActiveQuestTrivial) |
 | `IsAdvancedFlyableArea` | ✓ | ✓ | · | · | · | `result = IsAdvancedFlyableArea()` | [Blizzard docs](../api/PlayerScript.md#isadvancedflyablearea) |
 | `IsAllowedToUserTeleport` | ✓ | ✓ | ✓ | ✓ | ✓ | `allowedToTeleport = IsAllowedToUserTeleport()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsAllowedToUserTeleport) · [Wowpedia notes](../../docs/wowpedia/I.md#isallowedtouserteleport) |
 | `IsAltKeyDown` | ✓ | ✓ | ✓ | ✓ | ✓ | `down = IsAltKeyDown()` | [Blizzard docs](../api/Input.md#isaltkeydown) |
@@ -30,10 +30,10 @@
 | `IsAttackSpell` | · | · | ✓ | ✓ | ✓ | `isAttack = IsAttackSpell(spellName)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isattackspell) |
 | `IsAuctionSortReversed` | · | · | ✓ | ✓ | ✓ | `sorted = IsAuctionSortReversed(type, sort)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isauctionsortreversed) |
 | `IsAutoRepeatSpell` | · | · | ✓ | ✓ | ✓ | `IsAutoRepeatSpell(spellID/name) = C_Spell.IsAutoRepeatSpell(spellIdentifier)` | inferred from Blizzard UI (Forever `Blizzard_Deprecated/11_0_0_SpellBookAPITransitionGuide.lua:114`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsAutoRepeatSpell) |
-| `IsAvailableQuestTrivial` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsAvailableQuestTrivial(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsAvailableQuestTrivial) |
+| `IsAvailableQuestTrivial` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsAvailableQuestTrivial(index)` | Forever client 1.60.1 (71346): `IsAvailableQuestTrivial(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsAvailableQuestTrivial) |
 | `IsBattlefieldArena` | · | · | ✓ | ✓ | ✓ | `elseif ( event == "BATTLEFIELDS_SHOW" and not IsBattlefieldArena() ) then` | inferred from Blizzard UI (Forever `Blizzard_UIPanels_Game/Cata/PVPFrame.lua:116`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsBattlefieldArena) |
 | `IsBetaBuild` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBetaBuild = IsBetaBuild()` | [Blizzard docs](../api/Build.md#isbetabuild) |
-| `IsBindingForGamePad` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsBindingForGamePad(KEY)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsBindingForGamePad) |
+| `IsBindingForGamePad` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsBindingForGamePad(KEY)` | Forever client 1.60.1 (71346): `IsBindingForGamePad("KEY")` · [wiki](https://warcraft.wiki.gg/wiki/API_IsBindingForGamePad) |
 | `IsBNLogin` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsBNLogin()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsBNLogin) |
 | `IsBreadcrumbQuest` | ✓ | ✓ | · | · | · | `IsBreadcrumbQuest(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsBreadcrumbQuest) |
 | `IsCastingGlyph` | ✓ | ✓ | · | · | · | `IsCastingGlyph()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsCastingGlyph) |
@@ -68,11 +68,11 @@
 | `IsGamePadFreelookEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGamePadFreelookEnabled()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsGamePadFreelookEnabled) |
 | `IsGlyphFlagSet` | · | · | · | · | ✓ | `flag = IsGlyphFlagSet(filter)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isglyphflagset) |
 | `IsGMClient` | ✓ | ✓ | ✓ | ✓ | ✓ | `isGM = IsGMClient()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsGMClient) · [Wowpedia notes](../../docs/wowpedia/I.md#isgmclient) |
-| `IsGraphicsCVarValueSupported` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGraphicsCVarValueSupported()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsGraphicsCVarValueSupported) |
-| `IsGraphicsSettingValueSupported` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGraphicsSettingValueSupported()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsGraphicsSettingValueSupported) |
+| `IsGraphicsCVarValueSupported` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGraphicsCVarValueSupported()` | Forever client 1.60.1 (71346): `IsGraphicsCVarValueSupported(cvar, optionIndex)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsGraphicsCVarValueSupported) |
+| `IsGraphicsSettingValueSupported` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGraphicsSettingValueSupported()` | Forever client 1.60.1 (71346): `IsGraphicsSettingValueSupported(cvar, optionIndex [, isRaid])` · [wiki](https://warcraft.wiki.gg/wiki/API_IsGraphicsSettingValueSupported) |
 | `IsGuildLeader` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsGuildLeader()` | [Blizzard docs](../api/PlayerScript.md#isguildleader) |
-| `IsGuildMember` | ✓ | ✓ | ✓ | ✓ | ✓ | `isGuildMember = IsGuildMember(player)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsGuildMember) |
-| `IsGuildRankAssignmentAllowed` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGuildRankAssignmentAllowed(playerIndex, rankIndex)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsGuildRankAssignmentAllowed) |
+| `IsGuildMember` | ✓ | ✓ | ✓ | ✓ | ✓ | `isGuildMember = IsGuildMember(player)` | Forever client 1.60.1 (71346): `IsGuildMember(guid or "unitToken")` · [wiki](https://warcraft.wiki.gg/wiki/API_IsGuildMember) |
+| `IsGuildRankAssignmentAllowed` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsGuildRankAssignmentAllowed(playerIndex, rankIndex)` | Forever client 1.60.1 (71346): `IsGuildRankAssignmentAllowed(player index, rank index)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsGuildRankAssignmentAllowed) |
 | `IsHarmfulSpell` | · | · | ✓ | ✓ | ✓ | `IsHarmfulSpell(spellID/name) = C_Spell.IsSpellHarmful(spellIdentifier)` | inferred from Blizzard UI (Forever `Blizzard_Deprecated/11_0_0_SpellBookAPITransitionGuide.lua:38`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsHarmfulSpell) |
 | `IsHelpfulSpell` | · | · | ✓ | ✓ | ✓ | `IsHelpfulSpell(spellID/name) = C_Spell.IsSpellHelpful(spellIdentifier)` | inferred from Blizzard UI (Forever `Blizzard_Deprecated/11_0_0_SpellBookAPITransitionGuide.lua:36`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsHelpfulSpell) |
 | `IsInActiveWorldPVP` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsInActiveWorldPVP()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsInActiveWorldPVP) |
@@ -102,7 +102,7 @@
 | `IsLeftShiftKeyDown` | ✓ | ✓ | ✓ | ✓ | ✓ | `down = IsLeftShiftKeyDown()` | [Blizzard docs](../api/Input.md#isleftshiftkeydown) |
 | `IsLegacyDifficulty` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsLegacyDifficulty(difficultyID)` | [Blizzard docs](../api/Instance.md#islegacydifficulty) |
 | `IsLFGComplete` | ✓ | ✓ | ✓ | ✓ | ✓ | `isComplete = IsLFGComplete()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsLFGComplete) · [Wowpedia notes](../../docs/wowpedia/I.md#islfgcomplete) |
-| `IsLFGDungeonJoinable` | ✓ | ✓ | ✓ | ✓ | ✓ | `isAvailableForAll, isAvailableForPlayer, hideIfNotJoinable, totalGroupSizeRequired = IsLFGDungeonJoinable(dungeonID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsLFGDungeonJoinable) |
+| `IsLFGDungeonJoinable` | ✓ | ✓ | ✓ | ✓ | ✓ | `isAvailableForAll, isAvailableForPlayer, hideIfNotJoinable, totalGroupSizeRequired = IsLFGDungeonJoinable(dungeonID)` | Forever client 1.60.1 (71346): `IsLFGDungeonJoinable(dungeonID)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsLFGDungeonJoinable) |
 | `IsLinuxClient` | ✓ | ✓ | ✓ | ✓ | ✓ | `isLinux = IsLinuxClient()` | [Blizzard docs](../api/Build.md#islinuxclient) |
 | `IsLoggedIn` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsLoggedIn()` | [Blizzard docs](../api/PlayerScript.md#isloggedin) |
 | `IsMacClient` | ✓ | ✓ | ✓ | ✓ | ✓ | `isMac = IsMacClient()` | [Blizzard docs](../api/Build.md#ismacclient) |
@@ -127,7 +127,7 @@
 | `IsPendingGlyphRemoval` | ✓ | ✓ | · | · | · | `IsPendingGlyphRemoval()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsPendingGlyphRemoval) |
 | `IsPetActive` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsPetActive()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsPetActive) |
 | `IsPetAssistAvailable` | · | · | ✓ | ✓ | ✓ | `if ( IsPetAssistAvailable() and SecureCmdOptionParse(msg) ) then` | inferred from Blizzard UI (Era `Blizzard_ChatFrameBase/Classic/SlashCommandsOverrides.lua:18`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsPetAssistAvailable) |
-| `IsPetAttackAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsPetAttackAction(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsPetAttackAction) |
+| `IsPetAttackAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsPetAttackAction(index)` | Forever client 1.60.1 (71346): `IsPetAttackAction(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsPetAttackAction) |
 | `IsPetAttackActive` | ✓ | ✓ | ✓ | ✓ | ✓ | `isActive = IsPetAttackActive()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsPetAttackActive) · [Wowpedia notes](../../docs/wowpedia/I.md#ispetattackactive) |
 | `IsPlayerAttacking` | · | · | ✓ | ✓ | ✓ | `isAttacking = IsPlayerAttacking(unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isplayerattacking) |
 | `IsPlayerInGuildFromGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsInGuild = IsPlayerInGuildFromGUID(playerGUID)` | [Blizzard docs](../api/Unit.md#isplayeringuildfromguid) |
@@ -141,8 +141,8 @@
 | `IsQuestComplete` | · | · | ✓ | ✓ | ✓ | `isComplete = IsQuestComplete(questID)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isquestcomplete) |
 | `IsQuestHardWatched` | · | · | ✓ | ✓ | ✓ | `watchType = C_QuestLog.GetQuestWatchType(questID)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isquesthardwatched) |
 | `IsQuestIDValidSpellTarget` | ✓ | ✓ | · | · | · | `IsQuestIDValidSpellTarget(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsQuestIDValidSpellTarget) |
-| `IsQuestItemHidden` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsQuestItemHidden(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsQuestItemHidden) |
-| `IsQuestLogSpecialItemInRange` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsQuestLogSpecialItemInRange(index, target)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsQuestLogSpecialItemInRange) |
+| `IsQuestItemHidden` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsQuestItemHidden(index)` | Forever client 1.60.1 (71346): `IsQuestItemHidden(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsQuestItemHidden) |
+| `IsQuestLogSpecialItemInRange` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsQuestLogSpecialItemInRange(index, target)` | Forever client 1.60.1 (71346): `IsQuestLogSpecialItemInRange(index [,target])` · [wiki](https://warcraft.wiki.gg/wiki/API_IsQuestLogSpecialItemInRange) |
 | `IsQuestSequenced` | ✓ | ✓ | · | · | · | `IsQuestSequenced(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsQuestSequenced) |
 | `IsQuestWatched` | · | · | ✓ | ✓ | ✓ | `watchType = C_QuestLog.GetQuestWatchType(questID)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isquestwatched) |
 | `IsRaidMarkerActive` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsRaidMarkerActive(index)` | [Blizzard docs](../api/RaidMarkers.md#israidmarkeractive) |
@@ -159,15 +159,15 @@
 | `issecretvalue` | ✓ | ✓ | ✓ | ✓ | ✓ | `isSecret = issecretvalue(value)` | [Blizzard docs](../api/FrameScript.md#issecretvalue) |
 | `issecure` | ✓ | ✓ | ✓ | ✓ | ✓ | `secure = issecure()` | [wiki](https://warcraft.wiki.gg/wiki/API_issecure) · [Wowpedia notes](../../docs/wowpedia/I.md#issecure) |
 | `issecurevalue` | ✓ | ✓ | ✓ | ✓ | ✓ | `isSecure, taint = issecurevalue(value)` | [wiki](https://warcraft.wiki.gg/wiki/API_issecurevalue) |
-| `issecurevariable` | ✓ | ✓ | ✓ | ✓ | ✓ | `isSecure, taint = issecurevariable(tbl, variable)` | [wiki](https://warcraft.wiki.gg/wiki/API_issecurevariable) · [Wowpedia notes](../../docs/wowpedia/I.md#issecurevariable) |
+| `issecurevariable` | ✓ | ✓ | ✓ | ✓ | ✓ | `isSecure, taint = issecurevariable(tbl, variable)` | Forever client 1.60.1 (71346): `issecurevariable([table,] "variable")` · [wiki](https://warcraft.wiki.gg/wiki/API_issecurevariable) · [Wowpedia notes](../../docs/wowpedia/I.md#issecurevariable) |
 | `IsSelectedSpellBookItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsSelectedSpellBookItem(spellSlot)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsSelectedSpellBookItem) |
 | `IsServerControlledBackfill` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsServerControlledBackfill()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsServerControlledBackfill) |
 | `IsShiftKeyDown` | ✓ | ✓ | ✓ | ✓ | ✓ | `down = IsShiftKeyDown()` | [Blizzard docs](../api/Input.md#isshiftkeydown) |
-| `IsSpecializationActivateSpell` | ✓ | ✓ | · | · | · | `IsSpecializationActivateSpell()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsSpecializationActivateSpell) |
+| `IsSpecializationActivateSpell` | ✓ | ✓ | · | · | · | `IsSpecializationActivateSpell()` | Forever client 1.60.1 (71346): `IsSpecializationActivateSpell(spellID)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsSpecializationActivateSpell) |
 | `IsSpellClassOrSpec` | ✓ | ✓ | ✓ | ✓ | ✓ | `spec, class = IsSpellClassOrSpec(spellName)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsSpellClassOrSpec) · [Wowpedia notes](../../docs/wowpedia/I.md#isspellclassorspec) |
 | `IsSpellHidden` | · | · | ✓ | ✓ | ✓ | `local hidden = GetClassicExpansionLevel() < LE_EXPANSION_WRATH_OF_THE_LICH_KING and slot and IsSpellHidden(slot, SpellBookFrame.bookType);` | inferred from Blizzard UI (Forever `Blizzard_UIPanels_Game/Cata/SpellBookFrame.lua:270`) · [wiki](https://warcraft.wiki.gg/wiki/API_IsSpellHidden) |
 | `IsSpellInRange` | · | · | ✓ | ✓ | ✓ | `inRange = IsSpellInRange(spellName, unit)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#isspellinrange) |
-| `IsSpellValidForPendingGlyph` | ✓ | ✓ | · | · | ✓ | `IsSpellValidForPendingGlyph(spellID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsSpellValidForPendingGlyph) |
+| `IsSpellValidForPendingGlyph` | ✓ | ✓ | · | · | ✓ | `IsSpellValidForPendingGlyph(spellID)` | Forever client 1.60.1 (71346): `IsSpellValidForPendingGlyph(spellID)` · [wiki](https://warcraft.wiki.gg/wiki/API_IsSpellValidForPendingGlyph) |
 | `IsStealthed` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsStealthed()` | [Blizzard docs](../api/PlayerScript.md#isstealthed) |
 | `IsStoryQuest` | ✓ | ✓ | · | · | · | `IsStoryQuest(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_IsStoryQuest) |
 | `IsSubmerged` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsSubmerged(unit?)` | [Blizzard docs](../api/Unit.md#issubmerged) |
@@ -199,7 +199,7 @@
 | `IsWindowsClient` | ✓ | ✓ | ✓ | ✓ | ✓ | `isWindows = IsWindowsClient()` | [Blizzard docs](../api/Build.md#iswindowsclient) |
 | `IsXPUserDisabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = IsXPUserDisabled()` | [Blizzard docs](../api/PlayerScript.md#isxpuserdisabled) |
 | `ItemAddedToArtifact` | ✓ | ✓ | · | · | ✓ | `added = ItemAddedToArtifact(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_ItemAddedToArtifact) |
-| `ItemCanTargetGarrisonFollowerAbility` | ✓ | ✓ | · | · | · | `ItemCanTargetGarrisonFollowerAbility()` | [wiki](https://warcraft.wiki.gg/wiki/API_ItemCanTargetGarrisonFollowerAbility) |
+| `ItemCanTargetGarrisonFollowerAbility` | ✓ | ✓ | · | · | · | `ItemCanTargetGarrisonFollowerAbility()` | Forever client 1.60.1 (71346): `ItemCanTargetGarrisonFollowerAbility(followerID, garrAbilityID)` · [wiki](https://warcraft.wiki.gg/wiki/API_ItemCanTargetGarrisonFollowerAbility) |
 | `ItemTextGetCreator` | ✓ | ✓ | ✓ | ✓ | ✓ | `creatorName = ItemTextGetCreator()` | [wiki](https://warcraft.wiki.gg/wiki/API_ItemTextGetCreator) · [Wowpedia notes](../../docs/wowpedia/I.md#itemtextgetcreator) |
 | `ItemTextGetItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `textName = ItemTextGetItem()` | [wiki](https://warcraft.wiki.gg/wiki/API_ItemTextGetItem) · [Wowpedia notes](../../docs/wowpedia/I.md#itemtextgetitem) |
 | `ItemTextGetMaterial` | ✓ | ✓ | ✓ | ✓ | ✓ | `materialName = ItemTextGetMaterial()` | [wiki](https://warcraft.wiki.gg/wiki/API_ItemTextGetMaterial) · [Wowpedia notes](../../docs/wowpedia/I.md#itemtextgetmaterial) |

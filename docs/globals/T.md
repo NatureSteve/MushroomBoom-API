@@ -4,10 +4,10 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
-| `TakeInboxItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeInboxItem(messageIndex, attachIndex)` | [wiki](https://warcraft.wiki.gg/wiki/API_TakeInboxItem) · [Wowpedia notes](../../docs/wowpedia/T.md#takeinboxitem) |
-| `TakeInboxMoney` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeInboxMoney(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TakeInboxMoney) · [Wowpedia notes](../../docs/wowpedia/T.md#takeinboxmoney) |
-| `TakeInboxTextItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeInboxTextItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TakeInboxTextItem) |
-| `TakeTaxiNode` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeTaxiNode(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TakeTaxiNode) · [Wowpedia notes](../../docs/wowpedia/T.md#taketaxinode) |
+| `TakeInboxItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeInboxItem(messageIndex, attachIndex)` | Forever client 1.60.1 (71346): `TakeInboxItem(messageIndex, attachIndex)` · [wiki](https://warcraft.wiki.gg/wiki/API_TakeInboxItem) · [Wowpedia notes](../../docs/wowpedia/T.md#takeinboxitem) |
+| `TakeInboxMoney` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeInboxMoney(index)` | Forever client 1.60.1 (71346): `TakeInboxMoney(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_TakeInboxMoney) · [Wowpedia notes](../../docs/wowpedia/T.md#takeinboxmoney) |
+| `TakeInboxTextItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeInboxTextItem(index)` | Forever client 1.60.1 (71346): `TakeInboxTextItem(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_TakeInboxTextItem) |
+| `TakeTaxiNode` | ✓ | ✓ | ✓ | ✓ | ✓ | `TakeTaxiNode(index)` | Forever client 1.60.1 (71346): `TakeTaxiNode(slot)` · [wiki](https://warcraft.wiki.gg/wiki/API_TakeTaxiNode) · [Wowpedia notes](../../docs/wowpedia/T.md#taketaxinode) |
 | `TargetDirectionEnemy` | ✓ | ✓ | ✓ | ✓ | ✓ | `TargetDirectionEnemy(facing, coneAngle?)` | [Blizzard docs](../api/TargetScript.md#targetdirectionenemy) |
 | `TargetDirectionFinished` | ✓ | ✓ | ✓ | ✓ | ✓ | `TargetDirectionFinished()` | [Blizzard docs](../api/TargetScript.md#targetdirectionfinished) |
 | `TargetDirectionFriend` | ✓ | ✓ | ✓ | ✓ | ✓ | `TargetDirectionFriend(facing, coneAngle?)` | [Blizzard docs](../api/TargetScript.md#targetdirectionfriend) |
@@ -32,15 +32,15 @@
 | `TaxiGetSrcX` | ✓ | ✓ | ✓ | ✓ | ✓ | `sX = TaxiGetSrcX(destinationIndex?, routeIndex?)` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiGetSrcX) · [Wowpedia notes](../../docs/wowpedia/T.md#taxigetsrcx) |
 | `TaxiGetSrcY` | ✓ | ✓ | ✓ | ✓ | ✓ | `sY = TaxiGetSrcY(destinationIndex?, routeIndex?)` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiGetSrcY) · [Wowpedia notes](../../docs/wowpedia/T.md#taxigetsrcy) |
 | `TaxiIsDirectFlight` | ✓ | ✓ | ✓ | ✓ | ✓ | `TaxiIsDirectFlight()` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiIsDirectFlight) |
-| `TaxiNodeCost` | ✓ | ✓ | ✓ | ✓ | ✓ | `cost = TaxiNodeCost(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodeCost) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodecost) |
-| `TaxiNodeGetType` | ✓ | ✓ | ✓ | ✓ | ✓ | `type = TaxiNodeGetType(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodeGetType) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodegettype) |
-| `TaxiNodeName` | ✓ | ✓ | ✓ | ✓ | ✓ | `name = TaxiNodeName(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodeName) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodename) |
-| `TaxiNodePosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `x, y = TaxiNodePosition(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodePosition) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodeposition) |
+| `TaxiNodeCost` | ✓ | ✓ | ✓ | ✓ | ✓ | `cost = TaxiNodeCost(slot)` | Forever client 1.60.1 (71346): `TaxiNodeCost(slot)` · [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodeCost) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodecost) |
+| `TaxiNodeGetType` | ✓ | ✓ | ✓ | ✓ | ✓ | `type = TaxiNodeGetType(index)` | Forever client 1.60.1 (71346): `TaxiNodeGetType(slot)` · [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodeGetType) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodegettype) |
+| `TaxiNodeName` | ✓ | ✓ | ✓ | ✓ | ✓ | `name = TaxiNodeName(index)` | Forever client 1.60.1 (71346): `TaxiNodeName(slot)` · [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodeName) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodename) |
+| `TaxiNodePosition` | ✓ | ✓ | ✓ | ✓ | ✓ | `x, y = TaxiNodePosition(index)` | Forever client 1.60.1 (71346): `TaxiNodePosition(slot)` · [wiki](https://warcraft.wiki.gg/wiki/API_TaxiNodePosition) · [Wowpedia notes](../../docs/wowpedia/T.md#taxinodeposition) |
 | `TaxiRequestEarlyLanding` | ✓ | ✓ | ✓ | ✓ | ✓ | `TaxiRequestEarlyLanding()` | [wiki](https://warcraft.wiki.gg/wiki/API_TaxiRequestEarlyLanding) |
 | `TimeoutResurrect` | ✓ | ✓ | ✓ | ✓ | ✓ | `TimeoutResurrect()` | [Blizzard docs](../api/PlayerScript.md#timeoutresurrect) |
 | `ToggleAutoRun` | ✓ | ✓ | ✓ | ✓ | ✓ | `ToggleAutoRun()` | [wiki](https://warcraft.wiki.gg/wiki/API_ToggleAutoRun) · [Wowpedia notes](../../docs/wowpedia/T.md#toggleautorun) |
 | `ToggleGlyphFilter` | · | · | · | · | ✓ | `ToggleGlyphFilter(filter)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/T.md#toggleglyphfilter) |
-| `TogglePetAutocast` | ✓ | ✓ | ✓ | ✓ | ✓ | `TogglePetAutocast(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_TogglePetAutocast) |
+| `TogglePetAutocast` | ✓ | ✓ | ✓ | ✓ | ✓ | `TogglePetAutocast(index)` | Forever client 1.60.1 (71346): `TogglePetAutocast(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_TogglePetAutocast) |
 | `ToggleRun` | ✓ | ✓ | ✓ | ✓ | ✓ | `ToggleRun()` | [wiki](https://warcraft.wiki.gg/wiki/API_ToggleRun) · [Wowpedia notes](../../docs/wowpedia/T.md#togglerun) |
 | `ToggleSelfHighlight` | ✓ | ✓ | ✓ | ✓ | ✓ | `enabled = ToggleSelfHighlight()` | [Blizzard docs](../api/PlayerScript.md#toggleselfhighlight) |
 | `ToggleSheath` | ✓ | ✓ | ✓ | ✓ | ✓ | `ToggleSheath()` | [Blizzard docs](../api/PlayerScript.md#togglesheath) |

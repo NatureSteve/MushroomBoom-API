@@ -185,7 +185,7 @@ enabled = C_AddOnProfiler.IsEnabled()
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-results, returns = C_AddOnProfiler.MeasureCall(func, arguments)
+results, returns, ... = C_AddOnProfiler.MeasureCall(func, arguments)
 ```
 
 > Performs a profiled measurement of a single function call with any supplied arguments.

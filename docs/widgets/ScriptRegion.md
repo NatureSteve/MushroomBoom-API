@@ -21,7 +21,7 @@
 | `FocusEnter` | ✓ | ✓ | · | · | · | [`ScriptRegion:FocusEnter(fromMouseMotion)`](../api/Widget_SimpleScriptRegionAPI.md#focusenter) |
 | `FocusExit` | ✓ | ✓ | · | · | · | [`ScriptRegion:FocusExit(fromMouseMotion)`](../api/Widget_SimpleScriptRegionAPI.md#focusexit) |
 | `GetAlpha` | ✓ | ✓ | ✓ | ✓ | ✓ | [`alpha = ScriptRegion:GetAlpha()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#getalpha) |
-| `GetAnimationGroups` | ✓ | ✓ | ✓ | ✓ | ✓ | [`groups = ScriptRegion:GetAnimationGroups()`](../api/Widget_SimpleAnimatableObjectAPI.md#getanimationgroups) |
+| `GetAnimationGroups` | ✓ | ✓ | ✓ | ✓ | ✓ | [`groups, ... = ScriptRegion:GetAnimationGroups()`](../api/Widget_SimpleAnimatableObjectAPI.md#getanimationgroups) |
 | `GetBottom` | ✓ | ✓ | ✓ | ✓ | ✓ | [`bottom = ScriptRegion:GetBottom()`](../api/Widget_SimpleScriptRegionAPI.md#getbottom) |
 | `GetCenter` | ✓ | ✓ | ✓ | ✓ | ✓ | [`x, y = ScriptRegion:GetCenter()`](../api/Widget_SimpleScriptRegionAPI.md#getcenter) |
 | `GetEffectiveScale` | ✓ | ✓ | ✓ | ✓ | ✓ | [`effectiveScale = ScriptRegion:GetEffectiveScale()`](../api/Widget_SimpleFrameAPI.md#geteffectivescale) |

@@ -53,9 +53,9 @@
 | `UnitGroupRolesAssignedEnum` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGroupRolesAssignedEnum(unit?)` | [Blizzard docs](../api/Unit.md#unitgrouprolesassignedenum) |
 | `UnitGUID` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitGUID(unit)` | [Blizzard docs](../api/Unit.md#unitguid) |
 | `UnitHasEffectivelyTankAura` | ✓ | ✓ | · | · | · | `result = UnitHasEffectivelyTankAura(unit?)` | [Blizzard docs](../api/Unit.md#unithaseffectivelytankaura) |
-| `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) · [Wowpedia notes](../../docs/wowpedia/U.md#unithasincomingresurrection) |
-| `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgdeserter) |
-| `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgrandomcooldown) |
+| `UnitHasIncomingResurrection` | ✓ | ✓ | ✓ | ✓ | ✓ | `isBeingResurrected = UnitHasIncomingResurrection(unit)` | Forever client 1.60.1 (71346): `UnitHasIncomingResurrection("unit")` · [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasIncomingResurrection) · [Wowpedia notes](../../docs/wowpedia/U.md#unithasincomingresurrection) |
+| `UnitHasLFGDeserter` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDeserter = UnitHasLFGDeserter(unit)` | Forever client 1.60.1 (71346): `UnitHasLFGDeserter("unit")` · [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGDeserter) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgdeserter) |
+| `UnitHasLFGRandomCooldown` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasRandomCooldown = UnitHasLFGRandomCooldown(unit)` | Forever client 1.60.1 (71346): `UnitHasLFGRandomCooldown("unit")` · [wiki](https://warcraft.wiki.gg/wiki/API_UnitHasLFGRandomCooldown) · [Wowpedia notes](../../docs/wowpedia/U.md#unithaslfgrandomcooldown) |
 | `UnitHasLootInteraction` | ✓ | ✓ | · | · | · | `result = UnitHasLootInteraction(unit)` | [Blizzard docs](../api/Unit.md#unithaslootinteraction) |
 | `UnitHasMouseoverHighlight` | ✓ | ✓ | · | · | · | `result = UnitHasMouseoverHighlight(unit)` | [Blizzard docs](../api/Unit.md#unithasmouseoverhighlight) |
 | `UnitHasPowerType` | ✓ | ✓ | ✓ | ✓ | ✓ | `hasPower = UnitHasPowerType(unitToken, powerType)` | [Blizzard docs](../api/Unit.md#unithaspowertype) |
@@ -197,8 +197,8 @@
 | `UnitWidgetSet` | ✓ | ✓ | ✓ | ✓ | ✓ | `uiWidgetSet = UnitWidgetSet(unit)` | [Blizzard docs](../api/Unit.md#unitwidgetset) |
 | `UnitXP` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitXP(unit)` | [Blizzard docs](../api/Unit.md#unitxp) |
 | `UnitXPMax` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = UnitXPMax(unit)` | [Blizzard docs](../api/Unit.md#unitxpmax) |
-| `UnlearnSpecialization` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnlearnSpecialization(specIndex, isPet)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnlearnSpecialization) |
-| `UnmuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnmuteSoundFile(sound)` | [wiki](https://warcraft.wiki.gg/wiki/API_UnmuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/U.md#unmutesoundfile) |
+| `UnlearnSpecialization` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnlearnSpecialization(specIndex, isPet)` | Forever client 1.60.1 (71346): `UnlearnSpecialization(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_UnlearnSpecialization) |
+| `UnmuteSoundFile` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnmuteSoundFile(sound)` | Forever client 1.60.1 (71346): `UnmuteSoundFile("soundFile" or fileDataID)` · [wiki](https://warcraft.wiki.gg/wiki/API_UnmuteSoundFile) · [Wowpedia notes](../../docs/wowpedia/U.md#unmutesoundfile) |
 | `UnregisterEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnregisterEventCallback(eventName, callback)` | [Blizzard docs](../api/FrameScript.md#unregistereventcallback) |
 | `UnregisterUnitEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `UnregisterUnitEventCallback(eventName, callback, unit)` | [Blizzard docs](../api/FrameScript.md#unregisteruniteventcallback) |
 | `UpdateAddOnCPUUsage` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateAddOnCPUUsage()` | [Blizzard docs](../api/PerformanceScript.md#updateaddoncpuusage) |
@@ -206,9 +206,9 @@
 | `UpdateInventoryAlertStatus` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateInventoryAlertStatus()` | [wiki](https://warcraft.wiki.gg/wiki/API_UpdateInventoryAlertStatus) |
 | `UpdateWarGamesList` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateWarGamesList()` | [wiki](https://warcraft.wiki.gg/wiki/API_UpdateWarGamesList) |
 | `UpdateWindow` | ✓ | ✓ | ✓ | ✓ | ✓ | `UpdateWindow()` | [Blizzard docs](../api/Client.md#updatewindow) |
-| `UseAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseAction(slot, checkCursor?, onSelf?)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseAction) · [Wowpedia notes](../../docs/wowpedia/U.md#useaction) |
+| `UseAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseAction(slot, checkCursor?, onSelf?)` | Forever client 1.60.1 (71346): `UseAction(slot, [, target] [, button] [, isKeyPress])` · [wiki](https://warcraft.wiki.gg/wiki/API_UseAction) · [Wowpedia notes](../../docs/wowpedia/U.md#useaction) |
 | `UseInventoryItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseInventoryItem(slot)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseInventoryItem) · [Wowpedia notes](../../docs/wowpedia/U.md#useinventoryitem) |
-| `UseQuestLogSpecialItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseQuestLogSpecialItem(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseQuestLogSpecialItem) |
-| `UseToy` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToy(itemId)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToy) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoy) |
-| `UseToyByName` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToyByName(name)` | [wiki](https://warcraft.wiki.gg/wiki/API_UseToyByName) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoybyname) |
-| `UseWorldMapActionButtonSpellOnQuest` | ✓ | ✓ | · | · | · | `UseWorldMapActionButtonSpellOnQuest()` | [wiki](https://warcraft.wiki.gg/wiki/API_UseWorldMapActionButtonSpellOnQuest) |
+| `UseQuestLogSpecialItem` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseQuestLogSpecialItem(index)` | Forever client 1.60.1 (71346): `UseQuestLogSpecialItem(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseQuestLogSpecialItem) |
+| `UseToy` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToy(itemId)` | Forever client 1.60.1 (71346): `UseToy(itemID)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseToy) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoy) |
+| `UseToyByName` | ✓ | ✓ | ✓ | ✓ | ✓ | `UseToyByName(name)` | Forever client 1.60.1 (71346): `UseToyByName(toyName)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseToyByName) · [Wowpedia notes](../../docs/wowpedia/U.md#usetoybyname) |
+| `UseWorldMapActionButtonSpellOnQuest` | ✓ | ✓ | · | · | · | `UseWorldMapActionButtonSpellOnQuest()` | Forever client 1.60.1 (71346): `UseWorldMapActionButtonSpellOnQuest(questID)` · [wiki](https://warcraft.wiki.gg/wiki/API_UseWorldMapActionButtonSpellOnQuest) |

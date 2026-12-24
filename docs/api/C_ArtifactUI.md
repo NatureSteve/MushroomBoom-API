@@ -564,7 +564,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 **Versions:** Forever, Retail `[FR---]`
 
 ```lua
-spellID, powerCost, currentRank = C_ArtifactUI.GetMetaPowerInfo()
+spellID, powerCost, currentRank, ... = C_ArtifactUI.GetMetaPowerInfo()
 ```
 
 | Return | Type | Notes |
@@ -700,7 +700,7 @@ Flags: `MayReturnNothing`
 **Versions:** Forever, Retail `[FR---]`
 
 ```lua
-powerIDs = C_ArtifactUI.GetPowersAffectedByRelic(relicSlotIndex)
+powerIDs, ... = C_ArtifactUI.GetPowersAffectedByRelic(relicSlotIndex)
 ```
 
 | Argument | Type | Notes |
@@ -718,7 +718,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 **Versions:** Forever, Retail `[FR---]`
 
 ```lua
-powerIDs = C_ArtifactUI.GetPowersAffectedByRelicItemLink(relicItemInfo)
+powerIDs, ... = C_ArtifactUI.GetPowersAffectedByRelicItemLink(relicItemInfo)
 ```
 
 | Argument | Type | Notes |

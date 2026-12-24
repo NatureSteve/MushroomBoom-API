@@ -17,7 +17,7 @@
 | `ENCOUNTER_END` | ✓ | ✓ | ✓ | ✓ | ✓ | encounterID: number, encounterName: cstring, difficultyID: number, groupSize: number, success: number, encounterUnitStatus: EncounterUnitStatus[] | [C_EncounterInfo](../api/C_EncounterInfo.md#encounter_end) |
 | `ENCOUNTER_LOOT_RECEIVED` | ✓ | ✓ | · | · | · | encounterID: number, itemID: number, itemLink: cstring, quantity: number, itemName: cstring, fileName: cstring | [C_Loot](../api/C_Loot.md#encounter_loot_received) |
 | `ENCOUNTER_START` | ✓ | ✓ | ✓ | ✓ | ✓ | encounterID: number, encounterName: cstring, difficultyID: number, groupSize: number | [C_EncounterInfo](../api/C_EncounterInfo.md#encounter_start) |
-| `ENCOUNTER_STATE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | isInProgress: bool | [C_InstanceEncounter](../api/C_InstanceEncounter.md#encounter_state_changed) |
+| `ENCOUNTER_STATE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | isInProgress: bool | [C_InstanceEncounter](../api/C_InstanceEncounter.md#encounter_state_changed) · **Callback event** |
 | `ENCOUNTER_TIMELINE_EVENT_ADDED` | ✓ | ✓ | ✓ | ✓ | ✓ | eventInfo: EncounterTimelineEventInfo | [C_EncounterTimeline](../api/C_EncounterTimeline.md#encounter_timeline_event_added) |
 | `ENCOUNTER_TIMELINE_EVENT_BLOCK_STATE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | eventID: EncounterTimelineEventID | [C_EncounterTimeline](../api/C_EncounterTimeline.md#encounter_timeline_event_block_state_changed) |
 | `ENCOUNTER_TIMELINE_EVENT_COLOR_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | eventID: EncounterTimelineEventID | [C_EncounterTimeline](../api/C_EncounterTimeline.md#encounter_timeline_event_color_changed) |

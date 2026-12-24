@@ -18,4 +18,4 @@
 | `VehicleExit` | ✓ | ✓ | ✓ | ✓ | ✓ | `VehicleExit()` | [wiki](https://warcraft.wiki.gg/wiki/API_VehicleExit) |
 | `VehicleNextSeat` | ✓ | ✓ | ✓ | ✓ | ✓ | `VehicleNextSeat()` | [wiki](https://warcraft.wiki.gg/wiki/API_VehicleNextSeat) |
 | `VehiclePrevSeat` | ✓ | ✓ | ✓ | ✓ | ✓ | `VehiclePrevSeat()` | [wiki](https://warcraft.wiki.gg/wiki/API_VehiclePrevSeat) |
-| `ViewGuildRecipes` | ✓ | ✓ | ✓ | ✓ | ✓ | `ViewGuildRecipes(skillLineID)` | [wiki](https://warcraft.wiki.gg/wiki/API_ViewGuildRecipes) |
+| `ViewGuildRecipes` | ✓ | ✓ | ✓ | ✓ | ✓ | `ViewGuildRecipes(skillLineID)` | Forever client 1.60.1 (71346): `ViewGuildRecipes(skillLineID)` · [wiki](https://warcraft.wiki.gg/wiki/API_ViewGuildRecipes) |

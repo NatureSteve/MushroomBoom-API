@@ -5,8 +5,8 @@
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
 | `QueryAuctionItems` | · | · | ✓ | ✓ | ✓ | `QueryAuctionItems(text, minLevel, maxLevel, page, usable, rarity, getAll, exactMatch, filterData)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/Q.md#queryauctionitems) |
-| `QueryGuildBankLog` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildBankLog(tab)` | [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildBankLog) |
-| `QueryGuildBankTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildBankTab(tab)` | [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildBankTab) |
+| `QueryGuildBankLog` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildBankLog(tab)` | Forever client 1.60.1 (71346): `QueryGuildBankLog(tab)` · [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildBankLog) |
+| `QueryGuildBankTab` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildBankTab(tab)` | Forever client 1.60.1 (71346): `QueryGuildBankTab(tab)` · [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildBankTab) |
 | `QueryGuildBankText` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildBankText()` | [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildBankText) |
 | `QueryGuildEventLog` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildEventLog()` | [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildEventLog) |
 | `QueryGuildNews` | ✓ | ✓ | ✓ | ✓ | ✓ | `QueryGuildNews()` | [wiki](https://warcraft.wiki.gg/wiki/API_QueryGuildNews) |
@@ -16,7 +16,7 @@
 | `QuestFlagsPVP` | ✓ | ✓ | ✓ | ✓ | ✓ | `QuestFlagsPVP()` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestFlagsPVP) |
 | `QuestGetAutoAccept` | ✓ | ✓ | · | · | · | `isAutoAccepted = QuestGetAutoAccept()` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestGetAutoAccept) · [Wowpedia notes](../../docs/wowpedia/Q.md#questgetautoaccept) |
 | `QuestGetAutoLaunched` | ✓ | ✓ | · | · | · | `QuestGetAutoLaunched()` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestGetAutoLaunched) |
-| `QuestHasPOIInfo` | ✓ | ✓ | · | · | · | `QuestHasPOIInfo(questID)` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestHasPOIInfo) |
+| `QuestHasPOIInfo` | ✓ | ✓ | · | · | · | `QuestHasPOIInfo(questID)` | Forever client 1.60.1 (71346): `QuestHasPOIInfo(questID)` · [wiki](https://warcraft.wiki.gg/wiki/API_QuestHasPOIInfo) |
 | `QuestIsDaily` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDaily = QuestIsDaily()` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestIsDaily) · [Wowpedia notes](../../docs/wowpedia/Q.md#questisdaily) |
 | `QuestIsFromAdventureMap` | ✓ | ✓ | · | · | · | `QuestIsFromAdventureMap()` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestIsFromAdventureMap) |
 | `QuestIsFromAreaTrigger` | ✓ | ✓ | · | · | · | `isFromArea = QuestIsFromAreaTrigger()` | [wiki](https://warcraft.wiki.gg/wiki/API_QuestIsFromAreaTrigger) |

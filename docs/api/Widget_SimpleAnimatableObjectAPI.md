@@ -39,7 +39,7 @@ Flags: `SecretArguments=NotAllowed`
 **Versions:** all flavors `[FRETM]`
 
 ```lua
-groups = obj:GetAnimationGroups()
+groups, ... = obj:GetAnimationGroups()
 ```
 
 | Return | Type | Notes |

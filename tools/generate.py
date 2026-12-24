@@ -264,7 +264,10 @@ def field_sig(f):
 
 def fn_signature(fn, prefix):
     args = ", ".join(a["Name"] + ("?" if a.get("Nilable") else "") for a in fn.get("Arguments", []) or [])
-    rets = ", ".join(r["Name"] for r in fn.get("Returns", []) or [])
+    returns = fn.get("Returns", []) or []
+    rets = ", ".join(r["Name"] for r in returns)
+    if any(r.get("StrideIndex") for r in returns):
+        rets += ", ..."  # returns a list of values, not one: e.g. GetChildren()
     call = f"{prefix}{fn['Name']}({args})"
     return f"{rets} = {call}" if rets else call
 
@@ -546,6 +549,20 @@ def wiki_sig(name, w):
     return f"{rets} = {call}" if rets else call
 
 
+def load_client_usage(root):
+    """data/client-usage.json (from tools/client_usage.py): usage lines read from a WoW Forever client."""
+    path = f"{root}/data/client-usage.json"
+    if not os.path.exists(path):
+        return {"build": "", "functions": {}}
+    return json.load(open(path))
+
+
+def client_cell(entry, build):
+    lines = " or ".join(f"`{u}`" for u in entry["usage"]).replace("|", "/")
+    note = " (listed there without its namespace)" if entry.get("bare") else ""
+    return f"Forever client {build}: {lines}{note}"
+
+
 def load_wowpedia(root):
     """data/wowpedia-api.json (from tools/wowpedia_extract.py) keyed by the names used in this repo."""
     path = f"{root}/data/wowpedia-api.json"
@@ -617,7 +634,8 @@ def render_wowpedia(names, pages, usages, out_dir):
     return done
 
 
-def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_names=None):
+def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_names=None, client=None):
+    client = client or {"build": "", "functions": {}}
     # name -> documented system key
     documented = {}
     for key, s in merged.systems.items():
@@ -659,6 +677,9 @@ def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_na
              "Classic clients usually match, but check the wiki page for Classic differences.",
              "- **Wowpedia**: undocumented by Blizzard; signature from the Wowpedia dump, with a *Wowpedia notes* "
              "link to arguments, returns, details and patch history ([../wowpedia/INDEX.md](../wowpedia/INDEX.md)).",
+             "- **Forever client**: the usage line built into the WoW Forever client, for functions Blizzard's export "
+             "leaves out. It comes from Blizzard, so **trust its arguments over the Signature column** when they "
+             "differ; `[x]` means optional. It rarely names the return values, and a few lines have typos.",
              "- **inferred from Blizzard UI**: undocumented, so the *Signature* column shows the most informative "
              "line where Blizzard's own UI code calls it (Classic code first). It shows real argument and return "
              "names, but it is a usage example, not a full signature.",
@@ -697,6 +718,9 @@ def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_na
                 sig = ""
                 src = f"none · [wiki]({WIKI}API_{n})"
                 stats["none"] += 1
+            if n in client["functions"] and n not in documented:
+                src = client_cell(client["functions"][n], client["build"]) + " · " + src
+                stats["client"] += 1
             sig_cell = f"`{sig}`".replace("|", "/") if sig else ""
             if n in wp_done:
                 src += f" · [Wowpedia notes](../../{wp_done[n]})"
@@ -710,7 +734,8 @@ def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_na
         index.append(f"| `{n}` | {vmark(luanames[n])} |")
         lookup.append(("lua", n, vcode(luanames[n]), "docs/globals/INDEX.md"))
     index += ["", f"Signature coverage: {stats['blizzard']} from Blizzard docs, {stats['wiki']} from the wiki, "
-              f"{stats['usage']} inferred from Blizzard's UI code, {stats['none']} with nothing."]
+              f"{stats['usage']} inferred from Blizzard's UI code, {stats['none']} with nothing. "
+              f"{stats['client']} undocumented functions also have a usage line from the Forever client."]
     with open(f"{out_dir}/INDEX.md", "w") as fh:
         fh.write("\n".join(index) + "\n")
     return stats
@@ -769,6 +794,9 @@ def render_events(ketho, merged, wiki_events, out_dir, lookup):
              "(Retail-centric, marked *wiki*).", "",
              "Note: `COMBAT_LOG_EVENT_UNFILTERED` has no payload; call `CombatLogGetCurrentEventInfo()` "
              "in the handler. See [../guides/addon-cookbook.md](../guides/addon-cookbook.md).", "",
+             "**Callback event** marks events that Blizzard's export flags `CallbackEvent`. Blizzard's own UI listens "
+             "to them with `RegisterEventCallback` rather than `RegisterEvent`; "
+             "`C_EventUtils.IsCallbackEvent(name)` tells them apart in game.", "",
              "| Letter | Count |", "|---|---|"]
     for letter, evs in sorted(by_letter.items()):
         index.append(f"| [{letter}]({letter}.md) | {len(evs)} |")
@@ -781,6 +809,8 @@ def render_events(ketho, merged, wiki_events, out_dir, lookup):
                 d = by[pick_primary(by)]
                 payload = ", ".join(f"{p['Name']}: {field_sig(p)}" for p in d.get("Payload") or [])
                 src = f"[{key}](../api/{sys_file(key)}#{slug(ev)})"
+                if d.get("CallbackEvent"):
+                    src += " · **Callback event**"
             else:
                 payload = wiki_events.get(ev, "")
                 payload = (payload + " *wiki*") if payload else ""
@@ -902,7 +932,7 @@ def main(src, root):
         for n in aliases[fl]:
             alias_names[n].add(fl)
     gstats = render_globals(ketho, merged, wiki_funcs, f"{root}/docs/globals", lookup,
-                            load_wowpedia(root), alias_names)
+                            load_wowpedia(root), alias_names, load_client_usage(root))
     nfx = render_framexml(ketho, defs, f"{root}/docs/framexml", lookup)
     nalias = render_aliases(aliases, f"{root}/docs/globals", lookup)
     nevents = render_events(ketho, merged, wiki_events, f"{root}/docs/events", lookup)
