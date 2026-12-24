@@ -1,6 +1,6 @@
 # C_AutoLoot
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_AutoLoot` (functions are called as `C_AutoLoot.Name(...)`)
 - **Blizzard system name(s):** AutoLoot
 - **Source file(s):** `AutoLootDocumentation.lua`
@@ -11,11 +11,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [SetUseAutoLootToggle](#c_autolootsetuseautoloottoggle) | ✓ | · | · | · | · |
+| [SetUseAutoLootToggle](#c_autolootsetuseautoloottoggle) | ✓ | ✓ | · | · | · |
 
 ### C_AutoLoot.SetUseAutoLootToggle
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_AutoLoot.SetUseAutoLootToggle(useAutoLootToggle)

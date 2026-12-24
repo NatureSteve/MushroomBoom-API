@@ -11,7 +11,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### LevelConstsExposed
 
-*Constants* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Constants* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -25,5 +25,15 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | Name | Type | Value |
 |---|---|---|
 | `MIN_RES_SICKNESS_LEVEL` | `number` | `11` |
+| `MIN_ACHIEVEMENT_LEVEL` | `number` | `10` |
+| `MIN_TALENT_LEVEL` | `number` | `10` |
+
+### LevelConstsExposed_RetailAndClassic
+
+*Constants* · **Versions:** Retail `[-R---]`
+
+| Name | Type | Value |
+|---|---|---|
+| `MIN_RES_SICKNESS_LEVEL` | `number` | `10` |
 | `MIN_ACHIEVEMENT_LEVEL` | `number` | `10` |
 | `MIN_TALENT_LEVEL` | `number` | `10` |

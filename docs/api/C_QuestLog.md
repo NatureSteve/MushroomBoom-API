@@ -50,7 +50,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetQuestRewardCurrencies](#c_questloggetquestrewardcurrencies) | ✓ | ✓ | · | · | · |
 | [GetQuestRewardCurrencyInfo](#c_questloggetquestrewardcurrencyinfo) | ✓ | ✓ | · | · | · |
 | [GetQuestTagInfo](#c_questloggetquesttaginfo) | ✓ | ✓ | · | · | · |
-| [GetQuestTimers](#c_questloggetquesttimers) | ✓ | · | · | · | · |
+| [GetQuestTimers](#c_questloggetquesttimers) | ✓ | ✓ | · | · | · |
 | [GetQuestType](#c_questloggetquesttype) | ✓ | ✓ | · | · | · |
 | [GetQuestWatchType](#c_questloggetquestwatchtype) | ✓ | ✓ | · | · | · |
 | [GetQuestsOnMap](#c_questloggetquestsonmap) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -60,12 +60,12 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetTimeAllowed](#c_questloggettimeallowed) | ✓ | ✓ | · | · | · |
 | [GetTitleForLogIndex](#c_questloggettitleforlogindex) | ✓ | ✓ | · | · | · |
 | [GetTitleForQuestID](#c_questloggettitleforquestid) | ✓ | ✓ | · | · | · |
-| [GetTrivialRange](#c_questloggettrivialrange) | ✓ | · | · | · | · |
+| [GetTrivialRange](#c_questloggettrivialrange) | ✓ | ✓ | · | · | · |
 | [GetZoneStoryInfo](#c_questloggetzonestoryinfo) | ✓ | ✓ | · | · | · |
 | [HasActiveThreats](#c_questloghasactivethreats) | ✓ | ✓ | · | · | · |
 | [IsAccountQuest](#c_questlogisaccountquest) | ✓ | ✓ | · | · | · |
 | [IsComplete](#c_questlogiscomplete) | ✓ | ✓ | · | · | · |
-| [IsEliteQuest](#c_questlogiselitequest) | ✓ | · | · | · | · |
+| [IsEliteQuest](#c_questlogiselitequest) | ✓ | ✓ | · | · | · |
 | [IsFailed](#c_questlogisfailed) | ✓ | ✓ | · | · | · |
 | [IsImportantQuest](#c_questlogisimportantquest) | ✓ | ✓ | · | · | · |
 | [IsMetaQuest](#c_questlogismetaquest) | ✓ | ✓ | · | · | · |
@@ -769,7 +769,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetQuestTimers
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 questTimers = C_QuestLog.GetQuestTimers()
@@ -944,7 +944,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.GetTrivialRange
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 range = C_QuestLog.GetTrivialRange()
@@ -1023,7 +1023,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_QuestLog.IsEliteQuest
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEliteQuest = C_QuestLog.IsEliteQuest(questID)
@@ -2071,7 +2071,7 @@ Lua: `Enum.QuestTag`
 
 ### QuestTimerInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

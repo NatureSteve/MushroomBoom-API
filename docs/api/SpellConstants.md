@@ -53,3 +53,11 @@ Lua: `Enum.SpellAuraVisibilityType`
 | Name | Type | Value |
 |---|---|---|
 | `GLOBAL_RECOVERY_CATEGORY` | `number` | `133` |
+
+### SpellUIConsts
+
+*Constants* · **Versions:** Retail `[-R---]`
+
+| Name | Type | Value |
+|---|---|---|
+| `CONFIRMATION_PROMPT_HIDE_ON_ESCAPE` | `bool` | `True` |

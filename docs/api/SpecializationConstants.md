@@ -1,6 +1,6 @@
 # SpecializationConstants
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** SpecializationConstants
 - **Source file(s):** `SpecializationConstantsDocumentation.lua`
@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 Lua: `Enum.ChrSpecializationFlags`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -31,7 +31,7 @@ Lua: `Enum.ChrSpecializationFlags`
 
 Lua: `Enum.SpecGroup`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -42,7 +42,7 @@ Lua: `Enum.SpecGroup`
 
 Lua: `Enum.SpecializationSpellsFlag`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

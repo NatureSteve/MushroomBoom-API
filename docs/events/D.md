@@ -12,7 +12,7 @@
 | `DELETE_ITEM_CONFIRM` | ✓ | ✓ | ✓ | ✓ | ✓ | itemName: cstring, qualityID: number, bonding: number, questWarn: number, itemGUID: WOWGUID? | [C_Item](../api/C_Item.md#delete_item_confirm) |
 | `DELVES_ACCOUNT_DATA_ELEMENT_CHANGED` | ✓ | ✓ | · | · | · |  | [C_DelvesUI](../api/C_DelvesUI.md#delves_account_data_element_changed) |
 | `DELVE_ASSIST_ACTION` | ✓ | ✓ | · | · | · | data: DelveAssistActionData | [C_DelvesUI](../api/C_DelvesUI.md#delve_assist_action) |
-| `DIEL_CYCLE_CHANGED` | ✓ | · | · | · | · | isDayTime: bool | [C_DateAndTime](../api/C_DateAndTime.md#diel_cycle_changed) |
+| `DIEL_CYCLE_CHANGED` | ✓ | ✓ | · | · | · | isDayTime: bool | [C_DateAndTime](../api/C_DateAndTime.md#diel_cycle_changed) |
 | `DISABLE_DECLINE_GUILD_INVITE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_GuildInfo](../api/C_GuildInfo.md#disable_decline_guild_invite) |
 | `DISABLE_LOW_LEVEL_RAID` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_EncounterInfo](../api/C_EncounterInfo.md#disable_low_level_raid) |
 | `DISABLE_TAXI_BENCHMARK` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_System](../api/C_System.md#disable_taxi_benchmark) |

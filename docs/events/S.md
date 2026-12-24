@@ -20,25 +20,27 @@
 | `SCREENSHOT_FAILED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VideoOptions](../api/C_VideoOptions.md#screenshot_failed) |
 | `SCREENSHOT_STARTED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VideoOptions](../api/C_VideoOptions.md#screenshot_started) |
 | `SCREENSHOT_SUCCEEDED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_VideoOptions](../api/C_VideoOptions.md#screenshot_succeeded) |
+| `SCRIBE_CLASS_CHANGED` | · | ✓ | · | · | · | classID: ScribeClassID | [C_ScribeUI](../api/C_ScribeUI.md#scribe_class_changed) |
 | `SCRIPTED_ANIMATIONS_UPDATE` | ✓ | ✓ | · | · | · |  | [C_ScriptedAnimations](../api/C_ScriptedAnimations.md#scripted_animations_update) |
 | `SEARCH_DB_LOADED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_System](../api/C_System.md#search_db_loaded) |
 | `SECURE_TRANSFER_CANCEL` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_cancel) |
-| `SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_housing_purchase) |
+| `SECURE_TRANSFER_CONFIRM_HOUSING_PURCHASE` | ✓ | · | ✓ | ✓ | ✓ |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_housing_purchase) |
 | `SECURE_TRANSFER_CONFIRM_SEND_MAIL` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_send_mail) |
-| `SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY` | ✓ | · | · | · | · |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_take_mail_money) |
+| `SECURE_TRANSFER_CONFIRM_TAKE_MAIL_MONEY` | ✓ | ✓ | · | · | · |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_take_mail_money) |
 | `SECURE_TRANSFER_CONFIRM_TRADE_ACCEPT` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_trade_accept) |
+| `SECURE_TRANSFER_CONFIRM_VC_PRODUCT_PURCHASE` | · | ✓ | · | · | · |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_confirm_vc_product_purchase) |
 | `SECURE_TRANSFER_HOUSING_CURRENCY_PURCHASE_CONFIRMATION` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SecureTransfer](../api/C_SecureTransfer.md#secure_transfer_housing_currency_purchase_confirmation) |
 | `SELECTED_LOADOUT_CHANGED` | ✓ | ✓ | · | · | · |  | [C_ClassTalents](../api/C_ClassTalents.md#selected_loadout_changed) |
 | `SELF_RES_SPELL_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_DeathInfo](../api/C_DeathInfo.md#self_res_spell_changed) |
 | `SEND_MAIL_COD_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Mail](../api/C_Mail.md#send_mail_cod_changed) |
 | `SEND_MAIL_MONEY_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Mail](../api/C_Mail.md#send_mail_money_changed) |
-| `SETTINGS_HEADER_TEXT_UPDATE` | ✓ | · | · | · | · |  | [C_GameRules](../api/C_GameRules.md#settings_header_text_update) |
+| `SETTINGS_HEADER_TEXT_UPDATE` | ✓ | ✓ | · | · | · |  | [C_GameRules](../api/C_GameRules.md#settings_header_text_update) |
 | `SETTINGS_LOADED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SettingsUtil](../api/C_SettingsUtil.md#settings_loaded) |
 | `SETTINGS_PANEL_OPEN` | ✓ | ✓ | ✓ | ✓ | ✓ | openToCategoryID: number?, scrollToElementName: stringView? | [C_SettingsUtil](../api/C_SettingsUtil.md#settings_panel_open) |
 | `SET_SEEN_PRODUCTS` | ✓ | ✓ | ✓ | ✓ | ✓ | productIds: number[] | [C_CatalogShop](../api/C_CatalogShop.md#set_seen_products) |
-| `SHARD_TRANSFER` | ✓ | · | · | · | · |  | [C_System](../api/C_System.md#shard_transfer) |
-| `SHARD_TRANSFER_CANCELLED` | ✓ | · | · | · | · |  | [C_System](../api/C_System.md#shard_transfer_cancelled) |
-| `SHARD_TRANSFER_IMMINENT` | ✓ | · | · | · | · |  | [C_System](../api/C_System.md#shard_transfer_imminent) |
+| `SHARD_TRANSFER` | ✓ | ✓ | · | · | · |  | [C_System](../api/C_System.md#shard_transfer) |
+| `SHARD_TRANSFER_CANCELLED` | ✓ | ✓ | · | · | · |  | [C_System](../api/C_System.md#shard_transfer_cancelled) |
+| `SHARD_TRANSFER_IMMINENT` | ✓ | ✓ | · | · | · |  | [C_System](../api/C_System.md#shard_transfer_imminent) |
 | `SHIPMENT_CRAFTER_CLOSED` | ✓ | ✓ | · | · | · |  | [C_Garrison](../api/C_Garrison.md#shipment_crafter_closed) |
 | `SHIPMENT_CRAFTER_INFO` | ✓ | ✓ | · | · | · | success: number, shipmentCount: number, maxShipments: number, ownedShipments: number, plotInstanceID: number | [C_Garrison](../api/C_Garrison.md#shipment_crafter_info) |
 | `SHIPMENT_CRAFTER_OPENED` | ✓ | ✓ | · | · | · | charShipmentContainerID: number | [C_Garrison](../api/C_Garrison.md#shipment_crafter_opened) |
@@ -73,7 +75,7 @@
 | `SOCIAL_QUEUE_CONFIG_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_SocialQueue](../api/C_SocialQueue.md#social_queue_config_updated) |
 | `SOCIAL_QUEUE_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | groupGUID: WOWGUID, numAddedItems: number? | [C_SocialQueue](../api/C_SocialQueue.md#social_queue_update) |
 | `SOCIAL_UI_FRIENDS_LIST_SYSTEM_STATUS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_FriendList](../api/C_FriendList.md#social_ui_friends_list_system_status_updated) |
-| `SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED` | ✓ | · | · | · | · |  | [C_PartyInfo](../api/C_PartyInfo.md#social_ui_raid_list_system_status_updated) |
+| `SOCIAL_UI_RAID_LIST_SYSTEM_STATUS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_PartyInfo](../api/C_PartyInfo.md#social_ui_raid_list_system_status_updated) |
 | `SOCIAL_UI_SOCIAL_QUEUE_SYSTEM_STATUS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_SocialQueue](../api/C_SocialQueue.md#social_ui_social_queue_system_status_updated) |
 | `SOCIAL_UI_SYSTEM_STATUS_UPDATED` | ✓ | ✓ | · | · | · |  | [C_SocialUI](../api/C_SocialUI.md#social_ui_system_status_updated) |
 | `SOCKET_INFO_ACCEPT` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ItemSocketInfo](../api/C_ItemSocketInfo.md#socket_info_accept) |

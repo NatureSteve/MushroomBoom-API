@@ -1,6 +1,6 @@
 # AddOnConstants
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** AddOnConstants
 - **Source file(s):** `AddOnConstantsDocumentation.lua`
@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 Lua: `Enum.AddOnEnableState`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -25,7 +25,7 @@ Lua: `Enum.AddOnEnableState`
 
 Lua: `Enum.AddOnSecurityStatus`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

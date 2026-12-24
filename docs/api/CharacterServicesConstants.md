@@ -26,7 +26,7 @@ Lua: `Enum.NoRPEReason`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -42,7 +42,7 @@ Lua: `Enum.NoRPEReason`
 | `PlayerLocked` | 9 |
 | `RPEDisabled` | 10 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

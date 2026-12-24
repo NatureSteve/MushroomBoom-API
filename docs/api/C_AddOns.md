@@ -556,7 +556,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.AddOnEnableState`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|
@@ -590,7 +590,7 @@ Lua: `Enum.AddOnEnableState`
 
 Lua: `Enum.AddOnSecurityStatus`
 
-*Enumeration* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Enumeration* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Name | Value |
 |---|---|

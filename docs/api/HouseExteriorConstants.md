@@ -32,7 +32,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Retail, Era, TBC:**
+**In Forever, Era, TBC:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -41,6 +41,17 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | `isLocked` | `bool` |  |
 | `isInvalid` | `bool` |  |
 | `reasonString` | `cstring` |  |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `houseExteriorTypeID` | `number` |  |
+| `name` | `cstring` |  |
+| `isLocked` | `bool` |  |
+| `isInvalid` | `bool` |  |
+| `reasonString` | `cstring` |  |
+| `onSelectSoundKitID` | `number?` | If set, a unique custom sound to play when selecting the house type instead of the default sound |
 
 **In MoP:**
 

@@ -1,6 +1,6 @@
 # RaidMarkerConstants
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** RaidMarkerConstants
 - **Source file(s):** `RaidMarkerConstantsDocumentation.lua`
@@ -11,7 +11,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### RaidMarkerConsts
 
-*Constants* · **Versions:** Forever `[F----]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -24,7 +24,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 Lua: `Enum.RaidMarkerSpellids`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

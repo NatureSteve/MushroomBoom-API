@@ -14,7 +14,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [CanCheckInbox](#c_mailcancheckinbox) | ✓ | ✓ | · | · | · |
 | [GetCraftingOrderMailInfo](#c_mailgetcraftingordermailinfo) | ✓ | ✓ | · | · | · |
 | [HasInboxMoney](#c_mailhasinboxmoney) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsCODEnabled](#c_mailiscodenabled) | ◦ | · | · | · | · |
+| [IsCODEnabled](#c_mailiscodenabled) | ✓ | ✓ | · | · | · |
 | [IsCommandPending](#c_mailiscommandpending) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetOpeningAll](#c_mailsetopeningall) | ✓ | ✓ | · | · | · |
 
@@ -69,7 +69,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Mail.IsCODEnabled
 
-**Versions:** none (also listed in Blizzard's export for Forever, but not found in that client's function dump, so treat it as unavailable there) `[f----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isCODEnabled = C_Mail.IsCODEnabled()
@@ -114,7 +114,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [MAIL_FAILED](#mail_failed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [MAIL_INBOX_UPDATE](#mail_inbox_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [MAIL_LOCK_SEND_ITEMS](#mail_lock_send_items) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [MAIL_OPEN_ALL_CANCELED](#mail_open_all_canceled) | ✓ | · | · | · | · |
+| [MAIL_OPEN_ALL_CANCELED](#mail_open_all_canceled) | ✓ | ✓ | · | · | · |
 | [MAIL_SEND_INFO_UPDATE](#mail_send_info_update) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [MAIL_SEND_SUCCESS](#mail_send_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [MAIL_SHOW](#mail_show) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -173,7 +173,7 @@ Flags: `SynchronousEvent`
 
 ### MAIL_OPEN_ALL_CANCELED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

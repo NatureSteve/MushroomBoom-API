@@ -81,8 +81,6 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 info = C_LootHistory.GetSortedInfoForDrop(encounterID, lootListKey)
 ```
@@ -91,23 +89,6 @@ info = C_LootHistory.GetSortedInfoForDrop(encounterID, lootListKey)
 |---|---|---|
 | `encounterID` | `number` |  |
 | `lootListKey` | `number` |  |
-
-| Return | Type | Notes |
-|---|---|---|
-| `info` | [`EncounterLootDropInfo?`](#encounterlootdropinfo) |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
-
-**Signature in Retail:**
-
-```lua
-info = C_LootHistory.GetSortedInfoForDrop(encounterID, lootListID)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `encounterID` | `number` |  |
-| `lootListID` | `number` |  |
 
 | Return | Type | Notes |
 |---|---|---|
@@ -147,21 +128,10 @@ Flags: `UniqueEvent`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Payload in Forever:**
-
 | Payload | Type | Notes |
 |---|---|---|
 | `encounterID` | `number` |  |
 | `lootListKey` | `number` |  |
-
-Flags: `SynchronousEvent`
-
-**Payload in Retail:**
-
-| Payload | Type | Notes |
-|---|---|---|
-| `encounterID` | `number` |  |
-| `lootListID` | `number` |  |
 
 Flags: `SynchronousEvent`
 
@@ -169,21 +139,10 @@ Flags: `SynchronousEvent`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Payload in Forever:**
-
 | Payload | Type | Notes |
 |---|---|---|
 | `encounterID` | `number` |  |
 | `lootListKey` | `number` |  |
-
-Flags: `UniqueEvent`
-
-**Payload in Retail:**
-
-| Payload | Type | Notes |
-|---|---|---|
-| `encounterID` | `number` |  |
-| `lootListID` | `number` |  |
 
 Flags: `UniqueEvent`
 
@@ -203,26 +162,9 @@ Flags: `UniqueEvent`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `lootListKey` | `number` |  |
-| `itemHyperlink` | `string` |  |
-| `playerRollState` | [`EncounterLootDropRollState`](#encounterlootdroprollstate) |  |
-| `currentLeader` | [`EncounterLootDropRollInfo?`](#encounterlootdroprollinfo) |  |
-| `isTied` | `bool` | default `False` |
-| `winner` | [`EncounterLootDropRollInfo?`](#encounterlootdroprollinfo) |  |
-| `allPassed` | `bool` | default `False` |
-| `rollInfos` | [`EncounterLootDropRollInfo[]`](#encounterlootdroprollinfo) |  |
-| `startTime` | `number` |  |
-| `duration` | `number` |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `lootListID` | `number` |  |
 | `itemHyperlink` | `string` |  |
 | `playerRollState` | [`EncounterLootDropRollState`](#encounterlootdroprollstate) |  |
 | `currentLeader` | [`EncounterLootDropRollInfo?`](#encounterlootdroprollinfo) |  |

@@ -14,7 +14,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetRedirectedDifficultyID](#c_raidlocksgetredirecteddifficultyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsEncounterComplete](#c_raidlocksisencountercomplete) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsRaidLockExtendFeatureEnabled](#c_raidlocksisraidlockextendfeatureenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsRaidLockExtendFeatureSupported](#c_raidlocksisraidlockextendfeaturesupported) | ✓ | · | · | · | · |
+| [IsRaidLockExtendFeatureSupported](#c_raidlocksisraidlockextendfeaturesupported) | ✓ | ✓ | · | · | · |
 
 ### C_RaidLocks.GetRedirectedDifficultyID
 
@@ -69,7 +69,7 @@ raidLockExtendFeatureEnabled = C_RaidLocks.IsRaidLockExtendFeatureEnabled()
 
 ### C_RaidLocks.IsRaidLockExtendFeatureSupported
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 raidLockExtendFeatureSupported = C_RaidLocks.IsRaidLockExtendFeatureSupported()

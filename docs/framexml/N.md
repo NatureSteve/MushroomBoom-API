@@ -4,12 +4,15 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Defined in |
 |---|---|---|---|---|---|---|
-| `NameUtil.FormatUnitNameForDisplay` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:4` (Forever) |
-| `NameUtil.GetFullNameWithoutRealm` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:22` (Forever) |
-| `NameUtil.GetUnitFirstName` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:34` (Forever) |
-| `NameUtil.GetUnmodifiedUnitFullName` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:13` (Forever) |
-| `NameUtil.IsPlayerMe` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:47` (Forever) |
-| `NameUtil.SplitPlayerNameIntoParts` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:30` (Forever) |
+| `NameMaskingUtil.GetNameMaskingCVar` | · | ✓ | · | · | · | `Blizzard_SharedXML/NameMaskingUtil.lua:42` (Retail) |
+| `NameMaskingUtil.IsMaskingEnabled` | · | ✓ | · | · | · | `Blizzard_SharedXML/NameMaskingUtil.lua:29` (Retail) |
+| `NameMaskingUtil.MaskName` | · | ✓ | · | · | · | `Blizzard_SharedXML/NameMaskingUtil.lua:9` (Retail) |
+| `NameUtil.FormatUnitNameForDisplay` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:4` (Forever) |
+| `NameUtil.GetFullNameWithoutRealm` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:22` (Forever) |
+| `NameUtil.GetUnitFirstName` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:34` (Forever) |
+| `NameUtil.GetUnmodifiedUnitFullName` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:13` (Forever) |
+| `NameUtil.IsPlayerMe` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:47` (Forever) |
+| `NameUtil.SplitPlayerNameIntoParts` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/NameUtil.lua:30` (Forever) |
 | `NarrateMyMessagesCheckButton_OnClick` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:562` (Forever) |
 | `NarrateMyMessagesCheckButton_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Shared/TextToSpeechFrame.lua:558` (Forever) |
 | `NarrationUtil.CreateNarrationInfo` | ✓ | ✓ | · | · | · | `Blizzard_Narration/Blizzard_NarrationUtil.lua:190` (Forever) |
@@ -32,8 +35,8 @@
 | `NavBar_ButtonOnLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/NavigationBar.lua:185` (Forever) |
 | `NavBar_CheckLength` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/NavigationBar.lua:199` (Forever) |
 | `NavBar_ClearTrailingButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/NavigationBar.lua:132` (Forever) |
-| `NavBar_GetButton` | ✓ | · | · | · | · | `Blizzard_FrameXML/Mainline/NavigationBar.lua:191` (Forever) |
-| `NavBar_GetNumButtons` | ✓ | · | · | · | · | `Blizzard_FrameXML/Mainline/NavigationBar.lua:195` (Forever) |
+| `NavBar_GetButton` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/NavigationBar.lua:191` (Forever) |
+| `NavBar_GetNumButtons` | ✓ | ✓ | · | · | · | `Blizzard_FrameXML/Mainline/NavigationBar.lua:195` (Forever) |
 | `NavBar_Initialize` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/NavigationBar.lua:3` (Forever) |
 | `NavBar_ListOverFlowButtons` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/NavigationBar.lua:273` (Forever) |
 | `NavBar_OpenTo` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/NavigationBar.lua:145` (Forever) |
@@ -61,7 +64,7 @@
 | `NineSliceUtil.HideLayout` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
 | `NineSliceUtil.SetLayoutShown` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/NineSlice.lua:208` (Forever) |
 | `NineSliceUtil.ShowLayout` | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| `NineSliceUtil.UpdateCornerCropping` | ✓ | · | · | · | · | `Blizzard_SharedXML/NineSlice.lua:262` (Forever) |
+| `NineSliceUtil.UpdateCornerCropping` | ✓ | ✓ | · | · | · | `Blizzard_SharedXML/NineSlice.lua:262` (Forever) |
 | `nop` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/EnvironmentUtil.lua:4` (Forever) |
 | `NormalizeLegacyDifficultyID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UnitPopup/Mainline/UnitPopup.lua:6` (Forever) |
 | `NotificationUtil.AcquireLargeNotification` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Notification/Blizzard_NotificationUtil.lua:19` (Forever) |

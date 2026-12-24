@@ -27,7 +27,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsGuildChannelLinked](#c_discordisguildchannellinked) | ✓ | ✓ | · | · | · |
 | [IsGuildSettingSet](#c_discordisguildsettingset) | ✓ | ✓ | · | · | · |
 | [IsUserOAuthed](#c_discordisuseroauthed) | ✓ | ✓ | · | · | · |
-| [IsVoiceEnabled](#c_discordisvoiceenabled) | ✓ | · | · | · | · |
+| [IsVoiceEnabled](#c_discordisvoiceenabled) | ✓ | ✓ | · | · | · |
 | [RefreshAuth](#c_discordrefreshauth) | ✓ | ✓ | · | · | · |
 | [SetGuildSetting](#c_discordsetguildsetting) | ✓ | ✓ | · | · | · |
 | [UpdateDiscordServers](#c_discordupdatediscordservers) | ✓ | ✓ | · | · | · |
@@ -66,8 +66,6 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 userID = C_Discord.GetDiscordUserID()
 ```
@@ -75,18 +73,6 @@ userID = C_Discord.GetDiscordUserID()
 | Return | Type | Notes |
 |---|---|---|
 | `userID` | `DiscordMemberOpaqueID` |  |
-
-Flags: `HasRestrictions`
-
-**Signature in Retail:**
-
-```lua
-userID = C_Discord.GetDiscordUserID()
-```
-
-| Return | Type | Notes |
-|---|---|---|
-| `userID` | [`DiscordID`](DiscordConstants.md#discordid) |  |
 
 Flags: `HasRestrictions`
 
@@ -94,8 +80,6 @@ Flags: `HasRestrictions`
 
 **Versions:** Forever, Retail `[FR---]`
 
-**Signature in Forever:**
-
 ```lua
 userName = C_Discord.GetDiscordUserName(userID)
 ```
@@ -103,22 +87,6 @@ userName = C_Discord.GetDiscordUserName(userID)
 | Argument | Type | Notes |
 |---|---|---|
 | `userID` | `DiscordMemberOpaqueID` |  |
-
-| Return | Type | Notes |
-|---|---|---|
-| `userName` | `KStringDiscordUserName` |  |
-
-Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
-
-**Signature in Retail:**
-
-```lua
-userName = C_Discord.GetDiscordUserName(userID)
-```
-
-| Argument | Type | Notes |
-|---|---|---|
-| `userID` | [`DiscordID`](DiscordConstants.md#discordid) |  |
 
 | Return | Type | Notes |
 |---|---|---|
@@ -306,7 +274,7 @@ Flags: `HasRestrictions`
 
 ### C_Discord.IsVoiceEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enabled = C_Discord.IsVoiceEnabled()

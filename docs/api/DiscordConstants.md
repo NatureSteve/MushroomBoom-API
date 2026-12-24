@@ -24,7 +24,7 @@ Lua: `Enum.DiscordAccountType`
 
 Lua: `Enum.DiscordChannelID`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -34,30 +34,9 @@ Lua: `Enum.DiscordChannelID`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `userID` | `DiscordMemberOpaqueID` |  |
-| `globalName` | `string` |  |
-| `type` | [`DiscordDisplayNameType`](#discorddisplaynametype) | default `Default` |
-| `lastOnlineGUID` | `WOWGUID` |  |
-| `lastOnlineName` | `string` |  |
-| `hasAttachment` | `bool` |  |
-| `hasPoll` | `bool` |  |
-| `hasEmbed` | `bool` |  |
-| `hasSticker` | `bool` |  |
-| `hasEmoji` | `bool` |  |
-| `hasError` | `bool` |  |
-| `hasForwardedMessage` | `bool` |  |
-| `forwardedMessage` | `string` |  |
-| `fromDiscord` | `bool` |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `userID` | [`DiscordID`](#discordid) |  |
 | `globalName` | `string` |  |
 | `type` | [`DiscordDisplayNameType`](#discorddisplaynametype) | default `Default` |
 | `lastOnlineGUID` | `WOWGUID` |  |
@@ -88,7 +67,7 @@ Lua: `Enum.DiscordDisplayNameType`
 
 Lua: `Enum.DiscordGuildID`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -108,7 +87,7 @@ Lua: `Enum.DiscordGuildSettings`
 
 Lua: `Enum.DiscordID`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -118,7 +97,7 @@ Lua: `Enum.DiscordID`
 
 Lua: `Enum.DiscordLobbyID`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -128,7 +107,7 @@ Lua: `Enum.DiscordLobbyID`
 
 Lua: `Enum.DiscordMemberID`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -138,7 +117,7 @@ Lua: `Enum.DiscordMemberID`
 
 Lua: `Enum.DiscordMessageID`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

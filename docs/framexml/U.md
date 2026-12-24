@@ -230,7 +230,7 @@
 | `UpdateColorClassCheckboxes` | · | · | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Classic/ChatConfigFrame_Shared.lua:2587` (Era) |
 | `UpdateContainerFrameAnchors` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/ContainerFrame.lua:1379` (Forever) |
 | `UpdateCursorAfterBuyBack` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/MerchantFrame.lua:1170` (Forever) |
-| `UpdateFloatingCombatTextSafe` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Frame/Mainline/CombatOverrides.lua:253` (Forever) |
+| `UpdateFloatingCombatTextSafe` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SettingsDefinitions_Frame/Mainline/CombatOverrides.lua:253` (Forever) |
 | `UpdateFrameLock` | · | · | ✓ | ✓ | ✓ | `Blizzard_FrameXMLBase/Classic/FrameLocks.lua:184` (Era) |
 | `UpdateHousingTutorials` | · | ✓ | · | · | · | `Blizzard_HousingTutorials/Blizzard_HousingTutorialsInit.lua:14` (Retail) |
 | `UpdateInviteConfirmationDialogs` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_LFGUtil/Mainline/LFGUtil.lua:133` (Forever) |

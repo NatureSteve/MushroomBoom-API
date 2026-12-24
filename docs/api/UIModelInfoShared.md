@@ -90,9 +90,22 @@ Lua: `Enum.UIModelSceneActorFlag`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `Deprecated1` | 1 |
 | `UseCenterForOriginX` | 2 |
 | `UseCenterForOriginY` | 4 |
 | `UseCenterForOriginZ` | 8 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `Deprecated1` | 1 |
+| `UseCenterForOriginX` | 2 |
+| `UseCenterForOriginY` | 4 |
+| `UseCenterForOriginZ` | 8 |
+| `AddDropShadowAtM2Feet` | 16 |
+| `ShowFloatingProjectedTextures` | 32 |

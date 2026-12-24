@@ -36,7 +36,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetMaxNumberOfUsableOutfits](#c_transmogoutfitinfogetmaxnumberofusableoutfits) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNextOutfitCost](#c_transmogoutfitinfogetnextoutfitcost) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNumberOfOutfitsUnlockedForSource](#c_transmogoutfitinfogetnumberofoutfitsunlockedforsource) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetOptionsForSlot](#c_transmogoutfitinfogetoptionsforslot) | ✓ | · | · | · | · |
+| [GetOptionsForSlot](#c_transmogoutfitinfogetoptionsforslot) | ✓ | ✓ | · | · | · |
 | [GetOutfitInfo](#c_transmogoutfitinfogetoutfitinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetOutfitInfoByName](#c_transmogoutfitinfogetoutfitinfobyname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetOutfitInfoByPlayerFacingIndex](#c_transmogoutfitinfogetoutfitinfobyplayerfacingindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -54,7 +54,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetUnassignedAtlasForSlot](#c_transmogoutfitinfogetunassignedatlasforslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetUnassignedDisplayAtlasForSlot](#c_transmogoutfitinfogetunassigneddisplayatlasforslot) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetViewedOutfitSlotInfo](#c_transmogoutfitinfogetviewedoutfitslotinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetWeaponOptionsForSlot](#c_transmogoutfitinfogetweaponoptionsforslot) | · | ✓ | ✓ | ✓ | ✓ |
+| [GetWeaponOptionsForSlot](#c_transmogoutfitinfogetweaponoptionsforslot) | · | · | ✓ | ✓ | ✓ |
 | [HasPendingOutfitSituations](#c_transmogoutfitinfohaspendingoutfitsituations) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [HasPendingOutfitTransmogs](#c_transmogoutfitinfohaspendingoutfittransmogs) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [InTransmogEvent](#c_transmogoutfitinfointransmogevent) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -75,8 +75,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SetPendingTransmog](#c_transmogoutfitinfosetpendingtransmog) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetPendingTransmogSheatheCategory](#c_transmogoutfitinfosetpendingtransmogsheathecategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetSecondarySlotState](#c_transmogoutfitinfosetsecondaryslotstate) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetViewedOptionForSlot](#c_transmogoutfitinfosetviewedoptionforslot) | ✓ | · | · | · | · |
-| [SetViewedWeaponOptionForSlot](#c_transmogoutfitinfosetviewedweaponoptionforslot) | · | ✓ | ✓ | ✓ | ✓ |
+| [SetViewedOptionForSlot](#c_transmogoutfitinfosetviewedoptionforslot) | ✓ | ✓ | · | · | · |
+| [SetViewedWeaponOptionForSlot](#c_transmogoutfitinfosetviewedweaponoptionforslot) | · | · | ✓ | ✓ | ✓ |
 | [SlotHasSecondary](#c_transmogoutfitinfoslothassecondary) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [TransmogEventActive](#c_transmogoutfitinfotransmogeventactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [UpdatePendingSituation](#c_transmogoutfitinfoupdatependingsituation) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -286,7 +286,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 collectionInfo = C_TransmogOutfitInfo.GetCollectionInfoForSlotAndOption(slot, option, collectionType)
@@ -304,7 +304,7 @@ collectionInfo = C_TransmogOutfitInfo.GetCollectionInfoForSlotAndOption(slot, op
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 collectionInfo = C_TransmogOutfitInfo.GetCollectionInfoForSlotAndOption(slot, weaponOption, collectionType)
@@ -320,7 +320,7 @@ collectionInfo = C_TransmogOutfitInfo.GetCollectionInfoForSlotAndOption(slot, we
 |---|---|---|
 | `collectionInfo` | [`TransmogOutfitWeaponCollectionInfo`](#transmogoutfitweaponcollectioninfo) |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_TransmogOutfitInfo.GetCurrentlyViewedOutfitID
 
@@ -338,7 +338,7 @@ outfitID = C_TransmogOutfitInfo.GetCurrentlyViewedOutfitID()
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 option = C_TransmogOutfitInfo.GetEquippedSlotOptionFromTransmogSlot(slot)
@@ -354,7 +354,7 @@ option = C_TransmogOutfitInfo.GetEquippedSlotOptionFromTransmogSlot(slot)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 weaponOption = C_TransmogOutfitInfo.GetEquippedSlotOptionFromTransmogSlot(slot)
@@ -368,7 +368,7 @@ weaponOption = C_TransmogOutfitInfo.GetEquippedSlotOptionFromTransmogSlot(slot)
 |---|---|---|
 | `weaponOption` | [`TransmogOutfitSlotOption`](TransmogOutfitConstants.md#transmogoutfitslotoption) |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_TransmogOutfitInfo.GetIllusionDefaultIMAIDForCollectionType
 
@@ -486,7 +486,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogOutfitInfo.GetOptionsForSlot
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 options, artifactOptions = C_TransmogOutfitInfo.GetOptionsForSlot(slot)
@@ -620,7 +620,7 @@ Flags: `MayReturnNothing`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 state = C_TransmogOutfitInfo.GetSecondarySlotState(slot, option)
@@ -637,7 +637,7 @@ state = C_TransmogOutfitInfo.GetSecondarySlotState(slot, option)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 state = C_TransmogOutfitInfo.GetSecondarySlotState(slot)
@@ -650,8 +650,6 @@ state = C_TransmogOutfitInfo.GetSecondarySlotState(slot)
 | Return | Type | Notes |
 |---|---|---|
 | `state` | `bool` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogOutfitInfo.GetSetSourcesForSlot
 
@@ -813,7 +811,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogOutfitInfo.GetWeaponOptionsForSlot
 
-**Versions:** Retail, Era, TBC, MoP `[-RETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 weaponOptions, artifactOptions = C_TransmogOutfitInfo.GetWeaponOptionsForSlot(slot)
@@ -828,7 +826,7 @@ weaponOptions, artifactOptions = C_TransmogOutfitInfo.GetWeaponOptionsForSlot(sl
 | `weaponOptions` | [`TransmogOutfitWeaponOptionInfo[]`](#transmogoutfitweaponoptioninfo) |  |
 | `artifactOptions` | [`TransmogOutfitWeaponOptionInfo[]?`](#transmogoutfitweaponoptioninfo) |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_TransmogOutfitInfo.HasPendingOutfitSituations
 
@@ -1100,7 +1098,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_TransmogOutfitInfo.SetSecondarySlotState(slot, option, state)
@@ -1114,7 +1112,7 @@ C_TransmogOutfitInfo.SetSecondarySlotState(slot, option, state)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 C_TransmogOutfitInfo.SetSecondarySlotState(slot, state)
@@ -1125,11 +1123,11 @@ C_TransmogOutfitInfo.SetSecondarySlotState(slot, state)
 | `slot` | [`TransmogOutfitSlot`](TransmogOutfitConstants.md#transmogoutfitslot) |  |
 | `state` | `bool` |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_TransmogOutfitInfo.SetViewedOptionForSlot
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_TransmogOutfitInfo.SetViewedOptionForSlot(slot, option)
@@ -1144,7 +1142,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogOutfitInfo.SetViewedWeaponOptionForSlot
 
-**Versions:** Retail, Era, TBC, MoP `[-RETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 ```lua
 C_TransmogOutfitInfo.SetViewedWeaponOptionForSlot(slot, weaponOption)
@@ -1154,8 +1152,6 @@ C_TransmogOutfitInfo.SetViewedWeaponOptionForSlot(slot, weaponOption)
 |---|---|---|
 | `slot` | [`TransmogOutfitSlot`](TransmogOutfitConstants.md#transmogoutfitslot) |  |
 | `weaponOption` | [`TransmogOutfitSlotOption`](TransmogOutfitConstants.md#transmogoutfitslotoption) |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogOutfitInfo.SlotHasSecondary
 
@@ -1211,10 +1207,10 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 | [VIEWED_TRANSMOG_OUTFIT_CHANGED](#viewed_transmog_outfit_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED](#viewed_transmog_outfit_secondary_slots_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [VIEWED_TRANSMOG_OUTFIT_SITUATIONS_CHANGED](#viewed_transmog_outfit_situations_changed) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED](#viewed_transmog_outfit_slot_option_changed) | ✓ | · | · | · | · |
+| [VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED](#viewed_transmog_outfit_slot_option_changed) | ✓ | ✓ | · | · | · |
 | [VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH](#viewed_transmog_outfit_slot_refresh) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS](#viewed_transmog_outfit_slot_save_success) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [VIEWED_TRANSMOG_OUTFIT_SLOT_WEAPON_OPTION_CHANGED](#viewed_transmog_outfit_slot_weapon_option_changed) | · | ✓ | ✓ | ✓ | ✓ |
+| [VIEWED_TRANSMOG_OUTFIT_SLOT_WEAPON_OPTION_CHANGED](#viewed_transmog_outfit_slot_weapon_option_changed) | · | · | ✓ | ✓ | ✓ |
 
 ### TRANSMOG_DISPLAYED_OUTFIT_CHANGED
 
@@ -1260,7 +1256,7 @@ Flags: `SynchronousEvent`
 
 ### VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1291,7 +1287,7 @@ Flags: `SynchronousEvent`
 
 ### VIEWED_TRANSMOG_OUTFIT_SLOT_WEAPON_OPTION_CHANGED
 
-**Versions:** Retail, Era, TBC, MoP `[-RETM]`
+**Versions:** Era, TBC, MoP `[--ETM]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -1304,7 +1300,7 @@ Flags: `SynchronousEvent`
 
 ### TransmogOutfitCollectionInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1337,7 +1333,7 @@ Flags: `SynchronousEvent`
 
 ### TransmogOutfitOptionInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1378,7 +1374,7 @@ Flags: `SynchronousEvent`
 
 ### TransmogOutfitWeaponCollectionInfo
 
-*Structure* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1388,7 +1384,7 @@ Flags: `SynchronousEvent`
 
 ### TransmogOutfitWeaponOptionInfo
 
-*Structure* · **Versions:** Retail, Era, TBC, MoP `[-RETM]`
+*Structure* · **Versions:** Era, TBC, MoP `[--ETM]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1443,10 +1439,30 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Field | Type | Notes |
 |---|---|---|
 | `transmogID` | `number` |  |
 | `displayType` | [`TransmogOutfitDisplayType`](TransmogOutfitConstants.md#transmogoutfitdisplaytype) |  |
+| `isTransmogrified` | `bool` |  |
+| `hasPending` | `bool` |  |
+| `isPendingCollected` | `bool` |  |
+| `canTransmogrify` | `bool` |  |
+| `warning` | [`TransmogOutfitSlotWarning`](TransmogOutfitConstants.md#transmogoutfitslotwarning) |  |
+| `warningText` | `cstring` |  |
+| `error` | [`TransmogOutfitSlotError`](TransmogOutfitConstants.md#transmogoutfitsloterror) |  |
+| `errorText` | `cstring` |  |
+| `texture` | `fileID?` |  |
+| `sheatheCategory` | [`TransmogOutfitSlotOptionSheatheCategory`](TransmogOutfitConstants.md#transmogoutfitslotoptionsheathecategory) |  |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `transmogID` | `number` |  |
+| `displayType` | [`TransmogOutfitDisplayType`](TransmogOutfitConstants.md#transmogoutfitdisplaytype) |  |
+| `isAppearanceOverridden` | `bool` |  |
 | `isTransmogrified` | `bool` |  |
 | `hasPending` | `bool` |  |
 | `isPendingCollected` | `bool` |  |

@@ -73,7 +73,19 @@ Lua: `Enum.ChatChannelType`
 | `DiscordGuild` | 6 |
 | `DiscordSolo` | 7 |
 
-**In Retail, Era, TBC, MoP:**
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Custom` | 1 |
+| `PrivateParty` | 2 |
+| `PublicParty` | 3 |
+| `Communities` | 4 |
+| `DiscordParty` | 5 |
+| `DiscordSolo` | 6 |
+
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

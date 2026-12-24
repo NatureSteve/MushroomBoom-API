@@ -26,7 +26,7 @@ Lua: `Enum.InputContext`
 
 Lua: `Enum.InputDeviceInterfaceType`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

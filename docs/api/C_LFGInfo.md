@@ -34,6 +34,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsLFDEnabled](#c_lfginfoislfdenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsLFGFollowerDungeon](#c_lfginfoislfgfollowerdungeon) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsLFREnabled](#c_lfginfoislfrenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [LeaveInstanceBySpell](#c_lfginfoleaveinstancebyspell) | · | ✓ | · | · | · |
 
 ### C_LFGInfo.AreCrossFactionGroupQueuesAllowed
 
@@ -362,6 +363,14 @@ enabled = C_LFGInfo.IsLFREnabled()
 | Return | Type | Notes |
 |---|---|---|
 | `enabled` | `bool` |  |
+
+### C_LFGInfo.LeaveInstanceBySpell
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_LFGInfo.LeaveInstanceBySpell()
+```
 
 ## Events
 

@@ -12,7 +12,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
 | [ClearFanfare](#c_toyboxinfoclearfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [HasAnyToy](#c_toyboxinfohasanytoy) | ✓ | · | · | · | · |
+| [HasAnyToy](#c_toyboxinfohasanytoy) | ✓ | ✓ | · | · | · |
 | [IsToySourceValid](#c_toyboxinfoistoysourcevalid) | ✓ | ✓ | · | · | · |
 | [IsUsingDefaultFilters](#c_toyboxinfoisusingdefaultfilters) | ✓ | ✓ | · | · | · |
 | [NeedsFanfare](#c_toyboxinfoneedsfanfare) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -34,7 +34,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_ToyBoxInfo.HasAnyToy
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasToy = C_ToyBoxInfo.HasAnyToy()

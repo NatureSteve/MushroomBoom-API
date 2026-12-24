@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [GetCurrentDisplaySeasonExpansion](#c_seasoninfogetcurrentdisplayseasonexpansion) | ✓ | ✓ | · | · | · |
 | [GetCurrentDisplaySeasonID](#c_seasoninfogetcurrentdisplayseasonid) | ✓ | ✓ | · | · | · |
-| [GetTimeUntilCurrentPVPSeasonEnd](#c_seasoninfogettimeuntilcurrentpvpseasonend) | ✓ | · | · | · | · |
+| [GetTimeUntilCurrentPVPSeasonEnd](#c_seasoninfogettimeuntilcurrentpvpseasonend) | ✓ | ✓ | · | · | · |
 
 ### C_SeasonInfo.GetCurrentDisplaySeasonExpansion
 
@@ -41,7 +41,7 @@ seasonID = C_SeasonInfo.GetCurrentDisplaySeasonID()
 
 ### C_SeasonInfo.GetTimeUntilCurrentPVPSeasonEnd
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 timeInSeconds = C_SeasonInfo.GetTimeUntilCurrentPVPSeasonEnd()

@@ -25,16 +25,7 @@ Lua: `Enum.UnitAuraSoundTrigger`
 
 *Constants* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Name | Type | Value |
 |---|---|---|
 | `HIDDEN_GROUP_BUFF_LIST_SIZE` | `number` | `128` |
 | `GROUP_BUFF_VISUAL_ALERT_LIST_SIZE` | `number` | `128` |
-
-**In Retail:**
-
-| Name | Type | Value |
-|---|---|---|
-| `HIDDEN_GROUP_BUFF_LIST_SIZE` | `number` | `32` |
-| `GROUP_BUFF_VISUAL_ALERT_LIST_SIZE` | `number` | `32` |

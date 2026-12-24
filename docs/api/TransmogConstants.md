@@ -25,8 +25,6 @@ Lua: `Enum.TransmogSlot`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Era, TBC, MoP:**
-
 | Name | Value |
 |---|---|
 | `Head` | 0 |
@@ -43,21 +41,3 @@ Lua: `Enum.TransmogSlot`
 | `Mainhand` | 11 |
 | `Offhand` | 12 |
 | `Ranged` | 13 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `Head` | 0 |
-| `Shoulder` | 1 |
-| `Back` | 2 |
-| `Chest` | 3 |
-| `Body` | 4 |
-| `Tabard` | 5 |
-| `Wrist` | 6 |
-| `Hand` | 7 |
-| `Waist` | 8 |
-| `Legs` | 9 |
-| `Feet` | 10 |
-| `Mainhand` | 11 |
-| `Offhand` | 12 |

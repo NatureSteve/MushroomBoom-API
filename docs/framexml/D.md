@@ -34,7 +34,7 @@
 | `DifficultyUtil.GetRelativeDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:32` (Forever) |
 | `DifficultyUtil.GetScalingQuestDifficultyColor` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua:47` (Forever) |
 | `DifficultyUtil.GetWorldTierDifficultyName` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:110` (Forever) |
-| `DifficultyUtil.HasAnyUserSelectableDifficulties` | ✓ | · | · | · | · | `Blizzard_FrameXMLUtil/Camelot/DifficultyUtilOverrides.lua:1` (Forever) |
+| `DifficultyUtil.HasAnyUserSelectableDifficulties` | ✓ | ✓ | · | · | · | `Blizzard_FrameXMLUtil/Camelot/DifficultyUtilOverrides.lua:1` (Forever) |
 | `DifficultyUtil.InStoryRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:17` (Forever) |
 | `DifficultyUtil.IsDungeonDifficultyEnabled` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:78` (Forever) |
 | `DifficultyUtil.IsPrimaryRaid` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXMLUtil/DifficultyUtil_Shared.lua:4` (Forever) |
@@ -61,7 +61,7 @@
 | `DressUpCollectionAppearance` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:110` (Forever) |
 | `DressUpFrame_OnDressModel` | · | · | ✓ | ✓ | ✓ | `Blizzard_CharacterFrame/Classic/DressUpFrames.lua:160` (Era) |
 | `DressUpFrame_Show` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:346` (Forever) |
-| `DressUpFrames_UsesClassBackgrounds` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Camelot/DressUpFramesOverrides.lua:1` (Forever) |
+| `DressUpFrames_UsesClassBackgrounds` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Camelot/DressUpFramesOverrides.lua:1` (Forever) |
 | `DressUpItemLink` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:9` (Forever) |
 | `DressUpItemLocation` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:25` (Forever) |
 | `DressUpItemTransmogInfo` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:386` (Forever) |
@@ -75,8 +75,8 @@
 | `DressUpTransmogSet` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:165` (Forever) |
 | `DressUpVisual` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:88` (Forever) |
 | `DressUpVisualLink` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/DressUpFrames.lua:91` (Forever) |
-| `DumpGamepadBindingsToClipboard` | ✓ | · | · | · | · | `Blizzard_GamepadSharedUtility/InputBindingStack/InputBindingManager.lua:273` (Forever) |
-| `DumpGamepadBindingsToWindow` | ✓ | · | · | · | · | `Blizzard_GamepadSharedUtility/InputBindingStack/InputBindingManager.lua:278` (Forever) |
+| `DumpGamepadBindingsToClipboard` | ✓ | ✓ | · | · | · | `Blizzard_GamepadSharedUtility/InputBindingStack/InputBindingManager.lua:273` (Forever) |
+| `DumpGamepadBindingsToWindow` | ✓ | ✓ | · | · | · | `Blizzard_GamepadSharedUtility/InputBindingStack/InputBindingManager.lua:278` (Forever) |
 | `DungeonCompletionAlertFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:63` (Forever) |
 | `DungeonCompletionAlertFrame_SetUp` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:168` (Forever) |
 | `DungeonCompletionAlertFrameReward_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/AlertFrameSystems.lua:221` (Forever) |

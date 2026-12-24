@@ -1,6 +1,6 @@
 # C_InputInterfaceStyle
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_InputInterfaceStyle` (functions are called as `C_InputInterfaceStyle.Name(...)`)
 - **Blizzard system name(s):** InputInterfaceStyle
 - **Source file(s):** `InputInterfaceStyleDocumentation.lua`
@@ -11,11 +11,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [GetCurrentStyle](#c_inputinterfacestylegetcurrentstyle) | ✓ | · | · | · | · |
+| [GetCurrentStyle](#c_inputinterfacestylegetcurrentstyle) | ✓ | ✓ | · | · | · |
 
 ### C_InputInterfaceStyle.GetCurrentStyle
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 style = C_InputInterfaceStyle.GetCurrentStyle()

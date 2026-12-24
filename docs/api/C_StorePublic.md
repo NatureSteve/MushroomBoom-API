@@ -15,6 +15,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [EventStoreUISetShown](#c_storepubliceventstoreuisetshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [HasPurchaseableProducts](#c_storepublichaspurchaseableproducts) | · | · | ✓ | ✓ | ✓ |
 | [IsEnabled](#c_storepublicisenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsRewardsShopEnabled](#c_storepublicisrewardsshopenabled) | · | ✓ | · | · | · |
+| [IsRewardsShopOverrideEnabled](#c_storepublicisrewardsshopoverrideenabled) | · | ✓ | · | · | · |
 
 ### C_StorePublic.DoesGroupHavePurchaseableProducts
 
@@ -67,6 +69,30 @@ hasPurchaseableProducts = C_StorePublic.HasPurchaseableProducts()
 
 ```lua
 enabled = C_StorePublic.IsEnabled()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
+### C_StorePublic.IsRewardsShopEnabled
+
+**Versions:** Retail `[-R---]`
+
+```lua
+enabled = C_StorePublic.IsRewardsShopEnabled()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
+### C_StorePublic.IsRewardsShopOverrideEnabled
+
+**Versions:** Retail `[-R---]`
+
+```lua
+enabled = C_StorePublic.IsRewardsShopOverrideEnabled()
 ```
 
 | Return | Type | Notes |

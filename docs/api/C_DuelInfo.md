@@ -7,6 +7,25 @@
 
 Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizzard's export for that flavor but not in the client's function dump (treat as unavailable); · = absent. Events and types are checked against the export only.
 
+## Functions
+
+| Function | Forever | Retail | Era | TBC | MoP |
+|---|---|---|---|---|---|
+| [GetDuelerInfo](#c_duelinfogetduelerinfo) | · | ✓ | · | · | · |
+
+### C_DuelInfo.GetDuelerInfo
+
+**Versions:** Retail `[-R---]`
+
+```lua
+duelerGuid, realLevel = C_DuelInfo.GetDuelerInfo()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `duelerGuid` | `WOWGUID` |  |
+| `realLevel` | `number` |  |
+
 ## Events
 
 | Event | Forever | Retail | Era | TBC | MoP |

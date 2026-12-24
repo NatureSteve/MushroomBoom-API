@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [CanBeRaidTarget](#canberaidtarget) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ClearRaidMarker](#clearraidmarker) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetNextAvailableRaidTargetMarkerIndex](#getnextavailableraidtargetmarkerindex) | ✓ | · | · | · | · |
+| [GetNextAvailableRaidTargetMarkerIndex](#getnextavailableraidtargetmarkerindex) | ✓ | ✓ | · | · | · |
 | [GetRaidTargetIndex](#getraidtargetindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsRaidMarkerActive](#israidmarkeractive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsRaidMarkerSystemEnabled](#israidmarkersystemenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -55,7 +55,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### GetNextAvailableRaidTargetMarkerIndex
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 nextAvailableRaidTargetMarkerIndex = GetNextAvailableRaidTargetMarkerIndex(startIndex, reverseSearch, wrapSearch, treatDeadNonFriendlyAsAvailable)

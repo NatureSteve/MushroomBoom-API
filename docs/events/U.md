@@ -9,6 +9,7 @@
 | `UI_INFO_MESSAGE` | ✓ | ✓ | ✓ | ✓ | ✓ | errorType: luaIndex, message: string | [C_System](../api/C_System.md#ui_info_message) |
 | `UI_MODEL_SCENE_INFO_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ModelInfo](../api/C_ModelInfo.md#ui_model_scene_info_updated) |
 | `UI_SCALE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_UI](../api/C_UI.md#ui_scale_changed) |
+| `ULTIMATE_PROGRESS_CHANGED` | · | ✓ | · | · | · |  | [C_ActionBar](../api/C_ActionBar.md#ultimate_progress_changed) |
 | `UNIQUE_QUEST_CHOICE_UPDATE` | · | · | ✓ | ✓ | ✓ |  | [C_QuestChoice](../api/C_QuestChoice.md#unique_quest_choice_update) |
 | `UNIT_ABSORB_AMOUNT_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_absorb_amount_changed) |
 | `UNIT_AREA_CHANGED` | ✓ | ✓ | · | · | · | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_area_changed) |
@@ -37,7 +38,7 @@
 | `UNIT_FLAGS` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_flags) |
 | `UNIT_FORM_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_form_changed) |
 | `UNIT_GUILD_LEVEL` | ✓ | ✓ | ✓ | ✓ | ✓ | newLevel: number | [C_GuildInfo](../api/C_GuildInfo.md#unit_guild_level) |
-| `UNIT_HAPPINESS` | ✓ | · | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_happiness) |
+| `UNIT_HAPPINESS` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_happiness) |
 | `UNIT_HEALTH` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_health) |
 | `UNIT_HEALTH_FREQUENT` | · | · | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_health_frequent) |
 | `UNIT_HEAL_ABSORB_AMOUNT_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_heal_absorb_amount_changed) |
@@ -55,7 +56,7 @@
 | `UNIT_OTHER_PARTY_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_other_party_changed) |
 | `UNIT_PET` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_pet) |
 | `UNIT_PET_EXPERIENCE` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_pet_experience) |
-| `UNIT_PET_TRAINING_POINTS` | ✓ | · | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_pet_training_points) |
+| `UNIT_PET_TRAINING_POINTS` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_pet_training_points) |
 | `UNIT_PHASE` | ✓ | ✓ | ✓ | ✓ | ✓ | unitTarget: UnitTokenVariant | [Unit](../api/Unit.md#unit_phase) |
 | `UNIT_PING_PIN_ADDED` | ✓ | ✓ | · | · | · | guid: WOWGUID, uiTextureKit: textureKit | [C_PingSecure](../api/C_PingSecure.md#unit_ping_pin_added) |
 | `UNIT_PING_PIN_REMOVED` | ✓ | ✓ | · | · | · | guid: WOWGUID | [C_PingSecure](../api/C_PingSecure.md#unit_ping_pin_removed) |

@@ -14,7 +14,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [AbandonTutorialArea](#c_tutorialabandontutorialarea) | ✓ | ✓ | · | · | · |
 | [GetCombatEventInfo](#c_tutorialgetcombateventinfo) | ✓ | ✓ | · | · | · |
 | [ReturnToTutorialArea](#c_tutorialreturntotutorialarea) | ✓ | ✓ | · | · | · |
-| [SendTutorialStartButtonTelem](#c_tutorialsendtutorialstartbuttontelem) | ✓ | · | · | · | · |
+| [SendTutorialStartButtonTelem](#c_tutorialsendtutorialstartbuttontelem) | ✓ | ✓ | · | · | · |
 
 ### C_Tutorial.AbandonTutorialArea
 
@@ -44,7 +44,7 @@ C_Tutorial.ReturnToTutorialArea()
 
 ### C_Tutorial.SendTutorialStartButtonTelem
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Tutorial.SendTutorialStartButtonTelem(skipTutorial)
@@ -129,7 +129,7 @@ Lua: `Enum.FrameTutorialAccount`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Retail:**
+**In Forever:**
 
 | Name | Value |
 |---|---|
@@ -184,6 +184,64 @@ Lua: `Enum.FrameTutorialAccount`
 | `RunesOfPower` | 49 |
 | `HousingPetBeds` | 50 |
 | `Reserved1` | 51 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `HudRevampBagChanges` | 1 |
+| `PerksProgramActivitiesIntro` | 2 |
+| `EditModeManager` | 3 |
+| `TransmogSetsTab` | 4 |
+| `MountCollectionDragonriding` | 5 |
+| `LFGList` | 6 |
+| `HeirloomJournalLevel` | 7 |
+| `TimerunnersAdvantage` | 8 |
+| `AccountWideReputation` | 9 |
+| `TransferableCurrencies` | 10 |
+| `BindToAccountUntilEquip` | 11 |
+| `CompletedQuestsFilter` | 12 |
+| `CompletedQuestsFilterSeen` | 13 |
+| `ConcentrationCurrency` | 14 |
+| `MapLegendOpened` | 15 |
+| `NpcCraftingOrders` | 16 |
+| `NpcCraftingOrderCreateButton` | 17 |
+| `NpcCraftingOrderTabNew` | 18 |
+| `LocalStoriesFilterSeen` | 19 |
+| `EventSchedulerTabSeen` | 20 |
+| `AssistedCombatRotationDragSpell` | 21 |
+| `AssistedCombatRotationActionButton` | 22 |
+| `HousingDecorCleanup` | 23 |
+| `HousingDecorPlace` | 24 |
+| `HousingDecorClippingGrid` | 25 |
+| `HousingDecorCustomization` | 26 |
+| `HousingDecorLayout` | 27 |
+| `HousingHouseFinderMap` | 28 |
+| `HousingHouseFinderVisitHouse` | 29 |
+| `HousingItemAcquisition` | 30 |
+| `HousingNewPip` | 31 |
+| `PerksProgramActivitiesOpen` | 32 |
+| `EnconterJournalTutorialsTabSeen` | 33 |
+| `HousingMarketTab` | 34 |
+| `HousingTeleportButton` | 35 |
+| `RPETalentStarterBuild` | 36 |
+| `HousingInvalidCollision` | 37 |
+| `HousingModesUnlocked` | 38 |
+| `HousingExpertMode` | 39 |
+| `HousingCleanupMode` | 40 |
+| `TransmogOutfits` | 41 |
+| `TransmogSets` | 42 |
+| `TransmogCustomSets` | 43 |
+| `TransmogSituations` | 44 |
+| `TransmogWeaponOptions` | 45 |
+| `TransmogTrialOfStyle` | 46 |
+| `TransmogCustomSetsMigration` | 47 |
+| `HousingEndeavorsTabSeen` | 48 |
+| `RunesOfPower` | 49 |
+| `HousingPetBeds` | 50 |
+| `Reserved1` | 51 |
+| `Reserved2` | 52 |
+| `Reserved3` | 53 |
 
 **In Era, TBC, MoP:**
 

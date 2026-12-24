@@ -66,10 +66,10 @@ Travels to the specified flight path node.
 TakeTaxiNode(index)
 ```
 
-Blizzard UI call (Forever, `Blizzard_FlightMap/FM_FlightPathDataProvider.lua:236`):
+Blizzard UI call (Retail, `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:335`):
 
 ```lua
-TakeTaxiNode(self.taxiNodeData.slotIndex);
+TakeTaxiNode(self:GetID());
 ```
 
 **Arguments**

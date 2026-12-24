@@ -6,13 +6,13 @@ Note: `COMBAT_LOG_EVENT_UNFILTERED` has no payload; call `CombatLogGetCurrentEve
 
 | Letter | Count |
 |---|---|
-| [A](A.md) | 142 |
+| [A](A.md) | 143 |
 | [B](B.md) | 74 |
-| [C](C.md) | 318 |
+| [C](C.md) | 319 |
 | [D](D.md) | 30 |
-| [E](E.md) | 44 |
+| [E](E.md) | 43 |
 | [F](F.md) | 16 |
-| [G](G.md) | 133 |
+| [G](G.md) | 134 |
 | [H](H.md) | 109 |
 | [I](I.md) | 62 |
 | [J](J.md) | 1 |
@@ -24,9 +24,9 @@ Note: `COMBAT_LOG_EVENT_UNFILTERED` has no payload; call `CombatLogGetCurrentEve
 | [P](P.md) | 204 |
 | [Q](Q.md) | 33 |
 | [R](R.md) | 48 |
-| [S](S.md) | 135 |
-| [T](T.md) | 109 |
-| [U](U.md) | 136 |
+| [S](S.md) | 137 |
+| [T](T.md) | 110 |
+| [U](U.md) | 137 |
 | [V](V.md) | 68 |
-| [W](W.md) | 22 |
+| [W](W.md) | 23 |
 | [Z](Z.md) | 3 |

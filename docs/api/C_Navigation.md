@@ -31,6 +31,8 @@ distance = C_Navigation.GetDistance()
 |---|---|---|
 | `distance` | `number` |  |
 
+Flags: `RequiresPlayerPositionAccess`
+
 ### C_Navigation.GetFrame
 
 **Versions:** Forever, Retail `[FR---]`

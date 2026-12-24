@@ -1,6 +1,6 @@
 # LootConstants_Mainline
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** LootConstants_Mainline
 - **Source file(s):** `LootConstants_MainlineDocumentation.lua`
@@ -17,11 +17,19 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|
 | `MasterLootQualityThreshold` | `number` | `4` |
 
+### LootConsts_Retail
+
+*Constants* · **Versions:** Retail `[-R---]`
+
+| Name | Type | Value |
+|---|---|---|
+| `MasterLootQualityThreshold` | `number` | `5` |
+
 ### LootRollDisabledReason
 
 Lua: `Enum.LootRollDisabledReason`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -38,7 +46,7 @@ Lua: `Enum.LootRollDisabledReason`
 
 Lua: `Enum.LootRollType`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

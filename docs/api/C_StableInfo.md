@@ -11,14 +11,14 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [BuyStableSlot](#c_stableinfobuystableslot) | ✓ | · | · | · | · |
+| [BuyStableSlot](#c_stableinfobuystableslot) | ✓ | ✓ | · | · | · |
 | [ClosePetStables](#c_stableinfoclosepetstables) | ✓ | ✓ | · | · | · |
 | [GetActivePetList](#c_stableinfogetactivepetlist) | ✓ | ✓ | · | · | · |
 | [GetAvailablePetSpecInfos](#c_stableinfogetavailablepetspecinfos) | ✓ | ✓ | · | · | · |
-| [GetNextStableSlotCost](#c_stableinfogetnextstableslotcost) | ✓ | · | · | · | · |
+| [GetNextStableSlotCost](#c_stableinfogetnextstableslotcost) | ✓ | ✓ | · | · | · |
 | [GetNumActivePets](#c_stableinfogetnumactivepets) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNumStablePets](#c_stableinfogetnumstablepets) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetNumStableSlots](#c_stableinfogetnumstableslots) | ✓ | · | · | · | · |
+| [GetNumStableSlots](#c_stableinfogetnumstableslots) | ✓ | ✓ | · | · | · |
 | [GetStablePetFoodTypes](#c_stableinfogetstablepetfoodtypes) | ✓ | ✓ | · | · | · |
 | [GetStablePetInfo](#c_stableinfogetstablepetinfo) | ✓ | ✓ | · | · | · |
 | [GetStabledPetList](#c_stableinfogetstabledpetlist) | ✓ | ✓ | · | · | · |
@@ -31,7 +31,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### C_StableInfo.BuyStableSlot
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_StableInfo.BuyStableSlot()
@@ -71,7 +71,7 @@ petSpecInfos = C_StableInfo.GetAvailablePetSpecInfos()
 
 ### C_StableInfo.GetNextStableSlotCost
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 cost = C_StableInfo.GetNextStableSlotCost()
@@ -107,7 +107,7 @@ numStablePets = C_StableInfo.GetNumStablePets()
 
 ### C_StableInfo.GetNumStableSlots
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numSlots = C_StableInfo.GetNumStableSlots()
@@ -316,8 +316,6 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `slotID` | `number` |  |
@@ -341,27 +339,6 @@ Flags: `SynchronousEvent`
 | `happinessLevel` | `number` |  |
 | `experience` | `number` |  |
 | `experienceNeeded` | `number` |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `slotID` | `number` |  |
-| `icon` | `fileID` |  |
-| `name` | `string` |  |
-| `level` | `number` |  |
-| `familyName` | `string` |  |
-| `specialization` | `string` |  |
-| `type` | `string` |  |
-| `petAbilities` | `number[]` |  |
-| `specAbilities` | `number[]` |  |
-| `displayID` | `number` |  |
-| `isFavorite` | `bool` |  |
-| `isExotic` | `bool` |  |
-| `uiModelSceneID` | `number` | default `718` |
-| `petNumber` | `number` |  |
-| `creatureID` | `number` |  |
-| `specID` | `number` |  |
 
 ### PetSpecInfo
 

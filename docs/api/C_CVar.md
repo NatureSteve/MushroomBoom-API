@@ -18,11 +18,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetCVarDefault](#c_cvargetcvardefault) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetCVarInfo](#c_cvargetcvarinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RegisterCVar](#c_cvarregistercvar) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [RemoveTempCVar](#c_cvarremovetempcvar) | ✓ | · | · | · | · |
+| [RemoveTempCVar](#c_cvarremovetempcvar) | ✓ | ✓ | · | · | · |
 | [ResetTestCVars](#c_cvarresettestcvars) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetCVar](#c_cvarsetcvar) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetCVarBitfield](#c_cvarsetcvarbitfield) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetTempCVar](#c_cvarsettempcvar) | ✓ | · | · | · | · |
+| [SetTempCVar](#c_cvarsettempcvar) | ✓ | ✓ | · | · | · |
 
 ### C_CVar.AreCVarsLoaded
 
@@ -150,7 +150,7 @@ Flags: `SecretArguments=NotAllowed`
 
 ### C_CVar.RemoveTempCVar
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CVar.RemoveTempCVar(name)
@@ -252,7 +252,7 @@ Flags: `IsValidAndPublic`, `IsNotReadOnly`, `IsNotSecure`, `IsIndexInRange`
 
 ### C_CVar.SetTempCVar
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_CVar.SetTempCVar(name, value?)

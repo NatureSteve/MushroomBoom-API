@@ -50,7 +50,7 @@
 | `PlaceAuctionBid` | · | · | ✓ | ✓ | ✓ | `PlaceAuctionBid(type, index, bid)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/P.md#placeauctionbid) |
 | `PlaceGlyphInSocket` | · | · | · | · | ✓ | `OnAccept = function(dialog, data) PlaceGlyphInSocket(data.id); end,` | inferred from Blizzard UI (Forever `Blizzard_StaticPopup_Game/Cata/StaticPopupGlyphs.lua:31`) · [wiki](https://warcraft.wiki.gg/wiki/API_PlaceGlyphInSocket) |
 | `PlaceRaidMarker` | ✓ | ✓ | ✓ | ✓ | ✓ | `PlaceRaidMarker(index, token?)` | [Blizzard docs](../api/RaidMarkers.md#placeraidmarker) |
-| `PlatformIsHandheld` | ✓ | · | · | · | · | `isHandheld = PlatformIsHandheld()` | [Blizzard docs](../api/Client.md#platformishandheld) |
+| `PlatformIsHandheld` | ✓ | ✓ | · | · | · | `isHandheld = PlatformIsHandheld()` | [Blizzard docs](../api/Client.md#platformishandheld) |
 | `PlayAutoAcceptQuestSound` | ✓ | ✓ | · | · | · | `PlayAutoAcceptQuestSound()` | [wiki](https://warcraft.wiki.gg/wiki/API_PlayAutoAcceptQuestSound) |
 | `PlayerCanTeleport` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = PlayerCanTeleport()` | [Blizzard docs](../api/PlayerScript.md#playercanteleport) |
 | `PlayerEffectiveAttackPower` | ✓ | ✓ | ✓ | ✓ | ✓ | `mainHandAttackPower, offHandAttackPower, rangedAttackPower, baseAttackPower, baseRangedAttackPower = PlayerEffectiveAttackPower()` | [Blizzard docs](../api/PlayerScript.md#playereffectiveattackpower) |

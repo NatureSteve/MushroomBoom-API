@@ -24,7 +24,7 @@ AbandonQuest();
 
 ## AbandonSkill
 
-**Versions:** Retail, Era, TBC, MoP `[-RETM]` · Wowpedia page edited 2023-08-13
+**Versions:** Era, TBC, MoP `[--ETM]` · Wowpedia page edited 2023-08-13
 
 The player abandons a skill.
 

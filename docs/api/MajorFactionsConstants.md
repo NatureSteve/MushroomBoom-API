@@ -39,19 +39,9 @@ Lua: `Enum.MajorFactionType`
 
 *Constants* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Name | Type | Value |
 |---|---|---|
 | `WORLD_STATE_RENOWN_CAP_10_0` | `number` | `19735` |
 | `WORLD_STATE_RAPID_RENOWN_CAP_10_0` | `number` | `20851` |
 | `PVP_RANK_POINTS_FACTION_ID` | `number` | `2800` |
-| `PLUNDERSTORM_MAJOR_FACTION_ID` | `number` | `2593` |
-
-**In Retail:**
-
-| Name | Type | Value |
-|---|---|---|
-| `WORLD_STATE_RENOWN_CAP_10_0` | `number` | `19735` |
-| `WORLD_STATE_RAPID_RENOWN_CAP_10_0` | `number` | `20851` |
 | `PLUNDERSTORM_MAJOR_FACTION_ID` | `number` | `2593` |

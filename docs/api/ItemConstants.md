@@ -13,7 +13,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 Lua: `Enum.BankTabFlags`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -37,7 +37,7 @@ Lua: `Enum.BonusStatIndex`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -182,153 +182,6 @@ Lua: `Enum.BonusStatIndex`
 | `SpellDamageVsGiant` | 138 |
 | `SpellDamageVsBeast` | 139 |
 | `SpellDamageVsMechanical` | 140 |
-| `Reserved_141` | 141 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `Mana` | 0 |
-| `Health` | 1 |
-| `Endurance` | 2 |
-| `Agility` | 3 |
-| `Strength` | 4 |
-| `Intellect` | 5 |
-| `Spirit` | 6 |
-| `Stamina` | 7 |
-| `Energy` | 8 |
-| `Rage` | 9 |
-| `Focus` | 10 |
-| `WeaponSkillRatingObsolete` | 11 |
-| `DefenseSkillRating` | 12 |
-| `DodgeRating` | 13 |
-| `ParryRating` | 14 |
-| `BlockRating` | 15 |
-| `HitMeleeRating` | 16 |
-| `HitRangedRating` | 17 |
-| `HitSpellRating` | 18 |
-| `CritMeleeRating` | 19 |
-| `CritRangedRating` | 20 |
-| `CritSpellRating` | 21 |
-| `Corruption` | 22 |
-| `CorruptionResistance` | 23 |
-| `ModifiedCraftingStat_1` | 24 |
-| `ModifiedCraftingStat_2` | 25 |
-| `CritTakenRangedRatingObsolete` | 26 |
-| `CritTakenSpellRatingObsolete` | 27 |
-| `HasteMeleeRatingObsolete` | 28 |
-| `HasteRangedRatingObsolete` | 29 |
-| `HasteSpellRatingObsolete` | 30 |
-| `HitRating` | 31 |
-| `CritRating` | 32 |
-| `HitTakenRatingObsolete` | 33 |
-| `CritTakenRatingObsolete` | 34 |
-| `ResilienceRating` | 35 |
-| `HasteRating` | 36 |
-| `ExpertiseRating` | 37 |
-| `AttackPower` | 38 |
-| `RangedAttackPower` | 39 |
-| `Versatility` | 40 |
-| `SpellHealingDone` | 41 |
-| `SpellDamageDone` | 42 |
-| `ManaRegenerationObsolete` | 43 |
-| `Unused` | 44 |
-| `SpellPower` | 45 |
-| `HealthRegen` | 46 |
-| `SpellPenetration` | 47 |
-| `BlockValueObsolete` | 48 |
-| `MasteryRating` | 49 |
-| `ExtraArmor` | 50 |
-| `FireResistance` | 51 |
-| `FrostResistance` | 52 |
-| `HolyResistance` | 53 |
-| `ShadowResistance` | 54 |
-| `NatureResistance` | 55 |
-| `ArcaneResistance` | 56 |
-| `PvPPower` | 57 |
-| `CombatRatingUnused_0` | 58 |
-| `CombatRatingUnused_2` | 59 |
-| `CombatRatingUnused_3` | 60 |
-| `CombatRatingSpeed` | 61 |
-| `CombatRatingLifesteal` | 62 |
-| `CombatRatingAvoidance` | 63 |
-| `CombatRatingSturdiness` | 64 |
-| `CombatRatingUnused_7` | 65 |
-| `CombatRatingUnused_27` | 66 |
-| `CombatRatingUnused_9` | 67 |
-| `CombatRatingUnused_10` | 68 |
-| `CombatRatingUnused_11` | 69 |
-| `CombatRatingUnused_12` | 70 |
-| `AgilityOrStrengthOrIntellect` | 71 |
-| `AgilityOrStrength` | 72 |
-| `AgilityOrIntellect` | 73 |
-| `StrengthOrIntellect` | 74 |
-| `ProfessionInspiration` | 75 |
-| `ProfessionResourcefulness` | 76 |
-| `ProfessionFinesse` | 77 |
-| `ProfessionDeftness` | 78 |
-| `ProfessionPerception` | 79 |
-| `ProfessionCraftingSpeed` | 80 |
-| `ProfessionMulticraft` | 81 |
-| `ProfessionIngenuity` | 82 |
-| `Reserved_83` | 83 |
-| `Reserved_84` | 84 |
-| `Reserved_85` | 85 |
-| `Reserved_86` | 86 |
-| `Reserved_87` | 87 |
-| `Reserved_88` | 88 |
-| `Reserved_89` | 89 |
-| `Reserved_90` | 90 |
-| `Reserved_91` | 91 |
-| `Reserved_92` | 92 |
-| `Reserved_93` | 93 |
-| `Reserved_94` | 94 |
-| `Reserved_95` | 95 |
-| `Reserved_96` | 96 |
-| `Reserved_97` | 97 |
-| `Reserved_98` | 98 |
-| `Reserved_99` | 99 |
-| `Reserved_100` | 100 |
-| `Reserved_101` | 101 |
-| `Reserved_102` | 102 |
-| `Reserved_103` | 103 |
-| `Reserved_104` | 104 |
-| `Reserved_105` | 105 |
-| `Reserved_106` | 106 |
-| `Reserved_107` | 107 |
-| `Reserved_108` | 108 |
-| `Reserved_109` | 109 |
-| `Reserved_110` | 110 |
-| `Reserved_111` | 111 |
-| `Reserved_112` | 112 |
-| `Reserved_113` | 113 |
-| `Reserved_114` | 114 |
-| `Reserved_115` | 115 |
-| `Reserved_116` | 116 |
-| `Reserved_117` | 117 |
-| `Reserved_118` | 118 |
-| `Reserved_119` | 119 |
-| `Reserved_120` | 120 |
-| `Reserved_121` | 121 |
-| `Reserved_122` | 122 |
-| `Reserved_123` | 123 |
-| `Reserved_124` | 124 |
-| `Reserved_125` | 125 |
-| `Reserved_126` | 126 |
-| `Reserved_127` | 127 |
-| `Reserved_128` | 128 |
-| `Reserved_129` | 129 |
-| `Reserved_130` | 130 |
-| `Reserved_131` | 131 |
-| `Reserved_132` | 132 |
-| `Reserved_133` | 133 |
-| `Reserved_134` | 134 |
-| `Reserved_135` | 135 |
-| `Reserved_136` | 136 |
-| `Reserved_137` | 137 |
-| `Reserved_138` | 138 |
-| `Reserved_139` | 139 |
-| `Reserved_140` | 140 |
 | `Reserved_141` | 141 |
 
 **In Era, TBC, MoP:**
@@ -594,7 +447,7 @@ Lua: `Enum.ItemClass`
 
 *Constants* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -614,7 +467,7 @@ Lua: `Enum.ItemClass`
 | `CASTER_WEAPON_SPELL_HEALING_MULT_WITH_FLAG` | `number` | `3.76` |
 | `CASTER_WEAPON_SPELL_HEALING_DAMAGE_MULT_WITH_FLAG` | `number` | `1.253` |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Type | Value |
 |---|---|---|
@@ -633,7 +486,7 @@ Lua: `Enum.ItemConsumableSubclass`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -654,7 +507,7 @@ Lua: `Enum.ItemConsumableSubclass`
 | `Device` | 14 |
 | `ItemenhancementTemporary` | 15 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -676,7 +529,7 @@ Lua: `Enum.ItemConsumableSubclass`
 
 Lua: `Enum.ItemContainerSubclass`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -707,7 +560,7 @@ Lua: `Enum.ItemConversionFlags`
 
 Lua: `Enum.ItemDiscoverySource`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -729,7 +582,7 @@ Lua: `Enum.ItemDiscoverySource`
 
 Lua: `Enum.ItemEnchantType`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -836,7 +689,7 @@ Lua: `Enum.ItemProfessionSubclass`
 
 Lua: `Enum.ItemQuiverSubclass`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -1195,7 +1048,7 @@ Lua: `Enum.WeaponSlot`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -1203,7 +1056,7 @@ Lua: `Enum.WeaponSlot`
 | `OffHand` | 1 |
 | `Ranged` | 2 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

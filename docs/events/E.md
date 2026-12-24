@@ -44,7 +44,6 @@
 | `EVENT_REALM_QUEUES_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ | eventRealmQueues: EventRealmQueues | [C_GameRules](../api/C_GameRules.md#event_realm_queues_updated) |
 | `EVENT_SCHEDULER_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_EventScheduler](../api/C_EventScheduler.md#event_scheduler_update) |
 | `EXPAND_BAG_BAR_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | expandBagBar: bool | [C_Container](../api/C_Container.md#expand_bag_bar_changed) |
-| `EXTERNAL_EVENT_LAUNCH_URL_FAILED` | · | ✓ | · | · | · |  | [C_ExternalEventURL](../api/C_ExternalEventURL.md#external_event_launch_url_failed) |
-| `EXTERNAL_EVENT_LAUNCH_URL_RESULT` | ✓ | · | · | · | · | result: bool | [C_ExternalEventURL](../api/C_ExternalEventURL.md#external_event_launch_url_result) |
-| `EXTERNAL_EVENT_URL_CHANGED` | ✓ | · | · | · | · |  | [C_ExternalEventURL](../api/C_ExternalEventURL.md#external_event_url_changed) |
+| `EXTERNAL_EVENT_LAUNCH_URL_RESULT` | ✓ | ✓ | · | · | · | result: bool | [C_ExternalEventURL](../api/C_ExternalEventURL.md#external_event_launch_url_result) |
+| `EXTERNAL_EVENT_URL_CHANGED` | ✓ | ✓ | · | · | · |  | [C_ExternalEventURL](../api/C_ExternalEventURL.md#external_event_url_changed) |
 | `EXTRA_BROWSE_INFO_RECEIVED` | ✓ | ✓ | ✓ | ✓ | ✓ | itemID: number | [C_AuctionHouse](../api/C_AuctionHouse.md#extra_browse_info_received) |

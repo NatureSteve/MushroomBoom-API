@@ -5,7 +5,7 @@
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
 | `AbandonQuest` | · | · | ✓ | ✓ | ✓ | `AbandonQuest()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/A.md#abandonquest) |
-| `AbandonSkill` | · | ✓ | ✓ | ✓ | ✓ | `AbandonSkill(skillLineID)` | [wiki](https://warcraft.wiki.gg/wiki/API_AbandonSkill) · [Wowpedia notes](../../docs/wowpedia/A.md#abandonskill) |
+| `AbandonSkill` | · | · | ✓ | ✓ | ✓ | `AbandonSkill(skillLineID)` | [wiki](https://warcraft.wiki.gg/wiki/API_AbandonSkill) · [Wowpedia notes](../../docs/wowpedia/A.md#abandonskill) |
 | `AbbreviateLargeNumbers` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = AbbreviateLargeNumbers(number, options?)` | [Blizzard docs](../api/Localization.md#abbreviatelargenumbers) |
 | `AbbreviateNumbers` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = AbbreviateNumbers(number, options?)` | [Blizzard docs](../api/Localization.md#abbreviatenumbers) |
 | `AcceptAreaSpiritHeal` | ✓ | ✓ | ✓ | ✓ | ✓ | `AcceptAreaSpiritHeal()` | [Blizzard docs](../api/PlayerScript.md#acceptareaspiritheal) |

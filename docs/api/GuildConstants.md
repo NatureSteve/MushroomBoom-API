@@ -15,7 +15,7 @@ Lua: `Enum.GuildErrorType`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -75,7 +75,7 @@ Lua: `Enum.GuildErrorType`
 | `BankSelfFound` | 53 |
 | `InviteBadSuperDistrict` | 54 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

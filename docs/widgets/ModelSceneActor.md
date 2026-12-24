@@ -40,6 +40,7 @@
 | `IsGeoReady` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ready = ModelSceneActor:IsGeoReady()`](../api/Widget_FrameAPIDressUpModel.md#isgeoready) |
 | `IsLoaded` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isLoaded = ModelSceneActor:IsLoaded()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#isloaded) |
 | `IsPreferringModelCollisionBounds` | ✓ | ✓ | ✓ | ✓ | ✓ | [`preferringCollisionBounds = ModelSceneActor:IsPreferringModelCollisionBounds()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#ispreferringmodelcollisionbounds) |
+| `IsShowingFloatingProjectedTextures` | · | ✓ | · | · | · | [`isShowing = ModelSceneActor:IsShowingFloatingProjectedTextures()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#isshowingfloatingprojectedtextures) |
 | `IsShown` | ✓ | ✓ | ✓ | ✓ | ✓ | [`isShown = ModelSceneActor:IsShown()`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#isshown) |
 | `IsSlotAllowed` | ✓ | ✓ | ✓ | ✓ | ✓ | [`allowed = ModelSceneActor:IsSlotAllowed(slot)`](../api/Widget_FrameAPIDressUpModel.md#isslotallowed) |
 | `IsSlotVisible` | ✓ | ✓ | ✓ | ✓ | ✓ | [`visible = ModelSceneActor:IsSlotVisible(slot)`](../api/Widget_FrameAPIDressUpModel.md#isslotvisible) |
@@ -62,7 +63,7 @@
 | `SetModelByHyperlink` | ✓ | ✓ | · | · | · | [`success = ModelSceneActor:SetModelByHyperlink(link)`](../api/Widget_FrameAPIModelSceneFrameActor.md#setmodelbyhyperlink) |
 | `SetModelByPath` | ✓ | ✓ | ✓ | ✓ | ✓ | [`success = ModelSceneActor:SetModelByPath(asset, useMips)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setmodelbypath) |
 | `SetModelByUnit` | ✓ | ✓ | ✓ | ✓ | ✓ | [`success = ModelSceneActor:SetModelByUnit(unit, sheatheWeapons, autoDress, hideWeapons, usePlayerNativeForm, holdBowString, customRaceID?)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setmodelbyunit) |
-| `SetModelByUnitCreatureDisplayID` | ✓ | · | · | · | · | [`success = ModelSceneActor:SetModelByUnitCreatureDisplayID(unit)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setmodelbyunitcreaturedisplayid) |
+| `SetModelByUnitCreatureDisplayID` | ✓ | ✓ | · | · | · | [`success = ModelSceneActor:SetModelByUnitCreatureDisplayID(unit)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setmodelbyunitcreaturedisplayid) |
 | `SetObeyHideInTransmogFlag` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetObeyHideInTransmogFlag(enabled)`](../api/Widget_FrameAPIDressUpModel.md#setobeyhideintransmogflag) |
 | `SetParticleOverrideScale` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetParticleOverrideScale(scale?)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setparticleoverridescale) |
 | `SetPaused` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetPaused(paused)`](../api/Widget_FrameAPICooldown.md#setpaused) |
@@ -74,6 +75,7 @@
 | `SetScale` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetScale(scale)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setscale) |
 | `SetSheathed` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetSheathed(sheathed, hideWeapons)`](../api/Widget_FrameAPIDressUpModel.md#setsheathed) |
 | `SetSheathedCategory` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetSheathedCategory(inventorySlots, category)`](../api/Widget_FrameAPIModelSceneFrameActor.md#setsheathedcategory) |
+| `SetShowFloatingProjectedTextures` | · | ✓ | · | · | · | [`ModelSceneActor:SetShowFloatingProjectedTextures(show)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setshowfloatingprojectedtextures) |
 | `SetShown` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetShown(show)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setshown) |
 | `SetSpellVisualKit` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetSpellVisualKit(visualKitID)`](../api/Widget_FrameAPICinematicModel.md#setspellvisualkit) |
 | `SetUseCenterForOrigin` | ✓ | ✓ | ✓ | ✓ | ✓ | [`ModelSceneActor:SetUseCenterForOrigin(x, y, z)`](../api/Widget_FrameAPIModelSceneFrameActorBase.md#setusecenterfororigin) |

@@ -1,6 +1,6 @@
 # C_Flyout
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_Flyout` (functions are called as `C_Flyout.Name(...)`)
 - **Blizzard system name(s):** Flyout
 - **Source file(s):** `FlyoutDocumentation.lua`
@@ -11,16 +11,16 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [FlyoutHasSpell](#c_flyoutflyouthasspell) | ✓ | · | · | · | · |
-| [GetFlyoutID](#c_flyoutgetflyoutid) | ✓ | · | · | · | · |
-| [GetFlyoutInfo](#c_flyoutgetflyoutinfo) | ✓ | · | · | · | · |
-| [GetFlyoutSlotInfo](#c_flyoutgetflyoutslotinfo) | ✓ | · | · | · | · |
-| [GetFlyoutTexture](#c_flyoutgetflyouttexture) | ✓ | · | · | · | · |
-| [GetNumFlyouts](#c_flyoutgetnumflyouts) | ✓ | · | · | · | · |
+| [FlyoutHasSpell](#c_flyoutflyouthasspell) | ✓ | ✓ | · | · | · |
+| [GetFlyoutID](#c_flyoutgetflyoutid) | ✓ | ✓ | · | · | · |
+| [GetFlyoutInfo](#c_flyoutgetflyoutinfo) | ✓ | ✓ | · | · | · |
+| [GetFlyoutSlotInfo](#c_flyoutgetflyoutslotinfo) | ✓ | ✓ | · | · | · |
+| [GetFlyoutTexture](#c_flyoutgetflyouttexture) | ✓ | ✓ | · | · | · |
+| [GetNumFlyouts](#c_flyoutgetnumflyouts) | ✓ | ✓ | · | · | · |
 
 ### C_Flyout.FlyoutHasSpell
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasSpell = C_Flyout.FlyoutHasSpell(flyoutID, spellID)
@@ -39,7 +39,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Flyout.GetFlyoutID
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 flyoutID = C_Flyout.GetFlyoutID(index)
@@ -57,7 +57,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Flyout.GetFlyoutInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 info = C_Flyout.GetFlyoutInfo(flyoutID)
@@ -75,7 +75,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Flyout.GetFlyoutSlotInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 slotInfo = C_Flyout.GetFlyoutSlotInfo(flyoutID, slotIndex)
@@ -94,7 +94,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Flyout.GetFlyoutTexture
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 textureID = C_Flyout.GetFlyoutTexture(flyoutID)
@@ -112,7 +112,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Flyout.GetNumFlyouts
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 numFlyouts = C_Flyout.GetNumFlyouts()
@@ -126,7 +126,7 @@ numFlyouts = C_Flyout.GetNumFlyouts()
 
 ### FlyoutInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -137,7 +137,7 @@ numFlyouts = C_Flyout.GetNumFlyouts()
 
 ### FlyoutSlotInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

@@ -11,21 +11,21 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [AreHighResTexturesAvailable](#c_videooptionsarehighrestexturesavailable) | ✓ | · | · | · | · |
+| [AreHighResTexturesAvailable](#c_videooptionsarehighrestexturesavailable) | ✓ | ✓ | · | · | · |
 | [GetCurrentGameWindowSize](#c_videooptionsgetcurrentgamewindowsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetDefaultGameWindowSize](#c_videooptionsgetdefaultgamewindowsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameWindowSizes](#c_videooptionsgetgamewindowsizes) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGxAdapterInfo](#c_videooptionsgetgxadapterinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsLinearEnabledOnStart](#c_videooptionsislinearenabledonstart) | ✓ | · | · | · | · |
-| [IsOutlineModeSupported](#c_videooptionsisoutlinemodesupported) | ✓ | · | · | · | · |
-| [IsPBRWaterSupported](#c_videooptionsispbrwatersupported) | ✓ | · | · | · | · |
-| [IsSecondaryLightingSupported](#c_videooptionsissecondarylightingsupported) | ✓ | · | · | · | · |
+| [IsLinearEnabledOnStart](#c_videooptionsislinearenabledonstart) | ✓ | ✓ | · | · | · |
+| [IsOutlineModeSupported](#c_videooptionsisoutlinemodesupported) | ✓ | ✓ | · | · | · |
+| [IsPBRWaterSupported](#c_videooptionsispbrwatersupported) | ✓ | ✓ | · | · | · |
+| [IsSecondaryLightingSupported](#c_videooptionsissecondarylightingsupported) | ✓ | ✓ | · | · | · |
 | [IsSpellVisualDensitySystemSupported](#c_videooptionsisspellvisualdensitysystemsupported) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetGameWindowSize](#c_videooptionssetgamewindowsize) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_VideoOptions.AreHighResTexturesAvailable
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areAvailable = C_VideoOptions.AreHighResTexturesAvailable()
@@ -98,7 +98,7 @@ adapters = C_VideoOptions.GetGxAdapterInfo()
 
 ### C_VideoOptions.IsLinearEnabledOnStart
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEnabled = C_VideoOptions.IsLinearEnabledOnStart()
@@ -110,7 +110,7 @@ isEnabled = C_VideoOptions.IsLinearEnabledOnStart()
 
 ### C_VideoOptions.IsOutlineModeSupported
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSupported = C_VideoOptions.IsOutlineModeSupported()
@@ -122,7 +122,7 @@ isSupported = C_VideoOptions.IsOutlineModeSupported()
 
 ### C_VideoOptions.IsPBRWaterSupported
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSupported = C_VideoOptions.IsPBRWaterSupported()
@@ -134,7 +134,7 @@ isSupported = C_VideoOptions.IsPBRWaterSupported()
 
 ### C_VideoOptions.IsSecondaryLightingSupported
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSupported = C_VideoOptions.IsSecondaryLightingSupported()

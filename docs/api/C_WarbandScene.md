@@ -17,7 +17,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsFavorite](#c_warbandsceneisfavorite) | ✓ | ✓ | · | · | · |
 | [SearchWarbandSceneEntries](#c_warbandscenesearchwarbandsceneentries) | ✓ | ✓ | · | · | · |
 | [SetFavorite](#c_warbandscenesetfavorite) | ✓ | ✓ | · | · | · |
-| [WarbandScenesAvailable](#c_warbandscenewarbandscenesavailable) | ✓ | · | · | · | · |
+| [WarbandScenesAvailable](#c_warbandscenewarbandscenesavailable) | ✓ | ✓ | · | · | · |
 
 ### C_WarbandScene.GetRandomEntryID
 
@@ -120,7 +120,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_WarbandScene.WarbandScenesAvailable
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 areWarbandScenesAvailable = C_WarbandScene.WarbandScenesAvailable()

@@ -106,6 +106,18 @@ Lua: `Enum.BagsOrientation`
 | `Horizontal` | 0 |
 | `Vertical` | 1 |
 
+### BossFrameGrowDirection
+
+Lua: `Enum.BossFrameGrowDirection`
+
+*Enumeration* · **Versions:** Retail `[-R---]`
+
+| Name | Value |
+|---|---|
+| `Left` | 0 |
+| `Center` | 1 |
+| `Right` | 2 |
+
 ### CooldownViewerBarContent
 
 Lua: `Enum.CooldownViewerBarContent`
@@ -196,7 +208,7 @@ Lua: `Enum.EditModeAccountSetting`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -238,47 +250,6 @@ Lua: `Enum.EditModeAccountSetting`
 | `ShowGroupFinder` | 35 |
 | `ShowLossOfControl` | 36 |
 | `ShowSwingTimer` | 37 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `ShowGrid` | 0 |
-| `GridSpacing` | 1 |
-| `SettingsExpanded` | 2 |
-| `ShowTargetAndFocus` | 3 |
-| `ShowStanceBar` | 4 |
-| `ShowPetActionBar` | 5 |
-| `ShowPossessActionBar` | 6 |
-| `ShowCastBar` | 7 |
-| `ShowEncounterBar` | 8 |
-| `ShowExtraAbilities` | 9 |
-| `ShowBuffsAndDebuffs` | 10 |
-| `DeprecatedShowDebuffFrame` | 11 |
-| `ShowPartyFrames` | 12 |
-| `ShowRaidFrames` | 13 |
-| `ShowTalkingHeadFrame` | 14 |
-| `ShowVehicleLeaveButton` | 15 |
-| `ShowBossFrames` | 16 |
-| `ShowArenaFrames` | 17 |
-| `ShowLootFrame` | 18 |
-| `ShowHudTooltip` | 19 |
-| `ShowStatusTrackingBar2` | 20 |
-| `ShowDurabilityFrame` | 21 |
-| `EnableSnap` | 22 |
-| `EnableAdvancedOptions` | 23 |
-| `ShowPetFrame` | 24 |
-| `ShowTimerBars` | 25 |
-| `ShowVehicleSeatIndicator` | 26 |
-| `ShowArchaeologyBar` | 27 |
-| `ShowCooldownViewer` | 28 |
-| `ShowPersonalResourceDisplay` | 29 |
-| `ShowEncounterEvents` | 30 |
-| `ShowDamageMeter` | 31 |
-| `ShowExternalDefensives` | 32 |
-| `ShowRaidWarning` | 33 |
-| `ShowTotemActionBar` | 34 |
-| `ShowLossOfControl` | 35 |
 
 **In Era, TBC, MoP:**
 
@@ -555,7 +526,7 @@ Lua: `Enum.EditModeEncounterEventsSystemIndices`
 
 Lua: `Enum.EditModeGamepadMainActionBarSetting`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -569,7 +540,7 @@ Lua: `Enum.EditModeGamepadMainActionBarSetting`
 
 Lua: `Enum.EditModeGroupFinderSetting`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -577,7 +548,7 @@ Lua: `Enum.EditModeGroupFinderSetting`
 
 ### EditModeLayoutConsts_Mainline
 
-*Constants* · **Versions:** Forever `[F----]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|
@@ -610,7 +581,7 @@ Lua: `Enum.EditModeLossOfControlSetting`
 
 Lua: `Enum.EditModeMainActionBarEndCapSetting`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -620,7 +591,7 @@ Lua: `Enum.EditModeMainActionBarEndCapSetting`
 
 Lua: `Enum.EditModeMainActionBarEndCapSystemIndices`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -633,7 +604,7 @@ Lua: `Enum.EditModeMicroMenuSetting`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -642,7 +613,7 @@ Lua: `Enum.EditModeMicroMenuSetting`
 | `Size` | 2 |
 | `DeprecatedEyeSize` | 3 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -692,6 +663,8 @@ Lua: `Enum.EditModePersonalResourceDisplaySetting`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `HideHealth` | 0 |
@@ -710,13 +683,34 @@ Lua: `Enum.EditModePersonalResourceDisplaySetting`
 | `ShowBarText` | 13 |
 | `HideAltPower` | 14 |
 
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `HideHealth` | 0 |
+| `DeprecatedOnlyShowInCombat` | 1 |
+| `HidePower` | 2 |
+| `HideClassInfo` | 3 |
+| `HealthBarHeight` | 4 |
+| `PowerBarHeight` | 5 |
+| `Padding` | 6 |
+| `Opacity` | 7 |
+| `VisibleSetting` | 8 |
+| `Size` | 9 |
+| `HideClassInfoOnPlayerFrame` | 10 |
+| `ShowClassColor` | 11 |
+| `BarWidth` | 12 |
+| `ShowBarText` | 13 |
+| `HideAltPower` | 14 |
+| `AllowMouseoverThrough` | 15 |
+
 ### EditModePresetLayouts
 
 Lua: `Enum.EditModePresetLayouts`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -724,7 +718,7 @@ Lua: `Enum.EditModePresetLayouts`
 | `Classic` | 1 |
 | `Gamepad` | 2 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -781,7 +775,7 @@ Lua: `Enum.EditModeStatusTrackingBarSystemIndices`
 
 Lua: `Enum.EditModeSwingTimerSetting`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -797,7 +791,7 @@ Lua: `Enum.EditModeSwingTimerSetting`
 
 Lua: `Enum.EditModeSwingTimerSystemIndices`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -809,7 +803,7 @@ Lua: `Enum.EditModeSwingTimerSystemIndices`
 
 Lua: `Enum.EditModeSwingTimerVisibility`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -889,7 +883,12 @@ Lua: `Enum.EditModeSystem`
 | `DamageMeter` | 23 |
 | `RaidWarning` | 24 |
 | `TotemActionBar` | 25 |
-| `LossOfControl` | 26 |
+| `MainActionBarEndCap` | 26 |
+| `GroupFinder` | 27 |
+| `LossOfControl` | 28 |
+| `SwingTimer` | 29 |
+| `GamepadMainActionBar` | 30 |
+| `GamepadInfoHud` | 31 |
 
 **In Era, TBC, MoP:**
 
@@ -937,7 +936,7 @@ Lua: `Enum.EditModeUnitFrameSetting`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Retail:**
+**In Forever:**
 
 | Name | Value |
 |---|---|
@@ -964,6 +963,36 @@ Lua: `Enum.EditModeUnitFrameSetting`
 | `Opacity` | 20 |
 | `BigDefensiveIconSize` | 21 |
 | `BuffIconSize` | 22 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `HidePortrait` | 0 |
+| `CastBarUnderneath` | 1 |
+| `BuffsOnTop` | 2 |
+| `UseLargerFrame` | 3 |
+| `UseRaidStylePartyFrames` | 4 |
+| `ShowPartyFrameBackground` | 5 |
+| `UseHorizontalGroups` | 6 |
+| `CastBarOnSide` | 7 |
+| `ShowCastTime` | 8 |
+| `ViewRaidSize` | 9 |
+| `FrameWidth` | 10 |
+| `FrameHeight` | 11 |
+| `DisplayBorder` | 12 |
+| `RaidGroupDisplayType` | 13 |
+| `SortPlayersBy` | 14 |
+| `RowSize` | 15 |
+| `FrameSize` | 16 |
+| `ViewArenaSize` | 17 |
+| `AuraOrganizationType` | 18 |
+| `DebuffIconSize` | 19 |
+| `Opacity` | 20 |
+| `BigDefensiveIconSize` | 21 |
+| `BuffIconSize` | 22 |
+| `UseHorizontalLayout` | 23 |
+| `GrowDirection` | 24 |
 
 **In Era, TBC, MoP:**
 
@@ -1189,6 +1218,17 @@ Lua: `Enum.ViewArenaSize`
 Lua: `Enum.ViewRaidSize`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
+
+**In Forever:**
+
+| Name | Value |
+|---|---|
+| `Ten` | 0 |
+| `TwentyFive` | 1 |
+| `Forty` | 2 |
+| `Twenty` | 3 |
+
+**In Retail, Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

@@ -22,6 +22,7 @@
 | `ACTIONBAR_UPDATE_COOLDOWN` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ActionBar](../api/C_ActionBar.md#actionbar_update_cooldown) |
 | `ACTIONBAR_UPDATE_STATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ActionBar](../api/C_ActionBar.md#actionbar_update_state) |
 | `ACTIONBAR_UPDATE_USABLE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_ActionBar](../api/C_ActionBar.md#actionbar_update_usable) |
+| `ACTION_COMBAT_ACTION_RANGE_CHECK_UPDATE` | · | ✓ | · | · | · | slot: luaIndex, isInRange: bool, checksRange: bool | [C_ActionBar](../api/C_ActionBar.md#action_combat_action_range_check_update) |
 | `ACTION_RANGE_CHECK_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ | slot: luaIndex, isInRange: bool, checksRange: bool | [C_ActionBar](../api/C_ActionBar.md#action_range_check_update) |
 | `ACTION_USABLE_CHANGED` | ✓ | ✓ | ✓ | ✓ | ✓ | changes: ActionUsableState[] | [C_ActionBar](../api/C_ActionBar.md#action_usable_changed) |
 | `ACTION_WILL_BIND_ITEM` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_Item](../api/C_Item.md#action_will_bind_item) |

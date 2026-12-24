@@ -1,6 +1,6 @@
 # DeathRecapConstants
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** none, these functions are globals
 - **Blizzard system name(s):** DeathRecapConstants
 - **Source file(s):** `DeathRecapConstantsDocumentation.lua`
@@ -11,7 +11,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### DeathRecapConsts
 
-*Constants* · **Versions:** Forever `[F----]`
+*Constants* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Type | Value |
 |---|---|---|

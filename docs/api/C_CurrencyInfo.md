@@ -38,6 +38,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetFactionGrantedByCurrency](#c_currencyinfogetfactiongrantedbycurrency) | ✓ | ✓ | · | · | · |
 | [GetMaxTransferableAmountFromQuantity](#c_currencyinfogetmaxtransferableamountfromquantity) | ✓ | ✓ | · | · | · |
 | [GetPlayerCurrencyCategoryInfo](#c_currencyinfogetplayercurrencycategoryinfo) | ✓ | ✓ | · | · | · |
+| [GetVcBalanceForTalebound](#c_currencyinfogetvcbalancefortalebound) | · | ✓ | · | · | · |
 | [GetWarResourcesCurrencyID](#c_currencyinfogetwarresourcescurrencyid) | ✓ | ✓ | · | · | · |
 | [IsAccountCharacterCurrencyDataReady](#c_currencyinfoisaccountcharactercurrencydataready) | ✓ | ✓ | · | · | · |
 | [IsAccountTransferableCurrency](#c_currencyinfoisaccounttransferablecurrency) | ✓ | ✓ | · | · | · |
@@ -513,6 +514,20 @@ info = C_CurrencyInfo.GetPlayerCurrencyCategoryInfo(categoryID, includeAccountWi
 | `info` | [`PlayerCurrencyCategoryInfo`](#playercurrencycategoryinfo) |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_CurrencyInfo.GetVcBalanceForTalebound
+
+**Versions:** Retail `[-R---]`
+
+```lua
+balance = C_CurrencyInfo.GetVcBalanceForTalebound()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `balance` | `number` |  |
+
+Flags: `HasRestrictions`
 
 ### C_CurrencyInfo.GetWarResourcesCurrencyID
 

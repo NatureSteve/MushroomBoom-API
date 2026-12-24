@@ -772,7 +772,7 @@ Flags: `SecretArgumentsAddAspect=['Enum.SecretAspect.CooldownStyle']`, `SecretAr
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 obj:SetSwipeTexture(texture?, colorR, colorG, colorB, colorA)
@@ -788,7 +788,7 @@ obj:SetSwipeTexture(texture?, colorR, colorG, colorB, colorA)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 obj:SetSwipeTexture(texture, colorR, colorG, colorB, colorA)
@@ -801,8 +801,6 @@ obj:SetSwipeTexture(texture, colorR, colorG, colorB, colorA)
 | `colorG` | `number` |  |
 | `colorB` | `number` |  |
 | `colorA` | `number` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### SetTexCoordRange
 

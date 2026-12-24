@@ -870,7 +870,7 @@ def main(src, root):
     api_dir = f"{root}/docs/api"
     os.makedirs(api_dir, exist_ok=True)
     for f in glob(f"{root}/docs/*/*.md"):
-        if "/guides/" not in f and "/battlenet/" not in f:
+        if not any(d in f for d in ("/guides/", "/battlenet/", "/changes/")):
             os.remove(f)
     lookup = []
     for key, s in sorted(merged.systems.items()):

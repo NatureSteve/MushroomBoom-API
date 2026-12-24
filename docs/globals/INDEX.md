@@ -15,11 +15,11 @@ Lua-defined compatibility globals (such as `CombatLogGetCurrentEventInfo`) are n
 |---|---|
 | [A](A.md) | 48 |
 | [B](B.md) | 55 |
-| [C](C.md) | 819 |
+| [C](C.md) | 822 |
 | [D](D.md) | 35 |
 | [E](E.md) | 52 |
 | [F](F.md) | 13 |
-| [G](G.md) | 970 |
+| [G](G.md) | 973 |
 | [H](H.md) | 30 |
 | [I](I.md) | 205 |
 | [J](J.md) | 11 |
@@ -32,7 +32,7 @@ Lua-defined compatibility globals (such as `CombatLogGetCurrentEventInfo`) are n
 | [Q](Q.md) | 26 |
 | [R](R.md) | 71 |
 | [S](S.md) | 265 |
-| [T](T.md) | 54 |
+| [T](T.md) | 55 |
 | [U](U.md) | 208 |
 | [V](V.md) | 15 |
 | [W](W.md) | 4 |
@@ -230,4 +230,4 @@ Lua-defined compatibility globals (such as `CombatLogGetCurrentEventInfo`) are n
 | `wipe` | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `xpcall` | ✓ | ✓ | ✓ | ✓ | ✓ |
 
-Signature coverage: 5159 from Blizzard docs, 1863 from the wiki, 114 inferred from Blizzard's UI code, 51 with nothing.
+Signature coverage: 5217 from Blizzard docs, 1863 from the wiki, 114 inferred from Blizzard's UI code, 54 with nothing.

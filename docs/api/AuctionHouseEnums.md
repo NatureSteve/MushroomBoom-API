@@ -26,6 +26,8 @@ Lua: `Enum.AuctionHouseError`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `NotEnoughMoney` | 0 |
@@ -55,6 +57,39 @@ Lua: `Enum.AuctionHouseError`
 | `FavoritesMaxed` | 24 |
 | `ItemNotAvailable` | 25 |
 | `ItemBoundToAccountUntilEquip` | 26 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `NotEnoughMoney` | 0 |
+| `HigherBid` | 1 |
+| `BidIncrement` | 2 |
+| `BidOwn` | 3 |
+| `ItemNotFound` | 4 |
+| `RestrictedAccountTrial` | 5 |
+| `HasRestriction` | 6 |
+| `IsBusy` | 7 |
+| `Unavailable` | 8 |
+| `ItemHasQuote` | 9 |
+| `DatabaseError` | 10 |
+| `MinBid` | 11 |
+| `NotEnoughItems` | 12 |
+| `RepairItem` | 13 |
+| `UsedCharges` | 14 |
+| `QuestItem` | 15 |
+| `BoundItem` | 16 |
+| `ConjuredItem` | 17 |
+| `LimitedDurationItem` | 18 |
+| `IsBag` | 19 |
+| `EquippedBag` | 20 |
+| `WrappedItem` | 21 |
+| `LootItem` | 22 |
+| `DoubleBid` | 23 |
+| `FavoritesMaxed` | 24 |
+| `ItemNotAvailable` | 25 |
+| `ItemBoundToAccountUntilEquip` | 26 |
+| `SelfFound` | 27 |
 
 ### AuctionHouseExtraColumn
 

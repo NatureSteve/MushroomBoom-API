@@ -4,7 +4,7 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
-| `import` | ✓ | · | · | · | · | `local FocusFX = import('.ActionBarFocusFX');` | inferred from Blizzard UI (Forever `Blizzard_GamepadActionBars/ActionBarEditFrame.lua:24`) · [wiki](https://warcraft.wiki.gg/wiki/API_import) |
+| `import` | ✓ | ✓ | · | · | · | `local FocusFX = import('.ActionBarFocusFX');` | inferred from Blizzard UI (Forever `Blizzard_GamepadActionBars/ActionBarEditFrame.lua:24`) · [wiki](https://warcraft.wiki.gg/wiki/API_import) |
 | `InActiveBattlefield` | · | · | ✓ | ✓ | ✓ | `inBattlefield = InActiveBattlefield()` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#inactivebattlefield) |
 | `InboxItemCanDelete` | ✓ | ✓ | ✓ | ✓ | ✓ | `canDelete = InboxItemCanDelete(index)` | [wiki](https://warcraft.wiki.gg/wiki/API_InboxItemCanDelete) · [Wowpedia notes](../../docs/wowpedia/I.md#inboxitemcandelete) |
 | `InCinematic` | ✓ | ✓ | ✓ | ✓ | ✓ | `inCinematic = InCinematic()` | [Blizzard docs](../api/Cinematic.md#incinematic) |
@@ -49,7 +49,7 @@
 | `IsCpuBound` | ✓ | ✓ | ✓ | ✓ | ✓ | `isCpuBound = IsCpuBound()` | [Blizzard docs](../api/Client.md#iscpubound) |
 | `IsCurrentQuestFailed` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsCurrentQuestFailed()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsCurrentQuestFailed) |
 | `IsCurrentSpell` | · | · | ✓ | ✓ | ✓ | `isCurrent = IsCurrentSpell(spellID)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/I.md#iscurrentspell) |
-| `IsCursorVisible` | ✓ | · | · | · | · | `visible = IsCursorVisible()` | [Blizzard docs](../api/Input.md#iscursorvisible) |
+| `IsCursorVisible` | ✓ | ✓ | · | · | · | `visible = IsCursorVisible()` | [Blizzard docs](../api/Input.md#iscursorvisible) |
 | `IsDebugBuild` | ✓ | ✓ | ✓ | ✓ | ✓ | `isDebugBuild = IsDebugBuild()` | [Blizzard docs](../api/Build.md#isdebugbuild) |
 | `IsDemonHunterAvailable` | ✓ | ✓ | · | · | · | `available = IsDemonHunterAvailable()` | [Blizzard docs](../api/Expansion.md#isdemonhunteravailable) |
 | `IsDisplayChannelModerator` | ✓ | ✓ | ✓ | ✓ | ✓ | `IsDisplayChannelModerator()` | [wiki](https://warcraft.wiki.gg/wiki/API_IsDisplayChannelModerator) |

@@ -7,10 +7,10 @@
 | `RaidProfileExists` | ✓ | ✓ | ✓ | ✓ | ✓ | `RaidProfileExists(profile)` | [wiki](https://warcraft.wiki.gg/wiki/API_RaidProfileExists) |
 | `RaidProfileHasUnsavedChanges` | ✓ | ✓ | ✓ | ✓ | ✓ | `RaidProfileHasUnsavedChanges()` | [wiki](https://warcraft.wiki.gg/wiki/API_RaidProfileHasUnsavedChanges) |
 | `RandomRoll` | ✓ | ✓ | ✓ | ✓ | ✓ | `RandomRoll(min, max)` | [Blizzard docs](../api/PlayerScript.md#randomroll) |
-| `ReagentsFromBankAllowed` | ✓ | · | · | · | · | `allowed = ReagentsFromBankAllowed()` | [Blizzard docs](../api/PlayerScript.md#reagentsfrombankallowed) |
+| `ReagentsFromBankAllowed` | ✓ | ✓ | · | · | · | `allowed = ReagentsFromBankAllowed()` | [Blizzard docs](../api/PlayerScript.md#reagentsfrombankallowed) |
 | `RedockChatWindows` | ✓ | ✓ | ✓ | ✓ | ✓ | `RedockChatWindows()` | [wiki](https://warcraft.wiki.gg/wiki/API_RedockChatWindows) |
 | `RefreshLFGList` | ✓ | ✓ | ✓ | ✓ | ✓ | `RefreshLFGList()` | [wiki](https://warcraft.wiki.gg/wiki/API_RefreshLFGList) |
-| `RegionalUniqueNamesEnabled` | ✓ | · | · | · | · | `result = RegionalUniqueNamesEnabled()` | [Blizzard docs](../api/Unit.md#regionaluniquenamesenabled) |
+| `RegionalUniqueNamesEnabled` | ✓ | ✓ | · | · | · | `result = RegionalUniqueNamesEnabled()` | [Blizzard docs](../api/Unit.md#regionaluniquenamesenabled) |
 | `RegisterEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `RegisterEventCallback(eventName, callback)` | [Blizzard docs](../api/FrameScript.md#registereventcallback) |
 | `RegisterStaticConstants` | ✓ | ✓ | ✓ | ✓ | ✓ | `RegisterStaticConstants(table)` | [wiki](https://warcraft.wiki.gg/wiki/API_RegisterStaticConstants) |
 | `RegisterUnitEventCallback` | ✓ | ✓ | ✓ | ✓ | ✓ | `RegisterUnitEventCallback(eventName, callback, unit)` | [Blizzard docs](../api/FrameScript.md#registeruniteventcallback) |

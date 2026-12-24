@@ -100,11 +100,11 @@
 | `TargetofTargetHealthCheck` | · | · | ✓ | ✓ | ✓ | `Blizzard_UnitFrame/Classic/TargetFrame.lua:986` (Era) |
 | `TaskPOI_OnEnter` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/WorldMapFrame.lua:166` (Forever) |
 | `TaskPOI_OnLeave` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/WorldMapFrame.lua:188` (Forever) |
-| `TaxiFrame_OnEvent` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:127` (Forever) |
-| `TaxiFrame_OnLoad` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:37` (Forever) |
-| `TaxiFrame_OnShow` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:43` (Forever) |
-| `TaxiNodeOnButtonEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:134` (Forever) |
-| `TaxiNodeOnButtonLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:210` (Forever) |
+| `TaxiFrame_OnEvent` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:127` (Forever) |
+| `TaxiFrame_OnLoad` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:37` (Forever) |
+| `TaxiFrame_OnShow` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:43` (Forever) |
+| `TaxiNodeOnButtonEnter` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:134` (Forever) |
+| `TaxiNodeOnButtonLeave` | ✓ | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Shared/TaxiFrame.lua:210` (Forever) |
 | `tCompare` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:110` (Forever) |
 | `tContains` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:79` (Era) |
 | `tDeleteItem` | · | · | ✓ | ✓ | ✓ | `Blizzard_SharedXMLBase/TableUtil.lua:59` (Era) |
@@ -208,7 +208,7 @@
 | `ToggleDropDownMenu` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/UIDropDownMenu.lua:1048` (Forever) |
 | `ToggleEncounterJournal` | · | ✓ | · | · | ✓ | `Blizzard_EncounterJournal/Blizzard_EncounterJournal_Bootstrap.lua:10` (Retail) |
 | `ToggleEngravingFrame` | · | · | ✓ | · | · | `Blizzard_CharacterFrame/Vanilla/PaperDollFrame.lua:934` (Era) |
-| `ToggleExpansionLandingPage` | · | ✓ | · | · | · | `Blizzard_ExpansionLandingPage/Blizzard_ExpansionLandingPage.lua:12` (Retail) |
+| `ToggleExpansionLandingPage` | · | ✓ | · | · | · | `Blizzard_ExpansionLandingPage/Blizzard_ExpansionLandingPage.lua:14` (Retail) |
 | `ToggleFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_GlueParent/Mainline/GlueParent.lua:646` (Forever) |
 | `ToggleFramerate` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Classic/WorldFrame.lua:5` (Era) |
 | `ToggleFriendsFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FriendsFrame/Camelot/FriendsFrame.lua:1263` (Forever) |
@@ -218,7 +218,7 @@
 | `ToggleGarrisonBuildingUI` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:6` (Retail) |
 | `ToggleGarrisonMissionUI` | · | ✓ | · | · | · | `Blizzard_GarrisonUI/Mainline/Blizzard_GarrisonUI_Bootstrap.lua:12` (Retail) |
 | `ToggleGlyphFrame` | · | · | · | · | ✓ | `Blizzard_UIParent/Cata/UIParent.lua:335` (MoP) |
-| `ToggleGroupFinderFrame` | ✓ | · | · | · | · | `Blizzard_Game/Shared/Game.lua:73` (Forever) |
+| `ToggleGroupFinderFrame` | ✓ | ✓ | · | · | · | `Blizzard_Game/Shared/Game.lua:73` (Forever) |
 | `ToggleGuildEventLog` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIPanels_Game/Classic/FriendsFrame.lua:2828` (Era) |
 | `ToggleGuildFinder` | ✓ | ✓ | · | · | · | `Blizzard_Communities/CommunitiesFrame.lua:546` (Forever) |
 | `ToggleGuildFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Game/Classic/Game.lua:1` (Forever) |
@@ -230,7 +230,7 @@
 | `ToggleLFDParentFrame` | · | ✓ | · | · | · | `Blizzard_GroupFinder/Mainline/PVEFrame.lua:57` (Retail) |
 | `ToggleLFGFrame` | · | · | ✓ | ✓ | ✓ | `Blizzard_UIParent/Shared/UIParent.lua:94` (Era) |
 | `ToggleLootHistoryFrame` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_FrameXML/Mainline/LootHistory.lua:665` (Forever) |
-| `ToggleLootRollFrame` | ✓ | · | · | · | · | `Blizzard_UIPanels_Game/Mainline/GroupLootFrame.lua:1053` (Forever) |
+| `ToggleLootRollFrame` | ✓ | ✓ | · | · | · | `Blizzard_UIPanels_Game/Mainline/GroupLootFrame.lua:1053` (Forever) |
 | `ToggleMajorFactionRenown` | ✓ | ✓ | · | · | · | `Blizzard_MajorFactions/Blizzard_MajorFactionsLandingTemplates.lua:320` (Forever) |
 | `ToggleMessageDest` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1364` (Forever) |
 | `ToggleMessageSource` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ChatFrame/Mainline/ChatConfigFrame.lua:1352` (Forever) |
@@ -342,7 +342,7 @@
 | `TruncatedButton_OnSizeChanged` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:752` (Forever) |
 | `TruncatedTooltipScript_OnEnter` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:775` (Forever) |
 | `TruncatedTooltipScript_OnLeave` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua:785` (Forever) |
-| `TryAddHonorColumn` | ✓ | · | · | · | · | `Blizzard_PVPMatch/Camelot/PVPMatchTableOverrides.lua:37` (Forever) |
+| `TryAddHonorColumn` | ✓ | ✓ | · | · | · | `Blizzard_PVPMatch/Camelot/PVPMatchTableOverrides.lua:37` (Forever) |
 | `TryShowAnimaDiversionFrame` | ✓ | ✓ | · | · | · | `Blizzard_AnimaDiversionUI/Blizzard_AnimaDiversionUI_Bootstrap.lua:6` (Forever) |
 | `TryShowCovenantPreviewFrame` | ✓ | ✓ | · | · | · | `Blizzard_CovenantPreviewUI/Blizzard_CovenantPreviewUI_Bootstrap.lua:6` (Forever) |
 | `TryUseActionButton` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_ActionBar/Shared/ActionButton.lua:108` (Forever) |

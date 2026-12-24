@@ -14,12 +14,12 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetCurrentRenownLevel](#c_majorfactionsgetcurrentrenownlevel) | ✓ | ✓ | · | · | · |
 | [GetMajorFactionData](#c_majorfactionsgetmajorfactiondata) | ✓ | ✓ | · | · | · |
 | [GetMajorFactionIDs](#c_majorfactionsgetmajorfactionids) | ✓ | ✓ | · | · | · |
-| [GetMajorFactionProgressionInfo](#c_majorfactionsgetmajorfactionprogressioninfo) | ✓ | · | · | · | · |
+| [GetMajorFactionProgressionInfo](#c_majorfactionsgetmajorfactionprogressioninfo) | ✓ | ✓ | · | · | · |
 | [GetMajorFactionRenownInfo](#c_majorfactionsgetmajorfactionrenowninfo) | ✓ | ✓ | · | · | · |
 | [GetRenownLevels](#c_majorfactionsgetrenownlevels) | ✓ | ✓ | · | · | · |
 | [GetRenownNPCFactionID](#c_majorfactionsgetrenownnpcfactionid) | ✓ | ✓ | · | · | · |
 | [GetRenownRewardsForLevel](#c_majorfactionsgetrenownrewardsforlevel) | ✓ | ✓ | · | · | · |
-| [GetTotalReputationForRenownLevel](#c_majorfactionsgettotalreputationforrenownlevel) | ✓ | · | · | · | · |
+| [GetTotalReputationForRenownLevel](#c_majorfactionsgettotalreputationforrenownlevel) | ✓ | ✓ | · | · | · |
 | [HasMaximumRenown](#c_majorfactionshasmaximumrenown) | ✓ | ✓ | · | · | · |
 | [IsMajorFactionHiddenFromExpansionPage](#c_majorfactionsismajorfactionhiddenfromexpansionpage) | ✓ | ✓ | · | · | · |
 | [IsWeeklyRenownCapped](#c_majorfactionsisweeklyrenowncapped) | ✓ | ✓ | · | · | · |
@@ -82,7 +82,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.GetMajorFactionProgressionInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 data = C_MajorFactions.GetMajorFactionProgressionInfo(majorFactionID)
@@ -167,7 +167,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_MajorFactions.GetTotalReputationForRenownLevel
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 totalReputation = C_MajorFactions.GetTotalReputationForRenownLevel(majorFactionID, renownLevel)
@@ -327,8 +327,6 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `name` | `cstring` |  |
@@ -353,34 +351,9 @@ Flags: `SynchronousEvent`
 | `renownTrackLevelEffectID` | `number?` |  |
 | `playerCompanionID` | `number?` |  |
 
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `name` | `cstring` |  |
-| `description` | `cstring` |  |
-| `highlights` | [`RenownHighlightInfo[]`](#renownhighlightinfo) |  |
-| `factionID` | `number` |  |
-| `expansionID` | `number` |  |
-| `bountySetID` | `number` |  |
-| `isUnlocked` | `bool` |  |
-| `useJourneyUnlockToast` | `bool` |  |
-| `unlockDescription` | `cstring?` |  |
-| `uiPriority` | `number` |  |
-| `renownLevel` | `number` |  |
-| `maxLevel` | `number` |  |
-| `renownReputationEarned` | `number` |  |
-| `renownLevelThreshold` | `number` |  |
-| `textureKit` | `textureKit` |  |
-| `celebrationSoundKit` | `number` |  |
-| `renownFanfareSoundKitID` | `number` |  |
-| `factionFontColor` | [`DBColorExport?`](UIColorShared.md#dbcolorexport) |  |
-| `renownTrackLevelEffectID` | `number?` |  |
-| `playerCompanionID` | `number?` |  |
-
 ### MajorFactionProgressionInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

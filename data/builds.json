@@ -2,26 +2,26 @@
   "forever": {
     "branch": "forever",
     "label": "WoW Forever (modern Mainline client, Classic-level content; project WOW_PROJECT_CAMELOT)",
-    "build": "1.60.1 (71139) 2026-11-25 19:16:23 +0000"
+    "build": "1.60.1 (71619)"
   },
   "retail": {
     "branch": "live",
     "label": "Retail (The War Within / Midnight line)",
-    "build": "12.1.5 (70961)"
+    "build": "12.1.7 (71586)"
   },
   "era": {
     "branch": "classic_era",
     "label": "Classic Era (Vanilla 1.15.x, incl. Hardcore/SoD realms)",
-    "build": "1.15.9 (70576)"
+    "build": "1.15.9 (71313)"
   },
   "tbc": {
     "branch": "classic_anniversary",
     "label": "Anniversary realms (TBC Classic 2.5.x client)",
-    "build": "2.5.6 (70577)"
+    "build": "2.5.6 (71321)"
   },
   "mop": {
     "branch": "classic",
     "label": "Progression Classic (MoP Classic 5.5.x client)",
-    "build": "5.5.4 (71089)"
+    "build": "5.5.4 (71317)"
   }
 }

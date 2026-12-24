@@ -11,13 +11,13 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [GetCategorizeTrainerUI](#c_trainergetcategorizetrainerui) | ✓ | · | · | · | · |
-| [GetTrainerType](#c_trainergettrainertype) | ✓ | · | · | · | · |
-| [SetCategorizeTrainerUI](#c_trainersetcategorizetrainerui) | ✓ | · | · | · | · |
+| [GetCategorizeTrainerUI](#c_trainergetcategorizetrainerui) | ✓ | ✓ | · | · | · |
+| [GetTrainerType](#c_trainergettrainertype) | ✓ | ✓ | · | · | · |
+| [SetCategorizeTrainerUI](#c_trainersetcategorizetrainerui) | ✓ | ✓ | · | · | · |
 
 ### C_Trainer.GetCategorizeTrainerUI
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 value = C_Trainer.GetCategorizeTrainerUI()
@@ -29,7 +29,7 @@ value = C_Trainer.GetCategorizeTrainerUI()
 
 ### C_Trainer.GetTrainerType
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 trainerType = C_Trainer.GetTrainerType()
@@ -41,7 +41,7 @@ trainerType = C_Trainer.GetTrainerType()
 
 ### C_Trainer.SetCategorizeTrainerUI
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Trainer.SetCategorizeTrainerUI(value)

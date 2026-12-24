@@ -11,14 +11,14 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [CanShow](#c_externaleventurlcanshow) | ✓ | · | · | · | · |
+| [CanShow](#c_externaleventurlcanshow) | ✓ | ✓ | · | · | · |
 | [HasURL](#c_externaleventurlhasurl) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsNew](#c_externaleventurlisnew) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [LaunchURL](#c_externaleventurllaunchurl) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_ExternalEventURL.CanShow
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 canShow = C_ExternalEventURL.CanShow()
@@ -66,21 +66,12 @@ Flags: `HasRestrictions`
 
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [EXTERNAL_EVENT_LAUNCH_URL_FAILED](#external_event_launch_url_failed) | · | ✓ | · | · | · |
-| [EXTERNAL_EVENT_LAUNCH_URL_RESULT](#external_event_launch_url_result) | ✓ | · | · | · | · |
-| [EXTERNAL_EVENT_URL_CHANGED](#external_event_url_changed) | ✓ | · | · | · | · |
-
-### EXTERNAL_EVENT_LAUNCH_URL_FAILED
-
-**Versions:** Retail `[-R---]`
-
-No payload.
-
-Flags: `SynchronousEvent`
+| [EXTERNAL_EVENT_LAUNCH_URL_RESULT](#external_event_launch_url_result) | ✓ | ✓ | · | · | · |
+| [EXTERNAL_EVENT_URL_CHANGED](#external_event_url_changed) | ✓ | ✓ | · | · | · |
 
 ### EXTERNAL_EVENT_LAUNCH_URL_RESULT
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -90,7 +81,7 @@ Flags: `SynchronousEvent`
 
 ### EXTERNAL_EVENT_URL_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

@@ -28,11 +28,11 @@
 | `LFG_LIST_ENTRY_EXPIRED_TOO_MANY_PLAYERS` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_LFGList](../api/C_LFGList.md#lfg_list_entry_expired_too_many_players) |
 | `LFG_LIST_JOINED_GROUP` | ✓ | ✓ | ✓ | ✓ | ✓ | searchResultID: number, groupName: kstringLfgListChat | [C_LFGList](../api/C_LFGList.md#lfg_list_joined_group) |
 | `LFG_LIST_REVEALED_CENSORED_ACTIVE_ENTRY` | ✓ | ✓ | · | · | · |  | [C_LFGList](../api/C_LFGList.md#lfg_list_revealed_censored_active_entry) |
-| `LFG_LIST_ROLE_UPDATE` | ✓ | · | ✓ | ✓ | ✓ |  | [C_LFGListRoles](../api/C_LFGListRoles.md#lfg_list_role_update) |
+| `LFG_LIST_ROLE_UPDATE` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_LFGListRoles](../api/C_LFGListRoles.md#lfg_list_role_update) |
 | `LFG_LIST_SEARCH_FAILED` | ✓ | ✓ | ✓ | ✓ | ✓ | reason: cstring? | [C_LFGList](../api/C_LFGList.md#lfg_list_search_failed) |
 | `LFG_LIST_SEARCH_RESULTS_RECEIVED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_LFGList](../api/C_LFGList.md#lfg_list_search_results_received) |
 | `LFG_LIST_SEARCH_RESULT_UPDATED` | ✓ | ✓ | ✓ | ✓ | ✓ | searchResultID: number | [C_LFGList](../api/C_LFGList.md#lfg_list_search_result_updated) |
-| `LFG_LIST_SHOW_SEARCH` | ✓ | · | · | · | · | activityIDsFilter: number[]?, showAllLevelRanges: bool | [C_LFGList](../api/C_LFGList.md#lfg_list_show_search) |
+| `LFG_LIST_SHOW_SEARCH` | ✓ | ✓ | · | · | · | activityIDsFilter: number[]?, showAllLevelRanges: bool | [C_LFGList](../api/C_LFGList.md#lfg_list_show_search) |
 | `LFG_LIST_UPDATE_SEARCH_RESULTS` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_LFGList](../api/C_LFGList.md#lfg_list_update_search_results) |
 | `LFG_LOCK_INFO_RECEIVED` | ✓ | ✓ | ✓ | ✓ | ✓ |  | [C_LFGInfo](../api/C_LFGInfo.md#lfg_lock_info_received) |
 | `LFG_OFFER_CONTINUE` | ✓ | ✓ | ✓ | ✓ | ✓ | name: cstring, lfgDungeonsID: number, typeID: number | [C_LFGInfo](../api/C_LFGInfo.md#lfg_offer_continue) |

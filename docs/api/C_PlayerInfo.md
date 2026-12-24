@@ -50,7 +50,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsTravelersLogAvailable](#c_playerinfoistravelerslogavailable) | ✓ | ✓ | · | · | · |
 | [IsTutorialsTabAvailable](#c_playerinfoistutorialstabavailable) | ✓ | ✓ | · | · | · |
 | [IsXPUserDisabled](#c_playerinfoisxpuserdisabled) | · | · | ✓ | ✓ | ✓ |
-| [ShouldDisplaySurname](#c_playerinfoshoulddisplaysurname) | ✓ | · | · | · | · |
+| [ShouldDisplaySurname](#c_playerinfoshoulddisplaysurname) | ✓ | ✓ | · | · | · |
 | [UnitIsSameServer](#c_playerinfounitissameserver) | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### C_PlayerInfo.CanPlayerEnterChromieTime
@@ -244,7 +244,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 name = C_PlayerInfo.GetName(playerLocation)
@@ -260,7 +260,7 @@ name = C_PlayerInfo.GetName(playerLocation)
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 name = C_PlayerInfo.GetName(playerLocation)
@@ -273,8 +273,6 @@ name = C_PlayerInfo.GetName(playerLocation)
 | Return | Type | Notes |
 |---|---|---|
 | `name` | `string?` |  |
-
-Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_PlayerInfo.GetNativeDisplayID
 
@@ -638,7 +636,7 @@ isDisabled = C_PlayerInfo.IsXPUserDisabled()
 
 ### C_PlayerInfo.ShouldDisplaySurname
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 display = C_PlayerInfo.ShouldDisplaySurname()

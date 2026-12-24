@@ -163,6 +163,8 @@ Lua: `Enum.CombatAudioAlertPulsePercentValues`
 
 *Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
+**In Forever:**
+
 | Name | Value |
 |---|---|
 | `Off` | 0 |
@@ -175,6 +177,22 @@ Lua: `Enum.CombatAudioAlertPulsePercentValues`
 | `Under30Percent` | 7 |
 | `Under20Percent` | 8 |
 | `Under10Percent` | 9 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `Off` | 0 |
+| `Under90Percent` | 1 |
+| `Under80Percent` | 2 |
+| `Under70Percent` | 3 |
+| `Under60Percent` | 4 |
+| `Under50Percent` | 5 |
+| `Under40Percent` | 6 |
+| `Under30Percent` | 7 |
+| `Under20Percent` | 8 |
+| `Under10Percent` | 9 |
+| `AlwaysOn` | 10 |
 
 ### CombatAudioAlertSayIfTargetedType
 

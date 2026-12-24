@@ -63,7 +63,7 @@
 | `Voice_FormatTextForChannelID` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:42` (Forever) |
 | `Voice_GetChannelActivatedNotification` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:29` (Forever) |
 | `Voice_GetChannelActivatePrompt` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:24` (Forever) |
-| `Voice_GetChatChannelType` | ✓ | · | · | · | · | `Blizzard_Channels/Mainline/VoiceUtils.lua:14` (Forever) |
+| `Voice_GetChatChannelType` | ✓ | ✓ | · | · | · | `Blizzard_Channels/Mainline/VoiceUtils.lua:14` (Forever) |
 | `Voice_GetChatInfoForChannelType` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:12` (Forever) |
 | `Voice_GetCommunicationModeNotification` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceChatPrompt.lua:47` (Forever) |
 | `Voice_GetGameAlertStringFromStatusCode` | ✓ | ✓ | ✓ | ✓ | ✓ | `Blizzard_Channels/Classic/VoiceUtils.lua:107` (Forever) |

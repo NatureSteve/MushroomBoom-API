@@ -15,6 +15,8 @@ Lua: `Enum.BulkPurchaseResult`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `ResultOk` | 0 |
@@ -25,6 +27,22 @@ Lua: `Enum.BulkPurchaseResult`
 | `ResultSystemDisabled` | 5 |
 | `ResultInsufficientFunds` | 6 |
 | `ResultPurchaseTimeout` | 7 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `ResultOk` | 0 |
+| `ResultInProgress` | 1 |
+| `ResultPartialSuccess` | 2 |
+| `ResultFailed` | 3 |
+| `ResultTooManyProducts` | 4 |
+| `ResultSystemDisabled` | 5 |
+| `ResultInsufficientFunds` | 6 |
+| `ResultPurchaseTimeout` | 7 |
+| `ResultInvalidCurrencyType` | 8 |
+| `ResultFailedServerValidation` | 9 |
+| `ResultFailedServerValidationMissingAchievement` | 10 |
 
 ### BulkPurchaseStatus
 
@@ -177,7 +195,7 @@ Lua: `Enum.VasTransactionPurchaseResult`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -328,7 +346,7 @@ Lua: `Enum.VasTransactionPurchaseResult`
 | `DbHouseOwnerRestriction` | 20096 |
 | `EndDbErrors` | 20097 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

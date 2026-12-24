@@ -248,7 +248,7 @@ Lua: `Enum.BindingContext`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -263,7 +263,7 @@ Lua: `Enum.BindingContext`
 | `HousingEditorExteriorCustomizationMode` | 8 |
 | `GamepadModeInGameCore` | 9 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|

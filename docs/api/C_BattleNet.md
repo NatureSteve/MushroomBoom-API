@@ -12,8 +12,8 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
 | [AreFriendTagsEnabled](#c_battlenetarefriendtagsenabled) | ✓ | ✓ | · | · | · |
-| [AreHighResTexturesInstalled](#c_battlenetarehighrestexturesinstalled) | ✓ | · | ✓ | ✓ | ✓ |
-| [AreRealIDFriendsEnabled](#c_battlenetarerealidfriendsenabled) | ✓ | · | ◦ | ◦ | ◦ |
+| [AreHighResTexturesInstalled](#c_battlenetarehighrestexturesinstalled) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [AreRealIDFriendsEnabled](#c_battlenetarerealidfriendsenabled) | ✓ | ✓ | ◦ | ◦ | ◦ |
 | [AreTitleFriendCustomNamesEnabled](#c_battlenetaretitlefriendcustomnamesenabled) | ✓ | ✓ | · | · | · |
 | [AreTitleFriendsEnabled](#c_battlenetaretitlefriendsenabled) | ✓ | ✓ | · | · | · |
 | [BNCheckBattleTagInviteToRecentAlly](#c_battlenetbncheckbattletaginvitetorecentally) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -22,11 +22,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetAccountInfoByGUID](#c_battlenetgetaccountinfobyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAccountInfoByID](#c_battlenetgetaccountinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetCustomTitleFriendName](#c_battlenetgetcustomtitlefriendname) | ✓ | ✓ | · | · | · |
-| [GetDefaultTitleWhisperTarget](#c_battlenetgetdefaulttitlewhispertarget) | ✓ | · | · | · | · |
+| [GetDefaultTitleWhisperTarget](#c_battlenetgetdefaulttitlewhispertarget) | ✓ | ✓ | · | · | · |
 | [GetFriendAccountInfo](#c_battlenetgetfriendaccountinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetFriendGameAccountInfo](#c_battlenetgetfriendgameaccountinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetFriendInviteInfo](#c_battlenetgetfriendinviteinfo) | ✓ | ✓ | · | · | · |
-| [GetFriendLevelFromInviteText](#c_battlenetgetfriendlevelfrominvitetext) | ✓ | · | · | · | · |
+| [GetFriendLevelFromInviteText](#c_battlenetgetfriendlevelfrominvitetext) | ✓ | ✓ | · | · | · |
 | [GetFriendNumGameAccounts](#c_battlenetgetfriendnumgameaccounts) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameAccountInfoByGUID](#c_battlenetgetgameaccountinfobyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameAccountInfoByID](#c_battlenetgetgameaccountinfobyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -34,8 +34,9 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [InviteFriend](#c_battlenetinvitefriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsBattleNetFriendsListEnabled](#c_battlenetisbattlenetfriendslistenabled) | ✓ | ✓ | · | · | · |
 | [IsBattleNetFriendsListSupported](#c_battlenetisbattlenetfriendslistsupported) | ✓ | ✓ | · | · | · |
-| [IsFriendTagSupportedForCurrentGameType](#c_battlenetisfriendtagsupportedforcurrentgametype) | ✓ | · | · | · | · |
-| [IsGameAccountOnSameRealm](#c_battlenetisgameaccountonsamerealm) | ◦ | · | · | · | · |
+| [IsFriendTagSupportedForCurrentGameType](#c_battlenetisfriendtagsupportedforcurrentgametype) | ✓ | ✓ | · | · | · |
+| [IsGameAccountOnSameRealm](#c_battlenetisgameaccountonsamerealm) | ✓ | ✓ | · | · | · |
+| [IsSelf](#c_battlenetisself) | · | ◦ | · | · | · |
 | [SearchFriends](#c_battlenetsearchfriends) | ✓ | ✓ | · | · | · |
 | [SendGameData](#c_battlenetsendgamedata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SendTitleFriendInviteByName](#c_battlenetsendtitlefriendinvitebyname) | ✓ | ✓ | · | · | · |
@@ -43,7 +44,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [SendWhisper](#c_battlenetsendwhisper) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetAFK](#c_battlenetsetafk) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetAppearOffline](#c_battlenetsetappearoffline) | ✓ | ✓ | · | · | · |
-| [SetBlocked](#c_battlenetsetblocked) | ✓ | · | · | · | · |
+| [SetBlocked](#c_battlenetsetblocked) | ✓ | ✓ | · | · | · |
 | [SetCustomMessage](#c_battlenetsetcustommessage) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetCustomTitleFriendName](#c_battlenetsetcustomtitlefriendname) | ✓ | ✓ | · | · | · |
 | [SetDND](#c_battlenetsetdnd) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -63,7 +64,7 @@ areFriendTagsEnabled = C_BattleNet.AreFriendTagsEnabled()
 
 ### C_BattleNet.AreHighResTexturesInstalled
 
-**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 installed = C_BattleNet.AreHighResTexturesInstalled()
@@ -75,7 +76,7 @@ installed = C_BattleNet.AreHighResTexturesInstalled()
 
 ### C_BattleNet.AreRealIDFriendsEnabled
 
-**Versions:** Forever (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[F-etm]`
+**Versions:** Forever, Retail (also listed in Blizzard's export for Era, TBC, MoP, but not found in that client's function dump, so treat it as unavailable there) `[FRetm]`
 
 ```lua
 areRealIDFriendsEnabled = C_BattleNet.AreRealIDFriendsEnabled()
@@ -206,7 +207,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_BattleNet.GetDefaultTitleWhisperTarget
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 whisperTarget = C_BattleNet.GetDefaultTitleWhisperTarget(id)
@@ -280,7 +281,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_BattleNet.GetFriendLevelFromInviteText
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 friendLevel = C_BattleNet.GetFriendLevelFromInviteText(inviteText)
@@ -400,7 +401,7 @@ isBattleNetFriendsListSupported = C_BattleNet.IsBattleNetFriendsListSupported()
 
 ### C_BattleNet.IsFriendTagSupportedForCurrentGameType
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isFriendTagSupportedForCurrentGameType = C_BattleNet.IsFriendTagSupportedForCurrentGameType(friendTag)
@@ -418,7 +419,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_BattleNet.IsGameAccountOnSameRealm
 
-**Versions:** none (also listed in Blizzard's export for Forever, but not found in that client's function dump, so treat it as unavailable there) `[f----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isOnSameRealm = C_BattleNet.IsGameAccountOnSameRealm(id)
@@ -431,6 +432,24 @@ isOnSameRealm = C_BattleNet.IsGameAccountOnSameRealm(id)
 | Return | Type | Notes |
 |---|---|---|
 | `isOnSameRealm` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_BattleNet.IsSelf
+
+**Versions:** none (also listed in Blizzard's export for Retail, but not found in that client's function dump, so treat it as unavailable there) `[-r---]`
+
+```lua
+isSelf = C_BattleNet.IsSelf(bnetAccountID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `bnetAccountID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isSelf` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
@@ -543,7 +562,7 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_BattleNet.SetBlocked
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_BattleNet.SetBlocked(bnetAccountID, block)
@@ -696,7 +715,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -712,37 +731,6 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | `realmDisplayName` | `string?` |  |
 | `realmID` | `number?` |  |
 | `hasRealmInfo` | `bool` |  |
-| `factionName` | `string?` |  |
-| `raceName` | `string?` |  |
-| `classID` | `number?` |  |
-| `className` | `string?` |  |
-| `classFilename` | `cstring?` |  |
-| `areaName` | `string?` |  |
-| `characterLevel` | `number?` |  |
-| `richPresence` | `string?` |  |
-| `playerGuid` | `WOWGUID?` |  |
-| `canSummon` | `bool` |  |
-| `hasFocus` | `bool` |  |
-| `regionID` | `number` |  |
-| `isInCurrentRegion` | `bool` |  |
-| `timerunningSeasonID` | `number?` |  |
-| `subIcon` | `string?` |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `gameAccountID` | `number` |  |
-| `clientProgram` | `string` |  |
-| `isOnline` | `bool` |  |
-| `isGameBusy` | `bool` |  |
-| `isGameAFK` | `bool` |  |
-| `isAppearOffline` | `bool` |  |
-| `wowProjectID` | `number?` |  |
-| `characterName` | `string?` |  |
-| `realmName` | `string?` |  |
-| `realmDisplayName` | `string?` |  |
-| `realmID` | `number?` |  |
 | `factionName` | `string?` |  |
 | `raceName` | `string?` |  |
 | `classID` | `number?` |  |

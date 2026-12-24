@@ -102,7 +102,17 @@ Lua: `Enum.UnitMaximumHealthMode`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Name | Value |
 |---|---|
 | `Default` | 0 |
 | `WithAbsorbs` | 1 |
+
+**In Retail:**
+
+| Name | Value |
+|---|---|
+| `Default` | 0 |
+| `WithAbsorbs` | 1 |
+| `ExpandToFitAbsorbs` | 2 |

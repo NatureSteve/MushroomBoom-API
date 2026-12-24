@@ -11,7 +11,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [GetCursorCenterPosition](#getcursorcenterposition) | ✓ | · | · | · | · |
+| [GetCursorCenterPosition](#getcursorcenterposition) | ✓ | ✓ | · | · | · |
 | [GetCursorDelta](#getcursordelta) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetCursorPosition](#getcursorposition) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetMouseButtonClicked](#getmousebuttonclicked) | ✓ | ✓ | · | · | · |
@@ -20,7 +20,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetStringFromModifiers](#getstringfrommodifiers) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsAltKeyDown](#isaltkeydown) | ✓ | ✓ | · | · | · |
 | [IsControlKeyDown](#iscontrolkeydown) | ✓ | ✓ | · | · | · |
-| [IsCursorVisible](#iscursorvisible) | ✓ | · | · | · | · |
+| [IsCursorVisible](#iscursorvisible) | ✓ | ✓ | · | · | · |
 | [IsKeyDown](#iskeydown) | ✓ | ✓ | · | · | · |
 | [IsLeftAltKeyDown](#isleftaltkeydown) | ✓ | ✓ | · | · | · |
 | [IsLeftControlKeyDown](#isleftcontrolkeydown) | ✓ | ✓ | · | · | · |
@@ -45,7 +45,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### GetCursorCenterPosition
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 posX, posY = GetCursorCenterPosition()
@@ -168,7 +168,7 @@ down = IsControlKeyDown()
 
 ### IsCursorVisible
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 visible = IsCursorVisible()
@@ -468,11 +468,11 @@ Flags: `RequiresLimitedInput`, `MouseFocusValidForLimitedInput`, `SecretArgument
 
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [INPUT_DEVICE_INTERFACE_TRANSITION](#input_device_interface_transition) | ✓ | · | · | · | · |
+| [INPUT_DEVICE_INTERFACE_TRANSITION](#input_device_interface_transition) | ✓ | ✓ | · | · | · |
 
 ### INPUT_DEVICE_INTERFACE_TRANSITION
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

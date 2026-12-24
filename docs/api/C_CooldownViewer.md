@@ -206,22 +206,10 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** Forever, Retail `[FR---]`
 
-**In Forever:**
-
 | Field | Type | Notes |
 |---|---|---|
 | `spellID` | `number` | The persisted key for this item, shared by every rank of the spell. |
 | `displaySpellID` | `number` | The spell used for name, icon and tooltip: the highest known rank, or the lowest rank if none are known. |
-| `name` | `cstring` |  |
-| `iconID` | `fileID` |  |
-| `flags` | [`GroupBuffItemFlags`](CooldownViewerConstants.md#groupbuffitemflags) |  |
-| `isKnown` | `bool` |  |
-
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `spellID` | `number` |  |
 | `name` | `cstring` |  |
 | `iconID` | `fileID` |  |
 | `flags` | [`GroupBuffItemFlags`](CooldownViewerConstants.md#groupbuffitemflags) |  |

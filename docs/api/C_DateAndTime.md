@@ -21,7 +21,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetSecondsUntilWeeklyReset](#c_dateandtimegetsecondsuntilweeklyreset) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetServerTimeLocal](#c_dateandtimegetservertimelocal) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetWeeklyResetStartTime](#c_dateandtimegetweeklyresetstarttime) | ✓ | ✓ | · | · | · |
-| [IsDayTime](#c_dateandtimeisdaytime) | ✓ | · | · | · | · |
+| [IsDayTime](#c_dateandtimeisdaytime) | ✓ | ✓ | · | · | · |
 
 ### C_DateAndTime.AdjustTimeByDays
 
@@ -179,7 +179,7 @@ seconds = C_DateAndTime.GetWeeklyResetStartTime()
 
 ### C_DateAndTime.IsDayTime
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isDayTime = C_DateAndTime.IsDayTime()
@@ -193,11 +193,11 @@ isDayTime = C_DateAndTime.IsDayTime()
 
 | Event | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [DIEL_CYCLE_CHANGED](#diel_cycle_changed) | ✓ | · | · | · | · |
+| [DIEL_CYCLE_CHANGED](#diel_cycle_changed) | ✓ | ✓ | · | · | · |
 
 ### DIEL_CYCLE_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|

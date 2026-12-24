@@ -11,15 +11,16 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [CancelAutoRepeatSpell](#c_spellcancelautorepeatspell) | ✓ | · | · | · | · |
-| [CancelItemTempEnchantment](#c_spellcancelitemtempenchantment) | ✓ | · | · | · | · |
+| [CancelAutoRepeatSpell](#c_spellcancelautorepeatspell) | ✓ | ✓ | · | · | · |
+| [CancelItemTempEnchantment](#c_spellcancelitemtempenchantment) | ✓ | ✓ | · | · | · |
 | [CancelSpellByID](#c_spellcancelspellbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [DoesSpellExist](#c_spelldoesspellexist) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [EnableSpellRangeCheck](#c_spellenablespellrangecheck) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAuraStatChanges](#c_spellgetaurastatchanges) | ✓ | ✓ | · | · | · |
 | [GetBaseSpell](#c_spellgetbasespell) | ✓ | ✓ | · | · | · |
+| [GetConfirmationPromptHideOnEscape](#c_spellgetconfirmationprompthideonescape) | · | ✓ | · | · | · |
 | [GetDeadlyDebuffInfo](#c_spellgetdeadlydebuffinfo) | ✓ | ✓ | · | · | · |
-| [GetItemCooldown](#c_spellgetitemcooldown) | ✓ | · | · | · | · |
+| [GetItemCooldown](#c_spellgetitemcooldown) | ✓ | ✓ | · | · | · |
 | [GetItemModifiedAppearancesApplied](#c_spellgetitemmodifiedappearancesapplied) | ✓ | ✓ | · | · | · |
 | [GetLastCategoryCooldownSource](#c_spellgetlastcategorycooldownsource) | ✓ | ✓ | · | · | · |
 | [GetMawPowerLinkBySpellID](#c_spellgetmawpowerlinkbyspellid) | ✓ | ✓ | · | · | · |
@@ -49,9 +50,9 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetSpellSubtext](#c_spellgetspellsubtext) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSpellTexture](#c_spellgetspelltexture) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSpellTradeSkillLink](#c_spellgetspelltradeskilllink) | ✓ | ✓ | · | · | · |
-| [GetTargetSpellID](#c_spellgettargetspellid) | ✓ | · | · | · | · |
+| [GetTargetSpellID](#c_spellgettargetspellid) | ✓ | ✓ | · | · | · |
 | [GetVisibilityInfo](#c_spellgetvisibilityinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsActiveSpell](#c_spellisactivespell) | ✓ | · | · | · | · |
+| [IsActiveSpell](#c_spellisactivespell) | ✓ | ✓ | · | · | · |
 | [IsAutoAttackSpell](#c_spellisautoattackspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsAutoRepeatSpell](#c_spellisautorepeatspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsClassTalentSpell](#c_spellisclasstalentspell) | ✓ | ✓ | · | · | · |
@@ -73,7 +74,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsSpellPassive](#c_spellisspellpassive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsSpellUsable](#c_spellisspellusable) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PickupSpell](#c_spellpickupspell) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [PlaceTargetingSpellAtCursor](#c_spellplacetargetingspellatcursor) | ✓ | · | · | · | · |
+| [PlaceTargetingSpellAtCursor](#c_spellplacetargetingspellatcursor) | ✓ | ✓ | · | · | · |
 | [RequestLoadSpellData](#c_spellrequestloadspelldata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SetSpellAutoCastEnabled](#c_spellsetspellautocastenabled) | ✓ | ✓ | · | · | · |
 | [SpellHasRange](#c_spellspellhasrange) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -85,7 +86,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 ### C_Spell.CancelAutoRepeatSpell
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 wasCancelled = C_Spell.CancelAutoRepeatSpell()
@@ -101,7 +102,7 @@ Flags: `HasRestrictions`
 
 ### C_Spell.CancelItemTempEnchantment
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Spell.CancelItemTempEnchantment(weaponSlot, enchantmentType)
@@ -171,6 +172,8 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** Forever, Retail `[FR---]`
 
+**Signature in Forever:**
+
 ```lua
 healthChange, powerTypeChanges = C_Spell.GetAuraStatChanges(spellID)
 ```
@@ -183,6 +186,24 @@ healthChange, powerTypeChanges = C_Spell.GetAuraStatChanges(spellID)
 |---|---|---|
 | `healthChange` | `number` |  |
 | `powerTypeChanges` | [`PowerTypeChange[]`](#powertypechange) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Signature in Retail:**
+
+```lua
+healthChange, powerTypeChanges, statAuraChanges = C_Spell.GetAuraStatChanges(spellID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `healthChange` | `number` |  |
+| `powerTypeChanges` | [`PowerTypeChange[]`](#powertypechange) |  |
+| `statAuraChanges` | [`StatAuraChangeInfo?`](#stataurachangeinfo) |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
@@ -205,6 +226,26 @@ baseSpellID = C_Spell.GetBaseSpell(spellIdentifier, spec)
 
 Flags: `SecretArguments=AllowedWhenTainted`
 
+### C_Spell.GetConfirmationPromptHideOnEscape
+
+**Versions:** Retail `[-R---]`
+
+```lua
+hideOnEscape = C_Spell.GetConfirmationPromptHideOnEscape(spellID)
+```
+
+> Returns true if a confirmation prompt aura should be hidden when players press the escape key.
+
+| Argument | Type | Notes |
+|---|---|---|
+| `spellID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `hideOnEscape` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_Spell.GetDeadlyDebuffInfo
 
 **Versions:** Forever, Retail `[FR---]`
@@ -225,7 +266,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetItemCooldown
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellCooldownInfo = C_Spell.GetItemCooldown(itemID)
@@ -859,7 +900,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenTainted`
 
 ### C_Spell.GetTargetSpellID
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 spellID = C_Spell.GetTargetSpellID()
@@ -892,7 +933,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.IsActiveSpell
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isActiveSpell = C_Spell.IsActiveSpell(spellIdentifier, targetUnit?)
@@ -1323,7 +1364,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Spell.PlaceTargetingSpellAtCursor
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Spell.PlaceTargetingSpellAtCursor()
@@ -1554,3 +1595,13 @@ Flags: `SynchronousEvent`
 | `minRange` | `number` |  |
 | `maxRange` | `number` |  |
 | `spellID` | `number` |  |
+
+### StatAuraChangeInfo
+
+*Structure* · **Versions:** Retail `[-R---]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `maxStatChange` | `number` |  |
+| `critPercentChange` | `number` |  |
+| `meleeHitChanceTakenChange` | `number` |  |

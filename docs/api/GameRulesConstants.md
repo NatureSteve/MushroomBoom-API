@@ -46,3 +46,14 @@ Lua: `Enum.GameRuleType`
 | `Int` | 0 |
 | `Float` | 1 |
 | `Bool` | 2 |
+
+### RewardsShopFlags
+
+Lua: `Enum.RewardsShopFlags`
+
+*Enumeration* · **Versions:** Retail `[-R---]`
+
+| Name | Value |
+|---|---|
+| `None` | 0 |
+| `Enabled` | 1 |

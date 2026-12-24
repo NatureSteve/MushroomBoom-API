@@ -37,8 +37,8 @@ objects = C_System.GetFrameStack()
 | [GENERIC_ERROR](#generic_error) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GLOBAL_MOUSE_DOWN](#global_mouse_down) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GLOBAL_MOUSE_UP](#global_mouse_up) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GLOBAL_REGION_MOUSE_DOWN](#global_region_mouse_down) | ✓ | · | · | · | · |
-| [GLOBAL_REGION_MOUSE_UP](#global_region_mouse_up) | ✓ | · | · | · | · |
+| [GLOBAL_REGION_MOUSE_DOWN](#global_region_mouse_down) | ✓ | ✓ | · | · | · |
+| [GLOBAL_REGION_MOUSE_UP](#global_region_mouse_up) | ✓ | ✓ | · | · | · |
 | [INITIAL_HOTFIXES_APPLIED](#initial_hotfixes_applied) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [LOC_RESULT](#loc_result) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [LOGOUT_CANCEL](#logout_cancel) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -49,9 +49,9 @@ objects = C_System.GetFrameStack()
 | [PLAYER_LOGOUT](#player_logout) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PLAYER_QUITING](#player_quiting) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SEARCH_DB_LOADED](#search_db_loaded) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SHARD_TRANSFER](#shard_transfer) | ✓ | · | · | · | · |
-| [SHARD_TRANSFER_CANCELLED](#shard_transfer_cancelled) | ✓ | · | · | · | · |
-| [SHARD_TRANSFER_IMMINENT](#shard_transfer_imminent) | ✓ | · | · | · | · |
+| [SHARD_TRANSFER](#shard_transfer) | ✓ | ✓ | · | · | · |
+| [SHARD_TRANSFER_CANCELLED](#shard_transfer_cancelled) | ✓ | ✓ | · | · | · |
+| [SHARD_TRANSFER_IMMINENT](#shard_transfer_imminent) | ✓ | ✓ | · | · | · |
 | [STREAMING_ICON](#streaming_icon) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [SYSMSG](#sysmsg) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [TIME_PLAYED_MSG](#time_played_msg) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -133,7 +133,7 @@ Flags: `SynchronousEvent`
 
 ### GLOBAL_REGION_MOUSE_DOWN
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -144,7 +144,7 @@ Flags: `SynchronousEvent`
 
 ### GLOBAL_REGION_MOUSE_UP
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -240,7 +240,7 @@ Flags: `SynchronousEvent`
 
 ### SHARD_TRANSFER
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -248,7 +248,7 @@ Flags: `SynchronousEvent`
 
 ### SHARD_TRANSFER_CANCELLED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -256,7 +256,7 @@ Flags: `SynchronousEvent`
 
 ### SHARD_TRANSFER_IMMINENT
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 

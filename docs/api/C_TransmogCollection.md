@@ -60,7 +60,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetSourceRequiredHoliday](#c_transmogcollectiongetsourcerequiredholiday) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetUncollectedShown](#c_transmogcollectiongetuncollectedshown) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetValidAppearanceSourcesForClass](#c_transmogcollectiongetvalidappearancesourcesforclass) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [HasAnyAppearance](#c_transmogcollectionhasanyappearance) | ✓ | · | · | · | · |
+| [HasAnyAppearance](#c_transmogcollectionhasanyappearance) | ✓ | ✓ | · | · | · |
 | [HasFavorites](#c_transmogcollectionhasfavorites) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsAppearanceHiddenVisual](#c_transmogcollectionisappearancehiddenvisual) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsCategoryValidForItem](#c_transmogcollectioniscategoryvalidforitem) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -388,7 +388,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 appearances = C_TransmogCollection.GetCategoryAppearances(category, transmogLocation?, option?)
@@ -406,7 +406,7 @@ appearances = C_TransmogCollection.GetCategoryAppearances(category, transmogLoca
 
 Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 appearances = C_TransmogCollection.GetCategoryAppearances(category, transmogLocation?)
@@ -421,7 +421,7 @@ appearances = C_TransmogCollection.GetCategoryAppearances(category, transmogLoca
 |---|---|---|
 | `appearances` | [`TransmogCategoryAppearanceInfo[]`](#transmogcategoryappearanceinfo) |  |
 
-Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
+Flags: `MayReturnNothing`
 
 ### C_TransmogCollection.GetCategoryCollectedCount
 
@@ -928,7 +928,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_TransmogCollection.HasAnyAppearance
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 hasAnyAppearance = C_TransmogCollection.HasAnyAppearance()
@@ -1541,7 +1541,7 @@ Lua: `Enum.TransmogCameraVariation`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1559,7 +1559,7 @@ Lua: `Enum.TransmogCameraVariation`
 | `isValidForEquippedItem` | `bool` |  |
 | `alwaysShowItem` | `bool?` | For internal testing only |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|

@@ -1,6 +1,6 @@
 # C_LootFrame
 
-- **Present in:** Forever
+- **Present in:** Forever, Retail
 - **Namespace:** `C_LootFrame` (functions are called as `C_LootFrame.Name(...)`)
 - **Blizzard system name(s):** LootFrame
 - **Source file(s):** `LootFrameDocumentation.lua`
@@ -11,11 +11,11 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [TryAutoLoot](#c_lootframetryautoloot) | ✓ | · | · | · | · |
+| [TryAutoLoot](#c_lootframetryautoloot) | ✓ | ✓ | · | · | · |
 
 ### C_LootFrame.TryAutoLoot
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_LootFrame.TryAutoLoot()

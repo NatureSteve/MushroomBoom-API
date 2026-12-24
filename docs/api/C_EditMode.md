@@ -14,7 +14,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [ConvertLayoutInfoToString](#c_editmodeconvertlayoutinfotostring) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ConvertStringToLayoutInfo](#c_editmodeconvertstringtolayoutinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAccountSettings](#c_editmodegetaccountsettings) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetEditModeDefaultLayout](#c_editmodegeteditmodedefaultlayout) | ✓ | · | · | · | · |
+| [GetEditModeDefaultLayout](#c_editmodegeteditmodedefaultlayout) | ✓ | ✓ | · | · | · |
 | [GetLayouts](#c_editmodegetlayouts) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsValidLayoutName](#c_editmodeisvalidlayoutname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [OnEditModeExit](#c_editmodeoneditmodeexit) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -74,7 +74,7 @@ accountSettings = C_EditMode.GetAccountSettings()
 
 ### C_EditMode.GetEditModeDefaultLayout
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 defaultLayout = C_EditMode.GetEditModeDefaultLayout()
@@ -230,7 +230,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -239,7 +239,7 @@ Flags: `SynchronousEvent`
 | `interfaceStyle` | [`InputDeviceInterfaceType?`](InputConstants.md#inputdeviceinterfacetype) |  |
 | `systems` | [`EditModeSystemInfo[]`](#editmodesysteminfo) |  |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|

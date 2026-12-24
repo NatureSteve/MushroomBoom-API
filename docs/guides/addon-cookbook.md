@@ -33,6 +33,9 @@ like **Retail, not like Classic Era**:
   strictly Forever enforces it).
 - Old global names (`GetItemInfo`, `GetSpellInfo`, `GetContainerItemInfo`) are gone; use `C_Item`, `C_Spell`,
   `C_Container`. Bags, mail, loot and sound functions below are all `[FRETM]`.
+- **No realm names:** since the 1.60.1 hotfix of about 20 November 2026, `GetRealmName()` returns `""` and realm
+  IDs return `0` in Forever. Don't key saved data by realm there; see [whats-new.md](whats-new.md).
+- Test builds already change some of this; see [whats-new.md](whats-new.md) before starting a new addon.
 
 ## Detecting the flavor at runtime
 
@@ -42,11 +45,11 @@ local isRetail  = WOW_PROJECT_ID == WOW_PROJECT_MAINLINE
 local isEra     = WOW_PROJECT_ID == WOW_PROJECT_CLASSIC          -- 1.15.x Era, Hardcore, SoD
 local isTBC     = WOW_PROJECT_ID == WOW_PROJECT_BURNING_CRUSADE_CLASSIC  -- 2.5.x (Anniversary)
 local isMoP     = WOW_PROJECT_ID == WOW_PROJECT_MISTS_CLASSIC    -- 5.5.x
-local _, _, _, tocVersion = GetBuildInfo()                       -- 16001, 11509, 20506, 50504, 120105 ...
+local _, _, _, tocVersion = GetBuildInfo()                       -- 16001, 11509, 20506, 50504, 120107 ...
 ```
 
 The `## Interface:` line in a `.toc` must match the client: 16001 (Forever 1.60.1), 11509 (Era 1.15.9), 20506 (2.5.6), 50504 (5.5.4),
-120105 (Retail 12.1.5). These numbers are the fourth return of `GetBuildInfo()` in the client dumps this repo was
+120107 (Retail 12.1.7). These numbers are the fourth return of `GetBuildInfo()` in the client dumps this repo was
 built from. A `.toc` can list several, comma separated, or you can ship `MyAddon_Vanilla.toc`, `MyAddon_TBC.toc`,
 `MyAddon_Mists.toc` and `MyAddon_Mainline.toc`; Blizzard's own UI uses the `_Vanilla`, `_TBC`, `_Mists`, `_Mainline` and `_Classic` suffixes, and `WOW_PROJECT_*` constants were checked in the UI source.
 

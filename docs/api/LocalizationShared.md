@@ -26,7 +26,7 @@ Lua: `Enum.AbbreviationDataError`
 
 Lua: `Enum.NamePartType`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

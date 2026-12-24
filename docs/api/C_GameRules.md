@@ -11,40 +11,47 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 
 | Function | Forever | Retail | Era | TBC | MoP |
 |---|---|---|---|---|---|
-| [AccountHasSDEnabled](#c_gamerulesaccounthassdenabled) | ✓ | · | · | · | · |
+| [AccountHasSDEnabled](#c_gamerulesaccounthassdenabled) | ✓ | ✓ | · | · | · |
+| [AlreadyShownOnce](#c_gamerulesalreadyshownonce) | · | ✓ | · | · | · |
 | [AutoConnectToGameModeRealm](#c_gamerulesautoconnecttogamemoderealm) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [DoesGameModeHavePromo](#c_gamerulesdoesgamemodehavepromo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetActiveGameMode](#c_gamerulesgetactivegamemode) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetActiveGameModeForSplashScreen](#c_gamerulesgetactivegamemodeforsplashscreen) | · | ✓ | · | · | · |
+| [GetActiveGameModeRecIdForSplashScreen](#c_gamerulesgetactivegamemoderecidforsplashscreen) | · | ✓ | · | · | · |
 | [GetCurrentEventRealmQueues](#c_gamerulesgetcurrenteventrealmqueues) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetCurrentGameModeDisplayInfo](#c_gamerulesgetcurrentgamemodedisplayinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetCurrentGameModeRecordID](#c_gamerulesgetcurrentgamemoderecordid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetDisplayedGameModeRecordIDAtIndex](#c_gamerulesgetdisplayedgamemoderecordidatindex) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetForeverExperiencePreset](#c_gamerulesgetforeverexperiencepreset) | ✓ | · | · | · | · |
+| [GetForeverExperiencePreset](#c_gamerulesgetforeverexperiencepreset) | ✓ | ✓ | · | · | · |
 | [GetGameModeDisplayInfoByRecordID](#c_gamerulesgetgamemodedisplayinfobyrecordid) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameModeGlueScreenName](#c_gamerulesgetgamemodegluescreenname) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameModePromoGlobalString](#c_gamerulesgetgamemodepromoglobalstring) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameRuleAsFloat](#c_gamerulesgetgameruleasfloat) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetGameRuleAsFrameStrata](#c_gamerulesgetgameruleasframestrata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNumDisplayedGameModes](#c_gamerulesgetnumdisplayedgamemodes) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsAccountKeyBindingsEnabled](#c_gamerulesisaccountkeybindingsenabled) | · | ✓ | · | · | · |
 | [IsCharacterlessLoginActive](#c_gamerulesischaracterlessloginactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsClassAllowedForGameMode](#c_gamerulesisclassallowedforgamemode) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsGameModeEnabled](#c_gamerulesisgamemodeenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsGameRuleActive](#c_gamerulesisgameruleactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsHardcoreActive](#c_gamerulesishardcoreactive) | ✓ | · | ✓ | ✓ | ✓ |
+| [IsHardcoreActive](#c_gamerulesishardcoreactive) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsMultiActionBarVisibilityForced](#c_gamerulesismultiactionbarvisibilityforced) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsPersonalResourceDisplayEnabled](#c_gamerulesispersonalresourcedisplayenabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsPlunderstorm](#c_gamerulesisplunderstorm) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [IsSDHDToggleEnabled](#c_gamerulesissdhdtoggleenabled) | ✓ | · | · | · | · |
-| [IsSelfFoundAllowed](#c_gamerulesisselffoundallowed) | ✓ | · | ✓ | ✓ | ✓ |
+| [IsRewardsShopEnabled](#c_gamerulesisrewardsshopenabled) | · | ✓ | · | · | · |
+| [IsSDHDToggleEnabled](#c_gamerulesissdhdtoggleenabled) | ✓ | ✓ | · | · | · |
+| [IsSelfFoundAllowed](#c_gamerulesisselffoundallowed) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsStandard](#c_gamerulesisstandard) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsWoWHack](#c_gamerulesiswowhack) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [SetForeverExperiencePresetPostLogin](#c_gamerulessetforeverexperiencepresetpostlogin) | ✓ | · | · | · | · |
-| [SetForeverExperiencePresetPreLogin](#c_gamerulessetforeverexperiencepresetprelogin) | ✓ | · | · | · | · |
-| [SetSDHDToggleValue](#c_gamerulessetsdhdtogglevalue) | ✓ | · | · | · | · |
+| [SetAlreadyShownOnce](#c_gamerulessetalreadyshownonce) | · | ✓ | · | · | · |
+| [SetForeverExperiencePresetPostLogin](#c_gamerulessetforeverexperiencepresetpostlogin) | ✓ | ✓ | · | · | · |
+| [SetForeverExperiencePresetPreLogin](#c_gamerulessetforeverexperiencepresetprelogin) | ✓ | ✓ | · | · | · |
+| [SetSDHDToggleValue](#c_gamerulessetsdhdtogglevalue) | ✓ | ✓ | · | · | · |
+| [ShouldShowGameModeSplashScreen](#c_gamerulesshouldshowgamemodesplashscreen) | · | ✓ | · | · | · |
 
 ### C_GameRules.AccountHasSDEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isSDEnabled = C_GameRules.AccountHasSDEnabled()
@@ -53,6 +60,18 @@ isSDEnabled = C_GameRules.AccountHasSDEnabled()
 | Return | Type | Notes |
 |---|---|---|
 | `isSDEnabled` | `bool` |  |
+
+### C_GameRules.AlreadyShownOnce
+
+**Versions:** Retail `[-R---]`
+
+```lua
+alreadyShownOnce = C_GameRules.AlreadyShownOnce()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `alreadyShownOnce` | `bool` |  |
 
 ### C_GameRules.AutoConnectToGameModeRealm
 
@@ -97,6 +116,30 @@ gameMode = C_GameRules.GetActiveGameMode()
 | Return | Type | Notes |
 |---|---|---|
 | `gameMode` | `GameMode` |  |
+
+### C_GameRules.GetActiveGameModeForSplashScreen
+
+**Versions:** Retail `[-R---]`
+
+```lua
+activeGameModeForSplashScreen = C_GameRules.GetActiveGameModeForSplashScreen()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `activeGameModeForSplashScreen` | `GameMode?` |  |
+
+### C_GameRules.GetActiveGameModeRecIdForSplashScreen
+
+**Versions:** Retail `[-R---]`
+
+```lua
+activeGameModeRecIdForSplashScreen = C_GameRules.GetActiveGameModeRecIdForSplashScreen()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `activeGameModeRecIdForSplashScreen` | `number?` |  |
 
 ### C_GameRules.GetCurrentEventRealmQueues
 
@@ -154,7 +197,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GameRules.GetForeverExperiencePreset
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 preset = C_GameRules.GetForeverExperiencePreset()
@@ -265,6 +308,18 @@ numDisplayedGameModes = C_GameRules.GetNumDisplayedGameModes()
 |---|---|---|
 | `numDisplayedGameModes` | `number` |  |
 
+### C_GameRules.IsAccountKeyBindingsEnabled
+
+**Versions:** Retail `[-R---]`
+
+```lua
+active = C_GameRules.IsAccountKeyBindingsEnabled()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `active` | `bool` |  |
+
 ### C_GameRules.IsCharacterlessLoginActive
 
 **Versions:** all flavors `[FRETM]`
@@ -333,7 +388,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GameRules.IsHardcoreActive
 
-**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active = C_GameRules.IsHardcoreActive()
@@ -381,9 +436,21 @@ active = C_GameRules.IsPlunderstorm()
 |---|---|---|
 | `active` | `bool` |  |
 
+### C_GameRules.IsRewardsShopEnabled
+
+**Versions:** Retail `[-R---]`
+
+```lua
+enabled = C_GameRules.IsRewardsShopEnabled()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `enabled` | `bool` |  |
+
 ### C_GameRules.IsSDHDToggleEnabled
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 isEnabled = C_GameRules.IsSDHDToggleEnabled()
@@ -395,7 +462,7 @@ isEnabled = C_GameRules.IsSDHDToggleEnabled()
 
 ### C_GameRules.IsSelfFoundAllowed
 
-**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
+**Versions:** all flavors `[FRETM]`
 
 ```lua
 active = C_GameRules.IsSelfFoundAllowed()
@@ -429,9 +496,23 @@ active = C_GameRules.IsWoWHack()
 |---|---|---|
 | `active` | `bool` |  |
 
+### C_GameRules.SetAlreadyShownOnce
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_GameRules.SetAlreadyShownOnce(alreadyShownOnce)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `alreadyShownOnce` | `bool` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_GameRules.SetForeverExperiencePresetPostLogin
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GameRules.SetForeverExperiencePresetPostLogin(preset)
@@ -445,7 +526,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GameRules.SetForeverExperiencePresetPreLogin
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GameRules.SetForeverExperiencePresetPreLogin(preset)
@@ -459,7 +540,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_GameRules.SetSDHDToggleValue
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_GameRules.SetSDHDToggleValue(setToSD, usageLocation)
@@ -472,6 +553,18 @@ C_GameRules.SetSDHDToggleValue(setToSD, usageLocation)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_GameRules.ShouldShowGameModeSplashScreen
+
+**Versions:** Retail `[-R---]`
+
+```lua
+shouldShowGameModeSplashScreen = C_GameRules.ShouldShowGameModeSplashScreen()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `shouldShowGameModeSplashScreen` | `bool` |  |
+
 ## Events
 
 | Event | Forever | Retail | Era | TBC | MoP |
@@ -481,8 +574,8 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 | [EVENT_REALM_QUEUES_UPDATED](#event_realm_queues_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GAME_MODE_DISPLAY_INFO_UPDATED](#game_mode_display_info_updated) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GAME_MODE_DISPLAY_MODE_TOGGLE_DISABLED](#game_mode_display_mode_toggle_disabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GAME_RULES_CHANGED](#game_rules_changed) | ✓ | · | · | · | · |
-| [SETTINGS_HEADER_TEXT_UPDATE](#settings_header_text_update) | ✓ | · | · | · | · |
+| [GAME_RULES_CHANGED](#game_rules_changed) | ✓ | ✓ | · | · | · |
+| [SETTINGS_HEADER_TEXT_UPDATE](#settings_header_text_update) | ✓ | ✓ | · | · | · |
 
 ### ACTIVE_GAME_MODE_UPDATED
 
@@ -533,7 +626,7 @@ Flags: `SynchronousEvent`
 
 ### GAME_RULES_CHANGED
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -541,7 +634,7 @@ Flags: `SynchronousEvent`
 
 ### SETTINGS_HEADER_TEXT_UPDATE
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 No payload.
 
@@ -553,7 +646,7 @@ Flags: `SynchronousEvent`
 
 Lua: `Enum.ForeverExperiencePreset`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|
@@ -578,7 +671,7 @@ Lua: `Enum.ForeverExperiencePreset`
 
 Lua: `Enum.SdToggleUsageLocationUI`
 
-*Enumeration* · **Versions:** Forever `[F----]`
+*Enumeration* · **Versions:** Forever, Retail `[FR---]`
 
 | Name | Value |
 |---|---|

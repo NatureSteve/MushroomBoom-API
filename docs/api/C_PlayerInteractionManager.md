@@ -18,7 +18,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [IsReplacingUnit](#c_playerinteractionmanagerisreplacingunit) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsValidNPCInteraction](#c_playerinteractionmanagerisvalidnpcinteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ReopenInteraction](#c_playerinteractionmanagerreopeninteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ShardTransferConfirm](#c_playerinteractionmanagershardtransferconfirm) | ✓ | · | · | · | · |
+| [ShardTransferConfirm](#c_playerinteractionmanagershardtransferconfirm) | ✓ | ✓ | · | · | · |
 
 ### C_PlayerInteractionManager.ClearInteraction
 
@@ -128,7 +128,7 @@ Flags: `HasRestrictions`
 
 ### C_PlayerInteractionManager.ShardTransferConfirm
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_PlayerInteractionManager.ShardTransferConfirm()

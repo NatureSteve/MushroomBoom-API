@@ -13,8 +13,10 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 |---|---|---|---|---|---|
 | [BulkPurchaseProducts](#c_catalogshopbulkpurchaseproducts) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [BulkRefundDecors](#c_catalogshopbulkrefunddecors) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [BypassAchievementRequirement](#c_catalogshopbypassachievementrequirement) | · | ✓ | · | · | · |
 | [CloseCatalogShopInteraction](#c_catalogshopclosecatalogshopinteraction) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmHousingPurchase](#c_catalogshopconfirmhousingpurchase) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ConfirmHousingPurchase](#c_catalogshopconfirmhousingpurchase) | ✓ | · | ✓ | ✓ | ✓ |
+| [ConfirmVCProductPurchase](#c_catalogshopconfirmvcproductpurchase) | · | ✓ | · | · | · |
 | [FindBestCurrencyProductForNeededAmount](#c_catalogshopfindbestcurrencyproductforneededamount) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAvailableCategoryIDs](#c_catalogshopgetavailablecategoryids) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetAvailableTransmogRaceInfos](#c_catalogshopgetavailabletransmograceinfos) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -32,23 +34,29 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetProductSortOrder](#c_catalogshopgetproductsortorder) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetRefundableDecors](#c_catalogshopgetrefundabledecors) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSectionIDsForCategory](#c_catalogshopgetsectionidsforcategory) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [GetSelectionGroupInfo](#c_catalogshopgetselectiongroupinfo) | · | ✓ | · | · | · |
 | [GetSpellVisualInfoForMount](#c_catalogshopgetspellvisualinfoformount) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetVCProductInfos](#c_catalogshopgetvcproductinfos) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetVirtualCurrencyBalance](#c_catalogshopgetvirtualcurrencybalance) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [HasNewProducts](#c_catalogshophasnewproducts) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [IsFinishedLoadingVirtualCurrencies](#c_catalogshopisfinishedloadingvirtualcurrencies) | · | ✓ | · | · | · |
 | [IsProductIncludedInAnyBundle](#c_catalogshopisproductincludedinanybundle) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsShop2Enabled](#c_catalogshopisshop2enabled) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [OnLegalDisclaimerClicked](#c_catalogshoponlegaldisclaimerclicked) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [OnLegalPersonalizedOptOutClicked](#c_catalogshoponlegalpersonalizedoptoutclicked) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [OpenCatalogShopInteractionFromHouse](#c_catalogshopopencatalogshopinteractionfromhouse) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [OpenCatalogShopInteractionFromRewards](#c_catalogshopopencatalogshopinteractionfromrewards) | · | ✓ | · | · | · |
 | [OpenCatalogShopInteractionFromShop](#c_catalogshopopencatalogshopinteractionfromshop) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ProductDisplayedTelemetry](#c_catalogshopproductdisplayedtelemetry) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ProductSelectedTelemetry](#c_catalogshopproductselectedtelemetry) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [PurchaseProduct](#c_catalogshoppurchaseproduct) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [PurchaseProductWithSelectedProducts](#c_catalogshoppurchaseproductwithselectedproducts) | · | ✓ | · | · | · |
 | [RefreshRefundableDecors](#c_catalogshoprefreshrefundabledecors) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [RefreshVirtualCurrencyBalance](#c_catalogshoprefreshvirtualcurrencybalance) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ShouldDisplayUsesTemporaryCharactersWarningText](#c_catalogshopshoulddisplayusestemporarycharacterswarningtext) | · | ✓ | · | · | · |
 | [ShouldShowHousingWarning](#c_catalogshopshouldshowhousingwarning) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [StartHousingVCPurchaseConfirmation](#c_catalogshopstarthousingvcpurchaseconfirmation) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [ValidateOverrideShopInteraction](#c_catalogshopvalidateoverrideshopinteraction) | · | ✓ | · | · | · |
 
 ### C_CatalogShop.BulkPurchaseProducts
 
@@ -82,6 +90,18 @@ C_CatalogShop.BulkRefundDecors(decorGUIDs)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_CatalogShop.BypassAchievementRequirement
+
+**Versions:** Retail `[-R---]`
+
+```lua
+force = C_CatalogShop.BypassAchievementRequirement()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `force` | `bool` |  |
+
 ### C_CatalogShop.CloseCatalogShopInteraction
 
 **Versions:** all flavors `[FRETM]`
@@ -92,10 +112,24 @@ C_CatalogShop.CloseCatalogShopInteraction()
 
 ### C_CatalogShop.ConfirmHousingPurchase
 
-**Versions:** all flavors `[FRETM]`
+**Versions:** Forever, Era, TBC, MoP `[F-ETM]`
 
 ```lua
 C_CatalogShop.ConfirmHousingPurchase(productIDs)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `productIDs` | `number[]` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_CatalogShop.ConfirmVCProductPurchase
+
+**Versions:** Retail `[-R---]`
+
+```lua
+C_CatalogShop.ConfirmVCProductPurchase(productIDs)
 ```
 
 | Argument | Type | Notes |
@@ -393,6 +427,24 @@ sectionIDs = C_CatalogShop.GetSectionIDsForCategory(categoryID)
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
+### C_CatalogShop.GetSelectionGroupInfo
+
+**Versions:** Retail `[-R---]`
+
+```lua
+selectionGroups = C_CatalogShop.GetSelectionGroupInfo(bundleProductID)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `bundleProductID` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `selectionGroups` | [`CatalogShopSelectionGroupInfo[]`](#catalogshopselectiongroupinfo) |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
 ### C_CatalogShop.GetSpellVisualInfoForMount
 
 **Versions:** all flavors `[FRETM]`
@@ -453,6 +505,18 @@ hasNewProducts = C_CatalogShop.HasNewProducts()
 |---|---|---|
 | `hasNewProducts` | `bool` |  |
 
+### C_CatalogShop.IsFinishedLoadingVirtualCurrencies
+
+**Versions:** Retail `[-R---]`
+
+```lua
+isDone = C_CatalogShop.IsFinishedLoadingVirtualCurrencies()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `isDone` | `bool` |  |
+
 ### C_CatalogShop.IsProductIncludedInAnyBundle
 
 **Versions:** all flavors `[FRETM]`
@@ -511,6 +575,18 @@ C_CatalogShop.OnLegalPersonalizedOptOutClicked()
 
 ```lua
 shoppingSessionUUIDStr = C_CatalogShop.OpenCatalogShopInteractionFromHouse()
+```
+
+| Return | Type | Notes |
+|---|---|---|
+| `shoppingSessionUUIDStr` | `string` |  |
+
+### C_CatalogShop.OpenCatalogShopInteractionFromRewards
+
+**Versions:** Retail `[-R---]`
+
+```lua
+shoppingSessionUUIDStr = C_CatalogShop.OpenCatalogShopInteractionFromRewards()
 ```
 
 | Return | Type | Notes |
@@ -580,6 +656,25 @@ canPurchase = C_CatalogShop.PurchaseProduct(productID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+### C_CatalogShop.PurchaseProductWithSelectedProducts
+
+**Versions:** Retail `[-R---]`
+
+```lua
+canPurchase = C_CatalogShop.PurchaseProductWithSelectedProducts(productID, selectedProductIDs?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `productID` | `number` |  |
+| `selectedProductIDs` | `number[]?` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `canPurchase` | `bool` |  |
+
+Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
 ### C_CatalogShop.RefreshRefundableDecors
 
 **Versions:** all flavors `[FRETM]`
@@ -599,6 +694,24 @@ C_CatalogShop.RefreshVirtualCurrencyBalance(currencyCode)
 | Argument | Type | Notes |
 |---|---|---|
 | `currencyCode` | `string` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_CatalogShop.ShouldDisplayUsesTemporaryCharactersWarningText
+
+**Versions:** Retail `[-R---]`
+
+```lua
+shouldShow = C_CatalogShop.ShouldDisplayUsesTemporaryCharactersWarningText(catalogShopProductId)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `catalogShopProductId` | `number` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `shouldShow` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
@@ -625,6 +738,24 @@ C_CatalogShop.StartHousingVCPurchaseConfirmation(productID)
 | Argument | Type | Notes |
 |---|---|---|
 | `productID` | `number` |  |
+
+Flags: `SecretArguments=AllowedWhenUntainted`
+
+### C_CatalogShop.ValidateOverrideShopInteraction
+
+**Versions:** Retail `[-R---]`
+
+```lua
+isValid = C_CatalogShop.ValidateOverrideShopInteraction(shoppingSessionUUIDStr?)
+```
+
+| Argument | Type | Notes |
+|---|---|---|
+| `shoppingSessionUUIDStr` | `string?` |  |
+
+| Return | Type | Notes |
+|---|---|---|
+| `isValid` | `bool` |  |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
 
@@ -852,11 +983,22 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Field | Type | Notes |
 |---|---|---|
 | `childProductID` | `number` |  |
 | `displayOrder` | `number` |  |
 | `quantityInBundle` | `number` |  |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `childProductID` | `number` |  |
+| `displayOrder` | `number` |  |
+| `quantityInBundle` | `number` |  |
+| `selectionConstraint` | [`SelectionConstraint?`](CatalogShopConstants.md#selectionconstraint) |  |
 
 ### CatalogShopCategoryInfo
 
@@ -916,7 +1058,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Retail:**
+**In Forever:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -965,6 +1107,62 @@ Flags: `SynchronousEvent`
 | `isVCProduct` | `bool` |  |
 | `containsHousingItem` | `bool` |  |
 | `deferredGameTimeDays` | `number` |  |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `catalogShopProductID` | `number` |  |
+| `name` | `string` |  |
+| `type` | `string?` |  |
+| `description` | `string` |  |
+| `iconTexture` | `string` |  |
+| `isFullyOwned` | `bool` |  |
+| `isPurchasePending` | `bool` |  |
+| `refundable` | `bool` |  |
+| `price` | `string` |  |
+| `originalPrice` | `string` |  |
+| `discountPercentage` | `number` |  |
+| `itemID` | `number` |  |
+| `mountID` | `number` |  |
+| `mountTypeName` | `string` |  |
+| `speciesID` | `number` |  |
+| `transmogSetID` | `number` |  |
+| `itemModifiedAppearanceID` | `number` |  |
+| `subItems` | [`CatalogShopSubItemInfo[]`](#catalogshopsubiteminfo) |  |
+| `subItemsLoaded` | `bool` |  |
+| `backgroundTexture` | `string` |  |
+| `foregroundTexture` | `string?` |  |
+| `smallCardBGTexture` | `string?` |  |
+| `smallCardFGTexture` | `string?` |  |
+| `wideCardBGTexture` | `string?` |  |
+| `wideCardFGTexture` | `string?` |  |
+| `previewIconTexture` | `string?` |  |
+| `optionalWideCardBackgroundTexture` | `string?` |  |
+| `isBundle` | `bool` |  |
+| `bundleChildrenSize` | `number` |  |
+| `licenseTermType` | `number` |  |
+| `licenseTermDuration` | `number` |  |
+| `virtualCurrencies` | [`CatalogShopVirtualCurrency[]`](#catalogshopvirtualcurrency) |  |
+| `isHidden` | `bool` |  |
+| `isMystery` | `bool` |  |
+| `hasPendingOrders` | `bool` |  |
+| `numBundleDetailCards` | `number` |  |
+| `isDynamicallyDiscounted` | `bool` |  |
+| `shouldShowOriginalPrice` | `bool` |  |
+| `wideCardBGOverrideProductURL` | `string?` |  |
+| `previewBGOverrideProductURL` | `string?` |  |
+| `previewSmallBGOverrideProductURL` | `string?` |  |
+| `decorQuantity` | [`DecorQuantity?`](#decorquantity) |  |
+| `isVCProduct` | `bool` |  |
+| `containsHousingItem` | `bool` |  |
+| `deferredGameTimeDays` | `number` |  |
+| `vcCurrencyCode` | `string?` |  |
+| `hasAllRequiredAchievements` | `bool?` |  |
+| `missingAchievementName` | `string?` |  |
+| `doNotShowWebString` | `bool` |  |
+| `purchaseEligibility` | [`CatalogShopPurchaseEligibility`](CatalogShopConstants.md#catalogshoppurchaseeligibility) |  |
+| `purchaseEligibilityText` | `string?` |  |
 
 **In Era, TBC, MoP:**
 
@@ -1028,6 +1226,18 @@ Flags: `SynchronousEvent`
 | `scrollGridSize` | `number?` |  |
 | `shouldShowRecommendationOptOutDisclaimer` | `bool` |  |
 
+### CatalogShopSelectionGroupInfo
+
+*Structure* · **Versions:** Retail `[-R---]`
+
+| Field | Type | Notes |
+|---|---|---|
+| `name` | `string` |  |
+| `description` | `string` |  |
+| `quantity` | `number` |  |
+| `inclusionMode` | [`InclusionMode`](CatalogShopConstants.md#inclusionmode) |  |
+| `products` | [`CatalogShopBundleChildInfo[]`](#catalogshopbundlechildinfo) |  |
+
 ### CatalogShopSpellVisualInfo
 
 *Structure* · **Versions:** all flavors `[FRETM]`
@@ -1079,9 +1289,21 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
+**In Forever, Era, TBC, MoP:**
+
 | Field | Type | Notes |
 |---|---|---|
 | `decorGUID` | `WOWGUID` |  |
 | `timeRemainingSeconds` | `time_t` |  |
 | `name` | `string` |  |
 | `price` | `string` |  |
+
+**In Retail:**
+
+| Field | Type | Notes |
+|---|---|---|
+| `decorGUID` | `WOWGUID` |  |
+| `timeRemainingSeconds` | `time_t` |  |
+| `name` | `string` |  |
+| `price` | `string` |  |
+| `currencyCode` | `string` |  |

@@ -242,7 +242,7 @@ Flags: `UniqueEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -251,25 +251,6 @@ Flags: `UniqueEvent`
 | `name` | `cstring` | ConditionalSecret |
 | `classFilename` | `cstring` | NeverSecret |
 | `specIconID` | `fileID` | SecretValue |
-| `totalAmount` | `number` |  |
-| `amountPerSecond` | `number` |  |
-| `isLocalPlayer` | `bool` | NeverSecret |
-| `deathRecapID` | `number` | NeverSecret |
-| `deathTimeSeconds` | `number` |  |
-| `classification` | `cstring` | NeverSecret |
-| `sourceDisplayType` | [`DamageMeterSourceDisplayType`](DamageMeterConstants.md#damagemetersourcedisplaytype) |  |
-| `factionGroup` | `cstring?` |  |
-
-> Aggregated data for a single source (unit) in a damage meter combat session.
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `sourceGUID` | `WOWGUID?` | ConditionalSecret |
-| `sourceCreatureID` | `number?` |  |
-| `name` | `cstring` | ConditionalSecret |
-| `classFilename` | `cstring` | NeverSecret |
-| `specIconID` | `fileID` | NeverSecret |
 | `totalAmount` | `number` |  |
 | `amountPerSecond` | `number` |  |
 | `isLocalPlayer` | `bool` | NeverSecret |
@@ -319,7 +300,7 @@ Flags: `UniqueEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -330,19 +311,6 @@ Flags: `UniqueEvent`
 | `isMob` | `bool` |  |
 | `amount` | `number` |  |
 | `specIconID` | `fileID` | SecretValue |
-
-> Amount for a single target for all casts of the same spellID by a single source (unit) in a combat session.
-**In Retail:**
-
-| Field | Type | Notes |
-|---|---|---|
-| `unitName` | `cstring` |  |
-| `unitClassFilename` | `cstring` | NeverSecret |
-| `classification` | `cstring` | NeverSecret |
-| `isPet` | `bool` |  |
-| `isMob` | `bool` |  |
-| `amount` | `number` |  |
-| `specIconID` | `fileID` | NeverSecret |
 
 > Amount for a single target for all casts of the same spellID by a single source (unit) in a combat session.
 **In Era, TBC, MoP:**

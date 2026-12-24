@@ -29,18 +29,18 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetConfigsByType](#c_traitsgetconfigsbytype) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetDefinitionInfo](#c_traitsgetdefinitioninfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetEntryInfo](#c_traitsgetentryinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetGroupCurrencyInfo](#c_traitsgetgroupcurrencyinfo) | ✓ | · | · | · | · |
-| [GetGroupDisplayInfoByTreeID](#c_traitsgetgroupdisplayinfobytreeid) | ✓ | · | · | · | · |
+| [GetGroupCurrencyInfo](#c_traitsgetgroupcurrencyinfo) | ✓ | ✓ | · | · | · |
+| [GetGroupDisplayInfoByTreeID](#c_traitsgetgroupdisplayinfobytreeid) | ✓ | ✓ | · | · | · |
 | [GetIncreasedTraitData](#c_traitsgetincreasedtraitdata) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetLoadoutSerializationVersion](#c_traitsgetloadoutserializationversion) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetMaxAvailableTraitCurrency](#c_traitsgetmaxavailabletraitcurrency) | ✓ | · | · | · | · |
+| [GetMaxAvailableTraitCurrency](#c_traitsgetmaxavailabletraitcurrency) | ✓ | ✓ | · | · | · |
 | [GetNodeCost](#c_traitsgetnodecost) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetNodeInfo](#c_traitsgetnodeinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetStagedChanges](#c_traitsgetstagedchanges) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetStagedChangesCost](#c_traitsgetstagedchangescost) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSubTreeInfo](#c_traitsgetsubtreeinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSystemIDByTreeID](#c_traitsgetsystemidbytreeid) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetTraitCurrencyForAchievement](#c_traitsgettraitcurrencyforachievement) | ✓ | · | · | · | · |
+| [GetTraitCurrencyForAchievement](#c_traitsgettraitcurrencyforachievement) | ✓ | ✓ | · | · | · |
 | [GetTraitCurrencyInfo](#c_traitsgettraitcurrencyinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetTraitDescription](#c_traitsgettraitdescription) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetTraitSystemFlags](#c_traitsgettraitsystemflags) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -387,7 +387,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Traits.GetGroupCurrencyInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 groupCurrencyInfos = C_Traits.GetGroupCurrencyInfo(configID, groupIDs)
@@ -406,7 +406,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Traits.GetGroupDisplayInfoByTreeID
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 displayInfos = C_Traits.GetGroupDisplayInfoByTreeID(treeID)
@@ -455,7 +455,7 @@ serializationVersion = C_Traits.GetLoadoutSerializationVersion()
 
 ### C_Traits.GetMaxAvailableTraitCurrency
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 maxAvailable = C_Traits.GetMaxAvailableTraitCurrency(traitCurrencyID, limitBySourcedMax)
@@ -589,7 +589,7 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 ### C_Traits.GetTraitCurrencyForAchievement
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 amount = C_Traits.GetTraitCurrencyForAchievement(traitCurrencyID, achievementID)
@@ -1194,7 +1194,7 @@ Flags: `SynchronousEvent`
 
 ### GroupCurrencyInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1302,7 +1302,7 @@ Flags: `SynchronousEvent`
 
 ### TraitGroupDisplayInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1398,7 +1398,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1410,7 +1410,7 @@ Flags: `SynchronousEvent`
 | `uiTextureKit` | `textureKit` |  |
 | `titleText` | `string?` |  |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1425,7 +1425,7 @@ Flags: `SynchronousEvent`
 
 *Structure* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Field | Type | Notes |
 |---|---|---|
@@ -1435,7 +1435,7 @@ Flags: `SynchronousEvent`
 | `spent` | `number` |  |
 | `spentInTree` | `number?` |  |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Field | Type | Notes |
 |---|---|---|

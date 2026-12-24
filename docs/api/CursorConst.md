@@ -26,7 +26,7 @@ Lua: `Enum.Cursormode`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever:**
+**In Forever, Retail:**
 
 | Name | Value |
 |---|---|
@@ -124,7 +124,7 @@ Lua: `Enum.Cursormode`
 | `GrabbingHandErrorCursor` | 91 |
 | `CustomCursor` | 92 |
 
-**In Retail, Era, TBC, MoP:**
+**In Era, TBC, MoP:**
 
 | Name | Value |
 |---|---|
@@ -227,8 +227,6 @@ Lua: `Enum.UICursorType`
 
 *Enumeration* · **Versions:** all flavors `[FRETM]`
 
-**In Forever, Era, TBC, MoP:**
-
 | Name | Value |
 |---|---|
 | `Default` | 0 |
@@ -240,33 +238,6 @@ Lua: `Enum.UICursorType`
 | `ActionBar` | 6 |
 | `Macro` | 7 |
 | `Ammo` | 8 |
-| `Pet` | 9 |
-| `GuildBank` | 10 |
-| `GuildBankMoney` | 11 |
-| `EquipmentSet` | 12 |
-| `Currency` | 13 |
-| `Flyout` | 14 |
-| `VoidItem` | 15 |
-| `BattlePet` | 16 |
-| `Mount` | 17 |
-| `Toy` | 18 |
-| `ConduitCollectionItem` | 19 |
-| `PerksProgramVendorItem` | 20 |
-| `Outfit` | 21 |
-
-**In Retail:**
-
-| Name | Value |
-|---|---|
-| `Default` | 0 |
-| `Item` | 1 |
-| `Money` | 2 |
-| `Spell` | 3 |
-| `PetAction` | 4 |
-| `Merchant` | 5 |
-| `ActionBar` | 6 |
-| `Macro` | 7 |
-| `AmmoObsolete` | 8 |
 | `Pet` | 9 |
 | `GuildBank` | 10 |
 | `GuildBankMoney` | 11 |

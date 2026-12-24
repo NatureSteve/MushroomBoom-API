@@ -18,10 +18,10 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [CanScrapItem](#c_itemcanscrapitem) | ✓ | ✓ | · | · | · |
 | [CanViewItemPowers](#c_itemcanviewitempowers) | ✓ | ✓ | · | · | · |
 | [ConfirmBindOnUse](#c_itemconfirmbindonuse) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [ConfirmDeleteItem](#c_itemconfirmdeleteitem) | ✓ | · | · | · | · |
+| [ConfirmDeleteItem](#c_itemconfirmdeleteitem) | ✓ | ✓ | · | · | · |
 | [ConfirmNoRefundOnUse](#c_itemconfirmnorefundonuse) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [ConfirmOnUse](#c_itemconfirmonuse) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [DeleteItem](#c_itemdeleteitem) | ✓ | · | · | · | · |
+| [DeleteItem](#c_itemdeleteitem) | ✓ | ✓ | · | · | · |
 | [DoesItemContainSpec](#c_itemdoesitemcontainspec) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [DoesItemExist](#c_itemdoesitemexist) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [DoesItemExistByID](#c_itemdoesitemexistbyid) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -87,7 +87,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetLimitedCurrencyItemInfo](#c_itemgetlimitedcurrencyiteminfo) | ✓ | ✓ | · | · | · |
 | [GetSetBonusesForSpecializationByItemID](#c_itemgetsetbonusesforspecializationbyitemid) | ✓ | ✓ | · | · | · |
 | [GetStackCount](#c_itemgetstackcount) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetWeaponEnchantInfo](#c_itemgetweaponenchantinfo) | ✓ | · | · | · | · |
+| [GetWeaponEnchantInfo](#c_itemgetweaponenchantinfo) | ✓ | ✓ | · | · | · |
 | [IsAnimaItemByID](#c_itemisanimaitembyid) | ✓ | ✓ | · | · | · |
 | [IsArtifactPowerItem](#c_itemisartifactpoweritem) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsBound](#c_itemisbound) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -233,7 +233,7 @@ C_Item.ConfirmBindOnUse()
 
 ### C_Item.ConfirmDeleteItem
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Item.ConfirmDeleteItem(itemGUID)
@@ -263,7 +263,7 @@ C_Item.ConfirmOnUse()
 
 ### C_Item.DeleteItem
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 C_Item.DeleteItem(itemGUID)
@@ -1489,7 +1489,7 @@ Flags: `SecretArguments=AllowedWhenUntainted`
 
 ### C_Item.GetWeaponEnchantInfo
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 enchants = C_Item.GetWeaponEnchantInfo(weaponSlot)
@@ -2334,7 +2334,7 @@ Flags: `SynchronousEvent`
 
 **Versions:** all flavors `[FRETM]`
 
-**Payload in Forever:**
+**Payload in Forever, Retail:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2346,7 +2346,7 @@ Flags: `SynchronousEvent`
 
 Flags: `SynchronousEvent`
 
-**Payload in Retail, Era, TBC, MoP:**
+**Payload in Era, TBC, MoP:**
 
 | Payload | Type | Notes |
 |---|---|---|
@@ -2528,7 +2528,7 @@ Flags: `UniqueEvent`
 
 ### WeaponEnchantInfo
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|

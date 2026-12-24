@@ -27,7 +27,7 @@ Columns: Forever · Retail · Era · TBC · MoP. ✓ = available; ◦ = in Blizz
 | [GetSelectedFriend](#c_friendlistgetselectedfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetSelectedIgnore](#c_friendlistgetselectedignore) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [GetWhoInfo](#c_friendlistgetwhoinfo) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [GetWhoRaceFilters](#c_friendlistgetwhoracefilters) | ✓ | · | · | · | · |
+| [GetWhoRaceFilters](#c_friendlistgetwhoracefilters) | ✓ | ✓ | · | · | · |
 | [IsFriend](#c_friendlistisfriend) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsIgnored](#c_friendlistisignored) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [IsIgnoredByGuid](#c_friendlistisignoredbyguid) | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -297,7 +297,7 @@ Flags: `MayReturnNothing`, `RequiresFriendList`, `SecretArguments=AllowedWhenUnt
 
 ### C_FriendList.GetWhoRaceFilters
 
-**Versions:** Forever `[F----]`
+**Versions:** Forever, Retail `[FR---]`
 
 ```lua
 filters = C_FriendList.GetWhoRaceFilters()
@@ -431,7 +431,7 @@ Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_FriendList.SendWho(filter, origin?, filters?)
@@ -445,7 +445,7 @@ C_FriendList.SendWho(filter, origin?, filters?)
 
 Flags: `HasRestrictions`, `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 C_FriendList.SendWho(filter, origin?)
@@ -456,7 +456,7 @@ C_FriendList.SendWho(filter, origin?)
 | `filter` | `cstring` |  |
 | `origin` | `number?` |  |
 
-Flags: `HasRestrictions`, `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
+Flags: `HasRestrictions`, `RequiresFriendList`
 
 ### C_FriendList.SetFriendNotes
 
@@ -548,7 +548,7 @@ Flags: `RequiresFriendList`
 
 **Versions:** all flavors `[FRETM]`
 
-**Signature in Forever:**
+**Signature in Forever, Retail:**
 
 ```lua
 C_FriendList.SortWho(sorting, ascending?)
@@ -561,7 +561,7 @@ C_FriendList.SortWho(sorting, ascending?)
 
 Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
 
-**Signature in Retail, Era, TBC, MoP:**
+**Signature in Era, TBC, MoP:**
 
 ```lua
 C_FriendList.SortWho(sorting)
@@ -571,7 +571,7 @@ C_FriendList.SortWho(sorting)
 |---|---|---|
 | `sorting` | `cstring` |  |
 
-Flags: `RequiresFriendList`, `SecretArguments=AllowedWhenUntainted`
+Flags: `RequiresFriendList`
 
 ## Events
 
@@ -901,7 +901,7 @@ Flags: `SynchronousEvent`
 
 ### SendWhoFilters
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
@@ -911,7 +911,7 @@ Flags: `SynchronousEvent`
 
 ### WhoFilter
 
-*Structure* · **Versions:** Forever `[F----]`
+*Structure* · **Versions:** Forever, Retail `[FR---]`
 
 | Field | Type | Notes |
 |---|---|---|
