@@ -6,3 +6,5 @@
 - `docs/guides/` and `docs/battlenet/README.md` are hand-written; the other `docs/battlenet` pages come from `tools/bnet_from_html.py`. Mark anything not checked
   against a source as **unverified**.
 - To look something up, grep `data/lookup.tsv` first.
+- After regenerating for new builds, run `tools/record_baseline.py` with every sources dir used, or the person's update
+  checker (`tools/update_checker`) keeps reporting the old builds.

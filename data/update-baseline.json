@@ -1,0 +1,114 @@
+{
+ "ui_repo": "Gethe/wow-ui-source",
+ "dump_repo": "Ketho/BlizzardInterfaceResources",
+ "ignored": [
+  "automation"
+ ],
+ "branches": [
+  {
+   "branch": "forever",
+   "name": "WoW Forever",
+   "covered": true,
+   "commit": "2b3f09328bec9bc7ccc08aa3a15090d0307d86ac",
+   "build": "1.60.1 (71619)",
+   "dump_commit": "bac27281b3eefc8d1cce526c96ad63a2039d41ad",
+   "dump_build": "1.60.1 (71139)"
+  },
+  {
+   "branch": "forever_ptr",
+   "name": "WoW Forever (test)",
+   "covered": true,
+   "commit": "3b81db7609867165b32032d9bc852a4ef6add27d",
+   "build": "1.60.2 (71567)",
+   "dump_commit": "94042f9c756f2fbe88f98719a7ed367d3145fbc5",
+   "dump_build": "1.60.2 (71567)"
+  },
+  {
+   "branch": "live",
+   "name": "Retail",
+   "covered": true,
+   "commit": "1b7e7107d1f403ecbffa334516e711861f8eb15e",
+   "build": "12.1.7 (71586)",
+   "dump_commit": "e0ce0084f987ec53882e51491f9c37281bcad1be",
+   "dump_build": "12.1.7 (71263)"
+  },
+  {
+   "branch": "ptr2",
+   "name": "Retail (test, ptr2)",
+   "covered": true,
+   "commit": "a8c7d2407d7189ef471eba5a8b6057f14c15d174",
+   "build": "12.2.0 (71601)",
+   "dump_commit": "3325016ae6f07102864acf68ee12d1fb40b7540a",
+   "dump_build": "12.2.0 (71509)"
+  },
+  {
+   "branch": "ptr",
+   "name": "Retail (test, ptr)",
+   "covered": false,
+   "commit": "81c2cff54a92038df52e6fa5b5ddb3e3857dc4a8",
+   "build": "12.1.7 (71238)"
+  },
+  {
+   "branch": "beta",
+   "name": "Retail (beta)",
+   "covered": false,
+   "commit": "078d0cf7512bfc9c83c576ae83d14ef6a173ea3b",
+   "build": "12.0.1 (66220)"
+  },
+  {
+   "branch": "classic_era",
+   "name": "Classic Era",
+   "covered": true,
+   "commit": "7ad9be457306c17e91c6a4dac64a4c118342c41d",
+   "build": "1.15.9 (71313)",
+   "dump_commit": "1f1dec331d23927fefe3d50c3d7f6e0915cda96f",
+   "dump_build": "1.15.9 (69109)"
+  },
+  {
+   "branch": "classic_era_ptr",
+   "name": "Classic Era/Anniversary (test)",
+   "covered": false,
+   "commit": "7a30d23c3b12cd824932690b29db601820e2c507",
+   "build": "2.5.6 (71321)"
+  },
+  {
+   "branch": "classic_anniversary",
+   "name": "Anniversary (TBC)",
+   "covered": true,
+   "commit": "2e34082919ba93651ecc0ff0e485c4b51b924307",
+   "build": "2.5.6 (71321)",
+   "dump_commit": "d6d4a8f445f198c5c73ff5f8f5002ad8f04451e4",
+   "dump_build": "2.5.6 (68575)"
+  },
+  {
+   "branch": "classic",
+   "name": "MoP Classic",
+   "covered": true,
+   "commit": "ed79d945e8ae1d939ff3823170436f665a317092",
+   "build": "5.5.4 (71317)",
+   "dump_commit": "877c67e9e0a64b5daae348a7b72b7a64bfaab90f",
+   "dump_build": "5.5.4 (69155)"
+  },
+  {
+   "branch": "classic_ptr",
+   "name": "MoP Classic (test)",
+   "covered": false,
+   "commit": "ea6f4ee4ce0d457c02f479787293b702c062f067",
+   "build": "5.5.4 (67849)"
+  },
+  {
+   "branch": "classic_beta",
+   "name": "Classic (beta)",
+   "covered": false,
+   "commit": "4d9399a664eb65f2c8d5e96d7a6bf5e234414239",
+   "build": "5.5.0 (62071)"
+  },
+  {
+   "branch": "classic_titan",
+   "name": "Titan Classic (China)",
+   "covered": false,
+   "commit": "921149ecd55f8bf93e090e93d548772b0ba1783f",
+   "build": "3.80.2 (71312)"
+  }
+ ]
+}
