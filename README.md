@@ -47,6 +47,8 @@ that means in practice.
 | [data/wowpedia-api.json](data/wowpedia-api.json) | The API pages of the Wowpedia dump, converted to Markdown fields (input to the generator). |
 | [data/client-probe.json](data/client-probe.json) | Results of the in-game addon test on Forever: refused functions and events, secret values (input to the generator). |
 | [data/client-usage.json](data/client-usage.json) | Usage lines read from a Forever client for functions Blizzard does not document (input to the generator). |
+| [data/update-baseline.json](data/update-baseline.json) | The exact upstream builds these docs were made from (input to the update checker). |
+| [tools/update_checker/](tools/update_checker/) | A Windows tool you can double-click to see whether any version has a newer build or API than these docs. |
 | [tools/](tools/) | The generator. |
 
 ## For Claude sessions using this repo
@@ -72,6 +74,13 @@ To list what changed between two builds (test builds included):
 ```sh
 tools/fetch_sources.sh /tmp/wow-ptr forever_ptr ptr2
 python3 -I tools/compare_builds.py /tmp/wow-sources forever /tmp/wow-ptr forever_ptr "Title" docs/changes/out.md
+```
+
+Then record what the docs now cover, so the [update checker](tools/update_checker/README.md) stops reporting it. Name
+every folder of sources you used:
+
+```sh
+python3 -I tools/record_baseline.py . /tmp/wow-sources /tmp/wow-ptr
 ```
 
 The client dumps can lag the API export by a few builds; each file in `docs/changes` names both.
