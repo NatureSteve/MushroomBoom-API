@@ -29,6 +29,8 @@ C_AchievementTelemetry.LinkAchievementInClub(achievementID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_AchievementTelemetry.LinkAchievementInWhisper
 
 **Versions:** all flavors `[FRETM]`
@@ -42,6 +44,8 @@ C_AchievementTelemetry.LinkAchievementInWhisper(achievementID)
 | `achievementID` | `number` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_AchievementTelemetry.ShowAchievements
 

@@ -88,6 +88,8 @@ Flags: `MayReturnNothing`, `SecretArguments=AllowedWhenUntainted`
 
 Flags: `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` works.**
+
 ## Types (enums, structures, constants)
 
 ### TooltipComparisonMethod

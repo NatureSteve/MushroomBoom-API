@@ -810,6 +810,8 @@ C_Housing.TeleportHome(neighborhoodGUID, houseGUID, plotID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Housing.TryRenameNeighborhood
 
 **Versions:** all flavors `[FRETM]`
@@ -861,6 +863,8 @@ C_Housing.VisitHouse(neighborhoodGUID, houseGUID, plotID)
 | `plotID` | `number` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ## Events
 

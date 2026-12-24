@@ -4,7 +4,7 @@
 
 | Function | Forever | Retail | Era | TBC | MoP | Signature | Source |
 |---|---|---|---|---|---|---|---|
-| `LaunchURL` | ✓ | ✓ | ✓ | ✓ | ✓ | `LaunchURL(url)` | [Blizzard docs](../api/URL.md#launchurl) |
+| `LaunchURL` | ✓ | ✓ | ✓ | ✓ | ✓ | `LaunchURL(url)` | **Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon** · [Blizzard docs](../api/URL.md#launchurl) |
 | `LearnPreviewTalents` | · | · | ✓ | ✓ | ✓ | `LearnPreviewTalents(PlayerTalentFrame.pet);` | inferred from Blizzard UI (Era `Blizzard_TalentUI/Cata/Blizzard_TalentUI.lua:6`) · [wiki](https://warcraft.wiki.gg/wiki/API_LearnPreviewTalents) |
 | `LearnPvpTalent` | ✓ | ✓ | · | · | · | `LearnPvpTalent(talentID, slotIndex)` | [wiki](https://warcraft.wiki.gg/wiki/API_LearnPvpTalent) · [Wowpedia notes](../../docs/wowpedia/L.md#learnpvptalent) |
 | `LearnPvpTalents` | ✓ | ✓ | · | · | · | `LearnPvpTalents()` | Forever client 1.60.1 (71346): `LearnPvpTalents(index, talentID1, [talentID2, ...])` · [wiki](https://warcraft.wiki.gg/wiki/API_LearnPvpTalents) |

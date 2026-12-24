@@ -49,7 +49,7 @@
 | `PlaceAction` | ✓ | ✓ | ✓ | ✓ | ✓ | `PlaceAction(slot)` | Forever client 1.60.1 (71346): `PlaceAction(slot)` · [wiki](https://warcraft.wiki.gg/wiki/API_PlaceAction) · [Wowpedia notes](../../docs/wowpedia/P.md#placeaction) |
 | `PlaceAuctionBid` | · | · | ✓ | ✓ | ✓ | `PlaceAuctionBid(type, index, bid)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/P.md#placeauctionbid) |
 | `PlaceGlyphInSocket` | · | · | · | · | ✓ | `OnAccept = function(dialog, data) PlaceGlyphInSocket(data.id); end,` | inferred from Blizzard UI (Forever `Blizzard_StaticPopup_Game/Cata/StaticPopupGlyphs.lua:31`) · [wiki](https://warcraft.wiki.gg/wiki/API_PlaceGlyphInSocket) |
-| `PlaceRaidMarker` | ✓ | ✓ | ✓ | ✓ | ✓ | `PlaceRaidMarker(index, token?)` | [Blizzard docs](../api/RaidMarkers.md#placeraidmarker) |
+| `PlaceRaidMarker` | ✓ | ✓ | ✓ | ✓ | ✓ | `PlaceRaidMarker(index, token?)` | **Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon** · [Blizzard docs](../api/RaidMarkers.md#placeraidmarker) |
 | `PlatformIsHandheld` | ✓ | ✓ | · | · | · | `isHandheld = PlatformIsHandheld()` | [Blizzard docs](../api/Client.md#platformishandheld) |
 | `PlayAutoAcceptQuestSound` | ✓ | ✓ | · | · | · | `PlayAutoAcceptQuestSound()` | [wiki](https://warcraft.wiki.gg/wiki/API_PlayAutoAcceptQuestSound) |
 | `PlayerCanTeleport` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = PlayerCanTeleport()` | [Blizzard docs](../api/PlayerScript.md#playercanteleport) |

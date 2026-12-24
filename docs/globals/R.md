@@ -31,7 +31,7 @@
 | `ReplaceGuildMaster` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReplaceGuildMaster()` | [wiki](https://warcraft.wiki.gg/wiki/API_ReplaceGuildMaster) · [Wowpedia notes](../../docs/wowpedia/R.md#replaceguildmaster) |
 | `RepopMe` | ✓ | ✓ | ✓ | ✓ | ✓ | `RepopMe()` | [Blizzard docs](../api/PlayerScript.md#repopme) |
 | `ReportBug` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportBug(description)` | [Blizzard docs](../api/Client.md#reportbug) |
-| `ReportPlayerIsPVPAFK` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportPlayerIsPVPAFK(unit)` | [Blizzard docs](../api/Unit.md#reportplayerispvpafk) |
+| `ReportPlayerIsPVPAFK` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportPlayerIsPVPAFK(unit)` | **Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon** · [Blizzard docs](../api/Unit.md#reportplayerispvpafk) |
 | `ReportSuggestion` | ✓ | ✓ | ✓ | ✓ | ✓ | `ReportSuggestion(description)` | [Blizzard docs](../api/Client.md#reportsuggestion) |
 | `RequestBattlefieldScoreData` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestBattlefieldScoreData()` | [wiki](https://warcraft.wiki.gg/wiki/API_RequestBattlefieldScoreData) · [Wowpedia notes](../../docs/wowpedia/R.md#requestbattlefieldscoredata) |
 | `RequestBattlegroundInstanceInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `RequestBattlegroundInstanceInfo(index)` | Forever client 1.60.1 (71346): `RequestBattlegroundInstanceInfo(index)` · [wiki](https://warcraft.wiki.gg/wiki/API_RequestBattlegroundInstanceInfo) · [Wowpedia notes](../../docs/wowpedia/R.md#requestbattlegroundinstanceinfo) |

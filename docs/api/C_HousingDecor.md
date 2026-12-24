@@ -527,6 +527,8 @@ C_HousingDecor.RemovePlacedDecorEntry(decorGUID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_HousingDecor.RemoveSelectedDecor
 
 **Versions:** all flavors `[FRETM]`
@@ -568,6 +570,8 @@ C_HousingDecor.SetPlacedDecorEntryHovered(decorGUID, hovered)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_HousingDecor.SetPlacedDecorEntrySelected
 
 **Versions:** all flavors `[FRETM]`
@@ -584,6 +588,8 @@ C_HousingDecor.SetPlacedDecorEntrySelected(decorGUID, selected)
 | `selected` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ## Events
 

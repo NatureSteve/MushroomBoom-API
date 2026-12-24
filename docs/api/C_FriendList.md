@@ -458,6 +458,8 @@ C_FriendList.SendWho(filter, origin?)
 
 Flags: `HasRestrictions`, `RequiresFriendList`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_FriendList.SetFriendNotes
 
 **Versions:** all flavors `[FRETM]`

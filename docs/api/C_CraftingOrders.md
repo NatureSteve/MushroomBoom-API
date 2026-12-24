@@ -127,6 +127,8 @@ C_CraftingOrders.ClaimOrder(orderID, profession)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_CraftingOrders.CloseCrafterCraftingOrders
 
 **Versions:** Forever, Retail `[FR---]`
@@ -414,6 +416,8 @@ C_CraftingOrders.PlaceNewOrder(orderInfo)
 | `orderInfo` | [`NewCraftingOrderInfo`](CraftingOrderUIShared.md#newcraftingorderinfo) |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_CraftingOrders.RejectOrder
 

@@ -908,8 +908,8 @@
 | `GetUICameraInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `posX, posY, posZ, lookAtX, lookAtY, lookAtZ, animID, animVariation, animFrame, useModelCenter = GetUICameraInfo(uiCameraID)` | [Blizzard docs](../api/Camera.md#getuicamerainfo) |
 | `GetUITextureKitInfo` | · | · | ✓ | ✓ | ✓ | `local textureKit = GetUITextureKitInfo(textureKitID);` | inferred from Blizzard UI (Forever `Blizzard_SharedXMLBase/TextureUtil.lua:413`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetUITextureKitInfo) |
 | `GetUnitChargedPowerPoints` | ✓ | ✓ | · | · | · | `pointIndices = GetUnitChargedPowerPoints(unit)` | [Blizzard docs](../api/Unit.md#getunitchargedpowerpoints) |
-| `GetUnitEmpowerHoldAtMaxTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `holdAtMaxTime = GetUnitEmpowerHoldAtMaxTime(unit)` | [Blizzard docs](../api/Unit.md#getunitempowerholdatmaxtime) |
-| `GetUnitEmpowerMinHoldTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `minHoldTime = GetUnitEmpowerMinHoldTime(unit)` | [Blizzard docs](../api/Unit.md#getunitempowerminholdtime) |
+| `GetUnitEmpowerHoldAtMaxTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `holdAtMaxTime = GetUnitEmpowerHoldAtMaxTime(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target")** · [Blizzard docs](../api/Unit.md#getunitempowerholdatmaxtime) |
+| `GetUnitEmpowerMinHoldTime` | ✓ | ✓ | ✓ | ✓ | ✓ | `minHoldTime = GetUnitEmpowerMinHoldTime(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target")** · [Blizzard docs](../api/Unit.md#getunitempowerminholdtime) |
 | `GetUnitEmpowerStageDuration` | ✓ | ✓ | ✓ | ✓ | ✓ | `duration = GetUnitEmpowerStageDuration(unit, index)` | [Blizzard docs](../api/Unit.md#getunitempowerstageduration) |
 | `GetUnitHealthModifier` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetUnitHealthModifier(unit)` | [Blizzard docs](../api/Unit.md#getunithealthmodifier) |
 | `GetUnitHealthRegenRateFromSpirit` | · | · | ✓ | ✓ | ✓ | `statFrame.tooltip2 = format(statFrame.tooltip2, GetUnitHealthRegenRateFromSpirit("player"));` | inferred from Blizzard UI (Era `Blizzard_CharacterFrame/TBC/PaperDollFrame.lua:422`) · [wiki](https://warcraft.wiki.gg/wiki/API_GetUnitHealthRegenRateFromSpirit) |
@@ -922,7 +922,7 @@
 | `GetUnitPowerBarTextureInfo` | ✓ | ✓ | ✓ | ✓ | ✓ | `texture, colorR, colorG, colorB, colorA = GetUnitPowerBarTextureInfo(unitToken, textureIndex, timerIndex?)` | [Blizzard docs](../api/Unit.md#getunitpowerbartextureinfo) |
 | `GetUnitPowerBarTextureInfoByID` | ✓ | ✓ | ✓ | ✓ | ✓ | `texture, colorR, colorG, colorB, colorA = GetUnitPowerBarTextureInfoByID(barID, textureIndex)` | [Blizzard docs](../api/Unit.md#getunitpowerbartextureinfobyid) |
 | `GetUnitPowerModifier` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetUnitPowerModifier(unit)` | [Blizzard docs](../api/Unit.md#getunitpowermodifier) |
-| `GetUnitSpeed` | ✓ | ✓ | ✓ | ✓ | ✓ | `currentSpeed, runSpeed, flightSpeed, swimSpeed = GetUnitSpeed(unit)` | [Blizzard docs](../api/Unit.md#getunitspeed) |
+| `GetUnitSpeed` | ✓ | ✓ | ✓ | ✓ | ✓ | `currentSpeed, runSpeed, flightSpeed, swimSpeed = GetUnitSpeed(unit)` | **Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target")** · [Blizzard docs](../api/Unit.md#getunitspeed) |
 | `GetUnitTotalModifiedMaxHealthPercent` | ✓ | ✓ | ✓ | ✓ | ✓ | `result = GetUnitTotalModifiedMaxHealthPercent(unit)` | [Blizzard docs](../api/Unit.md#getunittotalmodifiedmaxhealthpercent) |
 | `GetUnspentTalentPoints` | · | · | ✓ | ✓ | ✓ | `talentPoints = GetUnspentTalentPoints(isInspected, isPet, talentGroup)` | Wowpedia · [Wowpedia notes](../../docs/wowpedia/G.md#getunspenttalentpoints) |
 | `GetUpgradeExpansionLevel` | ✓ | ✓ | · | · | · | `upgradeExpansionLevel = GetUpgradeExpansionLevel()` | [Blizzard docs](../api/Expansion.md#getupgradeexpansionlevel) |

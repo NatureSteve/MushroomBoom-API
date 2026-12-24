@@ -394,6 +394,8 @@ holdAtMaxTime = GetUnitEmpowerHoldAtMaxTime(unit)
 
 Flags: `SecretWhenUnitSpellCastRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target").**
+
 ### GetUnitEmpowerMinHoldTime
 
 **Versions:** all flavors `[FRETM]`
@@ -411,6 +413,8 @@ minHoldTime = GetUnitEmpowerMinHoldTime(unit)
 | `minHoldTime` | `number` |  |
 
 Flags: `SecretWhenUnitSpellCastRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target").**
 
 ### GetUnitEmpowerStageDuration
 
@@ -628,6 +632,8 @@ currentSpeed, runSpeed, flightSpeed, swimSpeed = GetUnitSpeed(unit)
 | `swimSpeed` | `number` |  |
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
 
 ### GetUnitTotalModifiedMaxHealthPercent
 
@@ -871,6 +877,8 @@ ReportPlayerIsPVPAFK(unit)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### ResistancePercent
 
 **Versions:** Forever, Retail `[FR---]`
@@ -1038,6 +1046,8 @@ base, effective, real, bonus = UnitArmor(unit)
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
+
 ### UnitAttackPower
 
 **Versions:** Forever, Retail `[FR---]`
@@ -1058,6 +1068,8 @@ attackPower, posBuff, negBuff = UnitAttackPower(unit)
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
+
 ### UnitAttackSpeed
 
 **Versions:** Forever, Retail `[FR---]`
@@ -1077,6 +1089,8 @@ attackSpeed, offhandAttackSpeed, rangedAttackSpeed = UnitAttackSpeed(unit)
 | `rangedAttackSpeed` | `number?` |  |
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
 
 ### UnitBattlePetLevel
 
@@ -1564,6 +1578,8 @@ minDamage, maxDamage, offhandMinDamage, offhandMaxDamage, posBuff, negBuff, perc
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
+
 ### UnitDefenseSkill
 
 **Versions:** Forever, Retail `[FR---]`
@@ -1582,6 +1598,8 @@ base, modifier = UnitDefenseSkill(unit)
 | `modifier` | `number` |  |
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
 
 ### UnitDetailedThreatSituation
 
@@ -1815,6 +1833,8 @@ result = UnitGetIncomingHeals(unit, healerGUID?)
 
 Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player").**
+
 ### UnitGetTotalAbsorbs
 
 **Versions:** all flavors `[FRETM]`
@@ -1833,6 +1853,8 @@ result = UnitGetTotalAbsorbs(unit)
 
 Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
+
 ### UnitGetTotalHealAbsorbs
 
 **Versions:** all flavors `[FRETM]`
@@ -1850,6 +1872,8 @@ result = UnitGetTotalHealAbsorbs(unit)
 | `result` | `number` |  |
 
 Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
 
 ### UnitGroupRolesAssigned
 
@@ -2051,6 +2075,8 @@ result = UnitHealth(unit, usePredicted)
 
 Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
+
 ### UnitHealthMax
 
 **Versions:** all flavors `[FRETM]`
@@ -2068,6 +2094,8 @@ result = UnitHealthMax(unit)
 | `result` | `number` |  |
 
 Flags: `SecretWhenUnitHealthMaxRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target").**
 
 ### UnitHealthMissing
 
@@ -2090,6 +2118,8 @@ result = UnitHealthMissing(unit, usePredicted)
 
 Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
+
 ### UnitHealthPercent
 
 **Versions:** all flavors `[FRETM]`
@@ -2111,6 +2141,8 @@ result = UnitHealthPercent(unit, usePredicted, curve?)
 | `result` | `LuaCurveEvaluatedResult` | If no curve is specified, a floating point percentage value. Else, the result of evaluating the curve with the percentage as the input. |
 
 Flags: `SecretWhenCurveSecret`, `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
 
 ### UnitHonor
 
@@ -2316,6 +2348,8 @@ inRange, checkedRange = UnitInRange(unit)
 | `checkedRange` | `bool` |  |
 
 Flags: `SecretReturns`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
 
 ### UnitInSubgroup
 
@@ -3396,6 +3430,8 @@ partialPower = UnitPartialPower(unitToken, powerType?, unmodified)
 
 Flags: `SecretWhenUnitPowerRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target").**
+
 ### UnitPercentHealthFromGUID
 
 **Versions:** all flavors `[FRETM]`
@@ -3529,6 +3565,8 @@ power = UnitPower(unitToken, powerType?, unmodified)
 
 Flags: `SecretWhenUnitPowerRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target").**
+
 ### UnitPowerBarID
 
 **Versions:** all flavors `[FRETM]`
@@ -3607,6 +3645,8 @@ maxPower = UnitPowerMax(unitToken, powerType?, unmodified)
 
 Flags: `SecretWhenUnitPowerMaxRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("target").**
+
 ### UnitPowerMissing
 
 **Versions:** all flavors `[FRETM]`
@@ -3628,6 +3668,8 @@ result = UnitPowerMissing(unitToken, powerType?, unmodified)
 | `result` | `number` |  |
 
 Flags: `SecretWhenUnitPowerRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target").**
 
 ### UnitPowerPercent
 
@@ -3651,6 +3693,8 @@ result = UnitPowerPercent(unitToken, powerType?, unmodified, curve?)
 | `result` | `LuaCurveEvaluatedResult` | If no curve is specified, a floating point percentage value. Else, the result of evaluating the curve with the percentage as the input. |
 
 Flags: `SecretWhenUnitPowerRestricted`, `SecretWhenCurveSecret`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player"); returned a secret value in combat ("player", "target").**
 
 ### UnitPowerType
 
@@ -3769,6 +3813,8 @@ attackPower, posBuff, negBuff = UnitRangedAttackPower(unit)
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
+
 ### UnitRangedDamage
 
 **Versions:** Forever, Retail `[FR---]`
@@ -3791,6 +3837,8 @@ speed, minDamage, maxDamage, posBuff, negBuff, percent = UnitRangedDamage(unit)
 | `percent` | `number` |  |
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
 
 ### UnitReaction
 
@@ -3984,6 +4032,8 @@ result = UnitSpellHaste(unit)
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
+
 ### UnitSpellTargetClass
 
 **Versions:** all flavors `[FRETM]`
@@ -4059,6 +4109,8 @@ result = UnitStagger(unit)
 | `result` | `number` | ConditionalSecret |
 
 Flags: `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("target").**
 
 ### UnitStat
 
@@ -4154,6 +4206,8 @@ result = UnitThreatPercentageOfLead(unit, mobGUID)
 | `result` | `number?` |  |
 
 Flags: `SecretWhenUnitThreatValuesRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value even before combat ("player", "target").**
 
 ### UnitThreatSituation
 
@@ -4362,6 +4416,8 @@ mainHandWeaponAttackPower, offHandWeaponAttackPower, rangedWeaponAttackPower = U
 | `rangedWeaponAttackPower` | `number` |  |
 
 Flags: `SecretWhenUnitStatsRestricted`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): returned a secret value in combat ("player", "target").**
 
 ### UnitWidgetSet
 

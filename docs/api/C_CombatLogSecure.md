@@ -165,6 +165,8 @@ Flags: `HasRestrictions`
 
 Flags: `HasRestrictions`, `CallbackEvent`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` is refused.**
+
 ### COMBAT_LOG_MESSAGE
 
 **Versions:** all flavors `[FRETM]`
@@ -186,3 +188,5 @@ Flags: `SynchronousEvent`
 No payload.
 
 Flags: `HasRestrictions`, `CallbackEvent`
+
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` fails with "unknown event", `RegisterEventCallback` is refused.**

@@ -96,6 +96,8 @@ C_TransmogOutfitInfo.AddNewOutfit(name, icon)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_TransmogOutfitInfo.CanPlayerTransmogSlot
 
 **Versions:** Forever, Retail `[FR---]`

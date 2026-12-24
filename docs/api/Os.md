@@ -33,6 +33,8 @@ length = CopyToClipboard(text, removeMarkup)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### GetTimePreciseSec
 
 **Versions:** all flavors `[FRETM]`

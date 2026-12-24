@@ -170,6 +170,8 @@ C_AuctionHouse.CancelAuction(ownedAuctionID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_AuctionHouse.CancelCommoditiesPurchase
 
 **Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
@@ -226,6 +228,8 @@ C_AuctionHouse.ConfirmPostCommodity(item, duration, quantity, unitPrice)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_AuctionHouse.ConfirmPostItem
 
 **Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
@@ -243,6 +247,8 @@ C_AuctionHouse.ConfirmPostItem(item, duration, quantity, bid?, buyout?)
 | `buyout` | `BigUInteger?` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_AuctionHouse.FavoritesAreAvailable
 
@@ -1151,6 +1157,8 @@ C_AuctionHouse.PlaceBid(auctionID, bidAmount)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_AuctionHouse.PostCommodity
 
 **Versions:** Forever, Retail, MoP (also listed in Blizzard's export for Era, TBC, but not found in that client's function dump, so treat it as unavailable there) `[FRetM]`
@@ -1171,6 +1179,8 @@ needsConfirmation = C_AuctionHouse.PostCommodity(item, duration, quantity, unitP
 | `needsConfirmation` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_AuctionHouse.PostItem
 
@@ -1193,6 +1203,8 @@ needsConfirmation = C_AuctionHouse.PostItem(item, duration, quantity, bid?, buyo
 | `needsConfirmation` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_AuctionHouse.QueryBids
 

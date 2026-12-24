@@ -59,6 +59,8 @@ unitToken = C_Navigation.GetNearestPartyMemberToken()
 
 Flags: `HasRestrictions`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_Navigation.GetNextWaypointForMap
 
 **Versions:** Forever, Retail `[FR---]`

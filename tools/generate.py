@@ -43,6 +43,7 @@ def slug(s):
     return re.sub(r"[^a-z0-9_-]", "", s.lower().replace(" ", "-").replace(".", ""))
 
 
+PROBE = {}  # data/client-probe.json (from tools/client_probe): what an addon was refused in a Forever client
 RUNTIME = {}  # flavor -> set of global/namespaced function names seen in the live client dump
 
 
@@ -479,6 +480,8 @@ def render_function(name, e, prefix, merged, here, rt=None):
         fl = flags_of(fn)
         if fl:
             L += ["Flags: " + ", ".join(f"`{x}`" for x in fl), ""]
+    if rt and probe_note(rt):
+        L += [f"**{probe_note(rt)}.**", ""]
     return L
 
 
@@ -501,6 +504,8 @@ def render_event(name, e, merged, here):
             fl.insert(0, "SynchronousEvent")
         if fl:
             L += ["Flags: " + ", ".join(f"`{x}`" for x in fl), ""]
+    if probe_event_note(name):
+        L += [f"**{probe_event_note(name)}.**", ""]
     return L
 
 
@@ -547,6 +552,37 @@ def wiki_sig(name, w):
     rets = ", ".join(r[0] or r[1] for r in w["returns"])
     call = f"{name}({args})"
     return f"{rets} = {call}" if rets else call
+
+
+def load_client_probe(root):
+    path = f"{root}/data/client-probe.json"
+    return json.load(open(path)) if os.path.exists(path) else {}
+
+
+def probe_note(name):
+    """What the in-game addon test found for a function, or ''. No note does not mean that addons may call it."""
+    if not PROBE:
+        return ""
+    notes = []
+    if name in PROBE["forbidden"]:
+        notes.append("refused as *forbidden* when called by an addon")
+    if name in PROBE["blocked"]:
+        notes.append("refused as *blocked* when called by an addon without a click or key press")
+    idle, combat = PROBE["secret_idle"].get(name), PROBE["secret_combat"].get(name)
+    if idle:
+        notes.append("returned a secret value even before combat (" + ", ".join(f'"{u}"' for u in idle) + ")")
+    if combat and combat != idle:
+        notes.append("returned a secret value in combat (" + ", ".join(f'"{u}"' for u in combat) + ")")
+    return f"Addon test, Forever {PROBE['build']}: " + "; ".join(notes) if notes else ""
+
+
+def probe_event_note(name):
+    found = PROBE.get("events", {}).get(name)
+    if not found:
+        return ""
+    text = {"ok": "works", "refused": "is refused", "unknown": 'fails with "unknown event"'}
+    calls = found if isinstance(found, dict) else {"RegisterEvent": found}
+    return f"Addon test, Forever {PROBE['build']}: " + ", ".join(f"`{c}` {text[v]}" for c, v in calls.items())
 
 
 def load_client_usage(root):
@@ -721,6 +757,8 @@ def render_globals(ketho, merged, wiki, out_dir, lookup, wowpedia=None, extra_na
             if n in client["functions"] and n not in documented:
                 src = client_cell(client["functions"][n], client["build"]) + " · " + src
                 stats["client"] += 1
+            if probe_note(n):
+                src = f"**{probe_note(n)}** · " + src
             sig_cell = f"`{sig}`".replace("|", "/") if sig else ""
             if n in wp_done:
                 src += f" · [Wowpedia notes](../../{wp_done[n]})"
@@ -880,6 +918,7 @@ SRC = None
 
 def main(src, root):
     global SRC
+    PROBE.update(load_client_probe(root))
     SRC = src
     merged = Merged()
     ketho = {}

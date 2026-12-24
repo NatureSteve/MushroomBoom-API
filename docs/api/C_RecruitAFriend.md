@@ -83,6 +83,8 @@ success = C_RecruitAFriend.ClaimActivityReward(activityID, acceptanceID)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
+
 ### C_RecruitAFriend.ClaimNextReward
 
 **Versions:** all flavors `[FRETM]`
@@ -268,6 +270,8 @@ success = C_RecruitAFriend.RemoveRAFRecruit(wowAccountGUID)
 | `success` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_RecruitAFriend.RequestUpdatedRecruitmentInfo
 

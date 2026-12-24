@@ -41,10 +41,11 @@ that means in practice.
 | [docs/guides/addon-cookbook.md](docs/guides/addon-cookbook.md) | Hand-written notes, Forever first: auction scanning, combat log/healing meters, disenchant/loot/bags, mail, sounds. |
 | [docs/guides/whats-new.md](docs/guides/whats-new.md) | Hand-written: what changed recently, what is coming in the test builds, and what addon code has to do about it. |
 | [docs/changes/](docs/changes/) | Generated build-to-build lists: Retail 12.1.5 to 12.1.7, and the test builds Forever 1.60.2 and Retail 12.2.0. |
-| [docs/guides/forever-client-check.md](docs/guides/forever-client-check.md) | What a real WoW Forever client file confirms or corrects in these docs. |
+| [docs/guides/forever-client-check.md](docs/guides/forever-client-check.md) | What a real WoW Forever client confirms or corrects in these docs, including an in-game test of what addons may call. |
 | [data/lookup.tsv](data/lookup.tsv) | One line per item: `kind  name  versions  file`. The fastest way to find anything. |
 | [data/blizzard-api.json](data/blizzard-api.json) | The full merged Blizzard export as JSON, per flavor, for scripts. |
 | [data/wowpedia-api.json](data/wowpedia-api.json) | The API pages of the Wowpedia dump, converted to Markdown fields (input to the generator). |
+| [data/client-probe.json](data/client-probe.json) | Results of the in-game addon test on Forever: refused functions and events, secret values (input to the generator). |
 | [data/client-usage.json](data/client-usage.json) | Usage lines read from a Forever client for functions Blizzard does not document (input to the generator). |
 | [tools/](tools/) | The generator. |
 

@@ -471,6 +471,8 @@ friendsData = C_BattleNet.SearchFriends(searchInfo)
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
+
 ### C_BattleNet.SendGameData
 
 **Versions:** all flavors `[FRETM]`
@@ -504,6 +506,8 @@ C_BattleNet.SendTitleFriendInviteByName(name)
 | `name` | `cstring` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *blocked* when called by an addon without a click or key press.**
 
 ### C_BattleNet.SendVerifiedBattleNetFriendInvite
 
@@ -574,6 +578,8 @@ C_BattleNet.SetBlocked(bnetAccountID, block)
 | `block` | `bool` |  |
 
 Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
+
+**Addon test, Forever 1.60.1 (71346): refused as *forbidden* when called by an addon.**
 
 ### C_BattleNet.SetCustomMessage
 

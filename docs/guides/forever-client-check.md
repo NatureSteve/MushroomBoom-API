@@ -2,7 +2,9 @@
 
 Hand-written, 24 December 2026. The Forever docs come from published exports and dumps. This page records what a
 real client file confirms. Source: `Wow.exe` from a local WoW Forever test client, **build 1.60.1 (71346)**, which
-falls between the two builds the docs were generated from (71139 and 71619). The file was read, not run.
+falls between the two builds the docs were generated from (71139 and 71619). The file was read first. Then a small
+addon was run in the game, connected to a **private local server**, not to Blizzard's; see
+[Tested in the game](#tested-in-the-game).
 
 ## Confirmed
 
@@ -35,19 +37,71 @@ falls between the two builds the docs were generated from (71139 and 71619). The
   had this detail, but the signature line made it look like one value.
 - **Callback events are now marked.** Nine events in the docs have no name in the client, among them `MINIMAP_PING` and
   `TOOLTIP_SHOW_ITEM_COMPARISON`. Blizzard's export flags all nine as callback events, and where Blizzard's UI
-  listens to them it uses `RegisterEventCallback`. **Unverified:** what `RegisterEvent` does with them.
+  listens to them it uses `RegisterEventCallback`. The game test below shows what addons can do with them.
 
-## Not settled by this client
+## Tested in the game
 
-- **Blank realm names and IDs, scrambled GUIDs.** The client file doesn't show what these functions return. The values
-  also depend on the server, and this copy connects to a local one instead of Blizzard's. A normal result there would
-  not disprove Blizzard's note.
+The test addon called 5,130 of the 7,013 Forever functions with no arguments: those that need an argument, and
+those that only read something. It looked up the rest without calling them. The per-function results are in the generated
+pages, marked *Addon test*, and in [../../data/client-probe.json](../../data/client-probe.json).
+
+**Functions**
+
+- **119 functions refused the addon:** 88 as *forbidden* and 31 as *blocked*. The call raises no Lua error. It returns
+  nothing and the game fires `ADDON_ACTION_FORBIDDEN` or `ADDON_ACTION_BLOCKED`.
+- **Forbidden** covers much of `C_Club`, `C_Discord`, `C_CharacterServices` and guild management (`C_GuildInfo.SetMOTD`,
+  `SetNote`, `RemoveFromGuild`), and also `CopyToClipboard`, `LaunchURL`, `SetRaidTarget` and `PlaceRaidMarker`.
+- **Blocked** covers actions such as `C_AuctionHouse.PostItem`, `PostCommodity`, `PlaceBid` and `CancelAuction`,
+  `C_FriendList.SendWho` and `C_LFGList.Search`. The addon called them from a timer. They probably work from a click or
+  key press, which is **unverified**.
+- **A missing note does not mean a function is allowed.** Some functions check their arguments first and never reached the
+  refusal, `CastSpellByName` and `UseAction` among them. Others weren't called at all.
+- **The `HasRestrictions` flag in Blizzard's export is a good warning.** Of the 139 functions with it (or with
+  `IsProtectedFunction`) that were called, 105 were refused. Only 14 refused functions lack it.
+- **The lowercase `f` code is right.** All 78 functions that the docs mark as export-only are invisible to addons, and
+  every function marked `F` is visible.
+- **`C_Housing.GetMaxHouseLevel()` crashed the game** (access violation), seen once. It may be specific to this build or to
+  the local server, so avoid calling it.
+
+**Events**
+
+- **Combat log events are closed to addons.** `COMBAT_LOG_EVENT` and `COMBAT_LOG_EVENT_UNFILTERED` are refused with both
+  `RegisterEvent` and `RegisterEventCallback`. The three other `COMBAT_LOG_...` callback events are closed as well.
+- **`MINIMAP_PING` is closed too.** `RegisterEvent` calls it an unknown event and `RegisterEventCallback` is refused.
+- **`TOOLTIP_SHOW_ITEM_COMPARISON` and the `CLASS_TALENTS_SWITCH_TO_...` events** work only with `RegisterEventCallback`.
+- **Also refused:** `TUTORIAL_COMBAT_EVENT`, `UNIT_PING_PIN_ADDED` and `UNIT_PING_PIN_REMOVED`.
+- The other 1,801 events, and `ENCOUNTER_STATE_CHANGED`, registered normally.
+
+**Secret values**
+
+- **Your own health and power are secret even before combat:** `UnitHealth("player")`, `UnitPower("player")`, their
+  `Percent` and `Missing` versions, absorbs, incoming heals and `UnitInRange`. `UnitHealthMax("player")` and
+  `UnitPowerMax("player")` were readable, in combat too.
+- **In combat** these become secret as well: `UnitArmor`, `UnitAttackPower`, `UnitAttackSpeed`, `UnitDamage`,
+  `UnitDefenseSkill`, `UnitRangedAttackPower`, `UnitRangedDamage`, `UnitSpellHaste`, `UnitWeaponAttackPower` and
+  `GetUnitSpeed`.
+- **Auras:** in combat `C_UnitAuras.GetAuraSlots` raises an error for addons ("Auras cannot be accessed when secret").
+- Only functions that take nothing but unit arguments were tested for this.
+
+**Realm names**
+
+- `GetRealmName()` and `GetNormalizedRealmName()` returned `""` and `GetRealmID()` returned `0`, as Blizzard's note says. This
+  happened on a local server, which suggests that the client itself blanks them.
+
+## Not settled
+
+- **Scrambled GUIDs.** The IDs come from the server, and this copy was not connected to Blizzard's.
 - **Anything about 1.60.2**, including `C_Navigation` being closed to addons and addon messages on `SAY` and `YELL`.
-  This client is 1.60.1.
-- **What addons may call, and secret values.** These need a test in the running game.
+  This client is 1.60.1, where `C_Navigation.GetDistance`, `GetFrame` and `GetTargetState` could still be called and only
+  `GetNearestPartyMemberToken` was refused.
+- **Calls refused only in combat.** The combat pass recorded return values but not refusals.
 
 ## Repeating the check
 
 After `tools/fetch_sources.sh`, run
 `python3 -I tools/client_usage.py <Wow.exe> "<build>" /tmp/wow-sources .` and then the generator. The client is only
 read. Its output, `data/client-usage.json`, is committed, so nobody needs the client to regenerate the docs.
+
+For the game test, `python3 -I tools/client_probe/probe.py addon <folder>` writes the addon, and
+`python3 -I tools/client_probe/probe.py import <APIProbe.lua> .` turns its saved results into `data/client-probe.json`. The
+notes at the top of that file explain how to run it. Use it only on a local test server.

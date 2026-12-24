@@ -340,6 +340,8 @@ Flags: `HasRestrictions`, `SecretArguments=AllowedWhenUntainted`
 
 Flags: `SynchronousEvent`, `HasRestrictions`
 
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` is refused.**
+
 ### UNIT_PING_PIN_REMOVED
 
 **Versions:** Forever, Retail `[FR---]`
@@ -349,6 +351,8 @@ Flags: `SynchronousEvent`, `HasRestrictions`
 | `guid` | `WOWGUID` |  |
 
 Flags: `SynchronousEvent`, `HasRestrictions`
+
+**Addon test, Forever 1.60.1 (71346): `RegisterEvent` is refused.**
 
 ## Types (enums, structures, constants)
 
